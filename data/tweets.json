@@ -1,14 +1,27 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-11-28T23:56:29.580Z",
+  "updated_at": "2026-11-28T23:58:18.901Z",
   "window_hours": 24,
-  "window_start": "2026-11-27T23:56:29.580Z",
+  "window_start": "2026-11-27T23:58:18.901Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
   "count": 1394,
   "tweets": [
+    {
+      "id": "2126827631647858805",
+      "created_at": "2026-11-28T23:56:36.000Z",
+      "author": "jean_bexon",
+      "author_name": "Jean Bexon",
+      "type": "retweet",
+      "text": "@jean_bexon Il y a la presse quotidienne.\n\nIl y a l'information ponctuelle !\n\nMerci Infiniment à Jean Bexon pour tout son travail d'investigation !!!",
+      "retweeted_author": "hau_didier",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/jean_bexon/status/2126827631647858805"
+    },
     {
       "id": "2126825562345738711",
       "created_at": "2026-11-28T23:48:23.000Z",
@@ -18117,19 +18130,6 @@
       "quoted_text": null,
       "lang": "zxx",
       "url": "https://x.com/Thinker_View/status/2126466037205827662"
-    },
-    {
-      "id": "2126465375223099541",
-      "created_at": "2026-11-27T23:57:07.000Z",
-      "author": "Bruno_Attal_",
-      "author_name": "Bruno Attal",
-      "type": "tweet",
-      "text": "J’ai relevé 4 mensonges et 5 inexactitudes.\n\nC’est bien Mediapart…\n\nhttps://share.google/JOXGYsBvnJU8OI0up",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Bruno_Attal_/status/2126465375223099541"
     }
   ]
 }
