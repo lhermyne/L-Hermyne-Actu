@@ -1,15 +1,15 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-11-29 14:01",
-  "period": "du 2026-11-28 14:01 au 2026-11-29 14:01",
-  "new_period": "du 2026-11-29 08:00 au 2026-11-29 14:01",
-  "context_period": "du 2026-11-28 14:01 au 2026-11-29 08:00",
+  "generated_at": "2026-11-29 14:31",
+  "period": "du 2026-11-28 14:31 au 2026-11-29 14:31",
+  "new_period": "du 2026-11-29 08:00 au 2026-11-29 14:31",
+  "context_period": "du 2026-11-28 14:31 au 2026-11-29 08:00",
   "coverage_complete": true,
-  "new_count": 499,
-  "context_count": 818,
-  "duplicates_merged": 76,
-  "empty_removed": 2,
+  "new_count": 530,
+  "context_count": 781,
+  "duplicates_merged": 75,
+  "empty_removed": 1,
   "new": [
     {
       "author_name": "Rassemblement National",
@@ -2151,7 +2151,10 @@
     {
       "author_name": "Boulevard Voltaire",
       "published_at": "2026-11-29 13:04",
-      "text": "⚜️ La famille royale prie devant les reliques de Saint Louis en la cathédrale de Reims."
+      "text": "⚜️ La famille royale prie devant les reliques de Saint Louis en la cathédrale de Reims.",
+      "also_by": [
+        "Jean Bexon"
+      ]
     },
     {
       "author_name": "Le Point",
@@ -2565,210 +2568,164 @@
       "author_name": "Marine Le Pen",
       "published_at": "2026-11-29 14:01",
       "text": "🫶🏻"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-11-28 14:02",
-      "text": "La pâtissière Nina Métayer livre sa recette du Saint-Honoré dans Le Figaro La Nuit."
-    },
-    {
-      "author_name": "Valeurs actuelles",
-      "published_at": "2026-11-28 14:02",
-      "text": "🗞️ La Barbuise a transformé un village de l’Aube en destination prisée.\nhttps://l.valeursactuelles.com/T29"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-11-28 14:02",
-      "text": "L’ANTISÈCHE DU SAMEDI SOIR. Tour d’horizon des débats de la semaine, avec les arguments qu’il faut pour briller en société. Au menu : la dette.\n\nPar @kevinbadeau\n➡️ https://l.lepoint.fr/2Db"
-    },
-    {
-      "author_name": "Causeur.fr",
-      "published_at": "2026-11-28 14:04",
-      "text": "🎬 \"Un peu avant minuit, c’est un peu du Rohmer rabat-joie, sans la grâce. La messe est dite, la sentence y est rendue d’avance par un discours univoquement féminin, et qui fait chorus tout du long : mis en accusation, mais également promis à s’autoflageller, Léo est bel et bien,"
-    },
-    {
-      "author_name": "Aldo Sterone",
-      "published_at": "2026-11-28 14:04",
-      "text": "@grok J'étais en train de regarder avec joie la fin du couple Ceaușescu. Est-ce qu'il y a eu d'autres révolutions en Europe depuis 1989 ? Je ne parle pas des Gilets Jaunes, mais de mouvements qui font tomber un régime et en font un exemple pour les générations suivantes"
-    },
-    {
-      "author_name": "J'SUIS PAS CONTENT TV",
-      "published_at": "2026-11-28 14:04",
-      "text": "Je preshot la réponse officielle de Conspiracy Watch : \n\n\"Effectivement, nous avons fait quelques erreurs sans conséquences. Ce n'était bien évidement pas volontaire. C'est la preuve que nous manquons de moyens. Nous en appelons donc a votre soutien, et réclamons une augmentation"
-    },
-    {
-      "author_name": "TVL",
-      "published_at": "2026-11-28 14:05",
-      "text": "🎙️ « Les militants LFI ont une capacité à s’autoconvaincre, à s’inventer une réalité parallèle qu’ils vont défendre comme une citadelle. On est presque chez Orwell, où le gouvernement n’a plus besoin d’utiliser des moyens coercitifs pour forcer les gens à penser comme ils"
-    },
-    {
-      "author_name": "Nicolas Dupont-Aignan",
-      "published_at": "2026-11-28 14:05",
-      "text": "Une belle réussite française !\n\nÀ Dijon, Pascal Chenut met son savoir-faire de podologue au service de nos aînés avec une chaussure innovante qui améliore leur stabilité et aide à prévenir les chutes.\n\nRécompensée à Genève et commercialisée en France comme aux États-Unis, cette\n[Cite @LMPositif] 🇫🇷 À Dijon, le podologue Pascal Chenut a inventé une chaussure pour aider les seniors à éviter les chutes ! Inspirée des catamarans, sa semelle élargie permet d’améliorer la stabilité des personnes âgées. Récompensée par une médaille d’or au Salon international des inventions de"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-11-28 14:05",
-      "text": "Il existe au sein de l’Union européenne une enveloppe financière commune ➡️ https://mrf.lu/2y9nZ"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-11-28 14:07",
-      "text": "Du charbon et des coquillages : voyage à bord du mythique « train des huîtres »\n➡️ https://l.leparisien.fr/04Pr"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-11-28 14:08",
-      "text": "🗣️ « Certains pédophiles, qui sont bien accompagnés dans des parcours de soins, ne récidivent jamais »\n\n🎙️ Dans #ParlonsFemmes, au micro de @judith_beller, Sabrina Nouchi présente son film \"Tu ne jugeras point\", qui se déroule dans un centre alternatif pour hommes présentant des"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-11-28 14:10",
-      "text": "Un policier a été blessé à l’arme blanche à Biarritz après des tensions autour du Canon français. «Un collègue a eu le bras transpercé par un objet contondant de type couteau», rapporte Daniel Domengé, secrétaire départemental adjoint d’Alliance Police (64). #100Actu"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-11-28 14:10",
-      "text": "«Le peuple qui porte son monarque, ça s'appelle la République», développe Michel Onfray, philosophe et essayiste, dans #FaceaMichelOnfray, en référence à une archive du général de Gaulle\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-11-28 14:10",
-      "text": "Le City de Balenciaga, 25 ans d’icône https://l.lepoint.fr/sog"
-    },
-    {
-      "author_name": "J'SUIS PAS CONTENT TV",
-      "published_at": "2026-11-28 14:14",
-      "text": "Aller je rajoute ma petite pierre a l'édifice. Dans leur dernière publication vidéo, Conspiracy Watch affirme que Mélenchon prononce la phrase suivante : \"Le Monde est l'organe de la CIA en France\". Puis la vidéo coupe immédiatement, au milieu de la phrase de facon ultra brutale.\n[Cite @conspiration] [RÉPLIK] 🗣️ « Le Monde est l'organe central de la CIA en France » : c'est ce qu'affirme Jean-Luc Mélenchon. Sans aucune preuve évidemment... Explications 👇\n\n#Mélenchon #LeMonde"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-11-28 14:15",
-      "text": "💊 Ozempic, Mounjaro et Wegovy : comment ces médicaments nous font-ils maigrir ?\n\n🗣️ Patrick Martini :\"Ils agissent comme un régulateur : ils ralentissent la façon dont l'estomac se vide\" #ParlonsForme avec @alonzoceline et Patrick Martini\n\nhttps://youtu.be/q-5G0DkNZLQ"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-11-28 14:15",
-      "text": "🎙 Vous avez manqué #ParlonsFemmes ce samedi ? Retrouvez l'émission intégrale :\n\n🗣️  @judith_beller a reçu Sabrina Nouchi. Cette dernière  a présenté son film \"Tu ne jugeras point\", qui se déroule dans un centre alternatif pour hommes présentant des attirances pédophiles\n\n🤝 En"
-    },
-    {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-11-28 14:15",
-      "text": "🔴 RAPPEL"
-    },
-    {
-      "author_name": "Agence France-Presse",
-      "published_at": "2026-11-28 14:15",
-      "text": "🔴 LIVE - La manifestation contre les violences faites aux femmes démarre place du Panthéon à Paris, organisée dans le contexte d'une mobilisation sociale qui s'étire depuis deux mois ⤵️ \n\nhttps://www.youtube.com/watch?v=2JWqPjeYzI0"
     },
     {
       "author_name": "Boulevard Voltaire",
-      "published_at": "2026-11-28 14:17",
-      "text": "Étude de Périclès : « En réalité, il y a un peuple majoritaire de droite en France » | Par Quitterie de Prémesnil\nL’étude « Une France de droites » montre que les idées qui rassemblent la droite sont plus importantes que celles qui la divisent. \n \nhttps://www.bvoltaire.fr/etude-de-pericles-en-realite-il-y-a-un-peuple-majoritaire-de-droite-en-france/"
+      "published_at": "2026-11-29 14:02",
+      "text": "[EXPO] Petit (mais merveilleux) voyage dans le génie sculptural espagnol | Par Etienne Lombard\nJouxtant la magnifique expo sur Zurbarán, Sculpter la couleur, fascinante, mérite le détour. \n \nhttps://www.bvoltaire.fr/expo-petit-mais-merveilleux-voyage-dans-le-genie-sculptural-espagnol/"
     },
     {
-      "author_name": "Cercle Aristote",
-      "published_at": "2026-11-28 14:18",
-      "text": "[Retweet de @epelboin] Blanchiment de fausses informations, le dossier promet d'être accablant..."
+      "author_name": "Causeur.fr",
+      "published_at": "2026-11-29 14:03",
+      "text": "\"Pour fêter les 80 ans, les éditions La Sirène ont eu la bonne idée de faire reparaître les conversations de François Rivière avec Edgar P. Jacobs (enregistrées sur magnétophone au printemps 1976) que les spécialistes connaissent sous le nom des Entretiens de Bois des Pauvres et"
     },
     {
-      "author_name": "Eric Ciotti",
-      "published_at": "2026-11-28 14:18",
-      "text": "Ma méthode pour le logement : faire confiance aux propriétaires, pas les accabler. Dès mon arrivée, nous avons baissé la taxe foncière.\n\nPas d'encadrement des loyers, qui a partout cassé le marché. Dès 2027, la taxe sur les logements vacants reviendra à la Ville. Je n'hésiterai"
+      "author_name": "Sarah Knafo",
+      "published_at": "2026-11-29 14:03",
+      "text": "[Retweet de @ThibaultDumas01] Au programme de ce dimanche matin… ☕ @leJDD @knafo_sarah @Reconquete_off"
     },
     {
-      "author_name": "Cercle Aristote",
-      "published_at": "2026-11-28 14:18",
-      "text": "[Retweet de @Ced_haurus] Les corrections s'enchaînent ce matin chez Conspiracy Watch. Toujours aucunes explications publiques.\n\n4 rectifications en moins d'1 h 30, toutes sur des erreurs relevées dans nos fiches :\n\n🔹 « Solution finale » : CW attribuait l'appel à Jake Shields, c'était Stew Peters."
+      "author_name": "Dreuz",
+      "published_at": "2026-11-29 14:04",
+      "text": "Voici Ahmed Abu Hassira, l’un des « employés de @MSF » tués lors d’une frappe de l’armée israélienne https://buff.ly/lG1SN2z"
     },
     {
-      "author_name": "Le Parisien",
-      "published_at": "2026-11-28 14:18",
-      "text": "[Retweet de @nicolasberrod] 🫀 Rein, foie, cœur, poumon... Transplanter des organes de porc à des humains ?!\n\nLa xénogreffe est fascinante au plan médical et scientifique... mais elle \"cristallise une grande partie des débats\" sur les sujets bioéthique.\n\nUn fil à dérouler ⤵️\n\n1/10\n\nhttps://www.leparisien.fr/societe/sante/transplanter-des-organes-de-porc-a-des-humains-pourquoi-les-francais-sont-divises-sur-les-xenogreffes-07-07-2026-4Z4YM26J6VHMLEZCVR6R5NNYUY.php"
+      "author_name": "Valeurs actuelles",
+      "published_at": "2026-11-29 14:04",
+      "text": "👟 \"David président !\" Les participants au LisnaRun s'échauffent avant de s'élancer pour 4km de course."
     },
     {
-      "author_name": "Frontières",
-      "published_at": "2026-11-28 14:19",
-      "text": "La France entre en récession avec un recul de 0,2 % du PIB au troisième trimestre\n\nhttps://www.frontieresmedia.fr/economie/la-france-entre-en-recession-avec-un-recul-de-02-du-pib-au-troisieme-trimestre---21051"
+      "author_name": "TVL",
+      "published_at": "2026-11-29 14:06",
+      "text": "🎙️ « Ça fait des années qu’on se farcit la macronie, des années qu’on est obligé de regarder les clowns et idiots utiles de la macronie que sont les Insoumis et les gauchistes, alors qu’on travaille, qu’on paie toujours plus de cotisations et plus d’impôts pour ces gens-là. Les"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-11-29 14:06",
+      "text": "Un rapport de la Cour des comptes alerte sur la fraude aux aides à l'apprentissage : «On va poursuivre les fraudeurs, on en a les moyens juridiques», affirme Sabrina Roubache, ministre chargée de l'Enseignement, dans #LeGrandRDV"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-11-29 14:07",
+      "text": "[Retweet de @jean_bexon] 800 ans"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-11-29 14:07",
+      "text": "[Retweet de @GabrielBendayan] Hypothèse tout à fait recevable. Ou, plutôt qu'une surestimation, Mélenchon peut tout à fait avoir déjà fait le plein et ne plus bouger qu'à la marge."
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-11-29 14:09",
+      "text": "Un rapport de la Cour des comptes alerte sur les fraudes aux aides à l'apprentissage : «On doit continuer à intensifier les contrôles», affirme Sabrina Roubache, ministre chargée de l'Enseignement, dans #LeGrandRDV\n\nToute l'info est à retrouver sur https://cnews.fr"
     },
     {
       "author_name": "Pierre Sautarel",
-      "published_at": "2026-11-28 14:21",
-      "text": "Face aux violences de l’ultragauche, la droite est prise au piège de sa propre dédiabolisation. Des antifas s’en prennent à une réunion de droite et, dans les médias, ça devient \"une réunion de droite qui dégénère\". La droite proteste, mais à la fin, c’est elle qui doit se",
-      "also_by": [
-        "Yann Vallerie (Breizh-Info)"
-      ]
+      "published_at": "2026-11-29 14:12",
+      "text": "[Retweet de @FrenchCarcan] 🔴 Jean-Sébastien Ferjou accuse Laurent Nuñez d'organiser des fuites pour torpiller la campagne de Marine Le Pen\n\n✅ Le fondateur d'@atlantico_fr, Jean-Sébastien Ferjou, s'interroge sur la manière dont un haut magistrat d'État aurait pu avoir connaissance du contenu de la requête"
+    },
+    {
+      "author_name": "Alain Weber",
+      "published_at": "2026-11-29 14:13",
+      "text": "Je partage totalement la vision de @jsferjou, que je trouve très pertinente, comme d’habitude.\n\nLe gouvernement, et plus particulièrement Laurent Nunez, se sont vus confier par Emmanuel Macron une mission capitale : faire perdre le RN.\n\nToutes les manœuvres, les plus viles, même\n[Cite @FrenchCarcan] 🔴 Jean-Sébastien Ferjou accuse Laurent Nuñez d'organiser des fuites pour torpiller la campagne de Marine Le Pen\n\n✅ Le fondateur d'@atlantico_fr, Jean-Sébastien Ferjou, s'interroge sur la manière dont un haut magistrat d'État aurait pu avoir connaissance du contenu de la requête"
+    },
+    {
+      "author_name": "Rassemblement National",
+      "published_at": "2026-11-29 14:13",
+      "text": "❤️"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-11-29 14:14",
+      "text": "Merci à tous de votre soutien !\n[Cite @RNational_off] ❤️"
+    },
+    {
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-11-29 14:15",
+      "text": "🔴 RAPPEL"
+    },
+    {
+      "author_name": "Jon De Lorraine",
+      "published_at": "2026-11-29 14:16",
+      "text": "Le mec assume en 4K d’être un menteur et de trahir.\nBien content de ne pas être dans le même camp de parasite qui détruit la France.\n[Cite @ChicagoBoyFR] Ce que démontrent les pleurnicheries des « libéraux » autour de la réforme des retraites de @davidlisnard, c’est la trop grande immaturité politique de ce courant de pensée.\n\nLes amis, quand vous essayer de séduire une fille, vous vous présentez sous un jour flatteur, n’est-ce"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-11-29 14:16",
+      "text": "La France taxe peu les retraités ➡️ https://mrf.lu/29CSJ"
     },
     {
       "author_name": "Le Point",
-      "published_at": "2026-11-28 14:22",
-      "text": "À Berlin pour lancer la traduction allemande de son livre, Jean-Luc Mélenchon a rempli une salle, récusé toute germanophobie… et trouvé porte presque close chez Die Linke, son parti frère.\n\n➡️ https://l.lepoint.fr/fEH"
-    },
-    {
-      "author_name": "J'SUIS PAS CONTENT TV",
-      "published_at": "2026-11-28 14:23",
-      "text": "[Retweet de @DidierMaisto] Boum ! Moins 1000 abonnés en quelques heures… Vérifiez si vous n’avez pas été désabonné d’office."
+      "published_at": "2026-11-29 14:16",
+      "text": "Harcelés par des démarcheurs, nous avons donné suite à leurs propositions d’étude, gratuite et sans engagement. \n\nLe début d’une arnaque bien rodée.\n\n🔍 L’ENQUÊTE DU DIMANCHE. Par @erwanseznec\n➡️ https://l.lepoint.fr/B3w"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-11-28 14:24",
-      "text": "Canon français : un policier blessé à l'arme blanche en marge des manifestations\n\nToute l'info est à retrouver sur https://cnews.fr"
+      "published_at": "2026-11-29 14:16",
+      "text": "«La prochaine présidentielle est probablement la plus importante de la Ve République», estime Sabrina Roubache, ministre chargée de l'Enseignement et de la Formation professionnels et de l'Apprentissage, dans #LeGrandRDV\n\nToute l'info est à retrouver sur https://cnews.fr"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-11-28 14:24",
-      "text": "« Les Américains l’appellent Eggs-en-Provence » : les Bouches-du-Rhône misent sur le paléo-tourisme\n➡️ https://l.leparisien.fr/IHi1"
+      "published_at": "2026-11-29 14:18",
+      "text": "« Je suis trop libre pour ça » : à l’approche de la présidentielle, Vianney revendique le fait de ne pas s’engager contre les extrêmes\n➡️ https://l.leparisien.fr/Vzkt"
     },
     {
-      "author_name": "L'Observatoire des violences politiques",
-      "published_at": "2026-11-28 14:25",
-      "text": "👁️ La France insoumise Bouches-du-Rhône a publié un communiqué pour féliciter les ultras marseillais d'avoir frappé des femmes et des supporters lambda jeudi soir au stade Vélodrome.\n\n#LFI apporte son « total soutien » aux nervis antifascistes armés qui ont infligé une hémorragie\n[Cite @Observatoire_VP] 👁️ Des supporters antifas de l’#OM frappent des supporters lambdas du Levski Sofia et des femmes, #LFI applaudit\n\nJeudi 26 novembre, plusieurs centaines d’ultras de l’Olympique de #Marseille s’en sont pris à des supporters bulgares dans les tribunes du stade Vélodrome, en marge"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-11-28 14:26",
-      "text": "Free Mobile s’apprête à connaître un changement majeur ➡️ https://mrf.lu/2yWqy"
-    },
-    {
-      "author_name": "Jordan Bardella",
-      "published_at": "2026-11-28 14:26",
-      "text": "Un militant d'extrême gauche, figurant parmi les milices rouges qui ont voulu bloquer l'accès à un rassemblement du Canon français à Biarritz, a violemment agressé au couteau un fonctionnaire de police. \n\nCe sont des faits d'une extrême gravité, signe de l'impunité dont bénéficie",
-      "also_by": [
-        "Rassemblement National"
-      ]
-    },
-    {
-      "author_name": "Kroc Blanc",
-      "published_at": "2026-11-28 14:27",
-      "text": "[Retweet de @kln_prv_xo] ouais bon on vote lfi pour niquer le fn mais tranquille aussi"
-    },
-    {
-      "author_name": "Bouli ☃️",
-      "published_at": "2026-11-28 14:28",
-      "text": "[Retweet de @bouliboulibouli] Il était malheureusement impossible de voir qu'il était nul et fou."
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-11-29 14:22",
+      "text": "Nous mettrons en œuvre l'exception agriculturelle française en sortant l'agriculture des accords de libre-échange.\n\nIl n'est pas acceptable de mettre nos productions nationales en concurrence avec des pays qui ne respectent aucune de nos normes."
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-11-28 14:30",
-      "text": "💊 L'Ozempic, le Mounjaro et le Wegovy\n\n🗣️ Patrick Martini :\"Ils ne remplacent pas le fonctionnement de notre corps\" #ParlonsForme avec @alonzoceline et Patrick Martini\n\n▶️ https://youtu.be/q-5G0DkNZLQ"
+      "published_at": "2026-11-29 14:25",
+      "text": "📖 « Dès que c'est emmerdant, on arrête. La vie est trop courte »\n\n🎙️ Avec \"Histoire intime de mes chefs-d'œuvre préférés\" (@Gallimard), @FranzOlivierG livre aussi ses conseils de lecteur dans #LesCoupsDeCoeurDesLibraires avec @valerie_expert  et @collardgerard \n\n📺"
     },
     {
-      "author_name": "Le Figaro",
-      "published_at": "2026-11-28 14:30",
-      "text": "L’athlète vit à Paris sous protection policière depuis deux ans à cause de menaces de mort répétées. →https://www.lefigaro.fr/international/ce-pacte-sulfureux-que-la-france-envisagerait-de-sceller-avec-les-talibans-20261128"
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-11-29 14:26",
+      "text": "Lorsque les producteurs, la grande distribution et l'industrie agro-alimentaire ne s’accordent pas sur les prix, l’État doit retrouver son rôle d'arbitre pour garantir des prix rémunérateurs à nos agriculteurs.\n\nIl faut aussi faire du patriotisme économique pour favoriser nos"
     },
     {
-      "author_name": "Pierre Sautarel",
-      "published_at": "2026-11-28 14:31",
-      "text": "Quand des gauchistes commettent des violences, les journalistes deviennent présentateur météo.  \"Des heurts ont éclaté\"  comme s'il s'agissait d'orages.  Les coups de gauche tombent du ciel."
+      "author_name": "Valeurs actuelles",
+      "published_at": "2026-11-29 14:26",
+      "text": "👟 Top départ pour le premier LisnaRun de la campagne, à Paris."
     },
     {
-      "author_name": "Le Crayon",
-      "published_at": "2026-11-28 14:31",
-      "text": "La France doit-elle payer des réparations pour l’esclavage ?\n\nL'historien Amzat Boukari-Yabara (docteur en histoire et civilisations de l'Afrique, président de la Ligue Panafricaine – Umoja) clarifie ce que recouvre réellement la question des réparations."
+      "author_name": "Alain Weber",
+      "published_at": "2026-11-29 14:27",
+      "text": "[Retweet de @AlexDevecchio] « La vidéo de la mère de Nahel sur le plateau de C l'hebdo refait surface. Disons-le d'emblée : il ne s'agit pas de juger une mère qui a perdu son fils. Sa douleur est immense, et l'on peut comprendre son ressentiment. Ce qui me trouble, c'est le choix de la rédaction de C"
     },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-11-29 14:28",
+      "text": "Caméras supplémentaires et panneaux « zone protégée » : face aux vols d’or, Besançon veut préserver ses entreprises de joaillerie\n➡️ https://l.leparisien.fr/dYRW"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-11-29 14:30",
+      "text": "Dans les années qui arrivent, de nombreuses entreprises et exploitations agricoles devront être transmises.\n\nNous faciliterons leur transmission en les exonérant d’imposition : nous proposerons un nouveau pacte Dutreil, à 100 %, avec une seule condition, rester dix ans sur le"
+    },
+    {
+      "author_name": "Valeurs actuelles",
+      "published_at": "2026-11-29 14:30",
+      "text": "🗞️ Avec la pureté d’un regard d’enfant, Sébastien Lapaque livre un roman de formation où il parle autant de lui que de notre époque. Un livre auquel l’Académie française a décerné son Grand Prix du roman.\nhttps://l.valeursactuelles.com/F5M"
+    },
+    {
+      "author_name": "Agence France-Presse",
+      "published_at": "2026-11-29 14:30",
+      "text": "🇫🇷 Plusieurs dizaines de milliers de manifestants ont battu le pavé samedi en France pour dénoncer les violences faites aux femmes dans des cortèges résonnant pour certains de slogans plus larges."
+    },
+    {
+      "author_name": "Ligne Droite • La matinale de RC",
+      "published_at": "2026-11-29 14:30",
+      "text": "🔴 EN DIRECT | Le discours du prince @Louis_DucAnjou pour les 800 ans du sacre de #SaintLouis à Reims.\n\n⚜️ Huit siècles d’histoire, de foi et d’héritage royal français.\n\nLe direct vient de commencer ! Rejoignez-nous sur YouTube et partagez massivement.\n\n👉 https://youtube.com/live/mLcn1MYexqM"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-11-29 14:31",
+      "text": "Son intervention complète ➡️ https://mrf.lu/29Cbg"
+    }
+  ],
+  "context": [
     {
       "author_name": "Frontières",
       "published_at": "2026-11-28 14:35",
@@ -4698,6 +4655,11 @@
       ]
     },
     {
+      "author_name": "Rassemblement National",
+      "published_at": "2026-11-28 18:38",
+      "text": "[Retweet de @J_Bardella] Un militant d'extrême gauche, figurant parmi les milices rouges qui ont voulu bloquer l'accès à un rassemblement du Canon français à Biarritz, a violemment agressé au couteau un fonctionnaire de police. \n\nCe sont des faits d'une extrême gravité, signe de l'impunité dont bénéficie"
+    },
+    {
       "author_name": "Yann Vallerie (Breizh-Info)",
       "published_at": "2026-11-28 18:39",
       "text": "Le @RugbyClubVannes fait match nul 28-28 à Paris contre @SFParisRugby . À cause d’une énorme erreur d’arbitrage sur l’avant dernier essai parisien même pas vérifié à la vidéo"
@@ -4721,6 +4683,11 @@
       "author_name": "Le Figaro",
       "published_at": "2026-11-28 18:41",
       "text": "[Retweet de @ischmitz1] 2 janvier 1492 : le sauvetage de la Constantinople de l’Occident. « La prise de Grenade fut un événement universel, célébré par les chrétiens, pleuré par les musulmans. Depuis la fulgurante expansion musulmane en Europe, la reconquête de l’Espagne fut le processus le plus réussi"
+    },
+    {
+      "author_name": "Yann Vallerie (Breizh-Info)",
+      "published_at": "2026-11-28 18:41",
+      "text": "[Retweet de @FrDesouche] Face aux violences de l’ultragauche, la droite est prise au piège de sa propre dédiabolisation. Des antifas s’en prennent à une réunion de droite et, dans les médias, ça devient \"une réunion de droite qui dégénère\". La droite proteste, mais à la fin, c’est elle qui doit se"
     },
     {
       "author_name": "Jon De Lorraine",
