@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-11-29 13:01",
-  "period": "du 2026-11-28 13:01 au 2026-11-29 13:01",
-  "new_period": "du 2026-11-29 08:00 au 2026-11-29 13:01",
-  "context_period": "du 2026-11-28 13:01 au 2026-11-29 08:00",
+  "generated_at": "2026-11-29 13:31",
+  "period": "du 2026-11-28 13:31 au 2026-11-29 13:31",
+  "new_period": "du 2026-11-29 08:00 au 2026-11-29 13:31",
+  "context_period": "du 2026-11-28 13:31 au 2026-11-29 08:00",
   "coverage_complete": true,
-  "new_count": 412,
-  "context_count": 896,
-  "duplicates_merged": 85,
+  "new_count": 453,
+  "context_count": 857,
+  "duplicates_merged": 78,
   "empty_removed": 2,
   "new": [
     {
@@ -2121,245 +2121,223 @@
       "author_name": "Le Figaro",
       "published_at": "2026-11-29 13:00",
       "text": "Serge Papin avait annoncé une hausse de l’ordre de 4% début 2027. →https://l.lefigaro.fr/hGb5"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-11-29 13:01",
+      "text": "Julie Zenatti est en deuil ➡️ https://mrf.lu/29s2r"
+    },
+    {
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-11-29 13:02",
+      "text": "[Retweet de @RicharddeSeze] Nuñez condamne « les violences extrêmes de certains manifestants » sans expliquer qu’ils sont de gauche mais pourquoi son préfet n’a-t-il pas mis plus de moyens pour éviter ces violences  ? Percé qu’il voulait que le Canon français paye !\nPar ailleurs, quand des gauchistes"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-11-29 13:03",
+      "text": "Affaire Robert Boulin : le corps de l'ancien ministre a été exhumé pour être autopsié https://ow.ly/RyIP106JVQF"
+    },
+    {
+      "author_name": "Eric Zemmour",
+      "published_at": "2026-11-29 13:03",
+      "text": "📺 Je vous donne rendez-vous aujourd’hui à 18h sur France Info.\n\nÀ tout à l’heure ! Je compte sur vous."
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-11-29 13:04",
+      "text": "⚜️ La famille royale prie devant les reliques de Saint Louis en la cathédrale de Reims."
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-11-29 13:04",
+      "text": "Léa Millet, la révélation de Joël Pommerat qui dynamite les tabous familiaux\n\nPar @eschapasse https://l.lepoint.fr/JOU"
+    },
+    {
+      "author_name": "Occidentis",
+      "published_at": "2026-11-29 13:05",
+      "text": "🚨⚡️ Marine Le Pen est en déplacement ce dimanche à la Foire des Hérolles où elle est acclamée par de nombreux visiteurs."
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-11-29 13:05",
+      "text": "☢️  Essais nucléaires en Polynésie française : le gouvernement veut amender la réforme sur l'indemnisation des victimes\n\nhttps://www.sudradio.fr/societe/essais-nucleaires-en-polynesie-le-gouvernement-veut-amender-la-reforme-sur-lindemnisation-des-victimes"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-11-29 13:05",
+      "text": "🔴L’Hôtel de ville de Namur ravagé par un incendie en Belgique \n➡️ https://l.leparisien.fr/1RUs"
+    },
+    {
+      "author_name": "Tribune Populaire🌐",
+      "published_at": "2026-11-29 13:08",
+      "text": "🗳️🇫🇷 FLASH INFO – Séquence complètement lunaire où Frank Tapiro, soutien de Lisnard et, avant ça de Macron, déclare que Jean-Luc Mélenchon est le gourou d'une secte et que Marine Le Pen est de gauche.\n\n \"David Lisnard, c’est vraiment la liberté au sens absolu, c’est"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-11-29 13:08",
+      "text": "Canon Français : «Ils se sont attaqués à des personnes âgées, des familles, des poussettes», raconte un des cofondateurs de l’événement https://ow.ly/BT8x106JVQL"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-11-29 13:08",
+      "text": "Il préfère (pour l'instant ?) Red Dead Redemption 2. \n\nJules Koundé s’attaque frontalement au phénomène GTA 6 en pointant sur son Snapchat un bug visuel vu dans le jeu ➡️ https://l.leparisien.fr/6aKF"
+    },
+    {
+      "author_name": "Le Crapaud",
+      "published_at": "2026-11-29 13:09",
+      "text": "Best-of de la semaine 🐸"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-11-29 13:10",
+      "text": "Il ne reste quasiment plus rien de la maison communale de Namur ➡️ https://mrf.lu/29sLY"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-11-29 13:11",
+      "text": "Des drones pour automatiser la récolte des pommes. Présentés dans le nord de l'Italie, ces drones utilisent l'intelligence artificielle pour repérer et cueillir les fruits. Cette démonstration s'inscrit dans un projet de recherche baptisé \"Le verger du futur\"."
+    },
+    {
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-11-29 13:11",
+      "text": "01/2022 Depuis le 22 décembre 2021, les enfants de 5 à 11 ans peuvent se faire vacciner contre le Covid-19 en France. Le centre de vaccination de Perpignan fait le plein chaque mercredi. « La prise en charge n'est pas tout à fait la même que pour les adultes. On est obligé de"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-11-29 13:12",
+      "text": "À l’arrivée du 10km du @CrossduFigaro, les participants ont le sourire!"
+    },
+    {
+      "author_name": "Rassemblement National",
+      "published_at": "2026-11-29 13:13",
+      "text": "[Retweet de @JBMarine_off] 📸 Retour sur notre convention nationale autour de @MLP_officiel, 500 responsables, élus et militants pour préparer la victoire de 2027 ! 🇫🇷"
+    },
+    {
+      "author_name": "Rassemblement National",
+      "published_at": "2026-11-29 13:15",
+      "text": "[Retweet de @TonyBonalair] Nous sommes la jeunesse Bleu Marine ! 🇫🇷 Une salle comble, plus de 1 200 jeunes debout aux côtés de @MLP_officiel et @J_Bardella . \nQuelle énergie, quelle ferveur ! Ce jour marque le lancement de @JBMarine_off , et ce n'est que le début !"
+    },
+    {
+      "author_name": "Florian Philippot",
+      "published_at": "2026-11-29 13:15",
+      "text": "49.3 en vue.\n\n➡️ Alors il faudra renverser le gouvernement ! \nMotion de censure !\nDéputés « d’opposition » : cessez de vous dérober et de faire des cadeaux à Lecornu et Macron\n[Cite @french_report78] 🔴🇫🇷💸 ALERTE INFO | Selon le JDD, Sébastien Lecornu aurait déjà tranché en faveur du 49.3 pour faire passer le budget."
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-11-29 13:16",
+      "text": "800 ans du sacre de Saint-Louis | La cathédrale de Reims est remplie de fidèles. Présence de Louis de Bourbon et de sa famille, aîné des descendants du roi saint."
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-11-29 13:16",
+      "text": "🔴 « Vive le Roi ! » | Louis de Bourbon acclamé à la fin de la messe pour le 800ème anniversaire du sacre de Saint Louis."
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-11-29 13:16",
+      "text": "La vérité sur le décès de l’ancien ministre Robert Boulin pourrait-elle enfin être révélée ? \n\nLe pôle national des crimes sériel ou non élucidés de Nanterre, annonce que le corps de l’homme politique a été exhumé cette semaine\n\n➡️ https://l.leparisien.fr/ewhO"
+    },
+    {
+      "author_name": "ThinkerView",
+      "published_at": "2026-11-29 13:16",
+      "text": "[Retweet de @natsullufy69] Merci @Thinker_View !! Dans ma cuisine entre information et préparation. Le tout c'est du high level 💪☄️🫶"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-11-29 13:17",
+      "text": "[CALENDRIER DE L’AVENT] Case n° 1 : une BD racontant le destin d'Hugues Capet | Par Boulevard Voltaire\nCette magnifique bande dessinée nous raconte l'épopée de ce personnage élu roi des Francs en 987. \n \nhttps://www.bvoltaire.fr/calendrier-de-lavent-case-n-1-une-bd-racontant-le-destin-dhugues-capet/"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-11-29 13:17",
+      "text": "🔴 En famille à Reims, Louis de Bourbon, son épouse et leurs filles assiste à la messe célébrée pour le 800ème anniversaire de Saint Louis."
+    },
+    {
+      "author_name": "Jon De Lorraine",
+      "published_at": "2026-11-29 13:18",
+      "text": "\"David Lisnard est le sauveur et un homme nouveau\"\nIl nous ramène Hervé Morin qui a soutenu à chaque fois Emmanuel Macron.\n\n23 avril 2017 : après l'élimination de François Fillon, Hervé Morin appelle à soutenir Emmanuel Macron : « Aucune voix centriste ne doit lui manquer le 7"
+    },
+    {
+      "author_name": "ThinkerView",
+      "published_at": "2026-11-29 13:18",
+      "text": "[Retweet de @rueaffre] Elucid chez Thinkerview\n\nFrance: La décision la plus importante de son histoire? Camille Adam et ... https://www.youtube.com/live/phNlZ5oNOiY?si=QvJSOB-11QFjwa21 via @YouTube"
+    },
+    {
+      "author_name": "Jean Bexon",
+      "published_at": "2026-11-29 13:19",
+      "text": "800 ans"
+    },
+    {
+      "author_name": "L'HERMYNE ⚜️",
+      "published_at": "2026-11-29 13:19",
+      "text": "[Retweet de @CerfiaFR] 🇫🇷💥 FLASH | Une soixantaine de personnes CAGOULÉES se sont dirigées samedi soir vers une convention des jeunes du RN dans le bois de Vincennes.\n\nLes policiers ont été visés par des projectiles. 12 personnes ont été INTERPELLÉES. Un policier a été blessé à la mâchoire et deux"
+    },
+    {
+      "author_name": "Rassemblement National",
+      "published_at": "2026-11-29 13:20",
+      "text": "Nous ne lâcherons rien, jusqu’à la victoire ! 🇫🇷"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-11-29 13:21",
+      "text": "Warren Zaïre-Emery, ému aux larmes après un message de sa grand-mère\n➡️ https://l.leparisien.fr/SSaT"
+    },
+    {
+      "author_name": "Le Média en 4⃣-4⃣-2⃣",
+      "published_at": "2026-11-29 13:22",
+      "text": "À Périgueux, l’hôpital pratique une biopsie sous anesthésie générale sur le mauvais patient https://lemediaen442.fr/a-perigueux-lhopital-pratique-une-biopsie-sous-anesthesie-generale-sur-le-mauvais-patient/\n\nL’hôpital a bien fait la biopsie prévue. Reste à savoir ce qu’est devenu le patient qui avait rendez-vous."
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-11-29 13:23",
+      "text": "« Louis IX est le seul roi de France à avoir été canonisé. Il est important de continuer à célébrer son sacre à Reims », rapporte Pierre à la sortie de la messe du 800e anniversaire du sacre de Saint Louis, au micro de @jean_bexon."
+    },
+    {
+      "author_name": "Gabrielle Cluzel",
+      "published_at": "2026-11-29 13:26",
+      "text": "Vous voulez fermer les charcuteries, peut-être ? Vous voulez que l’extrême-gauche les dévaste ? Le « fumet vichyste » du saucisson il fallait ne pas avoir peur du grotesque pour l’oser. Sachez-le, le filet mignon et le chorizo sont pétainistes !\n[Cite @jpmignard] Vous seriez juif ou musulman vous apprécieriez comment cette exaltation des cochonnailles ou des encornets? 😡A notre âge avons nous encore le droit d’être dupes?  Pour ma part je respire le fumet vichyste de ces ripailles.🧐☝️"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-11-29 13:27",
+      "text": "Paris (13e) : Chérif B., un employé de La Poste déjà connu de la justice, condamné à 8 ans de prison pour avoir violé et harcelé sexuellement ses locataires ; il se servait du site Leboncoin pour attirer des femmes vulnérables  https://www.fdesouche.com/2026/11/29/paris-13e-cherif-b-un-employe-de-la-poste-deja-connu-de-la-justice-condamne-a-8-ans-de-prison-pour-avoir-viole-et-harcele-sexuellement-ses-locataires-il-se-servait-du-site-leboncoin-pour-atti/"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-11-29 13:30",
+      "text": "🚨À 15h30, ne manquez pas #LaTeteDansLeTaf avec\n@dmeillerand et ses invités\n\n ⌚️Montres françaises, santé mentale des hommes, savoir dire non : les enjeux du travail\n\n📻https://sudradio.fr"
+    },
+    {
+      "author_name": "Observatoire de l'immigration et de la démographie",
+      "published_at": "2026-11-29 13:30",
+      "text": "📺 « L’existence d’un État providence implique une cohésion sociale et culturelle forte pour assurer le consentement à la taxation et à la redistribution. » \n\n@NPM_OID sur @LeFigaroTV ⬇️"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-11-29 13:30",
+      "text": "Dans son ouvrage «Le Grand Silence», écrit avec Erwan Seznec, la journaliste met au jour les conséquences de décennies d'errance française sur le plan migratoire. →https://l.lefigaro.fr/FPJa"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-11-29 13:31",
+      "text": "Plus rien n'échappe à l'intelligence artificielle ➡️ https://mrf.lu/29sgM"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-11-29 13:31",
+      "text": "Que doit faire la Suisse des armes qu’elle exporte ? Un référendum décisif se joue ce dimanche\n➡️ https://l.leparisien.fr/jT2v"
     }
   ],
   "context": [
     {
-      "author_name": "La Cocarde Étudiante",
-      "published_at": "2026-11-28 13:06",
-      "text": "[Retweet de @BVoltaire] Dans un groupe WhatsApp de promotion de l'université Jean-Jaurès de Toulouse, des étudiants se livrent à des menaces si on ne leur donne pas leur semestre : \"Faites exploser la fac\", \"Tuez Garnier\" (la présidente de l'université).\n\nDocument transmis par @ToulouseCocarde."
-    },
-    {
-      "author_name": "Collectif Némésis",
-      "published_at": "2026-11-28 13:06",
-      "text": "À tout de suite ! 😁💙🪽"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-11-28 13:06",
-      "text": "📈🇫🇷 Présidentielle 2027 : 77,8 chances sur 100 pour Mélenchon d’atteindre le second tour, selon une étude\nhttps://www.sudradio.fr/politique/presidentielle-2027-778-chances-sur-100-pour-melenchon-datteindre-le-second-tour-selon-une-etude"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-11-28 13:07",
-      "text": "Le chanteur Renaud annonce qu’il votera Fabien Roussel, le candidat du Parti communiste français \n➡️ https://l.leparisien.fr/m7Ob"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-11-28 13:08",
-      "text": "« On vit dans un monde de fou, on est juste là pour faire la fête  », déplore Géraud de La Tour face aux violences de gauche autour du Canon français à Biarritz"
-    },
-    {
-      "author_name": "Tribune Populaire🌐",
-      "published_at": "2026-11-28 13:09",
-      "text": "🗳️🇫🇷FLASH INFO - Romain Eskenazi (PS) estime que Raphaël Glucksmann \"soutiendra\" François Hollande en cas de candidature à l'élection présidentielle !\n\nIls sont en train de montrer la porte de sortie à Raphaël Glucksmann.."
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-11-28 13:09",
-      "text": "«La primaire, c'est de la tambouille politique», estime Michel Onfray, philosophe et essayiste, dans #FaceAMichelOnfray\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-11-28 13:11",
-      "text": "Présidentielle 2027 : le chanteur Renaud annonce qu’il votera Fabien Roussel, le candidat du Parti communiste français https://l.leparisien.fr/ZkZn"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-11-28 13:13",
-      "text": "« C’est notre histoire, notre culture, notre identité nationale » : le bortsch, plat de résistance des Ukrainiens\n➡️ https://l.leparisien.fr/BNIM"
-    },
-    {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-11-28 13:15",
-      "text": "07/2021 David Lisnard, maire de Cannes, a déclaré : « Les soignants qui sont exposés à la maladie au quotidien doivent être vaccinés. Je pense que c'est nécessaire pour la société et nécessaire pour eux. Et ça fait partie du contrat social. La liberté, elle est importante, mais"
-    },
-    {
-      "author_name": "Le Média en 4⃣-4⃣-2⃣",
-      "published_at": "2026-11-28 13:15",
-      "text": "Viols sur mineurs : trois condamnations en quatre jours, une semaine ordinaire en France https://lemediaen442.fr/viols-sur-mineurs-trois-condamnations-en-quatre-jours-une-semaine-ordinaire-en-france/\n\nLe lundi 23 novembre, à Digne-les-Bains, un homme est condamné pour viol et agression sexuelle incestueux sur la fille de son ex-compagne. \n\nLe mercredi, dans l’Orne,"
-    },
-    {
-      "author_name": "Valeurs actuelles",
-      "published_at": "2026-11-28 13:16",
-      "text": "🗞️ L’installation d’une crèche dans la mairie de Nomexy (Vosges) suscite les contestations de la Ligue des droits de l’Homme, qui a saisi le tribunal administratif de Nancy, mercredi 25 novembre. Le maire RN de la commune, Yann Traiteur, explique défendr… https://l.valeursactuelles.com/doG"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-11-28 13:17",
-      "text": "🔎 ENQUÊTE « Pendant des années, certains ont vendu n’importe quoi aux gens » : les influenceurs vont-ils disparaître ? https://l.lepoint.fr/Rke"
-    },
-    {
-      "author_name": "Comité Trump France",
-      "published_at": "2026-11-28 13:17",
-      "text": "La France est officiellement en récession, mais il y a toujours 248 (DEUX CENT QUARANTE HUIT) postes de fonctionnaires contenant « directeur » ou « secrétaire général » à France TV."
-    },
-    {
-      "author_name": "Gilbert Collard",
-      "published_at": "2026-11-28 13:17",
-      "text": "L'agression contre le Canon Français montre le péril que représentent les nervis des extrêmes  gauche pour nos libertés et notre sécurité, et l'exigence de terrasser ce totalitarisme haineux qui empêche même de manger son saucisson tranquillement !"
-    },
-    {
-      "author_name": "Bouli ☃️",
-      "published_at": "2026-11-28 13:17",
-      "text": "Macron le nul a échoué partout.\n[Cite @Le_Figaro] Souveraineté, défense commune, préférence européenne… Emmanuel Macron voit son bilan européen lui échapper\n\nFace au front des pays «frugaux», le chef de l'État peine à imposer sa vision de l’avenir européen. Il se heurte à des résistances croissantes.\nhttps://www.lefigaro.fr/international/souverainete-defense-commune-preference-europeenne-emmanuel-macron-voit-son-bilan-europeen-lui-echapper-20261127"
-    },
-    {
-      "author_name": "Eric Zemmour",
-      "published_at": "2026-11-28 13:17",
-      "text": "Hier, le socialiste Jérôme Guedj disait préférer l’identité « républicaine » à l’identité nationale, qu’il jugeait « un peu rabougrie ». Il accusait même le Canon français de « séparatisme alimentaire ». Rien que ça.\n\nAujourd’hui, à Biarritz, le Canon français, qui organisait un",
-      "also_by": [
-        "Jean-Yves Le Gallou"
-      ]
-    },
-    {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-11-28 13:18",
-      "text": "[TRIBUNE] Les élections en Espagne seront-elles libres et équitables ? | Par Rodrigo Ballester\nLes soupçons de fraude s’accumulent depuis des mois, au point de remettre en cause l’intégrité d’un scrutin crucial. \n \nhttps://www.bvoltaire.fr/tribune-les-elections-en-espagne-seront-elles-libres-et-equitables/"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-11-28 13:19",
-      "text": "[Retweet de @FrancoisDESCAM7] 👊MAGISTRAL !\nRELAYEZ ! DIFFUSEZ UN MAX PARTOUT !\n- \"Ce pays est en train de crever !\"\n\nCe message doit être entendu !\nTransmettons le en dédicace à Mélenchon, MLP, Retailleau, Lisnard, Zemmour, Attal, Tondelier, etc !\n\n[DIRECT Florian PHILIPPOT 27/11/26: https://youtu.be/anmQ5g_FiFA]",
-      "also_by": [
-        "Florian Philippot"
-      ]
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-11-28 13:19",
-      "text": "[Retweet de @FrancoisDESCAM7] #Mélenchon qui veut rester dans l’UE et dans l’Euro,\nc’est LA France SOUMISE.\nLe #RN qui veut aussi rester dans l’UE et dans l’Euro,\nc’est LE RENONCEMENT NATIONAL.\n\n[Extrait du DIRECT de Florian PHILIPPOT (27/11/26) à retrouver sur https://youtu.be/anmQ5g_FiFA]"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-11-28 13:19",
-      "text": "[Retweet de @FrancoisDESCAM7] 🫵OMNIBUS10 : les deux lobbies agrochimie et Big Pharma se régalent !\n\n😡Hallucinant : Il n’y a que #LesPatriotes qui en parlent !\n\n[Extrait du DIRECT de Florian PHILIPPOT (27/11/26) à retrouver sur https://youtu.be/anmQ5g_FiFA]"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-11-28 13:19",
-      "text": "[Retweet de @FrancoisDESCAM7] 🤦‍♀️Macron fier de perdre ses combats...\nMacron en pleine crise de folie en direct à Bruxelles\n(à moins que ce ne soit de la perversité) !🤨\n\n[Extrait du DIRECT de Florian PHILIPPOT (27/11/26) à retrouver sur https://youtu.be/anmQ5g_FiFA]"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-11-28 13:19",
-      "text": "«Il faut être malin pour faire comme Macron et être élu deux fois après avoir dit tout et le contraire de tout», estime Michel Onfray, philosophe et essayiste, dans #FaceAMichelOnfray\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-11-28 13:19",
-      "text": "Migrants morts au large des Canaries : le bilan monte à 14 morts au lendemain de la découverte d’une embarcation\n➡️ https://l.leparisien.fr/uUgK",
-      "also_by": [
-        "Le Parisien"
-      ]
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-11-28 13:19",
-      "text": "Michel Onfray, philosophe et essayiste, dans #FaceaMichelOnfray : «Le système se cherche un candidat pour casser la dynamique de Jean-Luc Mélenchon et Marine Le Pen»\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Bouli ☃️",
-      "published_at": "2026-11-28 13:21",
-      "text": "J'ai une solution pour aider nos amis marocains.\n[Cite @Le360fr] « Le Maroc découvre la pénurie de main-d’œuvre dans ses campagnes. À Agadir, la Chambre agricole de Souss-Massa et l’AMDRHA ont alerté sur les difficultés de recrutement. »\n\nhttps://fr.le360.ma/societe/la-crise-de-la-main-doeuvre-agricole-etait-previsible_SE6IQRRXJJBQNGZILHKNXLSFVA/"
-    },
-    {
-      "author_name": "Jean Bexon",
-      "published_at": "2026-11-28 13:22",
-      "text": "[Retweet de @jean_bexon] 🔴🔴 Appel à témoin I \n\nEvan Dugied est le 11e antifasciste incarcéré et inculpé dans le cadre de l'enquête sur la mort de Quentin. \n\nSi vous avez déjà été agressé par ce cadre de la Jeune garde, vous pouvez me contacter en MP. \n\nAnonymat et protection des sources garantis."
-    },
-    {
-      "author_name": "ThinkerView",
-      "published_at": "2026-11-28 13:22",
-      "text": "[Retweet de @harddis61809291] @Thinker_View Votons Jean-Marc Bouquetin pour 2027 !\nLe seul candidat qui donnera un sens à notre chute !"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-11-28 13:23",
-      "text": "REPORTAGE. Dans l’amphithéâtre bondé de l’université centrale de Caracas, la Prix Nobel de la paix vénézuélienne a, le 25 novembre, galvanisé le public. Le pays attend toujours le départ de la présidente et un vrai changement politique.\n\n➡️ https://l.lepoint.fr/3gq"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-11-28 13:23",
-      "text": "«\"Vous êtes près du peuple, vous faites des frites\", les gens attendent autre chose que ça», souligne Michel Onfray, philosophe et essayiste, dans #FaceaMichelOnfray en référence à la séquence où Édouard Philippe a servi et préparé des frites"
-    },
-    {
-      "author_name": "Bouli ☃️",
-      "published_at": "2026-11-28 13:23",
-      "text": "Les députés LFI ont compris la nature de leur électorat.\n[Cite @HadrienClouet] Le SMIC allemand est à 245 kebabs. \n\nLe SMIC français est à 214 kebabs.\n\nDans 6 mois, nous irons chercher les 31 kebabs manquants.\n\n#berlin"
-    },
-    {
-      "author_name": "Le Crapaud",
-      "published_at": "2026-11-28 13:23",
-      "text": "[Retweet de @Le_Crapaud47] Barcelone 🇪🇸\n\nLes attentes VS la réalité\n\nAmis espagnols, votez VOX"
-    },
-    {
-      "author_name": "Pierre Sautarel",
-      "published_at": "2026-11-28 13:24",
-      "text": "Soit la police est débordée et Nuñez doit démissionner, soit Nuñez est complice et il doit démissionner."
-    },
-    {
-      "author_name": "L'Observatoire des violences politiques",
-      "published_at": "2026-11-28 13:25",
-      "text": "👁️ Depuis le 4 novembre dernier, des étudiants d'extrême gauche occupent l’amphithéâtre Jean-Claude Eicher de l’université de #Dijon.\n\nLes occupants bénéficient du soutien d’une quinzaine d’enseignants-chercheurs, qui ont décidé de délocaliser tout ou partie de leurs cours au"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-11-28 13:26",
-      "text": "Vers une pénurie de sapins de Noël ? À cause de la sécheresse et des canicules, des milliers d’arbres sont invendables https://l.leparisien.fr/m7Zn"
-    },
-    {
-      "author_name": "Eric Ciotti",
-      "published_at": "2026-11-28 13:27",
-      "text": "Les millions d'euros demandés à la Ville pour les Jeux olympiques n'avaient jamais été budgétés.\n\nCes crédits iront à ce dont les Niçois ont vraiment besoin : nos équipements sportifs de proximité, dont beaucoup sont aujourd'hui dans un état catastrophique."
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-11-28 13:27",
-      "text": "Biarritz : un policier agressé à l'arme blanche par des antifas, le délégué \"Unité Police\" confirme l'information"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-11-28 13:29",
-      "text": "Michel Onfray, philosophe et essayiste, dans #FaceaMichelOnfray sur les propos de Teddy Riner sur l'Ukraine : «Il dit des choses, et nous invite à penser»\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-11-28 13:29",
-      "text": "« Je t’aime » : en larmes en écoutant le message de ses enfants, Kate Middleton évoque leur rôle dans son combat contre le cancer\n➡️ https://l.leparisien.fr/MPM0",
-      "also_by": [
-        "Le Parisien"
-      ]
-    },
-    {
-      "author_name": "Observatoire de l'immigration et de la démographie",
-      "published_at": "2026-11-28 13:30",
-      "text": "📺 « Le taux d’emploi des immigrés récents est de 46%, soit 23 points de moins que le taux d’emploi général en France. Il s’agit du taux le plus faible de l’UE. » \n\n@NPM_OID sur @LeFigaroTV ⬇️"
-    },
-    {
-      "author_name": "Agence France-Presse",
-      "published_at": "2026-11-28 13:30",
-      "text": "🇹🇼 Le candidat critique de la Chine à la mairie de Taipei, Puma Shen, a reconnu sa défaite à l'issue des élections locales à Taïwan, face à son rival Chiang Wan-an, membre du Kuomintang (KMT), parti favorable à un rapprochement avec Pékin."
-    },
-    {
-      "author_name": "Médias-Presse-Info",
-      "published_at": "2026-11-28 13:30",
-      "text": "🗞️ Politique, international, société... Ne manquez rien de l'actualité marquante de cette semaine du 21 au 27 novembre 2026. Revivez les faits forts qui ont agité l'actualité.\n\n#actualité #politique #société https://www.medias-presse.info/actualite-de-la-semaine-21-27-novembre-2026-en/254630/"
-    },
-    {
-      "author_name": "ThinkerView",
-      "published_at": "2026-11-28 13:30",
-      "text": "[Retweet de @VLBera] @CaronAymericoff @Thinker_View Et celui là"
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-11-28 13:30",
-      "text": "Raphaël Glucksmann soutiendra l'ancien président de la République François Hollande s’il le devance dans les sondages, annonce un élu PS. →https://l.lefigaro.fr/bWkF"
-    },
-    {
       "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
       "published_at": "2026-11-28 13:33",
       "text": "[Retweet de @EuroDale] We couldn't solve a problem our politicians weren't even allowed to describe.\n\nMette finally broke that silence. Now we must all name the only solution:\n\nRemigration 🤝"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-11-28 13:33",
+      "text": "« Je t’aime » : en larmes en écoutant le message de ses enfants, Kate Middleton évoque leur rôle dans son combat contre le cancer\n➡️ https://l.leparisien.fr/gyjQ"
     },
     {
       "author_name": "Le Point",
@@ -2516,6 +2494,11 @@
       "author_name": "Occidentis",
       "published_at": "2026-11-28 13:50",
       "text": "🚨⚡️ Au JT de TF1, le Canon Français est ACCUSÉ d’être « proche des idées d’extrême droite », légitimant d’une certaine manière les attaques contre les convives par des antifas au banquet organisé ce samedi à Biarritz."
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-11-28 13:51",
+      "text": "[Retweet de @62PATRIOTES] 👊MAGISTRAL !\nRELAYEZ ! DIFFUSEZ UN MAX PARTOUT !\n- \"Ce pays est en train de crever !\"\n\nCe message doit être entendu !\nTransmettons le en dédicace à Mélenchon, MLP, Retailleau, Lisnard, Zemmour, Attal, Tondelier, etc !\n\n[DIRECT Florian PHILIPPOT 27/11/26: https://youtu.be/anmQ5g_FiFA]"
     },
     {
       "author_name": "Les Patriotes",
@@ -3296,6 +3279,11 @@
       "author_name": "Aldo Sterone",
       "published_at": "2026-11-28 15:37",
       "text": "Croyez-le ou pas, OnlyFan, au départ, n'a pas été pensé comme une plateforme adulte. Il a juste été envahi très rapidement par des millions de femmes qui voulaient y vendre leurs charmes. \n\nAu passage, si j'ai le pouvoir, tu lances une plateforme pareille, tu finis en prison.\n[Cite @le_Parisien] C’est quoi Subs, cette plate-forme dont Megan Fox et Emily Ratajkowski sont copropriétaires ?\n\nLancé par le cofondateur d’OnlyFans, avec l’ambition de fédérer au-delà des contenus pour adultes, Subs permet aux créateurs de proposer des photos et vidéos exclusives, gratuites ou"
+    },
+    {
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-11-28 15:37",
+      "text": "[Retweet de @ZemmourEric] Hier, le socialiste Jérôme Guedj disait préférer l’identité « républicaine » à l’identité nationale, qu’il jugeait « un peu rabougrie ». Il accusait même le Canon français de « séparatisme alimentaire ». Rien que ça.\n\nAujourd’hui, à Biarritz, le Canon français, qui organisait un"
     },
     {
       "author_name": "CNEWS",
@@ -5020,6 +5008,11 @@
     {
       "author_name": "Les Patriotes",
       "published_at": "2026-11-28 19:31",
+      "text": "[Retweet de @62PATRIOTES] #Mélenchon qui veut rester dans l’UE et dans l’Euro, \nc’est LA France SOUMISE.\nLe #RN qui veut aussi rester dans l’UE et dans l’Euro, \nc’est LE RENONCEMENT NATIONAL.\n\n[Extrait du DIRECT de Florian PHILIPPOT (27/11/26) à retrouver sur https://youtu.be/anmQ5g_FiFA]"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-11-28 19:31",
       "text": "[Retweet de @vetopatriote] MAGNIFIQUE !\n\nLe candidat Florian Philippot veut l’interdiction de l’abattage sans étourdissement !\n\nLe respect de l’animal est un marqueur de l’humanisme de la société.\n\n[Politocs recevait Florian Philippot ce 27/11/26: https://youtu.be/EvAnxvWt5MM]"
     },
     {
@@ -5919,6 +5912,11 @@
       "author_name": "Alain Weber",
       "published_at": "2026-11-28 22:06",
       "text": "Enfin un journaliste qui ose parler !\n\nDans un débat télévisé sur l’hommage aux victimes de l’attentat de Trappes, Yves Thréard a fait ce que trop peu de journalistes osent encore : dire franchement à un proxi de La France insoumise ce qu’il pense de leurs méthodes.\n\nFace à"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-11-28 22:08",
+      "text": "Le chanteur Renaud annonce qu’il votera Fabien Roussel, le candidat du Parti communiste français \n➡️ https://l.leparisien.fr/rBlt"
     },
     {
       "author_name": "Fdesouche.com est une revue de presse",
