@@ -1,14 +1,27 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-11-30T01:34:34.824Z",
+  "updated_at": "2026-11-30T02:04:40.450Z",
   "window_hours": 24,
-  "window_start": "2026-11-29T01:34:34.824Z",
+  "window_start": "2026-11-29T02:04:40.450Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1363,
+  "count": 1361,
   "tweets": [
+    {
+      "id": "2127216428906410026",
+      "created_at": "2026-11-30T01:41:33.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "« Profondes divergences » : en Israël, Gadi Eisenkot dit non à la proposition de coalition de Benyamin Netanyahou\n➡️ https://l.leparisien.fr/Upvm",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2127216428906410026"
+    },
     {
       "id": "2127213907349549476",
       "created_at": "2026-11-30T01:31:31.000Z",
@@ -17688,45 +17701,6 @@
       "quoted_text": null,
       "lang": "en",
       "url": "https://x.com/dannyconversano/status/2126862576458051830"
-    },
-    {
-      "id": "2126857179181261247",
-      "created_at": "2026-11-29T01:54:01.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "La recrudescence des sabotages russes fait craindre un « incident faisant de nombreuses victimes » en Europe, alerte un rapport\n➡️ https://l.leparisien.fr/1RUX",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2126857179181261247"
-    },
-    {
-      "id": "2126856890860642414",
-      "created_at": "2026-11-29T01:52:52.000Z",
-      "author": "alainpaulweber",
-      "author_name": "Alain Weber",
-      "type": "quote",
-      "text": "Ils ont un peu vite oublié la mort de Quentin Deranque\n\nHier soir, au Chalet du Lac, dans le bois de Vincennes, quelque 600 personnes étaient réunies à l’occasion du lancement des Jeunes Bleu Marine.\n\nUne centaine de militants antifascistes, selon le service de sécurité du RN, se",
-      "retweeted_author": null,
-      "quoted_author": "F_Desouche",
-      "quoted_text": "Paris (12e) : violences contre la soirée des jeunes pour Marine Le Pen, plusieurs blessés et des femmes frappées selon un témoin https://www.fdesouche.com/2026/11/28/paris-vincennes-violences-soiree-jeunes-bleu-marine-28-novembre-2026/",
-      "lang": "fr",
-      "url": "https://x.com/alainpaulweber/status/2126856890860642414"
-    },
-    {
-      "id": "2126852656975032451",
-      "created_at": "2026-11-29T01:36:03.000Z",
-      "author": "leJDD",
-      "author_name": "Le JDD",
-      "type": "tweet",
-      "text": "Présidentielle 2027 : le plan de Marine Le Pen pour conquérir la jeunesse https://ow.ly/9z9G106JUUx",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leJDD/status/2126852656975032451"
     }
   ]
 }
