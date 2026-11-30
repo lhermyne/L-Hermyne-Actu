@@ -1,14 +1,27 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-11-30T02:04:40.450Z",
+  "updated_at": "2026-11-30T02:34:46.461Z",
   "window_hours": 24,
-  "window_start": "2026-11-29T02:04:40.450Z",
+  "window_start": "2026-11-29T02:34:46.461Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
   "count": 1361,
   "tweets": [
+    {
+      "id": "2127229800511152503",
+      "created_at": "2026-11-30T02:34:41.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Non, ce n'est pas le résultat d'un gros incendie. Les réactions fusent sur les réseaux ce dimanche alors qu'un épais brouillard (que les plus scientifiques qualifieront «de zinzin») a recouvert Paris et sa région.\n\nUn «phénomène particulièrement rare à cette heure de la journée»",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2127229800511152503"
+    },
     {
       "id": "2127216428906410026",
       "created_at": "2026-11-30T01:41:33.000Z",
@@ -17688,19 +17701,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2126873401763532949"
-    },
-    {
-      "id": "2126862576458051830",
-      "created_at": "2026-11-29T02:15:28.000Z",
-      "author": "dannyconversano",
-      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
-      "type": "retweet",
-      "text": "It's incredible that people think we're in the singularity now and the progress is insatiable. Do you have any idea of how incomprehensible it will all become in a few short years?\n\nI don't know how else to say this other than once the experiments are scaled up, the architecture",
-      "retweeted_author": "ChrisGPT",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "en",
-      "url": "https://x.com/dannyconversano/status/2126862576458051830"
     }
   ]
 }
