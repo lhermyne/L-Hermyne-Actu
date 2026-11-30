@@ -1,13 +1,13 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-11-30 07:06",
-  "period": "du 2026-11-29 07:06 au 2026-11-30 07:06",
-  "new_period": "du 2026-11-29 20:00 au 2026-11-30 07:06",
-  "context_period": "du 2026-11-29 07:06 au 2026-11-29 20:00",
+  "generated_at": "2026-11-30 07:36",
+  "period": "du 2026-11-29 07:36 au 2026-11-30 07:36",
+  "new_period": "du 2026-11-29 20:00 au 2026-11-30 07:36",
+  "context_period": "du 2026-11-29 07:36 au 2026-11-29 20:00",
   "coverage_complete": true,
-  "new_count": 313,
-  "context_count": 974,
+  "new_count": 335,
+  "context_count": 952,
   "duplicates_merged": 86,
   "empty_removed": 7,
   "new": [
@@ -1588,7 +1588,10 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-11-30 07:02",
-      "text": "Guerre en Ukraine : après une attaque de drones ukrainiens en Libye, un convoi russe fait demi-tour en Méditerranée\n➡️ https://l.leparisien.fr/43Qd"
+      "text": "Guerre en Ukraine : après une attaque de drones ukrainiens en Libye, un convoi russe fait demi-tour en Méditerranée\n➡️ https://l.leparisien.fr/43Qd",
+      "also_by": [
+        "Le Parisien"
+      ]
     },
     {
       "author_name": "CNEWS",
@@ -1614,143 +1617,122 @@
       "author_name": "ThinkerView",
       "published_at": "2026-11-30 07:06",
       "text": "[Retweet de @unusual_whales] BREAKING: Elon Musk says he's heard from \"a few people\" that an AI lab may have cracked 2048-bit RSA, the encryption behind online banking and email."
-    }
-  ],
-  "context": [
+    },
     {
-      "author_name": "Le JDD",
-      "published_at": "2026-11-29 07:09",
-      "text": "Exclusif - Sarah Knafo sonne la charge contre Mélenchon https://ow.ly/jw2z106JVwY",
-      "also_by": [
-        "Sarah Knafo"
-      ]
+      "author_name": "Gabrielle Cluzel",
+      "published_at": "2026-11-30 07:10",
+      "text": "« Vous n’allez pas encore nous refiler Quentin Deranque ». (Sic) Quelle horreur. La sororité de celle qui se définit comme une grande féministe s’arrête visiblement avant la mère et la sœur de ce pauvre garçon."
+    },
+    {
+      "author_name": "Comité Trump France",
+      "published_at": "2026-11-30 07:12",
+      "text": "🔴 URGENT - Donald Trump EXPLOSE le premier ministre extrémiste espagnol qui vient de perdre largement les élections en Espagne. \n\n« Pedro Sánchez a fait du très mauvais boulot. Il mérite de perdre. C’est une super nouvelle. »"
+    },
+    {
+      "author_name": "Comité Trump France",
+      "published_at": "2026-11-30 07:14",
+      "text": "Rappelez-vous de ce qu'on a fait de Sanchez pendant son règne catastrophique.\n[Cite @TrumpFrance] Trend en Iran et en Espagne"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-11-30 07:15",
+      "text": "e comédien est suspecté de s'en être pris à des agents de la SNCF à la gare de Lyon en mai 2025  https://mrf.lu/29f8m"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-11-30 07:15",
+      "text": "[Retweet de @CNEWS_Sport] Que ce soit sur les tatamis ou en dehors, Clarisse Agbegnenou mène ses combats avec engagement\nhttps://mrf.lu/29ffD"
     },
     {
       "author_name": "Alain Weber",
-      "published_at": "2026-11-29 07:09",
-      "text": "[Retweet de @AlexandreJardin] Des gens se font agresser. Et une chaîne publique ose demander s’il faut interdire leur banquet ?\n\nMême s’ils étaient d’extrême droite, depuis quand l’agression devient-elle un argument pour interdire ?\n\nCette inversion morale - quasi psychiatrique - est un scandale : la victime"
+      "published_at": "2026-11-30 07:16",
+      "text": "[Retweet de @JPCarpentierUE] Il y a 800 ans mon aïeul #Saint #Louis était sacré #roi de #France à #Reims.\n\nSuivant son exemple et son enseignement j’ai choisi de rendre un #hommage à l’homme et au #souverain qu’il fut.\n\nJ’ai donc respecté la volonté de celui qui signait Louis de Poissy, le lieu de son"
     },
     {
-      "author_name": "CNEWS",
-      "published_at": "2026-11-29 07:10",
-      "text": "À Biarritz, des tensions ont éclaté autour de la tenue du Canon français. «Il y a des black blocs très équipés qui veulent en découdre», affirme Nicolas Gallais, secrétaire départemental d’Unsa Police 64. #LaMatinaleWE\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Yann Vallerie (Breizh-Info)",
-      "published_at": "2026-11-29 07:12",
-      "text": "🇫🇷 Biarritz : des familles venues déjeuner, des antifas qui les bloquent et tirent des mortiers sur la police, 7 policiers blessés.\n📰 Pour l'AFP et ceux qui la recopient, ce sont des « affrontements ». 🤡\n➡️ Prochaine étape : le banquet de Vannes, samedi 5 décembre.\n👇"
+      "author_name": "Gendarmerie nationale",
+      "published_at": "2026-11-30 07:17",
+      "text": "#BellesAffaires 🚲 Ils ciblaient les vélos de course ! \n🔓 Une quinzaine de magasins cambriolés pour 800 000 euros de préjudice. \n🔎 La Section de Recherches de Bordeaux a démantelé ce réseau qui écoulait les vélos en Roumanie et en Allemagne.\nBravo à nos camarades ! 👏"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-11-29 07:13",
-      "text": "🧥 Black Friday : le phénomène est-il en train de s'estomper ? #GrandMatinWeekEnd\n\n🗣️ @PierreTalamon : \"J'ai eu des retours positifs, mais ce n'est pas dû au Black Friday, plutôt au froid et aux manifestations qui sont de moins en moins importantes\"\n\n📻 https://sudradio.fr\n☎️"
+      "published_at": "2026-11-30 07:18",
+      "text": "🔴Le @CanonFrancais va porter plainte : \"notre but est que le procureur identifie les responsables\"\n\n🗣️Me Pierre-Henri Baert (avocat du Canon Français) : \"l'anonymat derrière des logos putassiers ça va deux minutes\" #GrandMatin\n\n📻https://www.sudradio.fr/"
     },
     {
-      "author_name": "CNEWS",
-      "published_at": "2026-11-29 07:15",
-      "text": "Cette période est avant tout un moment sacré pour les fidèles ➡️ https://mrf.lu/29ZWR"
+      "author_name": "ThinkerView",
+      "published_at": "2026-11-30 07:19",
+      "text": "[Retweet de @FujTsuyoshi] 地球上のすべてのRSA鍵がたった今どれほど完全に終わったのかを、誰もあなたに話していない。\n\n誰もがAIブームを見ている。モデル。ベンチマーク。GPU競争。\n\nうわさがたった今2048-bit RSAを秒読みに入れたという事実について、誰も話していない。"
+    },
+    {
+      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
+      "published_at": "2026-11-30 07:23",
+      "text": "Pas besoin d'être payé par la CIA. \nIl suffit d'être un scélérat.\n[Cite @rglucks1] PS: J'avoue. Je suis un gaucho bobo juif payé par la CIA pour islamiser l'Europe. Et noyer la race française dans un tsunami de métissages."
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-11-30 07:23",
+      "text": "🔴Le @CanonFrancais envisage de porter plainte contre @MathildePanot\n\n🗣️Me Pierre-Henri Baert : \"Ses propos sont indignes de sa fonction et diffamatoires. Elle devra répondre de ses actes\" #GrandMatin\n\n📻https://www.sudradio.fr/"
+    },
+    {
+      "author_name": "Damien Rieu",
+      "published_at": "2026-11-30 07:27",
+      "text": "Ah quand même."
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-11-29 07:17",
-      "text": "Malgré les polémiques, La France insoumise ne lâche pas Raphaël Arnault https://l.leparisien.fr/43Q4",
+      "published_at": "2026-11-30 07:28",
+      "text": "Corée du Sud : un homme poignarde trois personnes dans une école, un professeur dans un état grave\n➡️ https://l.leparisien.fr/8mSf",
       "also_by": [
         "Le Parisien | politique"
       ]
     },
     {
+      "author_name": "Damien Rieu",
+      "published_at": "2026-11-30 07:28",
+      "text": "[Retweet de @AlertesInfos] 🇫🇷 Florian, le policier qui a mortellement tiré sur Nahel le 27 juin 2023 à Nanterre, s’exprime pour la première fois. Il affirme :\n\n- Recevoir de nombreuses menaces de mort et craindre pour la sécurité de sa famille.\n\n- Être contraint, avec sa famille, de faire constamment"
+    },
+    {
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-11-30 07:29",
+      "text": "[Retweet de @TheStudyofWar] New: Saudi Arabia and the Yemeni government both seek to defend the Yemeni government’s de facto capital, Aden City, but appear divided over their ultimate objectives in the war. Saudi Arabia has expressed openness to a negotiated settlement that would enable the Houthis to"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-11-30 07:30",
+      "text": "La chronique économique de Bérénice Deville Fleuriot du 30/11/2026 dans #LaMatinale"
+    },
+    {
+      "author_name": "Tocsin",
+      "published_at": "2026-11-30 07:31",
+      "text": "La Matinale 29/11 : Les USA préparent l'Europe à la guerre contre Moscou depuis 100 ans ! https://x.com/i/broadcasts/2qVBoWVjroXPLX"
+    },
+    {
       "author_name": "Sud Radio",
-      "published_at": "2026-11-29 07:18",
-      "text": "⚽️ Ligue 1 : le PSG l'emporte contre Lorient avec une nouvelle attaque prometteuse\n\nhttps://www.sudradio.fr/sport-rugby/sport/ligue-1-le-psg-lemporte-contre-lorient-avec-une-nouvelle-attaque-prometteuse"
+      "published_at": "2026-11-30 07:32",
+      "text": "🇫🇷🇿🇦 #FRAAFS : \"Une odysée au palpitant incroyable\" \n\n🗣️Le XV de France remporte le Championnat des Nations au terme d'un match fou ! Le débrief de Daniel Herrero, consultant @SudRadioRugby \n\n📻https://www.sudradio.fr/"
     },
     {
-      "author_name": "Sud Radio",
-      "published_at": "2026-11-29 07:20",
-      "text": "🔴 \"L'homme à abattre, jamais un révolutionnaire n'a été aussi proche de l'Elysée\" : @knafo_sarah s'en prend violemment à Jean-Luc Mélenchon  #GrandMatinWeekEnd\n\n🗣️ La revue de presse de @julesboscherini \n\n📻 https://sudradio.fr\n☎️ 0 826 300 300"
+      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
+      "published_at": "2026-11-30 07:32",
+      "text": "Il est avocat au barreau de Paris.\nUn système qui a permis à des gens \"respectés\" dans la société de tenir des propos aussi débiles est profondément corrompu. Qu'il se sente en droit (moral) de dire ça me rend malade.\nC'est comme de dire qu'on se sent exclus des soirées Méchoui\n[Cite @jpmignard] Vous seriez juif ou musulman vous apprécieriez comment cette exaltation des cochonnailles ou des encornets? 😡A notre âge avons nous encore le droit d’être dupes?  Pour ma part je respire le fumet vichyste de ces ripailles.🧐☝️"
     },
     {
-      "author_name": "Yann Vallerie (Breizh-Info)",
-      "published_at": "2026-11-29 07:22",
-      "text": "Lyon : des affrontements entre journalistes controversés de BFMTV et des manifestants font plusieurs blessés @CanonFrancais @FrDesouche @jylgallou @ojim_france @Observatoire_VP @BFMTV \nhttps://www.breizh-info.com/2026/11/29/265870/lyon-des-affrontements-entre-journalistes-controverses-de-bfmtv-et-des-manifestants-font-plusieurs-blesses/"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-11-29 07:26",
-      "text": "Il nous a quittés ce samedi 28 novembre ➡️ https://mrf.lu/29ZKn"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-11-29 07:26",
-      "text": "Certains mariages résistent à l'épreuve du temps, d'autres finissent par se briser ➡️ https://mrf.lu/29ZKJ"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-11-29 07:26",
-      "text": "La chronique économique de Sandy Prenois du 29/11/2026 dans #LaMatinale"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-11-29 07:27",
-      "text": "À Biarritz, des tensions ont éclaté autour de la tenue du Canon Français. «On est choqués», réagit Pierre-Alexandre De Boisse, cofondateur du Canon français. #LaMatinaleWE\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-11-29 07:30",
-      "text": "France-Afrique du Sud : les clés de la finale selon Pierre Villepreux https://ow.ly/PGPb106JVxx"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-11-29 07:30",
-      "text": "Présidentielle 2027 : qui sont les nouveaux visages de l’UDR d’Éric Ciotti, allié du RN ? https://ow.ly/MXe2106JVxy",
-      "also_by": [
-        "Eric Ciotti"
-      ]
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-11-29 07:30",
-      "text": "Blocages des universités : cours annulés, intimidations, décrochage… Ces étudiants contraints de sacrifier leurs études https://ow.ly/RPFV106JVxz"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-11-29 07:30",
-      "text": "Présidentielle 2027 : la campagne française agite le Parlement européen https://ow.ly/sUCS106JVxA"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-11-29 07:30",
-      "text": "Violences dans les lycées : Valérie Pécresse assume de supprimer les aides régionales aux casseurs https://ow.ly/JIRa106JVxB"
-    },
-    {
-      "author_name": "Samuel Lafont",
-      "published_at": "2026-11-29 07:31",
-      "text": "Jeu vidéo : Mélenchon fait du bruit mais ne convainc pas les acteurs du secteur."
+      "author_name": "Le Point",
+      "published_at": "2026-11-30 07:32",
+      "text": "Il prétend rassembler, mais si c’était lui, le diviseur ?\n\n🖋️ LA CHRONIQUE de @scoignard\n➡️ https://l.lepoint.fr/9nM"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-11-29 07:32",
-      "text": "⚫Mike Love, cofondateur des Beach Boys, est mort à 85 ans\n➡️ https://l.leparisien.fr/J6ne"
+      "published_at": "2026-11-30 07:33",
+      "text": "«Nous sommes la meilleure nation en termes de créativité» : l’analyse du premier titre Mondial du XV de France ➡️ https://l.leparisien.fr/sVAU"
     },
     {
-      "author_name": "Europe 1",
-      "published_at": "2026-11-29 07:35",
-      "text": "« Plus ces populations sont hébergées et relogées, plus elles arriveront massivement ! C’est la politique de la mairie de Paris, c’est sa priorité. » @Philippe_Goujon Maire du 15e arrondissement de Paris avec @adelaflechere"
-    },
-    {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-11-29 07:35",
-      "text": "📌 Des centaines de voix.\nUne mémoire collective.\n\nCe livre rassemble les témoignages de celles et ceux que la crise Covid a marqués.\n\n📘 https://contrepropagande.fr/ni-oubli-ni-pardon\n#NiOubliNiPardon"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-11-29 07:36",
-      "text": "Affaires du RN : le soupçon d'un maccarthysme d'État https://ow.ly/EamR106JVxP"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-11-29 07:36",
-      "text": "Un système qui divise de plus en plus ➡️ https://mrf.lu/291Tx"
-    },
+      "author_name": "Eric Ciotti",
+      "published_at": "2026-11-30 07:35",
+      "text": "La victoire de l’union des droites en Espagne est un magnifique signal pour la France et l’Europe ! \n\nLorsqu’on casse le ridicule cordon sanitaire en faisant l’union des droites, la gauche perd et nos nations retrouvent le chemin de la sécurité, de la souveraineté  et de la"
+    }
+  ],
+  "context": [
     {
       "author_name": "Alain Weber",
       "published_at": "2026-11-29 07:38",
@@ -2897,6 +2879,11 @@
       "author_name": "Sarah Knafo",
       "published_at": "2026-11-29 10:29",
       "text": "[Retweet de @leJDD] 🗞️ À la Une du Journal du Dimanche du 29 novembre !\n➡️ Exclusif : Sarah Knafo sonne la charge contre Mélenchon\n➡️ Le Canon français : à Biarritz, l’extrême fauche sème le chaos\n➡️ Affaires du RN : le soupçon d’un maccarthysme d’État\n➡️ Rugby : les Bleus rêvent d’un sacre à"
+    },
+    {
+      "author_name": "Sarah Knafo",
+      "published_at": "2026-11-29 10:29",
+      "text": "[Retweet de @leJDD] Exclusif - Sarah Knafo sonne la charge contre Mélenchon https://ow.ly/jw2z106JVwY"
     },
     {
       "author_name": "Sarah Knafo",
@@ -4753,6 +4740,11 @@
       "text": "🧸Noel 2026 : \"Je préconise des jouets low-tech\"\n\n🗣️@FlorentdeBodman : \"La technologie n'est pas nécessaire pour qu'un jeune enfant apprenne\" #LeNumeriquePourTous\n\n📻https://sudradio.fr"
     },
     {
+      "author_name": "Eric Ciotti",
+      "published_at": "2026-11-29 14:52",
+      "text": "[Retweet de @leJDD] Présidentielle 2027 : qui sont les nouveaux visages de l’UDR d’Éric Ciotti, allié du RN ? https://ow.ly/MXe2106JVxy"
+    },
+    {
       "author_name": "Jon De Lorraine",
       "published_at": "2026-11-29 14:53",
       "text": "HAHAHAHHAAHAHAHHAAHAHA\nQuelle fraude c’est incroyable\n[Cite @LePoint] « Il me semble que les deux spiritualités, religieuse et républicaine, peuvent s’entendre »\n\nSon éducation catholique, sa conception de la laïcité… Le maire de Cannes et candidat à la présidentielle @davidLisnard se confie sur son rapport à la foi. \n➡️ https://l.lepoint.fr/t4K"
@@ -5890,6 +5882,11 @@
       "author_name": "Jean-Yves Le Gallou",
       "published_at": "2026-11-29 17:55",
       "text": "[Retweet de @CharlesAslangul] 🍽️🇫🇷🐗Bonjour @CanonFrancais, si vous cherchez en région parisienne nous serons très heureux de vous accueillir à Bry-sur-Marne, pour que (sur)vive l’esprit du banquet français ! Et vive la France 🇫🇷 !"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-11-29 17:56",
+      "text": "Malgré les polémiques, La France insoumise ne lâche pas Raphaël Arnault https://l.leparisien.fr/43Qg"
     },
     {
       "author_name": "Jean-Yves Le Gallou",
