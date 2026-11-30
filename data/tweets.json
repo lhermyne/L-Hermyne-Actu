@@ -1,14 +1,27 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-11-30T03:05:17.437Z",
+  "updated_at": "2026-11-30T03:35:22.993Z",
   "window_hours": 24,
-  "window_start": "2026-11-29T03:05:17.437Z",
+  "window_start": "2026-11-29T03:35:22.993Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1362,
+  "count": 1357,
   "tweets": [
+    {
+      "id": "2127238094164271382",
+      "created_at": "2026-11-30T03:07:38.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« Son exemple restera gravé pour toujours » : l’ancien champion du monde vénézuélien de boxe, Betulio Gonzalez, décède à 77 ans\n➡️ https://l.leparisien.fr/sVAg",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2127238094164271382"
+    },
     {
       "id": "2127237024533127227",
       "created_at": "2026-11-30T03:03:23.000Z",
@@ -17636,84 +17649,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/leparisien_pol/status/2126888735966892043"
-    },
-    {
-      "id": "2126879375878406644",
-      "created_at": "2026-11-29T03:22:13.000Z",
-      "author": "LeSommierRgis",
-      "author_name": "Régis Le Sommier",
-      "type": "retweet",
-      "text": "Dobropillya direction.\n\nAs many have already been writing, the situation has somewhat stabilised for Ukraine due to a decrease in the intensity of Russian assaults.\n\nI don't have any specific information to confirm or deny the claims of only ~20 Russian soldiers still being",
-      "retweeted_author": "AMK_Mapping_",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "en",
-      "url": "https://x.com/LeSommierRgis/status/2126879375878406644"
-    },
-    {
-      "id": "2126879045262389524",
-      "created_at": "2026-11-29T03:20:54.000Z",
-      "author": "alainpaulweber",
-      "author_name": "Alain Weber",
-      "type": "retweet",
-      "text": "« RSF reconnaît avoir passé au crible soixante et une heures d'antenne de CNews. Soixante et une heures ! À ce degré d'assiduité, on finit par se demander si Thibaut Bruttin, le directeur général de RSF, qui n'est d'ailleurs même pas journaliste, n'est pas secrètement un fan de",
-      "retweeted_author": "AlexDevecchio",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/alainpaulweber/status/2126879045262389524"
-    },
-    {
-      "id": "2126878895022694506",
-      "created_at": "2026-11-29T03:20:18.000Z",
-      "author": "LeSommierRgis",
-      "author_name": "Régis Le Sommier",
-      "type": "retweet",
-      "text": "🔴 Que font nos soldats en Europe de l'Est ? La réponse du général va vous surprendre\n\nEn commission de la Défense, j’interroge le général qui dirige l’Office national des combattants et des victimes de guerre sur le récent arrêté ouvrant le droit à la carte du combattant pour",
-      "retweeted_author": "LachaudB",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/LeSommierRgis/status/2126878895022694506"
-    },
-    {
-      "id": "2126877997592609098",
-      "created_at": "2026-11-29T03:16:44.000Z",
-      "author": "LeSommierRgis",
-      "author_name": "Régis Le Sommier",
-      "type": "retweet",
-      "text": "Bugün Irak Başbakanı Ali ez-Zeydi  Kürdistan Bölgesel Yönetiminin sona erdiğini açıkladı..! \n\n•Silah sadece Irak ordusunda olacak\n•Tek bir yönetim ve Anayasa olacak.\n•Irak bayrağının üstüne başka hiçbir bayrak dalgalanmayacak…",
-      "retweeted_author": "FazilSenel",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "tr",
-      "url": "https://x.com/LeSommierRgis/status/2126877997592609098"
-    },
-    {
-      "id": "2126876483788398752",
-      "created_at": "2026-11-29T03:10:43.000Z",
-      "author": "LeSommierRgis",
-      "author_name": "Régis Le Sommier",
-      "type": "retweet",
-      "text": "Slovyansk, Donetsk Oblast.\n\nThe city is slowly being reduced to ruins.",
-      "retweeted_author": "AMK_Mapping_",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "en",
-      "url": "https://x.com/LeSommierRgis/status/2126876483788398752"
-    },
-    {
-      "id": "2126875894124040438",
-      "created_at": "2026-11-29T03:08:23.000Z",
-      "author": "LeSommierRgis",
-      "author_name": "Régis Le Sommier",
-      "type": "retweet",
-      "text": "🟥 Mise au point sur Conspiracy Debunk.\n\nDéjà, merci pour votre soutien, vos messages et vos encouragements. Merci aussi à tous ceux, de quelque bord qu’ils soient, qui ont tracé la voie avant moi et à ceux qui voudront poursuivre ce travail d’exploration de cette tentaculaire",
-      "retweeted_author": "Ced_haurus",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/LeSommierRgis/status/2126875894124040438"
     }
   ]
 }
