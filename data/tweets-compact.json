@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-11-30 05:36",
-  "period": "du 2026-11-29 05:36 au 2026-11-30 05:36",
-  "new_period": "du 2026-11-29 20:00 au 2026-11-30 05:36",
-  "context_period": "du 2026-11-29 05:36 au 2026-11-29 20:00",
+  "generated_at": "2026-11-30 06:06",
+  "period": "du 2026-11-29 06:06 au 2026-11-30 06:06",
+  "new_period": "du 2026-11-29 20:00 au 2026-11-30 06:06",
+  "context_period": "du 2026-11-29 06:06 au 2026-11-29 20:00",
   "coverage_complete": true,
-  "new_count": 274,
-  "context_count": 998,
-  "duplicates_merged": 84,
+  "new_count": 282,
+  "context_count": 995,
+  "duplicates_merged": 85,
   "empty_removed": 7,
   "new": [
     {
@@ -1407,24 +1407,52 @@
       "author_name": "Le Parisien",
       "published_at": "2026-11-30 05:35",
       "text": "Affaire Robert Boulin : suicide ou « assassinat politique », autopsie… cinq minutes pour comprendre l’exhumation du corps de l’ancien ministre\n➡️ https://l.leparisien.fr/Pcb3"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-11-29 05:55",
-      "text": "Banquet du Canon français à Biarritz : l’extrême gauche saccage (encore) la fête https://ow.ly/Yp6s106JVac"
-    },
-    {
-      "author_name": "Causeur.fr",
-      "published_at": "2026-11-29 06:00",
-      "text": "🇪🇸 \"Selon les sondages, Pedro Sánchez devrait perdre les élections, mais il ne faut pas le sous-estimer. Il gouverne depuis 2023 à la tête d’un gouvernement minoritaire avec l’appui de l’extrême gauche et de partis régionalistes. De façon très originale, il a fait campagne sur le"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-11-29 06:04",
-      "text": "📰 La une du Parisien du 29 novembre\n\n➡️ https://l.leparisien.fr/ZkZt"
+      "published_at": "2026-11-30 05:44",
+      "text": "Deux semaines après la rencontre entre Trump, Xi et Poutine, le leader nord-coréen Kim Jong Un va être reçu en Chine\n➡️ https://l.leparisien.fr/Yiul",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
     },
+    {
+      "author_name": "Alain Weber",
+      "published_at": "2026-11-30 05:44",
+      "text": "Toute l’Espagne fait la fête cette nuit, mais à Ceuta, cela prend une autre dimension…\n\nEux vivent cela comme la libération !\n\nUn douanier sur place, avec qui j’étais,  il y à quelques heures en communication, me disait que c’est exactement cela. Ceuta est un territoire occupé"
+    },
+    {
+      "author_name": "Alain Weber",
+      "published_at": "2026-11-30 05:49",
+      "text": "Du grand, du très grand, du très très grand journalisme…\n\nIl y a du niveau.\n[Cite @F_Desouche] Léa Balage El Mariky : « Le cofondateur du Canon français a dû, au début du déjeuner prévu à Biarritz, dire : “Je vous demande d'être exemplaires et de vous tenir.” S'il dit ça, c'est quand même qu'il pouvait présupposer de quelque chose. »"
+    },
+    {
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-11-30 05:50",
+      "text": "08/2021 Un habitant de Saint-Denis, enregistré au Stade de France via Doctolib pour se faire vacciner, simule un malaise et repart sans dose, prétextant revenir plus tard. Le lendemain, il réclame son certificat. Un agent le lui donne, mais un décalage dans les registres est"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-11-30 05:53",
+      "text": "⚖️Rima Hassan jugée pour apologie du terrorisme : décision attendue ce lundi\n\nhttps://www.sudradio.fr/societe/rima-hassan-jugee-pour-apologie-du-terrorisme-decision-attendue-ce-lundi"
+    },
+    {
+      "author_name": "Causeur.fr",
+      "published_at": "2026-11-30 06:01",
+      "text": "\"Peut-on sérieusement reprocher à des banquets célébrant notre terroir d’avoir quelque rapport avec notre identité? À Biarritz, samedi, plus de 2 000 manifestants d’extrême gauche ont tenté d’empêcher un banquet du Canon français. Les heurts avec la police ont fait sept blessés"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-11-30 06:03",
+      "text": "En République démocratique du Congo, la moitié des personnes contaminées par Ebola sont décédées, la barre des 6000 morts franchie\n➡️ https://l.leparisien.fr/QtEW"
+    },
+    {
+      "author_name": "Le JDD",
+      "published_at": "2026-11-30 06:06",
+      "text": "PMA : pourquoi la légalisation du DPI-A, qui permet de sélectionner les embryons, ravive les craintes d’eugénisme https://ow.ly/h46A106JYA8"
+    }
+  ],
+  "context": [
     {
       "author_name": "Ni Oubli Ni Pardon",
       "published_at": "2026-11-29 06:10",
