@@ -1,14 +1,40 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-11-30T01:04:28.946Z",
+  "updated_at": "2026-11-30T01:34:34.824Z",
   "window_hours": 24,
-  "window_start": "2026-11-29T01:04:28.946Z",
+  "window_start": "2026-11-29T01:34:34.824Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1362,
+  "count": 1363,
   "tweets": [
+    {
+      "id": "2127213907349549476",
+      "created_at": "2026-11-30T01:31:31.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« Profondes divergences » : en Israël, Gadi Eisenkot dit non à la proposition de coalition de Benyamin Netanyahou\n➡️ https://l.leparisien.fr/Dj6o",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2127213907349549476"
+    },
+    {
+      "id": "2127209277047652656",
+      "created_at": "2026-11-30T01:13:07.000Z",
+      "author": "CollectifEros",
+      "author_name": "Collectif Eros",
+      "type": "retweet",
+      "text": "Et en 2027 ce sera à notre tour 🥳🇫🇷",
+      "retweeted_author": "YohanPawerF",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/CollectifEros/status/2127209277047652656"
+    },
     {
       "id": "2127205425061732807",
       "created_at": "2026-11-30T00:57:49.000Z",
@@ -17701,19 +17727,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/leJDD/status/2126852656975032451"
-    },
-    {
-      "id": "2126849940764930214",
-      "created_at": "2026-11-29T01:25:15.000Z",
-      "author": "alainpaulweber",
-      "author_name": "Alain Weber",
-      "type": "quote",
-      "text": "@RoyalSegolene rend désormais elle même la justice.\n\nEn parlant du préfet Moutouh, elle   dit : « Le délinquant ».\n\nElle est vraiment folle…",
-      "retweeted_author": null,
-      "quoted_author": "LBleuBlancRouge",
-      "quoted_text": "🔴😳 Le naufrage de la pitoyable Ségolène Royal continue. \n\nElle s’en prend désormais au Préfet Hugues Moutouh : \n\n« Un moment, j'ai cru que c'était un homonyme, parce que je l'ai connu, cet individu, ce délinquant, ce délinquant… Écoutez-moi bien ! »",
-      "lang": "fr",
-      "url": "https://x.com/alainpaulweber/status/2126849940764930214"
     }
   ]
 }
