@@ -1,14 +1,40 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-11-30T03:35:22.993Z",
+  "updated_at": "2026-11-30T04:06:06.744Z",
   "window_hours": 24,
-  "window_start": "2026-11-29T03:35:22.993Z",
+  "window_start": "2026-11-29T04:06:06.744Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
   "count": 1357,
   "tweets": [
+    {
+      "id": "2127248864814277005",
+      "created_at": "2026-11-30T03:50:26.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« C’était horrible » : une fan du chanteur Harry Styles hospitalisée après une chute d’un étage, dans la salle de concert en Australie\n➡️ https://l.leparisien.fr/N0BX",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2127248864814277005"
+    },
+    {
+      "id": "2127247518673125511",
+      "created_at": "2026-11-30T03:45:05.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "« C’était horrible » : une fan du chanteur Harry Styles hospitalisée après une chute d’un étage, dans la salle de concert en Australie\n➡️ https://l.leparisien.fr/43Qr",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2127247518673125511"
+    },
     {
       "id": "2127238094164271382",
       "created_at": "2026-11-30T03:07:38.000Z",
@@ -229,6 +255,19 @@
       "quoted_text": "@BVoltaire Là, vous avez filmé des Espagnols. Vous avez la vidéo de la famille royale?",
       "lang": "art",
       "url": "https://x.com/jean_bexon/status/2127191698681872747"
+    },
+    {
+      "id": "2127191432163184968",
+      "created_at": "2026-11-30T00:02:13.000Z",
+      "author": "RNational_off",
+      "author_name": "Rassemblement National",
+      "type": "retweet",
+      "text": "J’adresse mes plus chaleureuses félicitations à @Santi_ABASCAL et à l’ensemble des militants et électeurs de @vox_es pour le résultat historique obtenu lors des élections générales espagnoles du 29 novembre.\n\nAvec 51 sièges contre 33 en 2023, Vox enregistre une nouvelle percée et",
+      "retweeted_author": "MLP_officiel",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/RNational_off/status/2127191432163184968"
     },
     {
       "id": "2127190116271829371",
@@ -17610,45 +17649,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/leJDD/status/2126897489588412471"
-    },
-    {
-      "id": "2126889997567508966",
-      "created_at": "2026-11-29T04:04:25.000Z",
-      "author": "alainpaulweber",
-      "author_name": "Alain Weber",
-      "type": "quote",
-      "text": "De la dépendance à l’Algérie à celle du Maroc ?\n\nLes nombreux articles consacrés aux relations privilégiées qu’entretient Teddy Riner avec le roi du Maroc, dont la générosité à son égard est largement évoquée, soulèvent une question parfaitement légitime.\n\nJe ne reviendrai pas",
-      "retweeted_author": null,
-      "quoted_author": "canardenchaine",
-      "quoted_text": "[VIDEO] Dernier prétendant à l’Elysée, Teddy Riner ne collectionne pas que les médailles, il accumule également les casseroles, avec fermetures d’entreprise, voitures de grand luxe et redressements fiscaux à la clé. Très cash et bien à droite, ce proche des époux Balkany copine",
-      "lang": "fr",
-      "url": "https://x.com/alainpaulweber/status/2126889997567508966"
-    },
-    {
-      "id": "2126889647645057239",
-      "created_at": "2026-11-29T04:03:02.000Z",
-      "author": "leJDD",
-      "author_name": "Le JDD",
-      "type": "tweet",
-      "text": "Ligue 1 – Eric Dier (AS Monaco) : «Michael Olise est l’ailier le plus complet du monde» https://ow.ly/KICs106JV6l",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leJDD/status/2126889647645057239"
-    },
-    {
-      "id": "2126888735966892043",
-      "created_at": "2026-11-29T03:59:24.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "« Sérieusement, les gars ? » : les joueurs de tennis français Mannarino et Moutet critiqués pour leur participation à un tournoi en Russie\n➡️ https://l.leparisien.fr/Os01",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2126888735966892043"
     }
   ]
 }
