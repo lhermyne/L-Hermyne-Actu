@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-01 05:45",
-  "period": "du 2026-11-30 05:45 au 2026-12-01 05:45",
-  "new_period": "du 2026-11-30 20:00 au 2026-12-01 05:45",
-  "context_period": "du 2026-11-30 05:45 au 2026-11-30 20:00",
+  "generated_at": "2026-12-01 06:15",
+  "period": "du 2026-11-30 06:15 au 2026-12-01 06:15",
+  "new_period": "du 2026-11-30 20:00 au 2026-12-01 06:15",
+  "context_period": "du 2026-11-30 06:15 au 2026-11-30 20:00",
   "coverage_complete": true,
-  "new_count": 288,
-  "context_count": 1346,
-  "duplicates_merged": 108,
+  "new_count": 296,
+  "context_count": 1339,
+  "duplicates_merged": 109,
   "empty_removed": 9,
   "new": [
     {
@@ -1278,6 +1278,11 @@
       "text": "[Retweet de @marcotaage] Mais t'es encore là toi ?"
     },
     {
+      "author_name": "Pierre Sautarel",
+      "published_at": "2026-12-01 00:25",
+      "text": "[Retweet de @jon_delorraine] Et hop un nouveau tweet déniché"
+    },
+    {
       "author_name": "Marc Vanguard",
       "published_at": "2026-12-01 00:25",
       "text": "[Retweet de @ProfesseurTour5] Merci @marc_vanguard pour ce travail salutaire.\n\nPoser des chiffres et des tendances claires sur des sujets souvent esquivés fait un bien fou, je vois chaque jour autour de moi des gens ouvrir les yeux grâce à vos fils.\n\nContinuez, c’est indispensable, il reste encore des gens à"
@@ -1506,53 +1511,51 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-01 05:39",
-      "text": "« Je prends cet incident très au sérieux » : le gouvernement canadien victime d’une cyberattaque menée avec l’aide de l’IA\n➡️ https://l.leparisien.fr/Pcbz"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-11-30 05:49",
-      "text": "Du grand, du très grand, du très très grand journalisme…\n\nIl y a du niveau.\n[Cite @F_Desouche] Léa Balage El Mariky : « Le cofondateur du Canon français a dû, au début du déjeuner prévu à Biarritz, dire : “Je vous demande d'être exemplaires et de vous tenir.” S'il dit ça, c'est quand même qu'il pouvait présupposer de quelque chose. »"
-    },
-    {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-11-30 05:50",
-      "text": "08/2021 Un habitant de Saint-Denis, enregistré au Stade de France via Doctolib pour se faire vacciner, simule un malaise et repart sans dose, prétextant revenir plus tard. Le lendemain, il réclame son certificat. Un agent le lui donne, mais un décalage dans les registres est"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-11-30 05:53",
-      "text": "⚖️Rima Hassan jugée pour apologie du terrorisme : décision attendue ce lundi\n\nhttps://www.sudradio.fr/societe/rima-hassan-jugee-pour-apologie-du-terrorisme-decision-attendue-ce-lundi"
-    },
-    {
-      "author_name": "Causeur.fr",
-      "published_at": "2026-11-30 06:01",
-      "text": "\"Peut-on sérieusement reprocher à des banquets célébrant notre terroir d’avoir quelque rapport avec notre identité? À Biarritz, samedi, plus de 2 000 manifestants d’extrême gauche ont tenté d’empêcher un banquet du Canon français. Les heurts avec la police ont fait sept blessés"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-11-30 06:03",
-      "text": "En République démocratique du Congo, la moitié des personnes contaminées par Ebola sont décédées, la barre des 6000 morts franchie\n➡️ https://l.leparisien.fr/QtEW",
+      "text": "« Je prends cet incident très au sérieux » : le gouvernement canadien victime d’une cyberattaque menée avec l’aide de l’IA\n➡️ https://l.leparisien.fr/Pcbz",
       "also_by": [
         "Le Parisien"
       ]
     },
     {
-      "author_name": "Le JDD",
-      "published_at": "2026-11-30 06:06",
-      "text": "PMA : pourquoi la légalisation du DPI-A, qui permet de sélectionner les embryons, ravive les craintes d’eugénisme https://ow.ly/h46A106JYA8"
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-01 05:49",
+      "text": "🔴Macron appelle Trump à ne pas \"s'ingérer\" dans la #Presidentielle2027 \n\nLe Président américain voit en Marine Le Pen, la \"voix conservatrice\" en France\n\nhttps://www.sudradio.fr/societe/macron-appelle-trump-a-ne-pas-singerer-dans-la-presidentielle-francaise"
+    },
+    {
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-12-01 05:50",
+      "text": "03/2025 Guillaume Limousin : « Oui, les soignants qui ne se sont pas fait vacciner ont été simplement suspendus et se sont privés de ressources tout seuls, alors qu'ils avaient le choix. Ils ont piétiné leur code de déontologie. On a été bien trop gentils. On les tolère depuis"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-11-30 06:07",
-      "text": "📰 La une du Parisien du 30 novembre\n\n➡️ https://l.leparisien.fr/J6n8"
+      "published_at": "2026-12-01 05:59",
+      "text": "« On voit de plus en plus de crises d’angoisse » : au lycée Pissarro de Pontoise, le malaise des élèves à la scolarité perturbée\n➡️ https://l.leparisien.fr/04Pq"
+    },
+    {
+      "author_name": "Causeur.fr",
+      "published_at": "2026-12-01 06:05",
+      "text": "\"Certains des copains, à Causeur, voulaient me dissuader d’écrire cet édito. Ils m’ont dit que j’allais vous froisser, particulièrement les cathos et il y en a beaucoup parmi vous. Ils auraient préféré que je vous divertisse avec le MascuRadar, les « bancs rouges » ou le Musée"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-01 06:09",
+      "text": "Guerre en Ukraine : c’est quoi l’ASC 890, ce radar volant suédois capable de voir à 450 km pour guider les F-16 ukrainiens ?\n➡️ https://l.leparisien.fr/Os0W",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-01 06:12",
+      "text": "Votez ici ➡️ https://mrf.lu/294dx"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-11-30 06:14",
-      "text": "🔴Financements libyens de la campagne de 2007 : Nicolas Sarkozy retournera-t-il en prison ?\n\n⚖️Décision en appel attendue ce lundi\n\nhttps://www.sudradio.fr/societe/financement-libyen-avec-la-decision-dappel-sarkozy-joue-sa-liberte-et-sa-posterite"
-    },
+      "published_at": "2026-12-01 06:14",
+      "text": "🔴#Présidentielle2027 : accord entre LFI et les Écologistes\n\n👇Marine Tondelier, prête à faire campagne pour Jean-Luc Mélenchon\n\nhttps://www.sudradio.fr/societe/presidentielle-accord-entre-lfi-et-les-ecologistes-prets-a-soutenir-melenchon"
+    }
+  ],
+  "context": [
     {
       "author_name": "CNEWS",
       "published_at": "2026-11-30 06:19",
@@ -1582,6 +1585,11 @@
       "author_name": "CNEWS",
       "published_at": "2026-11-30 06:32",
       "text": "Quentin Gérard donne les dernières informations sur la campagne présidentielle.\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-11-30 06:33",
+      "text": "En République démocratique du Congo, la moitié des personnes contaminées par Ebola sont décédées, la barre des 6000 morts franchie\n➡️ https://l.leparisien.fr/uUg6"
     },
     {
       "author_name": "CNEWS",
