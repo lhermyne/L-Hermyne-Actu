@@ -1,14 +1,40 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-01T03:45:16.768Z",
+  "updated_at": "2026-12-01T04:15:22.393Z",
   "window_hours": 24,
-  "window_start": "2026-11-30T03:45:16.768Z",
+  "window_start": "2026-11-30T04:15:22.393Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1756,
+  "count": 1755,
   "tweets": [
+    {
+      "id": "2127615173938618586",
+      "created_at": "2026-12-01T04:06:01.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "« Il a totalement pété les plombs » : Terry, un Français de 21 ans, risque la peine de mort aux États-Unis\n➡️ https://l.leparisien.fr/sVAu",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2127615173938618586"
+    },
+    {
+      "id": "2127614528896872735",
+      "created_at": "2026-12-01T04:03:27.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« Il a totalement pété les plombs » : Terry, un Français de 21 ans, risque la peine de mort aux États-Unis\n➡️ https://l.leparisien.fr/v2ch",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2127614528896872735"
+    },
     {
       "id": "2127598398366757249",
       "created_at": "2026-12-01T02:59:21.000Z",
@@ -22797,45 +22823,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2127255900541026779"
-    },
-    {
-      "id": "2127254721337647282",
-      "created_at": "2026-11-30T04:13:42.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "« Apparemment, mon style ne plaît pas à certains » : Teddy Riner, une campagne contre vents et marées\n➡️ https://l.leparisien.fr/jT2U",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2127254721337647282"
-    },
-    {
-      "id": "2127253992820359566",
-      "created_at": "2026-11-30T04:10:49.000Z",
-      "author": "NiONiPardon",
-      "author_name": "Ni Oubli Ni Pardon",
-      "type": "tweet",
-      "text": "01/2022 Brice Couturier, journaliste et essayiste, explique pourquoi les mots choisis par le chef de l’État au sujet de nos concitoyens non vaccinés lui paraissent justifiés. « Ceux qui refusent le vaccin témoignent à la fois d’un manque d’intelligence et d’un faible sens",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/NiONiPardon/status/2127253992820359566"
-    },
-    {
-      "id": "2127248864814277005",
-      "created_at": "2026-11-30T03:50:26.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "« C’était horrible » : une fan du chanteur Harry Styles hospitalisée après une chute d’un étage, dans la salle de concert en Australie\n➡️ https://l.leparisien.fr/N0BX",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2127248864814277005"
     }
   ]
 }
