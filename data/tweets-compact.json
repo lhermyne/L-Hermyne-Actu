@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-01 18:19",
-  "period": "du 2026-11-30 18:19 au 2026-12-01 18:19",
-  "new_period": "du 2026-12-01 08:00 au 2026-12-01 18:19",
-  "context_period": "du 2026-11-30 18:19 au 2026-12-01 08:00",
-  "coverage_complete": true,
-  "new_count": 1268,
-  "context_count": 539,
-  "duplicates_merged": 113,
+  "generated_at": "2026-12-01 18:50",
+  "period": "du 2026-11-30 18:50 au 2026-12-01 18:50",
+  "new_period": "du 2026-12-01 08:00 au 2026-12-01 18:50",
+  "context_period": "du 2026-11-30 18:50 au 2026-12-01 08:00",
+  "coverage_complete": false,
+  "new_count": 1352,
+  "context_count": 494,
+  "duplicates_merged": 115,
   "empty_removed": 10,
   "new": [
     {
@@ -6254,7 +6254,10 @@
     {
       "author_name": "Cercle Aristote",
       "published_at": "2026-12-01 17:58",
-      "text": "[Retweet de @edchanot] 🇺🇦🇪🇺 \"On ne veut pas une escalade du conflit\" : selon @RomainBESS85 du @Cercle_Aristote, on commence à voir en Europe des réactions face au \"débordement\" du conflit ukrainien à Kaliningrad ou en Méditerranée. A voir en intégralité :  https://youtu.be/ZSmVUuU3aj8?si=ff69F_4ugw1Bffpk"
+      "text": "[Retweet de @edchanot] 🇺🇦🇪🇺 \"On ne veut pas une escalade du conflit\" : selon @RomainBESS85 du @Cercle_Aristote, on commence à voir en Europe des réactions face au \"débordement\" du conflit ukrainien à Kaliningrad ou en Méditerranée. A voir en intégralité :  https://youtu.be/ZSmVUuU3aj8?si=ff69F_4ugw1Bffpk",
+      "also_by": [
+        "Régis Le Sommier"
+      ]
     },
     {
       "author_name": "Europe 1",
@@ -6525,277 +6528,444 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-01 18:19",
-      "text": "Californie : un vote pour changer le nom de l’aéroport John Wayne, l’acteur étant accusé de propos racistes\n➡️ https://l.leparisien.fr/Yiu6"
-    },
-    {
-      "author_name": "Marine Le Pen",
-      "published_at": "2026-12-01 18:19",
-      "text": "Nous baisserons de 18 milliards d'euros les impôts de production et nous proposerons un impôt sur les sociétés progressif, pour alléger la charge des TPE et des PME.\n\nLa TVA sur l'énergie passera de 20 % à 5,5 % et nous retrouverons un prix français de l’électricité pour faire"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-11-30 18:20",
-      "text": "Grâce aux avancées soutenues par le Téléthon, un traitement a changé le quotidien de Coline, atteinte d’une maladie génétique rare.\n\n➡️ https://l.lepoint.fr/St8\nPar @AdeliaPaolillo"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-11-30 18:21",
-      "text": "Présidentielle 2027 : François Hollande représentant du PS ? Raphaël Glucksmann est « notre candidat », répond Olivier Faure https://l.leparisien.fr/43QK"
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-11-30 18:21",
-      "text": "[Retweet de @LeFigaroTV] Élections en Espagne : «Le parti Vox a capitalisé auprès des jeunes sur le dégagisme, l'immigration et l'ultra progressisme», analyse Benoît Pellistrandi, spécialiste de l'Espagne, dans Points de Vue."
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-11-30 18:21",
-      "text": "[Retweet de @LeFigaroTV] «Avant, les révolutionnaires avaient un corpus idéologique très structuré. Ils avaient lu énormément de livres. Aujourd'hui, la jeunesse occidentale n'a plus que des slogans de pure déconstruction et des pulsions nihilistes», remarque @EugenieBastie dans Points de Vue."
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-11-30 18:22",
-      "text": "« Je ne laisserai plus rien passer » : deux nouvelles personnes condamnées pour le cyberharcèlement raciste et les menaces de mort visant Aly Diouara\n➡️ https://l.leparisien.fr/UpvC"
-    },
-    {
-      "author_name": "LCP",
-      "published_at": "2026-11-30 18:23",
-      "text": "Budget: vers une censure du gouvernement? \"On a toujours dit que toutes choses égales par ailleurs, c'était mal barré, et quand je vois qu'il faut trouver 6 milliards de plus, c'est très très mal parti\", déclare @BorisVallaud"
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-11-30 18:24",
-      "text": "Je ne voudrais pas être inutilement blessant, mais il a tort, ce n’est pas son style qui ne plaît pas à certains, c’est le vide sidéral de sa pensée qui est révélée au grand jour.\n\nJ’ai de la sympathie pour lui, mais j’aimerais tellement qu’il cesse de se ridiculiser !\n[Cite @le_Parisien] Après trois premières semaines de campagne difficiles, Teddy Riner sera l’invité du «20 heures» de France 2 ce dimanche et lancera son site ce lundi. Malgré les critiques, il nous redit vouloir aller «jusqu’au bout».\n\n«Apparemment, mon style ne plaît pas à certains» ➡️"
-    },
-    {
-      "author_name": "Médias-Presse-Info",
-      "published_at": "2026-11-30 18:25",
-      "text": "🇪🇸 Coup dur pour Pedro Sanchez ! Retrouvez l'analyse en dessin de cette défaite aux législatives par Ignace. L'actualité politique européenne croquée avec talent.\n\n#espagne #politique #actualités #dessindujour https://www.medias-presse.info/ignace-defaite-de-pedro-sanchez-aux-legislatives/254711/"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-11-30 18:26",
-      "text": "Condamnation de Nicolas Sarkozy : «C’est de l’anti-Sarkozy pur et dur», dénonce un auditeur https://ow.ly/WZxQ106K0fs"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-11-30 18:26",
-      "text": "Condamnation de Nicolas Sarkozy : pourquoi la Cour de cassation peut casser le jugement, selon cet avocat https://ow.ly/1x7l106K0ft"
-    },
-    {
-      "author_name": "Florian Philippot",
-      "published_at": "2026-11-30 18:26",
-      "text": "Vidéo incroyable ! ⤵️\n\nQuand en 2017 Marine Le Pen disait encore la vérité « Je ne peux pas faire avec l’UE, car tout mon projet est interdit par l’UE !\nEn matière économique comme en matière d’immigration » !\n\n« On peut même se demander si un président de la République est",
-      "also_by": [
-        "Les Patriotes"
-      ]
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-11-30 18:26",
-      "text": "Bin quoi ?\n\nElle a une conduite féminine traditionnelle… 🤷\n[Cite @OphelieRoque] Je suis effrayée par la non conduite de @ACCoudray....\nC'est une voiture automatique ou elle a une décontraction de Terminator ?"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-11-30 18:26",
-      "text": "Ossements brûlés en Bretagne : la piste du double meurtre suivi d’un suicide se confirme\n➡️ https://l.leparisien.fr/VzkE"
-    },
-    {
-      "author_name": "LCP",
-      "published_at": "2026-11-30 18:26",
-      "text": "Budget: \"Je trouve curieux que le gouvernement aille d'abord chercher sur le dos des retraités des économies qu'il pourrait trouver ailleurs\", commente @BorisVallaud. \"La juste participation des milliardaires, des millionnaires, [...] a été épargnée depuis 10 ans.\"\n#LCPol"
-    },
-    {
-      "author_name": "Observatoire de l'immigration et de la démographie",
-      "published_at": "2026-11-30 18:27",
-      "text": "[Retweet de @ObservatoireID] 🛑 MYTHES OU RÉALITÉS\n\n👨‍🍳 \"La majeure partie des employés de restauration sont étrangers de naissance\" :\nRéalité en région parisienne mais mythe dans le reste du pays.\n\n🚫 \"Les déboutés du droit d'asile repartent\" :\nMythe. Plus de 9 sur 10 restent sur le territoire français après"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-11-30 18:27",
-      "text": "⚫️ Le corps de l'ancien Premier ministre Robert Boulin exhumé #LesVraiesVoix\n\n😡 \"Certaines expertises sont restées bizarrement sans suite. La vérité doit être faite au peuple français dont un Premier ministre a probablement été assassiné\", @PhDavidMtb\n\n📺 https://SudRadio.fr"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-11-30 18:27",
-      "text": "Raphaël Doan, hier dans C Politique : « C'est l'immigration elle-même qui a imposé le débat sur l'immigration. On observe le même débat dans beaucoup d'autres pays, y compris au Danemark où ce sont les sociaux-démocrates qui s'en saisissent. »",
-      "also_by": [
-        "Jean-Yves Le Gallou"
-      ]
-    },
-    {
-      "author_name": "Tribune Populaire🌐",
-      "published_at": "2026-11-30 18:28",
-      "text": "Bientôt tout leur monde va s'effondrer.\n\nCelui des think tanks financés depuis l'autre rive de l'Atlantique, qui écrivent nos politiques avant qu'elles soient votées.\n Celui des fondations amies, des bourses et des voyages d'études, qui forment nos élites comme on dresse des"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-11-30 18:30",
-      "text": "«On a 75% de l'électorat de la droite et du centre qui est favorable à une primaire» rappelle Céline Imart (LR) sur #Punchline \n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Agence France-Presse",
-      "published_at": "2026-11-30 18:30",
-      "text": "🗨️ IA : Anthropic a volontairement ralenti le rythme de développement de ses nouveaux modèles d'intelligence artificielle pour vérifier plus longuement leur sécurité et leur respect des garde-fous, a révélé lundi le patron de la start-up Dario Amodei."
-    },
-    {
-      "author_name": "Conflits - Revue de Géopolitique",
-      "published_at": "2026-11-30 18:30",
-      "text": "[Retweet de @AsiaNews_FR] #Chine 🇨🇳 : Une archive filmée en couleur à l'automne 1949 par une équipe soviétique envoyée par l'URSS 🇷🇺 dévoile Pékin et ses 24 km de remparts des dynasties Ming et Qing intacts, avant leur démolition. \nRT China Daily"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-11-30 18:30",
-      "text": "La reine Camilla s’inquiète des statistiques en déclin autour de la lecture ➡️ https://mrf.lu/29_lP"
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-11-30 18:30",
-      "text": "Les tarifs vont encore augmenter. → https://l.lefigaro.fr/wYBw"
-    },
-    {
-      "author_name": "Mila ✨",
-      "published_at": "2026-11-30 18:31",
-      "text": "[Retweet de @jean_bexon] 🔴🔴 EXCLU BOULEVARD VOLTAIRE |\n\n RÉCIT | La Jeune garde et le lynchage des Némésis lors du meurtre de Quentin |\n\nLou A. aurait donné des coups aux jeunes femmes de Némésis lors du lynchage mortel de Quentin. \n\nLou A. a milité pour la campagne législative Nupes (LFI) auprès de",
-      "also_by": [
-        "Jean Bexon"
-      ]
-    },
-    {
-      "author_name": "LCP",
-      "published_at": "2026-11-30 18:31",
-      "text": "Justice fiscale: la taxe Zucman, \"sous une forme ou sous une autre\", figurera dans le projet présidentiel de Raphaël Glucksmann, assure @BorisVallaud. \"La taxation des très hauts revenus [...] est une des conditions de la justice fiscale.\"\n#LCPol"
-    },
-    {
-      "author_name": "Academia Christiana",
-      "published_at": "2026-11-30 18:32",
-      "text": "Armel a recompté trois fois. Le compte n'y est pas.\n\nChaque session que tu as vécue avec nous a été rendue possible par quelqu'un qui a donné avant toi.\n\nDeviens passeur d'héritage : 50 €, ce sont 30 jeunes formés.\nhttps://don.academiachristiana.org"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-11-30 18:33",
-      "text": "Alexandre Devecchio prétend que «la primaire n'est pas une obligation et peut même être un boulet» dans #Punchline\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-11-30 18:34",
-      "text": "« Les murs ont tremblé » : un pilote meurt dans le crash de son ULM à proximité d’une école dans le Pas-de-Calais\n➡️ https://l.leparisien.fr/WdoX"
-    },
-    {
-      "author_name": "Le Crayon",
-      "published_at": "2026-11-30 18:34",
-      "text": "Le don d’organes est-il compatible avec la religion ?\n\nPour démêler le vrai du faux, nous avons reçu le Père Gaspard Craplet (prêtre catholique), Kalilou Sylla (imam de la Grande Mosquée de Strasbourg) et Jonas Jacquelin (rabbin). Leur réponse est unanime."
-    },
-    {
-      "author_name": "Revue éléments",
-      "published_at": "2026-11-30 18:37",
-      "text": "🇵🇹 Il y a vingt ans : Guillaume Faye au Portugal\nEn novembre 2006, le penseur français prenait la parole à Lisbonne pour la première et unique fois. Journaliste et essayiste portugais, contributeur d’Éléments, @dsbranquinho revient ce moment fondateur⤵️\nhttps://www.revue-elements.com/il-y-a-vingt-ans-guillaume-faye-au-portugal/"
-    },
-    {
-      "author_name": "Le Média en 4⃣-4⃣-2⃣",
-      "published_at": "2026-11-30 18:37",
-      "text": "Patrick Dils a passé près de quinze ans en prison à tort. LCI l’affiche parmi les « plus grands criminels français » https://lemediaen442.fr/patrick-dils-lci-criminels-erreur-judiciaire/\n\nDimanche 29 novembre, dans « Histoires criminelles », LCI a mis Patrick Dils dans la même galerie que Francis Heaulme, l’homme condamné"
-    },
-    {
-      "author_name": "LCP",
-      "published_at": "2026-11-30 18:38",
-      "text": "Présidentielle: \"Aujourd'hui, à gauche, il n'y a que Raphaël Glucksmann qui peut battre l'extrême droite\", estime @BorisVallaud\n#LCPol"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-11-30 18:38",
-      "text": "« C’est nécessaire de se préparer » : des internes en chirurgie formés à la médecine de catastrophe sur du gibier en forêt\n➡️ https://l.leparisien.fr/jT2s"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-11-30 18:39",
-      "text": "🇫🇷  Les docteurs juniors contraints de travailler avec des médecins généralistes déjà en poste\n\n⏭️ Le paradoxe à la française des déserts médicaux https://www.sudradio.fr/?p=937767"
-    },
-    {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-11-30 18:40",
-      "text": "📌 Si une nouvelle crise survenait demain, que feriez-vous différemment ?"
-    },
-    {
-      "author_name": "Aldo Sterone",
-      "published_at": "2026-11-30 18:41",
-      "text": "Au Royaume-Uni, j'avais un voisin qui m'a dit un jour \"Season Greetings!\". C'était Pâques je crois. Un jour, en décembre, il me dit un truc du genre : bonne fête d'hiver ! \n\nJe lui ai répondu : ce n'est parce que je viens d'un pays musulman, que tu dois te sentir obligé de dire"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-11-30 18:42",
-      "text": "Seine-Maritime : un résident d’Ehpad de 99 ans meurt après avoir été débranché par son fils\n➡️ https://l.leparisien.fr/LeJa"
-    },
-    {
-      "author_name": "LCP",
-      "published_at": "2026-11-30 18:43",
-      "text": "François Hollande représentant du PS pour la présidentielle? \"C'est une hypothèse qui relève de la rumeur de presse\", corrige @BorisVallaud. \"Nous n'avons qu'un candidat, c'est Raphaël Glucksmann.\"\n#LCPol"
-    },
-    {
-      "author_name": "Ligne Droite • La matinale de RC",
-      "published_at": "2026-11-30 18:45",
-      "text": "[Retweet de @Louis_DucAnjou] À l’occasion du 800ème anniversaire du sacre de Saint Louis, je m’exprime sur l’avenir de la France à Reims. \n\nSuivez mon discours en direct : https://www.youtube.com/live/mLcn1MYexqM?is=JAY4Ec2kikFnVfaJ"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-11-30 18:46",
-      "text": "« Je lui fais confiance, mais… » : le légiste Philippe Boxho reste fidèle à Guillaume Pley qui l’a révélé\n➡️ https://l.leparisien.fr/dYRL"
-    },
-    {
-      "author_name": "Tribune Populaire🌐",
-      "published_at": "2026-11-30 18:47",
-      "text": "[Retweet de @DidierMaisto] À ne pas manquer !"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-11-30 18:47",
-      "text": "[Retweet de @CNEWS_Sport] Un coéquipier pas comme les autres ➡️ https://mrf.lu/29YzJ"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-11-30 18:47",
-      "text": "Stéphane Azihari : «Cela ne me choque pas que l'on condamne quelqu'un qui prend systématiquement le parti des ennemis de l'Occident» dans #Facealinfo \n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Tribune Populaire🌐",
-      "published_at": "2026-11-30 18:47",
-      "text": "[Retweet de @tatiann69922625] À voir absolument 💯"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-11-30 18:47",
-      "text": "Pourquoi Apollon n’a toujours pas éteint la lumière\n\n🖋️ LA CHRONIQUE de @C_Ono_dit_Biot https://l.lepoint.fr/q2M"
-    },
-    {
-      "author_name": "Marc Vanguard",
-      "published_at": "2026-11-30 18:47",
-      "text": "4 ans que je poste ici.\n\nEt je crois bien que tout le monde sait.\n\n👉 Tout le monde sait que notre politique migratoire est un échec. Les Français savent qu'elle influence l'insécurité à la hausse, et ils ont bien l'intuition que ses résultats économiques sont décevants.\n\n👉 Tout"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-11-30 18:48",
-      "text": "« C’est Le Pen qui décidera » : le budget 2027 entre dans l’heure de vérité https://l.leparisien.fr/ZkZN",
+      "text": "Californie : un vote pour changer le nom de l’aéroport John Wayne, l’acteur étant accusé de propos racistes\n➡️ https://l.leparisien.fr/Yiu6",
       "also_by": [
         "Le Parisien"
       ]
     },
     {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-01 18:19",
+      "text": "Nous baisserons de 18 milliards d'euros les impôts de production et nous proposerons un impôt sur les sociétés progressif, pour alléger la charge des TPE et des PME.\n\nLa TVA sur l'énergie passera de 20 % à 5,5 % et nous retrouverons un prix français de l’électricité pour faire"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-01 18:23",
+      "text": "[Retweet de @LesPatriotes64] Merci à Florian Philippot @f_philippot pour son soutien et sa présence auprès de nos agriculteurs. Ceux qui nourrissent la France ne doivent jamais être abandonnés, méprisés ou sacrifiés. Défendre nos paysans, c'est défendre la France ! 🇫🇷"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-01 18:23",
+      "text": "[Retweet de @vetopatriote] USAID Files :\n\nL’Ukraine, c’est l’un des sujets les plus présents, effectivement l’Ukraine est présent près de 400 fois !\n\nSavoir et connaître ce qui est volontairement caché permet de comprendre et de se libérer de l’oligarchie mondialiste.\nExplications 👇🏼"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-01 18:24",
+      "text": "[Retweet de @FrancoisDESCAM7] 🫵Regardez çà !\nOù sont donc nos (très chers) députés de l'opposition ????🤔\nUNE FOIS DE PLUS, SEULS LES PATRIOTES & FLORIAN PHILIPPOT sont sur le terrain !\nPour défendre les Paysans.\nPour défendre ceux qui nourrissent le peuple Français.\nPour défendre le peuple Français !"
+    },
+    {
+      "author_name": "Le Figaro Culture",
+      "published_at": "2026-12-01 18:24",
+      "text": "Les films au cinéma cette semaine : faut-il voir (ou pas) Fatherland, Behemoth!, Astérix ou Du fioul dans les artères ? https://l.lefigaro.fr/iFC3"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-01 18:24",
+      "text": "Alors que le banquet du Canon français à Biarritz a été pris pour cible par l’ultragauche ce week-end, l’écrivain Thomas Morales s’étonne que les Français soient devenus binaires au point de se diviser sur des évènements ne faisant que prolonger le souvenir des fêtes paysannes."
+    },
+    {
       "author_name": "Sud Radio",
-      "published_at": "2026-11-30 18:48",
-      "text": "⚫️ Le corps de l'ancien Premier ministre Robert Boulin exhumé #LesVraiesVoix\n\n😡 \"Certaines expertises sont restées bizarrement sans suite. La vérité doit être faite au peuple français dont un ministre a probablement été assassiné\", @PhDavidMtb\n\n📺 https://SudRadio.fr"
+      "published_at": "2026-12-01 18:24",
+      "text": "⚫️ Décès de Jean-Michel Trogneux #LesVraiesVoix\n\n😡 \"Merci de ne plus souiller sa mémoire. Brigitte Macron et sa famille ne méritaient pas ça !\" @PhDavidMtb\n\n📺 https://SudRadio.fr"
+    },
+    {
+      "author_name": "Le Média en 4⃣-4⃣-2⃣",
+      "published_at": "2026-12-01 18:24",
+      "text": "Législatives en Espagne : le Parti populaire conservateur arrive en tête, l’extrême droite de Vox peut lui donner la majorité\n https://lemediaen442.fr/legislatives-en-espagne-le-parti-populaire-conservateur-arrive-en-tete-lextreme-droite-de-vox-peut-lui-donner-la-majorite/"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-01 18:25",
+      "text": "Nous sommes dans une situation budgétaire contrainte. Nous avons appris il y a quelques jours que la France entrait en récession.\n\nPour relancer l'économie, nous baisserons les impôts qui pèsent sur nos entreprises. C'est un effort que nous ferons, mais il est essentiel si nous"
+    },
+    {
+      "author_name": "Collectif Némésis",
+      "published_at": "2026-12-01 18:25",
+      "text": "Notre militante convoquée demain pour avoir pris des photos en burqa, oui oui. 🤡"
+    },
+    {
+      "author_name": "Rassemblement National",
+      "published_at": "2026-12-01 18:25",
+      "text": "[Retweet de @MLP_officiel] Nous avons voté contre l'aggravation de la taxe sur les billets d'avion parce qu’elle pèse sur la compétitivité et l'attractivité du secteur du tourisme français.\n \nC’est une taxe idéologique, une mesure d’écologie punitive."
+    },
+    {
+      "author_name": "Rassemblement National",
+      "published_at": "2026-12-01 18:25",
+      "text": "[Retweet de @MLP_officiel] Nous mettrons en œuvre dès le début de mon mandat de nombreuses baisses d'impôts et de taxes pour nos entreprises.\n\nEnsuite, l'objectif sera la stabilité fiscale : le but n'est pas de changer les règles chaque année."
+    },
+    {
+      "author_name": "Florian Philippot",
+      "published_at": "2026-12-01 18:26",
+      "text": "Et pendant ce temps le Secrétaire général de l’OTAN avoue que ce n’est pas une guerre Ukraine/Russie mais bien une guerre OTAN/Russie ! (cf vidéo ⤵️)\n\nDégageons-nous de cette guerre qui n’est pas la nôtre !\n\n(Grand rassemblement pour la PAIX : samedi 12/12 rdv 15h Champ-de-Mars,\n[Cite @BFMTV] 💬\"Nous sommes plus puissants que vous, vous n'arriverez pas à saper notre unité, et vous n'arriverez pas à battre nos forces armées\"\n\n➡️Le message du secrétaire général l'Otan Mark Rutte à la Russie #BFM2"
+    },
+    {
+      "author_name": "Jean Bexon",
+      "published_at": "2026-12-01 18:26",
+      "text": "Ce militant antifa rappelle, à raison, ce que doit LFI à la Jeune garde. \n\nÀ LFI les élus, et aux antifas les gardes à vues. \n\nJe comprends son énervement (\"Reste concentrée Manon Aubry, on te le diras pas deux fois\"), Manon Aubry est prise ici en flagrant délit de lâche"
+    },
+    {
+      "author_name": "Le JDD",
+      "published_at": "2026-12-01 18:27",
+      "text": "«Phénomène !» : Javier Milei s’enthousiasme pour David Lisnard https://ow.ly/sAuq106K7hq"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-01 18:27",
+      "text": "⚫ L’acteur britannique oscarisé avait 93 ans\n➡️ https://l.leparisien.fr/PcbF"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-01 18:29",
+      "text": "Marine Tondelier affirme que Jean-Luc Mélenchon sera le «candidat en soutien de la résistance ukrainienne» s'il se qualifie au 2nd tour de la présidentielle face à Marine Le Pen ➡️ https://l.leparisien.fr/9F5B"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-01 18:30",
+      "text": "«On en est là, cette campagne va être longue...» : Pascal Praud réagit aux «couscous de la République» de Raphaël Glucksmann https://ow.ly/KvJF106K7jq"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-01 18:30",
+      "text": "L'acteur britannique oscarisé Michael Caine est mort à 93 ans https://ow.ly/sU1p106K7jr"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-01 18:30",
+      "text": "Raphaël Glucksmann propose des «couscous de la République» en écho à l’agression de convives du Canon Français par des militants d’ultra-gauche. →https://l.lefigaro.fr/9Rfd"
+    },
+    {
+      "author_name": "Jon De Lorraine",
+      "published_at": "2026-12-01 18:30",
+      "text": "⚫️🕊 L’acteur britannique Michael Caine est mort à l’âge de 93 ans.\n\nLégende du cinéma, doublement oscarisé, il aura marqué plusieurs générations, notamment dans Batman, Interstellar et Inception.\n\nIl s’est éteint paisiblement à son domicile, entouré de sa famille.\n\nUne immense"
+    },
+    {
+      "author_name": "Academia Christiana",
+      "published_at": "2026-12-01 18:31",
+      "text": "Nos jeunes ne demandent pas une nouvelle France. Ils demandent simplement la France.\n\nCelle que personne ne leur a transmise.\n\n50 €, c'est 30 jeunes formés. Devenez passeurs d'héritage :\nhttps://don.academiachristiana.org\n\n#transmission"
+    },
+    {
+      "author_name": "Observatoire du journalisme (Ojim)",
+      "published_at": "2026-12-01 18:31",
+      "text": "🔴\"France Inter est une caricature de pluralisme\" : l’éditorial politique de la Grande matinale porte en réalité une seule voix. Sur huit éditoriaux relevés en avril 2026, SEPT visent la droite et Vincent Bolloré.\n\n➡️Lisez notre étude inédite : https://www.ojim.fr/lojim-a-ecoute-france-inter-pendant-un-mois-le-pluralisme-toujours-aux-abonnes-absents/"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-01 18:31",
+      "text": "Nous simplifierons le millefeuille territorial : communes, départements et régions ont toutes aujourd'hui des compétences touristiques.\n\nChaque \"bassin touristique\" pourra être régi, en fonction de ce qui est le plus adapté, par la commune, ou un département."
+    },
+    {
+      "author_name": "L'Incorrect",
+      "published_at": "2026-12-01 18:32",
+      "text": "Sylvie Perez revient sur les tensions politiques de novembre et interroge les limites de l’alternance démocratique. 🔗 https://lincorrect.org/?p=282451&utm_source=x&utm_medium=social&utm_campaign=2026-12-01_article-alternance"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-01 18:32",
+      "text": "Nous supprimerons des milliers de surnormes par ordonnances et par décrets : la France s'impose parfois deux ou trois fois plus que le minimum européen.\n\nCe poids normatif pèse très lourd sur les entreprises françaises."
+    },
+    {
+      "author_name": "Assemblée nationale",
+      "published_at": "2026-12-01 18:33",
+      "text": "✅ Adoption de la proposition de loi visant à reconnaître les victimes de l'exposition aux essais nucléaires français et améliorer leur indemnisation, en deuxième lecture.\n\n🔎 En savoir plus : https://www.assemblee-nationale.fr/dyn/17/dossiers/victimes_exposition_essais_nucleaires_ameliorer_indemnisation_17e\n#DirectAN"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-01 18:33",
+      "text": "Nous créerons une prime d'activité pour les étudiants : jusqu'à 230 euros, et 330 euros pour les boursiers.\n\nNous augmenterons aussi de 230 à 330 euros l'aide à l'apprentissage, pour l'apprenti comme pour l'entreprise qui forme, et nous mettrons fin au collège unique."
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-01 18:34",
+      "text": "« Behemoth ! » avec Pedro Pascal : passion, nostalgie et musiques de film à gogo\n➡️ https://l.leparisien.fr/Vzkl"
+    },
+    {
+      "author_name": "Eric Ciotti",
+      "published_at": "2026-12-01 18:34",
+      "text": "Décision injuste, rendue possible par une loi absurde. Par deux fois, j’ai déposé une proposition de loi à l’Assemblee pour interdire les mariages d’OQTF, avec le soutien du RN. Et à chaque fois, les groupes macronistes se sont abstenus ! Tartufes un jour, Tartufes toujours !\n[Cite @Le_Figaro] Béziers Robert Ménard condamné à 10.000 euros d’amende et un an d’inéligibilité. →https://l.lefigaro.fr/XfhX"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-01 18:34",
+      "text": "Nous voulons une intelligence artificielle non pas de la Silicon Valley, mais dans les mairies, dans les commissariats de police, au service des politiques publiques.\n\nElle servira notamment dans la lutte contre la fraude à la taxe de séjour, que les grandes plateformes ne"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-01 18:34",
+      "text": "[Retweet de @LeFigaroTV] «Je mets en garde contre l'idée selon laquelle l'intérêt général européen passerait par l'écrasement des intérêts nationaux. En 25 ans à Bruxelles, je n'ai jamais senti de contradiction entre les deux», souligne Pierre Sellal dans Le Club Le Figaro International présenté par"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-01 18:34",
+      "text": "[Retweet de @LeFigaroTV] Réduire la contribution de la France à l'UE : «C'est démagogue. L'idée de dire ça nous coûte trop cher, ce n'est pas vrai. Donc Marine Le Pen ne le fera pas», relève  Jean-Dominique Giuliani dans Le Club Le Figaro International présenté par @geliefig."
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-01 18:34",
+      "text": "[Retweet de @LeFigaroTV] «Pour l'autonomie de l'Europe, notamment sur les questions des fameux métaux critiques, on a besoin de faire des partenariats. On ne les a pas en Europe donc il faut aller les chercher en Afrique, en Amérique latine, en Asie», explique Anna Cheyvialle dans Le Club Le Figaro"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-01 18:34",
+      "text": "L'insécurité est un frein à l'attractivité de notre pays : des touristes renoncent à venir parce qu'ils ont peur des émeutes ou d'être volés.\n\nAu pied de la tour Eiffel, les vendeurs à la sauvette sont partout, et les étrangers victimes n'ont ni guichet ni numéro dédié."
+    },
+    {
+      "author_name": "Le Figaro Culture",
+      "published_at": "2026-12-01 18:34",
+      "text": "Céline Malraux, gardienne d’un héritage hors du commun https://l.lefigaro.fr/kj2c"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-01 18:35",
+      "text": "Aziliz Le Corre, journaliste le JDD, interpelle Patrick Vignal, ancien député Renaissance, conseiller politique de Gabriel Attal : «Vous êtes dans la négation de la démocratie.» #Punchline\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-01 18:36",
+      "text": "[Retweet de @LesPatriotes24] Petite illustration de l'ingérence étrangère de l'USAID en Ukraine  (et après on viendra nous parler de l'ingérence russe en France...) \nhttps://x.com/BowesChay/status/2127031070843375903"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-01 18:36",
+      "text": "[Retweet de @LesPatriotes24] @f_philippot Incroyable ! Mais comment a t-elle pu changer à ce point ?"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-01 18:36",
+      "text": "Présidentielle 2027 : « Sans les juger », Fabien Roussel cherche à convaincre les électeurs qui voteraient RN https://l.leparisien.fr/v2c0",
+      "also_by": [
+        "Le Parisien"
+      ]
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-01 18:36",
+      "text": "Les images d'insécurité qui se multiplient dans notre pays ont un effet cataclysmique sur l'attractivité de notre territoire.\n\nNous sommes le pays qui accueille le plus de touristes étrangers : rien n'est fait sérieusement pour les protéger de l'insécurité."
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-01 18:37",
+      "text": "Le cinéma perd un acteur à l'immense talent ➡️ https://mrf.lu/2W1mZ"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-01 18:37",
+      "text": "[Retweet de @jean_bexon] Sur cette photo Raphaël Arnault alors en campagne (legislatives). Dans son équipe Martin G H cité dans l'enquête sur le meurtre de Quentin + Lou A, antifa qui a donné coups de poing aux jeunes femmes de Némésis lors du lynchage mortel de Quentin."
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-01 18:37",
+      "text": "[TRIBUNE] N’employez jamais le vocabulaire de l’adversaire ! | Par  @st_buffetaut\nFace aux violences de l’extrême gauche, les droites doivent combattre l’idéologie marxiste qui les sous-tend. \n \nhttps://www.bvoltaire.fr/tribune-nemployez-jamais-le-vocabulaire-de-ladversaire/"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-01 18:37",
+      "text": "[Retweet de @jean_bexon] Merci @jsferjou ! \n\nJe suis heureux que le camp de la vérité commence à relever la tête face à celui du mensonge sur ce terrible drame. \n\nEt satisfaction toute personnelle, et sûrement égoïste, heureux de ce genre de retour positif que vous formulez envers mon travail !"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-01 18:37",
+      "text": "[Retweet de @gabriellecluzel] Ma mère a des assiettes avec des fleurs de lys. Vous pensez que des black blocs  vont venir lui casser la g… ?"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-01 18:37",
+      "text": "L'appel à une immigration de travail ne nous apparaît pas justifié : les étrangers déjà présents sur le territoire national sont deux fois plus au chômage que la population générale.\n\nNous voulons que les Français trouvent un emploi en France, en renforçant notamment"
+    },
+    {
+      "author_name": "Comité Trump France",
+      "published_at": "2026-12-01 18:37",
+      "text": "🇪🇺 donne des leçons 🇺🇸 sur la nécessité de ne PAS faire d'affaires avec la Russie, alors que des géants européens comme @ABInBev, Auchan et d'autres restent présents en 🇷🇺, générant plus de 40 MILLIARDS de dollars de recettes fiscales russes en seulement un an. Un nouveau rapport"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-01 18:37",
+      "text": "Nous souhaitons qu'il y ait un coût à l'embauche des étrangers : lorsqu'un étranger travaille dans un secteur peu rémunéré, il ne subvient pas entièrement à ses besoins, et c'est la société tout entière qui y subvient.\n\nIl est normal qu'il y ait une forme de compensation."
+    },
+    {
+      "author_name": "Alain Weber",
+      "published_at": "2026-12-01 18:38",
+      "text": "Marion Van Rentherghem m’angoisse, j’ai 68 ans, elle ne paraît pas avoir beaucoup plus que 10 ans de plus que moi, et je m’interroge : à son âge, serai-je aussi sénile qu’elle ? \n\nÀ son âge, serai-je atteint d’une même incontinence verbale (dans un premier temps), qui me fera me\n[Cite @j_bg] Point Godwin atteint par Marion Van Renterghem qui affirme que Pedro Abascal, Marine Le Pen, Georgia Meloni et Alice Weidel sont les héritiers du Franquisme, du Petainisme, de l'Hitlerisme et du Mussolinisme. Sans aucune contradiction sur le plateau de C dans l'Air, émission"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-01 18:38",
+      "text": "Nous souhaitons proposer une politique de protection de l’environnement sans culpabilisation, sans décroissance, sans taxes supplémentaires. Nous pensons qu’elle se fera par le progrès technologique.\n\nNous doublerons le fonds vert, et nous le flècherons vers la prévention des"
+    },
+    {
+      "author_name": "Frontières",
+      "published_at": "2026-12-01 18:39",
+      "text": "« Lors de mes infiltrations, je suis constamment en alerte sur ce que je peux voir, dire et entendre.Tu deviens un peu paranoïaque » : @anais_marechal_ \n\n👉🏻 Soutenez notre travail de terrain (-50 %) : https://frontieresmedia.fr/nos-abonnements"
+    },
+    {
+      "author_name": "Revue éléments",
+      "published_at": "2026-12-01 18:40",
+      "text": "Allez hop, direction le kiosque ! Notre nouveau numéro vous y attend🗞️\n\nVous ne le trouvez pas chez votre marchand de journaux ? Abonnez-vous directement sur notre site et recevez-le directement chez vous !\n\nBonne lecture, et surtout, faites vivre la presse indépendante !"
     },
     {
       "author_name": "LCP",
-      "published_at": "2026-11-30 18:48",
-      "text": "Vers une coalition entre les Écologistes et LFI? \"Il y a parfois des gens qui déçoivent\", dit @BorisVallaud à propos de Marine Tondelier\n#LCPol"
+      "published_at": "2026-12-01 18:40",
+      "text": "\"C'est gaffe, sur gaffe\": @BeatriceBellay juge la campagne du judoka et candidat à l'élection présidentielle @teddyriner"
     },
     {
-      "author_name": "Union Populaire Républicaine",
-      "published_at": "2026-11-30 18:48",
-      "text": "Guerre : l’erreur de 1870 que la France risque de répéter\nhttps://youtu.be/WnonKgWCr7w\n#Frexit #UPR #Asselineau2027 🇫🇷 #Presidentielle2027"
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-12-01 18:40",
+      "text": "📌 Si, par un incroyable hasard, vous tombiez sur Mathieu Kassovitz… Quelle question aimeriez-vous lui poser ? Ou que souhaiteriez-vous lui dire ?"
     },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-01 18:40",
+      "text": "Invité du «20 heures» sur TF1 ce lundi soir, le sélectionneur du XV de France, Fabien Galthié, est revenu sur la victoire finale des Bleus contre les Springboks au Championnat des nations. https://l.lefigaro.fr/5OOn"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-01 18:40",
+      "text": "Nous avons une chance incroyable : le nucléaire. \n\nEn retrouvant un prix français de l'électricité, nous faciliterons l'électrification de notre pays, puisque les prix baisseront de 20 %."
+    },
+    {
+      "author_name": "ThinkerView",
+      "published_at": "2026-12-01 18:41",
+      "text": "[Retweet de @_SaxX_] Phishing postal... les cybercriminels deviennent de plus en plus ingénieux ! \n\nBcp de personnes pourraient se faire avoir... surtout les auto-entrepreneurs et les créateurs d'entreprise, qui reçoivent ce courrier dans leur vraie boîte aux lettres, avec leur vrai SIREN -une donnée"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-01 18:41",
+      "text": "⚫ Doublement oscarisé, le comédien britannique Michael Caine, figure incontournable du septième art, est mort ce mardi 1er décembre à l’âge de 93 ans.\n\n➡️ https://l.lepoint.fr/FZd"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-01 18:41",
+      "text": "Nous défendons la liberté des communes : une commune doit pouvoir avoir le droit de renoncer à participer à une intercommunalité.\n\nNous réfléchirons également à rapprocher le département et la région, pour éviter la démultiplication des compétences."
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-01 18:42",
+      "text": "En Australie, un père se noie, sa femme et ses deux enfants retrouvés morts moins de 24 heures plus tard\n➡️ https://l.leparisien.fr/xX9i",
+      "also_by": [
+        "Le Parisien"
+      ]
+    },
+    {
+      "author_name": "Jon De Lorraine",
+      "published_at": "2026-12-01 18:42",
+      "text": "🕊\n[Cite @jon_delorraine] ⚫️🕊 L’acteur britannique Michael Caine est mort à l’âge de 93 ans.\n\nLégende du cinéma, doublement oscarisé, il aura marqué plusieurs générations, notamment dans Batman, Interstellar et Inception.\n\nIl s’est éteint paisiblement à son domicile, entouré de sa famille.\n\nUne immense"
+    },
+    {
+      "author_name": "Louis Alexandre",
+      "published_at": "2026-12-01 18:42",
+      "text": "[Retweet de @cinefiliacult] Hay noticias que uno NUNCA quiere dar. Esta menos….\nSe nos ha ido con 93 años todo un caballero, un actor único, maravilloso y legendario: Michael Caine.\n\nNos deja títulos como Ipcress, como Zulú, como La huella💔\n\nHasta siempre, Michael. Eres y serás SIEMPRE inmenso😞💔💔"
+    },
+    {
+      "author_name": "LCP",
+      "published_at": "2026-12-01 18:42",
+      "text": "🎒Lycées, facs : est-il temps de débloquer ?\n\nVous êtes lycéen ou étudiant, parent d’élève, proviseur, enseignant et votre établissement est bloqué… Vous êtes pour la poursuite du mouvement ou réclamez au contraire la levée des blocages… \n\n🗣️Venez témoigner et poser vos"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-01 18:42",
+      "text": "[Retweet de @CNEWS_Sport] De quoi s’installer durablement ? ➡️ https://mrf.lu/2W1gN"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-01 18:42",
+      "text": "Michel Fayad, analyste politique et géopolitique, commente les propos d’Éric Dupond-Moretti sur les délinquants immigrés. #Facealinfo\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Le JDD",
+      "published_at": "2026-12-01 18:43",
+      "text": "L’acteur britannique oscarisé Michael Caine est mort à l’âge de 93 ans"
+    },
+    {
+      "author_name": "Occidentis",
+      "published_at": "2026-12-01 18:43",
+      "text": "🚨⚡️ « Le halal n’a rien à faire sur un marché de Noël » souligne @louiselzeu sur CNEWS."
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-01 18:44",
+      "text": "[Retweet de @EDurengue] Mais quelle honte notre pays !"
+    },
+    {
+      "author_name": "Pierre Sautarel",
+      "published_at": "2026-12-01 18:44",
+      "text": "[Retweet de @KevNoWokeZone] @FrDesouche L'article introuvable depuis."
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-01 18:44",
+      "text": "[Retweet de @LesPatriotes64] Les Patriotes toujours dans l'action et sur le terrain !\nForce, détermination et courage ✊\nBravo à vous les Patriotes 25 ! 👏👏"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-01 18:44",
+      "text": "[Retweet de @vetopatriote] Venez tous à Paris Samedi 12/03 15h00 Champ de Mars\n           pour la PAIX !"
+    },
+    {
+      "author_name": "Assemblée nationale",
+      "published_at": "2026-12-01 18:45",
+      "text": "🔴Journée mondiale de lutte contre le sida : la colonnade de l'Assemblée nationale s'illumine en rouge pour sensibiliser au VIH/sida et par solidarité avec les personnes atteintes."
+    },
+    {
+      "author_name": "Frontières",
+      "published_at": "2026-12-01 18:45",
+      "text": "Michael Caine, star de The Dark Knight, est décédé à l’âge de 93 ans."
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-01 18:45",
+      "text": "Qu'est-ce que notre consommation de sucre dit de nous ? La réponse du docteur Réginald Allouche https://ow.ly/vhkU106K7wZ"
+    },
+    {
+      "author_name": "Louis Alexandre",
+      "published_at": "2026-12-01 18:46",
+      "text": "Le sommaire du numéro 107 de Rébellion :  \nhttps://rebellion-sre.fr/sortie-du-numero-107-de-rebellion/"
+    },
+    {
+      "author_name": "Comité Trump France",
+      "published_at": "2026-12-01 18:46",
+      "text": "On va peut-être vous étonner, mais pour nous, avec tous les revirements  - surtout à gauche - de certains candidats et de leurs archives. \n\nCelui qui nous apparaît aujourd'hui tirer son épingle du jeu, qui n'a finalement pas trop fait la girouette, c'est Bruno Retailleau."
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-01 18:48",
+      "text": "🔵 L'acteur Michael Caine est mort à 93 ans, a annoncé ce soir l'AFP\n#Europe1"
+    },
+    {
+      "author_name": "France Elects 🇫🇷",
+      "published_at": "2026-12-01 18:49",
+      "text": "Poll for the first round of the presidential election :\n\nM. Le Pen (RN) : 34%\nJ-L. Mélenchon (LFI) : 17%\nD. Lisnard (NE) : 15%\nR. Glucksmann (PP-PS) : 8%\nÉ. Philippe (HOR) : 8%\nG. Attal (RE) : 3%\nB. Retailleau (LR) : 3%\nM. Tondelier (ÉCO) : 2%\nD. de Villepin (LFH) : 2%\nÉ. Zemmour"
+    },
+    {
+      "author_name": "France Elects 🇫🇷",
+      "published_at": "2026-12-01 18:49",
+      "text": "Poll for the first round of the presidential election :\n\nM. Le Pen (RN) : 35%\nJ-L. Mélenchon (LFI) : 17.5%\nD. Lisnard (NE) : 15%\nR. Glucksmann (PP-PS) : 8%\nÉ. Philippe (HOR) : 8%\nG. Attal (RE) : 3.5%\nB. Retailleau (LR) : 3%\nF. Roussel (PCF) : 2%\nM. Tondelier (ÉCO) : 2%"
+    },
+    {
+      "author_name": "France Elects 🇫🇷",
+      "published_at": "2026-12-01 18:49",
+      "text": "Poll for the first round of the presidential election :\n\nM. Le Pen (RN) : 36%\nJ-L. Mélenchon (LFI) : 17.5%\nD. Lisnard (NE) : 16.5%\nÉ. Philippe (HOR) : 10%\nR. Glucksmann (PP-PS) : 9.5%\nM. Tondelier (ÉCO) : 2.5%\nF. Roussel (PCF) : 2%\nD. de Villepin (LFH) : 2%\nÉ. Zemmour (REC) : 2%"
+    },
+    {
+      "author_name": "France Elects 🇫🇷",
+      "published_at": "2026-12-01 18:49",
+      "text": "Poll for the first round of the presidential election :\n\nM. Le Pen (RN) : 36%\nJ-L. Mélenchon (LFI) : 20%\nÉ. Philippe (HOR) : 19%\nR. Glucksmann (PP-PS) : 13%\nÉ. Zemmour (REC) : 4.5%\nN. Dupont-Aignan (DLF) : 3.5%\nF. Roussel (PCF) : 3%\nN. Arthaud (LO) : 1%"
+    },
+    {
+      "author_name": "France Elects 🇫🇷",
+      "published_at": "2026-12-01 18:49",
+      "text": "Poll for the first round of the presidential election :\n\nM. Le Pen (RN) : 37%\nJ-L. Mélenchon (LFI) : 21%\nR. Glucksmann (PP-PS) : 17%\nB. Retailleau (LR) : 13%\nÉ. Zemmour (REC) : 4%\nF. Roussel (PCF) : 3.5%\nN. Dupont-Aignan (DLF) : 3.5%\nN. Arthaud (LO) : 1%"
+    },
+    {
+      "author_name": "France Elects 🇫🇷",
+      "published_at": "2026-12-01 18:49",
+      "text": "Poll for the first round of the presidential election :\n\nM. Le Pen (RN) : 34%\nD. Lisnard (NE) : 22%\nJ-L. Mélenchon (LFI) : 20%\nR. Glucksmann (PP-PS) : 14%\nÉ. Zemmour (REC) : 3.5%\nF. Roussel (PCF) : 3%\nN. Dupont-Aignan (DLF) : 2.5%\nN. Arthaud (LO) : 1%"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-01 18:50",
+      "text": "🎧 PODCAST | Qui est David Lisnard, le candidat de droite qui chamboule la campagne ?\n\nLe maire de Cannes et président de l’Association des maires de France fait une percée dans les sondages pour la présidentielle.\n\nIl pourrait s’imposer en troisième position, derrière Marine Le"
+    }
+  ],
+  "context": [
     {
       "author_name": "Valeurs actuelles",
       "published_at": "2026-11-30 18:50",
@@ -6895,6 +7065,11 @@
       "author_name": "Agence France-Presse",
       "published_at": "2026-11-30 19:00",
       "text": "⚽ Ligue Europa : l'UEFA a annoncé lundi que l'OM jouerait son prochain match de Ligue Europa à huis clos après les graves incidents entre supporters lors de la rencontre jeudi face au Levski Sofia, l'instance européenne précisant qu'il s'agissait d'une \"mesure conservatoire\"."
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-11-30 19:00",
+      "text": "« C’est Le Pen qui décidera » : le budget 2027 entre dans l’heure de vérité https://l.leparisien.fr/m7Oj"
     },
     {
       "author_name": "Le Figaro",
@@ -7793,6 +7968,11 @@
     {
       "author_name": "Les Patriotes",
       "published_at": "2026-11-30 20:59",
+      "text": "[Retweet de @f_philippot] Vidéo incroyable ! ⤵️\n\nQuand en 2017 Marine Le Pen disait encore la vérité « Je ne peux pas faire avec l’UE, car tout mon projet est interdit par l’UE !\nEn matière économique comme en matière d’immigration » !\n\n« On peut même se demander si un président de la République est"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-11-30 20:59",
       "text": "[Retweet de @62PATRIOTES] Téléchargez le projet présidentiel de Florian PHILIPPOT en PDF : https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf"
     },
     {
@@ -8479,6 +8659,11 @@
       "text": "💬 «Il y a eu un manquement aux règles de l’art»\n\nAu procès de la rue de Trévise, 200 000 euros d’amende requis contre la Ville de Paris et 75 000 euros contre le syndic Cipa\n\nCompte rendu ➡️ https://l.leparisien.fr/xX9v"
     },
     {
+      "author_name": "Jean Bexon",
+      "published_at": "2026-11-30 23:28",
+      "text": "[Retweet de @jean_bexon] 🔴🔴 EXCLU BOULEVARD VOLTAIRE |\n\n RÉCIT | La Jeune garde et le lynchage des Némésis lors du meurtre de Quentin |\n\nLou A. aurait donné des coups aux jeunes femmes de Némésis lors du lynchage mortel de Quentin. \n\nLou A. a milité pour la campagne législative Nupes (LFI) auprès de"
+    },
+    {
       "author_name": "Le Figaro",
       "published_at": "2026-11-30 23:30",
       "text": "Manon Aubry dénonce une «République des malfaiteurs» → https://l.lefigaro.fr/Irva"
@@ -8575,6 +8760,11 @@
       "author_name": "Le Parisien",
       "published_at": "2026-12-01 00:01",
       "text": "Julien Lieb de « Star Academy » en concert à l’Olympia : un show généreux devant ses potes Pierre Garnier et Helena\n➡️ https://l.leparisien.fr/HfL7"
+    },
+    {
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-01 00:05",
+      "text": "[Retweet de @F_Desouche] Raphaël Doan, hier dans C Politique : « C'est l'immigration elle-même qui a imposé le débat sur l'immigration. On observe le même débat dans beaucoup d'autres pays, y compris au Danemark où ce sont les sociaux-démocrates qui s'en saisissent. »"
     },
     {
       "author_name": "ThinkerView",
@@ -9031,6 +9221,11 @@
       "author_name": "Le Figaro",
       "published_at": "2026-12-01 07:01",
       "text": "Élections en Espagne : «Le parti Vox a capitalisé auprès des jeunes sur le dégagisme, l'immigration et l'ultra progressisme», analyse Benoît Pellistrandi, spécialiste de l'Espagne et auteur de «Les fractures de l'Espagne, de 1808 à nos jours» (éd. Gallimard), dans Points de Vue"
+    },
+    {
+      "author_name": "Marc Vanguard",
+      "published_at": "2026-12-01 07:01",
+      "text": "[Retweet de @marc_vanguard] 4 ans que je poste ici.\n\nEt je crois bien que tout le monde sait.\n\n👉 Tout le monde sait que notre politique migratoire est un échec. Les Français savent qu'elle influence l'insécurité à la hausse, et ils ont bien l'intuition que ses résultats économiques sont décevants.\n\n👉 Tout"
     },
     {
       "author_name": "Europe 1",
