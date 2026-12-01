@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-01 01:43",
-  "period": "du 2026-11-30 01:43 au 2026-12-01 01:43",
-  "new_period": "du 2026-11-30 20:00 au 2026-12-01 01:43",
-  "context_period": "du 2026-11-30 01:43 au 2026-11-30 20:00",
+  "generated_at": "2026-12-01 02:13",
+  "period": "du 2026-11-30 02:13 au 2026-12-01 02:13",
+  "new_period": "du 2026-11-30 20:00 au 2026-12-01 02:13",
+  "context_period": "du 2026-11-30 02:13 au 2026-11-30 20:00",
   "coverage_complete": true,
-  "new_count": 279,
-  "context_count": 1364,
-  "duplicates_merged": 105,
+  "new_count": 281,
+  "context_count": 1360,
+  "duplicates_merged": 108,
   "empty_removed": 9,
   "new": [
     {
@@ -1436,7 +1436,10 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-01 01:34",
-      "text": "« Il vaut mieux ne pas s’ingérer dans les élections des autres » : la mise en garde d’Emmanuel Macron à Donald Trump\n➡️ https://l.leparisien.fr/bOfD"
+      "text": "« Il vaut mieux ne pas s’ingérer dans les élections des autres » : la mise en garde d’Emmanuel Macron à Donald Trump\n➡️ https://l.leparisien.fr/bOfD",
+      "also_by": [
+        "Le Parisien"
+      ]
     },
     {
       "author_name": "Médias-Presse-Info",
@@ -1447,29 +1450,22 @@
       "author_name": "Le Point",
       "published_at": "2026-12-01 01:42",
       "text": "Pomme, Marine, Adèle Castillon, Kings of Leon, Skepta, Rnboi, Leto… \n➡️ https://l.lepoint.fr/cpN"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-01 01:55",
+      "text": "Un parent qui renonce à son droit de visite pourra voir sa pension alimentaire majorée, vote l’Assemblée Nationale https://l.leparisien.fr/gyjk",
+      "also_by": [
+        "Le Parisien"
+      ]
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-01 02:06",
+      "text": "Hugues Duchêne met en scène un vertigineux spectacle qui raconte l’histoire de la France jusqu’en... 2077 !\n\n➡️ https://l.lepoint.fr/Sti\nPar @eschapasse"
     }
   ],
   "context": [
-    {
-      "author_name": "Bruno Attal",
-      "published_at": "2026-11-30 01:47",
-      "text": "Désolé Teddy Riner, mais quand vous dites qu’aujourd’hui le monde il est méchant, j’ai pensé aux inconnus."
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-11-30 01:50",
-      "text": "Des mines d’enterrement pour le parti PODEMOS en Espagne !\n\nPodemos est le parti allié de LFI.\n\nEt s’ils font cette tête c’est parce que à l’issu des élections de dimanche, ils ont : 🥁🥁🥁 ZÉRO sièges…\n[Cite @TraductorTeAma] 🇪🇸✅️| JJAJAJAJA TRANSMISIÓN COMPLETA DEL VELORIO DE PODEMOS. \n\nGRAN DÍA PARA ESPAÑA, Y EL MUNDO."
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-11-30 01:57",
-      "text": "« Cela nous rapproche de la démilitarisation » : Israël ouvre la porte à la Force internationale à Gaza, prévue par le plan de Trump\n➡️ https://l.leparisien.fr/fq82"
-    },
-    {
-      "author_name": "Collectif Eros",
-      "published_at": "2026-11-30 02:13",
-      "text": "[Retweet de @YohanPawerF] Et en 2027 ce sera à notre tour 🥳🇫🇷"
-    },
     {
       "author_name": "Le Parisien",
       "published_at": "2026-11-30 02:31",
