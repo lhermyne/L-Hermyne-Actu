@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-01T23:53:54.904Z",
+  "updated_at": "2026-12-02T00:24:16.633Z",
   "window_hours": 24,
-  "window_start": "2026-11-30T23:53:54.904Z",
+  "window_start": "2026-12-01T00:24:16.633Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -13,8 +13,99 @@
       "minutes": 4
     }
   ],
-  "count": 1978,
+  "count": 1979,
   "tweets": [
+    {
+      "id": "2127920696856895536",
+      "created_at": "2026-12-02T00:20:03.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "Warren Buffett, l’investisseur américain à succès, décède à l’âge de 96 ans\n➡️ https://l.leparisien.fr/yIGd",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2127920696856895536"
+    },
+    {
+      "id": "2127918548857069848",
+      "created_at": "2026-12-02T00:11:31.000Z",
+      "author": "le_jarl",
+      "author_name": "Le Jarl",
+      "type": "quote",
+      "text": "Si c’est vrai, c’est chaud quand même cette histoire. Car obligatoirement, on va avoir automatiquement des doutes sur la sincérité de certains comptes « pro » Lisnard. \nJe ne sais pas vous, mais pour ma part, j’ai du mal avec cette méthode. C’est malhonnête. Si c’est avéré, on",
+      "retweeted_author": null,
+      "quoted_author": "jon_delorraine",
+      "quoted_text": "🔴📷 FLASH - L'influenceur \"La Menace\" indique qu'on l'a contacté pour promouvoir Lisnard. Il affirme que des influenceurs sont payés pour le faire, et pour tous les partis. (Extrait par @MarketBastard)",
+      "lang": "fr",
+      "url": "https://x.com/le_jarl/status/2127918548857069848"
+    },
+    {
+      "id": "2127917937264595149",
+      "created_at": "2026-12-02T00:09:05.000Z",
+      "author": "J_Bardella",
+      "author_name": "Jordan Bardella",
+      "type": "tweet",
+      "text": "Au centre pénitentiaire de Ducos en #Martinique, pratiquement 30% des détenus sont étrangers. \n\nPour protéger la société française et libérer des places de prison, nous procéderons à l’expulsion systématique des délinquants et criminels étrangers : les Français n’ont pas à subir",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/J_Bardella/status/2127917937264595149"
+    },
+    {
+      "id": "2127917873477865503",
+      "created_at": "2026-12-02T00:08:50.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Trafic de drogue : l’ambitieux semi-grossiste des Yvelines était parti à la conquête du sud de la France\n➡️ https://l.leparisien.fr/Os0L",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2127917873477865503"
+    },
+    {
+      "id": "2127915846085247399",
+      "created_at": "2026-12-02T00:00:47.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Manifestation du 1er décembre : 100 000 personnes ont défilé en France selon la CGT, 48 000 d’après les autorités\n➡️ https://l.leparisien.fr/5vCl",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2127915846085247399"
+    },
+    {
+      "id": "2127915034768761007",
+      "created_at": "2026-12-01T23:57:33.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "Manifestation du 1er décembre : 100 000 personnes ont défilé en France selon la CGT, 48 000 d’après les autorités https://l.leparisien.fr/xX9s",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2127915034768761007"
+    },
+    {
+      "id": "2127914577728004248",
+      "created_at": "2026-12-01T23:55:44.000Z",
+      "author": "tanguy_france",
+      "author_name": "Tanguy David",
+      "type": "retweet",
+      "text": "❗️ [ 🇺🇸 ÉTATS-UNIS ]\n\n⚫️ Warren Buffett, milliardaire américain et figure légendaire du monde de la finance, est décédé à l'âge de 96 ans.",
+      "retweeted_author": "L_ThinkTank",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/tanguy_france/status/2127914577728004248"
+    },
     {
       "id": "2127913445517377589",
       "created_at": "2026-12-01T23:51:14.000Z",
@@ -25650,84 +25741,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_jarl/status/2127559612652232945"
-    },
-    {
-      "id": "2127559129497510338",
-      "created_at": "2026-12-01T00:23:19.000Z",
-      "author": "Thinker_View",
-      "author_name": "ThinkerView",
-      "type": "retweet",
-      "text": "🇪🇺 CHAT CONTROL: BIG WEEK AHEAD\n\nDecember 2: EU governments prepare their negotiating mandate.\n\nDecember 3: Technical negotiations.\n\nDecember 8: Potentially the final political trilogue.\n\nThe biggest unresolved issue?\n\nWhether platforms will retain the ability to scan private",
-      "retweeted_author": "nym",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "en",
-      "url": "https://x.com/Thinker_View/status/2127559129497510338"
-    },
-    {
-      "id": "2127554740674269501",
-      "created_at": "2026-12-01T00:05:52.000Z",
-      "author": "Thinker_View",
-      "author_name": "ThinkerView",
-      "type": "retweet",
-      "text": "François Asselineau.\n#Frexit #Politique #FrançoisAsselineau #UPR\nC'EST CE SOIR A 19H SUR THINKERVIEW",
-      "retweeted_author": "cyril_sante",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Thinker_View/status/2127554740674269501"
-    },
-    {
-      "id": "2127553655847141707",
-      "created_at": "2026-12-01T00:01:34.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Une statue en bronze de 400 kg, estimée à 400 000 euros, volée dans un parc municipal de Grenoble\n➡️ https://l.leparisien.fr/7Wwm",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2127553655847141707"
-    },
-    {
-      "id": "2127553295031971979",
-      "created_at": "2026-12-01T00:00:08.000Z",
-      "author": "jon_delorraine",
-      "author_name": "Jon De Lorraine",
-      "type": "tweet",
-      "text": "Si David Lisnard voudrait vraiment la primaire, il aurait déjà débattu contre Edouard Philippe.\nAprès cela, la primaire deviendrait inévitable. \nIl refuse car il a la trouille que l’on découvre la supercherie au grand jour.",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/jon_delorraine/status/2127553295031971979"
-    },
-    {
-      "id": "2127552583887642670",
-      "created_at": "2026-11-30T23:57:18.000Z",
-      "author": "Thinker_View",
-      "author_name": "ThinkerView",
-      "type": "retweet",
-      "text": "Encore une très belle archive qui a très mal vieilli…",
-      "retweeted_author": "realmarcel1",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Thinker_View/status/2127552583887642670"
-    },
-    {
-      "id": "2127551766481043491",
-      "created_at": "2026-11-30T23:54:03.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "États-Unis : condamné à mort pour une tuerie sur une base militaire, Nidal Hasan obtient un sursis à son exécution\n➡️ https://l.leparisien.fr/iLmW",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2127551766481043491"
     }
   ]
 }

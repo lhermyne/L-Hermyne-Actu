@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-02 00:53",
-  "period": "du 2026-12-01 00:53 au 2026-12-02 00:53",
-  "new_period": "du 2026-12-01 20:00 au 2026-12-02 00:53",
-  "context_period": "du 2026-12-01 00:53 au 2026-12-01 20:00",
+  "generated_at": "2026-12-02 01:24",
+  "period": "du 2026-12-01 01:24 au 2026-12-02 01:24",
+  "new_period": "du 2026-12-01 20:00 au 2026-12-02 01:24",
+  "context_period": "du 2026-12-01 01:24 au 2026-12-01 20:00",
   "coverage_complete": false,
-  "new_count": 261,
-  "context_count": 1576,
-  "duplicates_merged": 131,
+  "new_count": 267,
+  "context_count": 1570,
+  "duplicates_merged": 132,
   "empty_removed": 10,
   "new": [
     {
@@ -1368,40 +1368,43 @@
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-02 00:51",
-      "text": "Warren Buffett, l’investisseur américain à succès, décède à l’âge de 96 ans\n➡️ https://l.leparisien.fr/bOfi"
-    }
-  ],
-  "context": [
+      "text": "Warren Buffett, l’investisseur américain à succès, décède à l’âge de 96 ans\n➡️ https://l.leparisien.fr/bOfi",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
+    },
+    {
+      "author_name": "Tanguy David",
+      "published_at": "2026-12-02 00:55",
+      "text": "[Retweet de @L_ThinkTank] ❗️ [ 🇺🇸 ÉTATS-UNIS ]\n\n⚫️ Warren Buffett, milliardaire américain et figure légendaire du monde de la finance, est décédé à l'âge de 96 ans."
+    },
     {
       "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-01 00:54",
-      "text": "États-Unis : condamné à mort pour une tuerie sur une base militaire, Nidal Hasan obtient un sursis à son exécution\n➡️ https://l.leparisien.fr/iLmW"
-    },
-    {
-      "author_name": "ThinkerView",
-      "published_at": "2026-12-01 00:57",
-      "text": "[Retweet de @realmarcel1] Encore une très belle archive qui a très mal vieilli…"
-    },
-    {
-      "author_name": "Jon De Lorraine",
-      "published_at": "2026-12-01 01:00",
-      "text": "Si David Lisnard voudrait vraiment la primaire, il aurait déjà débattu contre Edouard Philippe.\nAprès cela, la primaire deviendrait inévitable. \nIl refuse car il a la trouille que l’on découvre la supercherie au grand jour."
+      "published_at": "2026-12-02 00:57",
+      "text": "Manifestation du 1er décembre : 100 000 personnes ont défilé en France selon la CGT, 48 000 d’après les autorités https://l.leparisien.fr/xX9s"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-01 01:01",
-      "text": "Une statue en bronze de 400 kg, estimée à 400 000 euros, volée dans un parc municipal de Grenoble\n➡️ https://l.leparisien.fr/7Wwm"
+      "published_at": "2026-12-02 01:00",
+      "text": "Manifestation du 1er décembre : 100 000 personnes ont défilé en France selon la CGT, 48 000 d’après les autorités\n➡️ https://l.leparisien.fr/5vCl"
     },
     {
-      "author_name": "ThinkerView",
-      "published_at": "2026-12-01 01:05",
-      "text": "[Retweet de @cyril_sante] François Asselineau.\n#Frexit #Politique #FrançoisAsselineau #UPR\nC'EST CE SOIR A 19H SUR THINKERVIEW"
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-02 01:08",
+      "text": "Trafic de drogue : l’ambitieux semi-grossiste des Yvelines était parti à la conquête du sud de la France\n➡️ https://l.leparisien.fr/Os0L"
     },
     {
-      "author_name": "ThinkerView",
-      "published_at": "2026-12-01 01:23",
-      "text": "[Retweet de @nym] 🇪🇺 CHAT CONTROL: BIG WEEK AHEAD\n\nDecember 2: EU governments prepare their negotiating mandate.\n\nDecember 3: Technical negotiations.\n\nDecember 8: Potentially the final political trilogue.\n\nThe biggest unresolved issue?\n\nWhether platforms will retain the ability to scan private"
+      "author_name": "Jordan Bardella",
+      "published_at": "2026-12-02 01:09",
+      "text": "Au centre pénitentiaire de Ducos en #Martinique, pratiquement 30% des détenus sont étrangers. \n\nPour protéger la société française et libérer des places de prison, nous procéderons à l’expulsion systématique des délinquants et criminels étrangers : les Français n’ont pas à subir"
     },
+    {
+      "author_name": "Le Jarl",
+      "published_at": "2026-12-02 01:11",
+      "text": "Si c’est vrai, c’est chaud quand même cette histoire. Car obligatoirement, on va avoir automatiquement des doutes sur la sincérité de certains comptes « pro » Lisnard. \nJe ne sais pas vous, mais pour ma part, j’ai du mal avec cette méthode. C’est malhonnête. Si c’est avéré, on\n[Cite @jon_delorraine] 🔴📷 FLASH - L'influenceur \"La Menace\" indique qu'on l'a contacté pour promouvoir Lisnard. Il affirme que des influenceurs sont payés pour le faire, et pour tous les partis. (Extrait par @MarketBastard)"
+    }
+  ],
+  "context": [
     {
       "author_name": "Le Jarl",
       "published_at": "2026-12-01 01:25",
