@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-02 03:24",
-  "period": "du 2026-12-01 03:24 au 2026-12-02 03:24",
-  "new_period": "du 2026-12-01 20:00 au 2026-12-02 03:24",
-  "context_period": "du 2026-12-01 03:24 au 2026-12-01 20:00",
+  "generated_at": "2026-12-02 03:55",
+  "period": "du 2026-12-01 03:55 au 2026-12-02 03:55",
+  "new_period": "du 2026-12-01 20:00 au 2026-12-02 03:55",
+  "context_period": "du 2026-12-01 03:55 au 2026-12-01 20:00",
   "coverage_complete": false,
-  "new_count": 283,
+  "new_count": 285,
   "context_count": 1561,
-  "duplicates_merged": 137,
+  "duplicates_merged": 139,
   "empty_removed": 10,
   "new": [
     {
@@ -1126,7 +1126,10 @@
     {
       "author_name": "Jordan Bardella",
       "published_at": "2026-12-01 23:31",
-      "text": "La France insoumise mène une campagne brutale, très éloignée de l'idée que nous ne faisons du débat démocratique, avec des appels à fermer des chaînes de télévision, à remettre en cause la propriété privée, à désarmer la police. #Martinique"
+      "text": "La France insoumise mène une campagne brutale, très éloignée de l'idée que nous ne faisons du débat démocratique, avec des appels à fermer des chaînes de télévision, à remettre en cause la propriété privée, à désarmer la police. #Martinique",
+      "also_by": [
+        "Rassemblement National"
+      ]
     },
     {
       "author_name": "Le Point",
@@ -1512,6 +1515,19 @@
       "also_by": [
         "Le Parisien | politique"
       ]
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-02 03:30",
+      "text": "Les députés américains adoptent une loi forçant l’administration Trump à diffuser tous les documents de l’affaire Epstein\n➡️ https://l.leparisien.fr/h1st",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-02 03:52",
+      "text": "« Un entrepôt humain » : record de détenus dans les prisons françaises, débordées par la surpopulation carcérale\n➡️ https://l.leparisien.fr/C5TG"
     }
   ],
   "context": [
