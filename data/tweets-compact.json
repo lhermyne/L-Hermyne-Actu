@@ -1,15 +1,15 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-02 23:04",
-  "period": "du 2026-12-01 23:04 au 2026-12-02 23:04",
-  "new_period": "du 2026-12-02 20:00 au 2026-12-02 23:04",
-  "context_period": "du 2026-12-01 23:04 au 2026-12-02 20:00",
+  "generated_at": "2026-12-02 23:34",
+  "period": "du 2026-12-01 23:34 au 2026-12-02 23:34",
+  "new_period": "du 2026-12-02 20:00 au 2026-12-02 23:34",
+  "context_period": "du 2026-12-01 23:34 au 2026-12-02 20:00",
   "coverage_complete": false,
-  "new_count": 227,
-  "context_count": 1501,
-  "duplicates_merged": 136,
-  "empty_removed": 4,
+  "new_count": 240,
+  "context_count": 1485,
+  "duplicates_merged": 128,
+  "empty_removed": 5,
   "new": [
     {
       "author_name": "Sud Radio",
@@ -1151,140 +1151,74 @@
       "author_name": "Le Parisien",
       "published_at": "2026-12-02 23:02",
       "text": "« Qui d’autre à part lui ? » : le Marocain Achraf Hakimi, sacré meilleur joueur africain pour la deuxième fois\n➡️ https://l.leparisien.fr/Pcdr"
-    }
-  ],
-  "context": [
+    },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-01 23:05",
-      "text": "L'eau monte jusqu'au dessus des fenêtres de voiture ➡️ https://mrf.lu/2WQtl"
+      "published_at": "2026-12-02 23:07",
+      "text": "Jordan Florentin : «Il y en a qui veulent nazifier ceux qui veulent juste faire appliquer la loi», dans #100Politique\n\nToute l'info est à retrouver sur https://cnews.fr"
     },
     {
-      "author_name": "Jordan Bardella",
-      "published_at": "2026-12-01 23:06",
-      "text": "Un pays comme le Salvador a construit 40 000 places de prison en 6 mois.\n\nNous souhaitons mettre notre pays à la moyenne européenne, en créant 40 000 places de prison, et incarcérer ceux qui pourrissent la vie des honnêtes gens. #Martinique",
-      "also_by": [
-        "Rassemblement National"
-      ]
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-02 23:09",
+      "text": "[Retweet de @Parmentier_RN] Pendant que Mathilde Panot conseille de menacer les grands-parents de ne plus venir les voir pour Noël, s'ils ne votent pas LFI,\n@BVoltaire interroge les députés à la sortie des QAG, sur la crèche et sur notre plus beau souvenir de Noël. A découvrir sur leur site 🎄"
     },
     {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-01 23:07",
-      "text": "À Pékin, Kim Jong-un reçoit le «soutien indéfectible» du président chinois Xi Jinping https://ow.ly/jNhT106KbRC"
+      "author_name": "CNEWS",
+      "published_at": "2026-12-02 23:14",
+      "text": "Hélène Roué : «La campagne d’Edouard Philippe est lugubre», dans #100Politique\n\nToute l'info est à retrouver sur https://cnews.fr"
     },
     {
-      "author_name": "Jean Bexon",
-      "published_at": "2026-12-01 23:08",
-      "text": "[Retweet de @jean_bexon] Merci ! ☺️."
+      "author_name": "Valeurs actuelles",
+      "published_at": "2026-12-02 23:14",
+      "text": "[Retweet de @MLP_officiel] Je serai la présidente de tous les Français.\n\nRetrouvez mon entretien au magazine @Valeurs : https://www.valeursactuelles.com/clubvaleurs/politique/exclusif-marine-le-pen-a-valeurs-actuelles-je-ne-suis-pas-socialiste"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-02 23:14",
+      "text": "« Je me souviens de nos trajets à Omaha, dans ta Cadillac couleur champagne… » : l’hommage de LeBron James à Warren Buffett\n➡️ https://l.leparisien.fr/SSPa"
+    },
+    {
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-02 23:14",
+      "text": "[Retweet de @_polemia] Enzo Alias s'adresse aux dirigeants européens. Arrêtez d'interdire sous de faux prétextes des réunions pacifiques et internationales comme celle de Polémia. Si l'extrême gauche menace de casser, ce sont ses groupes qu'il faut interdire.\n\nExtrait de notre colloque \"Remigration :"
+    },
+    {
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-02 23:18",
+      "text": "[Retweet de @RicharddeSeze] https://123loisirs.com/abandonner-leducation-affective-et-sexuelle-de-nos-filles-a-la-dark-et-a-la-new-romance-est-il-bien-raisonnable/"
+    },
+    {
+      "author_name": "Le Jarl",
+      "published_at": "2026-12-02 23:22",
+      "text": "Enfin un véritable projet télévisuel qui propose des choses nouvelles. Tout mon soutien au copain @EricMorillot  ainsi qu’à @DidierMaisto qui méritent d’aboutir à leur projet.\n[Cite @EricMorillot] Et si c’était nous ? 😉"
+    },
+    {
+      "author_name": "Alain Weber",
+      "published_at": "2026-12-02 23:23",
+      "text": "Le point Godwin comme refuge d’un débat impossible, par manque de neurones.\n\nQuand un affidé de La France insoumise, affirme que donner les moyens d’exécuter les OQTF, revient à retourner aux années 30 et constitue de la déportation, le propos ne relève plus de l’argumentation\n[Cite @DestinationTele] ⚡️Gros clash !\nPour LFI, exécuter les OQTF \"c’est retourner aux années 30, c’est de la déportation\" car on va jeter les Algériens dans la Méditerranée 🤦🏻‍♂️"
     },
     {
       "author_name": "Le Point",
-      "published_at": "2026-12-01 23:10",
-      "text": "Des peines de plus en plus longues alimentent l’engorgement des prisons françaises, alerte la Cour des comptes. Pour y remédier, les autorités favorisent les sorties anticipées de détenus.\n\n➡️ https://l.lepoint.fr/NAT\nPar @S__Buisson"
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-01 23:10",
-      "text": "Personnellement je trouve assez consternant les jalousies ou contrariétés parce qu’un nouveau venu a l’honneur de la presse.\n\nPersonnellement je me réjouis de tous ceux qui arrivent, qui percent, et font le tours des médias, s’ils aiment cela.\n\nPersonnellement j’ai toujours\n[Cite @grm_off] Je trouve assez consternantes les réactions suscitées par l’interview du @Grogneur dans Valeurs actuelles.\n\n@Antonin_FR_ (que j'aime bien par ailleurs) a donné quantité d’interviews. @jon_delorraine (dont j'admire l'indépendance et la constance) est passé sur CNews. @brivael (le"
-    },
-    {
-      "author_name": "Gabrielle Cluzel",
-      "published_at": "2026-12-01 23:12",
-      "text": "[Retweet de @Eglisecatho] Le 1er décembre, des églises ont été attaquées à Taybeh et Aboud, en Cisjordanie, ainsi qu'un monastère dans le désert de Judée. Le véhicule du curé latin d'Aboud a aussi été incendié.\nLes évêques de France et les associations de la Plateforme Terre Sainte réagissent.\n\nNous"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-01 23:15",
-      "text": "« Je ne pourrais pas être plus fier d’elle » : Kylian Mbappé au soutien de sa compagne Ester Exposito, attaquée par un streameur espagnol\n➡️ https://l.leparisien.fr/QtEl",
-      "also_by": [
-        "Le Parisien"
-      ]
-    },
-    {
-      "author_name": "Jordan Bardella",
-      "published_at": "2026-12-01 23:16",
-      "text": "Tous les problèmes des territoires d'outre-mer sont plus graves que dans l'Hexagone. \n\nDepuis maintenant près de 30 ans, aucun chef de l'Etat ne s'est soucié de l'outre-mer : nous prenons, nous, à bras le corps les préoccupations de nos compatriotes ultra-marins. #Martinique",
-      "also_by": [
-        "Rassemblement National"
-      ]
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-01 23:17",
-      "text": "Léonard Zerbib, avocat, commente la condamnation de Robert Ménard : «La peine est très sévère mais le principe de sa condamnation se comprend car c’est l’état du droit.» Il appelle à changer la loi. #SoirInfo\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-01 23:18",
-      "text": "[Retweet de @noellelenoir] Affaire @Menard_off selon @Conseil_constit decision 93-325 DC du 13/08/1993 « la liberté du mariage» y compris des #etrangers  doit « être conciliée avec la sauvegarde de l'ordre public »; or cette sauvegarde n’est pas assurée par un #OQTF resté illégalement sur le territoire!",
-      "also_by": [
-        "Jean-Yves Le Gallou"
-      ]
+      "published_at": "2026-12-02 23:28",
+      "text": "Trous noirs dormants, exoplanètes inédites, galaxies cannibalisées : la sonde européenne dévoile un catalogue qui met l’Univers en mouvement.\n\nPar @cdurandparenti\n➡️ https://l.lepoint.fr/OBO"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-01 23:20",
-      "text": "« Ambassadeur » et « trésor national » pour la Chine : qu’est-ce que la diplomatie du panda ?\n➡️ https://l.leparisien.fr/sVA2",
-      "also_by": [
-        "Le Parisien | politique"
-      ]
-    },
-    {
-      "author_name": "Jordan Bardella",
-      "published_at": "2026-12-01 23:21",
-      "text": "Le message que je suis venu porter pour nos compatriotes en #Martinique, c'est un message d'espoir. \n\nJe suis convaincu que l'âge d'or de nos territoires d'outre-mer est devant nous !",
-      "also_by": [
-        "Rassemblement National"
-      ]
-    },
-    {
-      "author_name": "Reprenons le contrôle !",
-      "published_at": "2026-12-01 23:23",
-      "text": "@TurquoisNicolas 👋\n[Cite @RLC_officiel] @LCP @TurquoisNicolas Justement : la PAC nous coûte actuellement le double de ce qu’elle nous rapporte, et l’on doit trouver ça normal ? \n\nCe député est en dissonance cognitive, tout simplement."
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-01 23:26",
-      "text": "NBA : Victor Wembanyama nommé joueur du mois de la conférence Ouest pour la deuxième fois de sa carrière\n➡️ https://l.leparisien.fr/TEyZ"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-01 23:26",
-      "text": "Claude Moniquet, spécialiste terrorisme et renseignements, commente la vague migratoire qui touche Les Canaries. #SoirInfo\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Damien Rieu",
-      "published_at": "2026-12-01 23:27",
-      "text": "En plus le problème c’est qu’après ils se vengent avec avalanche de procès, j’en ai encore un demain de l’équipe Pecresse qui a pas digéré les 4,8% de la présidentielle.\nEt honnêtement je fatigue, ça coûte une fortune en frais de justice etc. On verra.\n[Cite @DamienRieu] Pour l’instant je garde mes cartouches au frais, mais sachez qu’il y a tellement du lourd que les équipes Lisnard avaient des consignes précises sur moi, son chef de cabinet avait même essayé de me désamorcer pendant deux heures au téléphone, en vain etc. \n\nIl y a de quoi refaire"
+      "published_at": "2026-12-02 23:30",
+      "text": "Taylor Swift se confie pour la première fois sur son mariage avec Travis Kelce et dénonce les fausses photos créées par l’IA\n➡️ https://l.leparisien.fr/pMcm"
     },
     {
       "author_name": "Le Figaro",
-      "published_at": "2026-12-01 23:30",
-      "text": "La lettre de Teddy Riner est rédigée par IA. → https://l.lefigaro.fr/15wl"
+      "published_at": "2026-12-02 23:30",
+      "text": "Sébastien Lecornu envisage de remanier le gouvernement début janvier. →https://l.lefigaro.fr/Pxi5"
     },
     {
-      "author_name": "Tribune Populaire🌐",
-      "published_at": "2026-12-01 23:31",
-      "text": "📺🇫🇷 FLASH INFO – Emmanuel Macron évoque l'impossibilité pour lui de se représenter pour un troisième mandat !\n\n« Je vais devoir m’arrêter en mai de l’année prochaine, car ce sera la fin de mon deuxième mandat et, selon ma Constitution, je ne suis pas autorisé à briguer un"
-    },
-    {
-      "author_name": "Jordan Bardella",
-      "published_at": "2026-12-01 23:31",
-      "text": "La France insoumise mène une campagne brutale, très éloignée de l'idée que nous ne faisons du débat démocratique, avec des appels à fermer des chaînes de télévision, à remettre en cause la propriété privée, à désarmer la police. #Martinique",
-      "also_by": [
-        "Rassemblement National"
-      ]
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-01 23:31",
-      "text": "Comment les créateurs de « GTA VI » sont-ils parvenus à donner vie à un monde aussi foisonnant ? Le physicien David Louapre, ancien directeur scientifique d’Ubisoft, décrypte les secrets de cette prouesse.\n\n➡️ https://l.lepoint.fr/IyO\nPar @Mancioday"
-    },
-    {
-      "author_name": "Clément Macchi",
-      "published_at": "2026-12-01 23:33",
-      "text": "Je peux payer très cher pour voir un sondage sur 2027 avec Macron candidat du bloc central. Ça m’étonne d’ailleurs que personne n’ait pensé à le faire. On a bien des hypothèses lunaires donc on pourrait se marrer, juste pour comparer avec Attal et Philippe 👀\n[Cite @politico] Macron opens the door to a 2032 comeback https://politi.co/4AnCGBo"
-    },
+      "author_name": "Sénat",
+      "published_at": "2026-12-02 23:34",
+      "text": "❌ Projet de loi visant la relance et la décentralisation du logement : sénateurs et députés, réunis en commission mixte paritaire, ne sont pas parvenus à un accord sur le texte #CMP\n\n🔗 En savoir plus : https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-visant-la-relance-et-la-decentralisation-du-logement.html\n\n@amel_gacquerre @Dominiq_Estrosi"
+    }
+  ],
+  "context": [
     {
       "author_name": "Alain Weber",
       "published_at": "2026-12-01 23:36",
@@ -1465,6 +1399,11 @@
       "text": "Cette histoire de fanzine d’ultra a 30 ans, @LaureLavalette Tout cela est bien secondaire  au regard des problèmes immenses de la France aujourd’hui : dette, effondrement scolaire, insécurité hors de contrôle, #GrandRemplacement : ne les laissez pas voler la présidentielle !\n[Cite @LaureLavalette] Il y a 30 ans, j’ai laissé passer des écrits et un dessin degueulasses dans un fanzine étudiant. Je ne les cautionne pas. C’était une erreur, une négligence de jeunesse, et je présente mes excuses à ceux qui ont été heurté."
     },
     {
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-02 00:11",
+      "text": "[Retweet de @noellelenoir] Affaire @Menard_off selon @Conseil_constit decision 93-325 DC du 13/08/1993 « la liberté du mariage» y compris des #etrangers  doit « être conciliée avec la sauvegarde de l'ordre public »; or cette sauvegarde n’est pas assurée par un #OQTF resté illégalement sur le territoire!"
+    },
+    {
       "author_name": "Le Point",
       "published_at": "2026-12-02 00:12",
       "text": "Comment « décoiffer » Simone de Beauvoir et l'offrir à un nouveau public ? \n\nLauréates du Prix Wolinski 2026, les réalisatrices et autrices Valérie Urrea et Nathalie Masduraud racontent la genèse de la BD « Beauvoir Made in America », dessinée par Lisa Chetteau et publiée chez"
@@ -1612,6 +1551,26 @@
       "also_by": [
         "Le Parisien"
       ]
+    },
+    {
+      "author_name": "Rassemblement National",
+      "published_at": "2026-12-02 01:45",
+      "text": "[Retweet de @J_Bardella] La France insoumise mène une campagne brutale, très éloignée de l'idée que nous ne faisons du débat démocratique, avec des appels à fermer des chaînes de télévision, à remettre en cause la propriété privée, à désarmer la police. #Martinique"
+    },
+    {
+      "author_name": "Rassemblement National",
+      "published_at": "2026-12-02 01:45",
+      "text": "[Retweet de @J_Bardella] Le message que je suis venu porter pour nos compatriotes en #Martinique, c'est un message d'espoir. \n\nJe suis convaincu que l'âge d'or de nos territoires d'outre-mer est devant nous !"
+    },
+    {
+      "author_name": "Rassemblement National",
+      "published_at": "2026-12-02 01:45",
+      "text": "[Retweet de @J_Bardella] Tous les problèmes des territoires d'outre-mer sont plus graves que dans l'Hexagone. \n\nDepuis maintenant près de 30 ans, aucun chef de l'Etat ne s'est soucié de l'outre-mer : nous prenons, nous, à bras le corps les préoccupations de nos compatriotes ultra-marins. #Martinique"
+    },
+    {
+      "author_name": "Rassemblement National",
+      "published_at": "2026-12-02 01:45",
+      "text": "[Retweet de @J_Bardella] Un pays comme le Salvador a construit 40 000 places de prison en 6 mois.\n\nNous souhaitons mettre notre pays à la moyenne européenne, en créant 40 000 places de prison, et incarcérer ceux qui pourrissent la vie des honnêtes gens. #Martinique"
     },
     {
       "author_name": "Rassemblement National",
@@ -2293,6 +2252,11 @@
       "author_name": "Dreuz",
       "published_at": "2026-12-02 08:18",
       "text": "No Jews, no News : quand les églises brûlent dans le monde, silence. Quand elles brûlent en Israël : scandale mondial.\n[Cite @ncole_r] Everyone is talking about the alleged vandalism of a church in Israel. I still don’t understand how a native Hebrew speaker could get the Hebrew writing so badly mixed up.\n\nBut when churches are vandalized or destroyed in Europe, where is that same outrage?\n\nJust saying…"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-02 08:18",
+      "text": "« Je ne pourrais pas être plus fier d’elle » : Kylian Mbappé au soutien de sa compagne Ester Exposito, attaquée par un streameur espagnol\n➡️ https://l.leparisien.fr/QtEh"
     },
     {
       "author_name": "CNEWS",
