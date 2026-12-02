@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-02 12:58",
-  "period": "du 2026-12-01 12:58 au 2026-12-02 12:58",
-  "new_period": "du 2026-12-02 08:00 au 2026-12-02 12:58",
-  "context_period": "du 2026-12-01 12:58 au 2026-12-02 08:00",
+  "generated_at": "2026-12-02 13:28",
+  "period": "du 2026-12-01 13:28 au 2026-12-02 13:28",
+  "new_period": "du 2026-12-02 08:00 au 2026-12-02 13:28",
+  "context_period": "du 2026-12-01 13:28 au 2026-12-02 08:00",
   "coverage_complete": false,
-  "new_count": 529,
-  "context_count": 1249,
-  "duplicates_merged": 160,
+  "new_count": 568,
+  "context_count": 1206,
+  "duplicates_merged": 156,
   "empty_removed": 6,
   "new": [
     {
@@ -2460,7 +2460,10 @@
     {
       "author_name": "Le Figaro",
       "published_at": "2026-12-02 12:30",
-      "text": "Une enquête ouverte contre Mediapart. → https://l.lefigaro.fr/ClP1"
+      "text": "Une enquête ouverte contre Mediapart. → https://l.lefigaro.fr/ClP1",
+      "also_by": [
+        "Tanguy David"
+      ]
     },
     {
       "author_name": "Sud Radio",
@@ -2631,7 +2634,10 @@
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-02 12:46",
-      "text": "Présidentielle 2027 : le président argentin Javier Milei salue le « phénomène » David Lisnard\n➡️ https://l.leparisien.fr/UpvO"
+      "text": "Présidentielle 2027 : le président argentin Javier Milei salue le « phénomène » David Lisnard\n➡️ https://l.leparisien.fr/UpvO",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
     },
     {
       "author_name": "J'SUIS PAS CONTENT TV",
@@ -2727,269 +2733,207 @@
       "author_name": "Le JDD",
       "published_at": "2026-12-02 12:58",
       "text": "Plainte de Jordan Bardella contre Mediapart : une enquête pour faux et usage de faux ouverte https://ow.ly/19wl106KgbB"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Jean Bexon",
-      "published_at": "2026-12-01 12:58",
-      "text": "Marion Lopez vous êtes traitée de raciste et de suprémaciste blanche par vos anciens salariés. \n\nDes accusations, j'en conviens, ridicules et ineptes. \n\nVous ne comprenez pas qu'un jour la dynamique meurtrière antifa pourrait vous viser vous ?\n[Cite @MarionLpz] @WesternMarmot @PaulEsterel Quentin aussi il a cru qu’il gagnait à la course à pied"
     },
     {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-01 12:59",
-      "text": "Espagne : quel avenir pour les 500.000 sans-papiers en cours de régularisation après la victoire de la droite aux législatives ? https://ow.ly/TFMI106K5Wv"
-    },
-    {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-01 12:59",
-      "text": "[Retweet de @BVoltaire] Il y a 110 ans, la mort de saint Charles de Foucauld | Par Arnaud Florac\nIl y a 110 ans mourait Charles de Foucauld, officier devenu ermite, figure éclatante de la sainteté française. \n \nhttps://www.bvoltaire.fr/il-y-a-110-ans-la-mort-de-saint-charles-de-foucauld/"
+      "author_name": "L'Express",
+      "published_at": "2026-12-02 13:00",
+      "text": "Le dirigeant de Nvidia a été longuement interrogé mardi à huis clos par des membres de la Chambre des représentants. Ces élus ont regretté les réponses de Jensen Huang, qui révèlent selon eux une profonde incompréhension des préoccupations de sécurité nationale. ⤵️\n\n✍️"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-01 13:00",
-      "text": "Présidentielle 2027 : Bruno Le Maire n’est « pas candidat » à l’élection... mais continue de défendre son projet https://l.leparisien.fr/IHiC",
+      "published_at": "2026-12-02 13:00",
+      "text": "Les députés américains adoptent une loi forçant l’administration Trump à diffuser tous les documents de l’affaire Epstein\n➡️ https://l.leparisien.fr/h1sm"
+    },
+    {
+      "author_name": "Observatoire de l'immigration et de la démographie",
+      "published_at": "2026-12-02 13:00",
+      "text": "📺 « Depuis l’an 2000, le nombre de nouveaux nés dont les deux parents sont nés en France a baissé de 30% et le nombre des naissances dont les deux parents sont nés hors de l’UE a augmenté 74%. » \n\n@NPM_OID sur L’Heure des Pros @CNEWS ⬇️"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-02 13:00",
+      "text": "Présidentielle 2027 : «Début janvier, c’est à celui qui sera le mieux placé d’y aller», le coup de pression de Christelle Morançais à Édouard Philippe → https://l.lefigaro.fr/0c7I"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-02 13:00",
+      "text": "Le gouvernement britannique souhaite interdire l’achat d’arbalètes. Une décision prise après plusieurs attaques mortelles, mais qui provoque des réactions ironiques sur les réseaux sociaux.\n\nPar @ClementMchrt\n➡️ https://l.lepoint.fr/zWb"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-02 13:00",
+      "text": "Georges Fenech, ancien magistrat, analyse le candidat à l'élection présidentielle, David Lisnard, et le décrit comme «l'image du peuple contre l'élite parisienne» dans #100Frontieres\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Frontières",
+      "published_at": "2026-12-02 13:01",
+      "text": "Javier Milei salue la percée de David Lisnard pour l’élection présidentielle. \n\nLe président Argentin a adoubé le maire de Cannes en valorisant sa vision de l’économie."
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-02 13:01",
+      "text": "Il y a 222 ans, Napoléon était sacré empereur des Français en la cathédrale Notre-Dame de Paris… et un an plus tard jour pour jour, lui et ses hommes triomphaient à Austerlitz. « Vous ne rentrerez dans vos foyers que sous des arcs de triomphe »\n\nhttps://www.fdesouche.com/2026/12/02/il-y-a-222-ans-napoleon-est-sacre-empereur-des-francais-en-la-cathedrale-notre-dame-de-paris-et-un-an-plus-tard-jour-pour-jour-lui-et-ses-hommes-triomphent-a-austerlitz-vous-ne-rent/"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-02 13:04",
+      "text": "Une ancienne avocate parisienne renvoyée aux assises avec son frère pour le meurtre d’un proche handicapé\n➡️ https://l.leparisien.fr/LeJc"
+    },
+    {
+      "author_name": "Ligne Droite • La matinale de RC",
+      "published_at": "2026-12-02 13:05",
+      "text": "💥 \"Sans Monsieur Tapiro, la candidature de David Lisnard ne démarrait pas. C’est Frank Tapiro qui crée le Grogneur et crée une dynamique via les réseaux sociaux.\"\n\n🗣️ @StephanArnaud analyse la stratégie de communication de David Lisnard.\n\n👉 Pour nous soutenir :"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-02 13:06",
+      "text": "« Un pacte avec des démons » : à Toulouse, des messages de haine contre une soirée électro dans une ancienne chapelle\n➡️ https://l.leparisien.fr/cG1q"
+    },
+    {
+      "author_name": "Tocsin",
+      "published_at": "2026-12-02 13:06",
+      "text": "📻 « On a voulu faire entendre la voix des citoyens et on est arrêtés ! » – Kyria\n\n🔗 https://youtu.be/_QRMS8w9qxE\n\n🗣️ @DidierMaisto, @AlexLanglois_, @CochonsLaineux & Diane Protat"
+    },
+    {
+      "author_name": "Radio Courtoisie",
+      "published_at": "2026-12-02 13:07",
+      "text": "📚 Et si vous écriviez à Madame de Sévigné ?\n\nCe mercredi 2 décembre, dans le Libre Journal des cultures et de l’exploration sur Radio Courtoisie, Pascale Maurer vous donne rendez-vous pour parler de l’art de la correspondance et découvrir une idée de jeu à glisser sous le sapin."
+    },
+    {
+      "author_name": "Tocsin",
+      "published_at": "2026-12-02 13:09",
+      "text": "🎙️Un porte-avions, un philosophe et un dîner de cons – le best of politique de la semaine\n\n🔗 https://youtu.be/wPIBtWCG0QQ\n\n🗣️ @Espalungue_r"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-02 13:09",
+      "text": "Dom Pérignon : « On multiplie les expériences pour une viticulture plus adaptée »\n\nPar @Dupont_LePoint https://l.lepoint.fr/DV7"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-02 13:10",
+      "text": "Mort de Warren Buffett : pourquoi le milliardaire a décidé de ne jamais quitter sa maison à 31 000 dollars achetée en 1958\n➡️ https://l.leparisien.fr/43QG",
       "also_by": [
         "Le Parisien | politique"
       ]
     },
     {
-      "author_name": "Observatoire de l'immigration et de la démographie",
-      "published_at": "2026-12-01 13:00",
-      "text": "📺« Les chiffres démontrent que la France est engagée dans un basculement démographique sans précédent dans son histoire. » \n\n@NPM_OID sur L’Heure des Pros @CNEWS ⬇️"
-    },
-    {
-      "author_name": "Tribune Populaire🌐",
-      "published_at": "2026-12-01 13:00",
-      "text": "📂🇫🇷FLASH INFO - Frédéric Vidal, commandant de police, révèle comment il a repéré le téléphone caché de l’avocat de Sarkozy au cours d’une perquisition.\n\nVous ou moi, on fait ça pendant une perquisition, on en prend pour deux ans."
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-01 13:00",
-      "text": "Le chef de l’Otan Mark Rutte met en garde la Russie. →https://l.lefigaro.fr/TVSY"
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-01 13:00",
-      "text": "La star d’Intouchables se croit-elle intouchable ?\n\nTrois mois de prison avec sursis et 2 000 euros d’amende ont été requis contre Omar Sy, poursuivi pour violences, outrage et menaces de mort envers un contrôleur SNCF. \n\nÀ l’origine de cette affaire, une simple demande de"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-01 13:01",
-      "text": "La famille Trogneux est endeuillée ➡️ https://mrf.lu/2WNWc"
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-02 13:12",
+      "text": "🗣️ @StephaneSimon_1 :\"La région la plus criminogène de France, c'est l'Est de la France\" #LaFranceDansTousSesEtats\n\n📻 Suivez le direct sur https://sudradio.fr"
     },
     {
       "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-01 13:02",
-      "text": "[CINÉMA] Un bon petit soldat, la nouvelle pépite immanquable de Stéphane Brizé | Par Pierre Marcellesi\nLe film démontre toute l’hypocrisie managériale sur la question du bien-être au travail… \n \nhttps://www.bvoltaire.fr/cinema-un-bon-petit-soldat-la-nouvelle-pepite-immanquable-de-stephane-brize/"
+      "published_at": "2026-12-02 13:13",
+      "text": "[Retweet de @BVoltaire] Le Home Office s’avère très répressif… contre les arbalètes | Par  @samuel_pinxit\nEn attendant, le scandale des grooming gangs n’est ni purgé ni éclairci. \n \nhttps://www.bvoltaire.fr/le-home-office-savere-tres-repressif-contre-les-arbaletes/"
     },
     {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-01 13:02",
-      "text": "🔴 Léon Marchand sacré sur le 200 m quatre nages aux Mondiaux de natation de Pékin, record du monde battu avec un chrono de 1'46''98 ! ➡️ https://l.leparisien.fr/HfLb"
-    },
-    {
-      "author_name": "Sarah Knafo",
-      "published_at": "2026-12-01 13:02",
-      "text": "Il est d'ailleurs amusant de recevoir ce prix littéraire ici au Sénat, le soir même où, à quelques couloirs de nous, le président Larcher reçoit les prétendants à la primaire de la droite.\n\nRassurez-vous, je ne ferai pas de politique ce soir, d'autant plus que pendant qu'eux"
-    },
-    {
-      "author_name": "Tanguy David",
-      "published_at": "2026-12-01 13:02",
-      "text": "[Retweet de @BFMTV] 🔴 EN DIRECT\nPrésidentielle 2027: Marine Le Pen ira à Rome dimanche pour participer à un événement du parti de Giorgia Meloni\nhttps://l.bfmtv.com/RPJr"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-01 13:02",
-      "text": "Tourcoing (59) : « J’avais faim », se justifie un Syrien de 18 ans condamné pour cambriolage et impliqué dans plusieurs autres affaires à 1 000 km de là, sur la Côte d’Azur  https://www.fdesouche.com/2026/12/01/tourcoing-59-javais-faim-se-justifie-un-syrien-de-18-ans-condamne-pour/"
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-02 13:15",
+      "text": "« Jean-Luc Mélenchon fait son miel de tout ce qui dénigre la France, l’amenuise et la nie, quitte à multiplier les incohérences. »\n@gabriellecluzel sur Face à l’Info (@CNEWS)"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-01 13:04",
-      "text": "🚌 Deux nouveaux voyagistes pour remplacer BlaBlaCar Bus et concurrencer FlixBus\n https://www.sudradio.fr/sud-radio/deux-nouveaux-voyagistes-pour-remplacer-blablacar-bus-et-concurrencer-flixbus"
+      "published_at": "2026-12-02 13:15",
+      "text": "💥🎁 Les fêtes de Noël, source de stress financier pour les 18-34 ans\nhttps://www.sudradio.fr/sud-radio/les-fetes-de-noel-source-de-stress-financier-pour-les-18-34-ans"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-02 13:16",
+      "text": "Un repos bien mérité. ➡️ https://mrf.lu/2W00Y"
+    },
+    {
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-12-02 13:16",
+      "text": "10/2021 Cyril Hanouna : « Moi aussi, j'ai peur. Je m'interroge : je ne me suis pas fait vacciner avant l'été. Pourquoi m'injecter quelque chose dans le corps et prendre un risque alors que tout va bien pour moi. Pour faire repartir l'économie française ? Ce n'est pas un vacciné"
     },
     {
       "author_name": "Ligne Droite • La matinale de RC",
-      "published_at": "2026-12-01 13:06",
-      "text": "💥 \"Jusqu’à quand les Français vont-ils accepter de se faire agresser par des nervis, non pas antifascistes, mais néofascistes, qui se réclament de la gauche et sont protégés par une partie du gouvernement ?\"\n\n🗣️ @ivanrioufol dénonce avec force l’agression, ce week-end, du"
+      "published_at": "2026-12-02 13:17",
+      "text": "💥 \"Quand il s’agira d’aller aux législatives, là, on verra ce qu’est vraiment Nouvelle Énergie, qui sera la nouvelle étiquette de LR. Et vous aurez les mêmes tocards et les mêmes hommes de droite qui ne le sont pas.\"\n\n🗣️ @StephanArnaud dévoile comment David Lisnard aura"
     },
     {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-01 13:06",
-      "text": "[Retweet de @pascalblaise166] @AurelienMarq « effacement  de toute altérité, broyage des races, des peuples, des civilisations et  des cultures en une seule Matière Humaine Indifférenciée, la MHI,  liquéfiée pour les bidons du bidonville global, du bidonmonde. »\n4 février 2020 \n@RenaudCamus"
-    },
-    {
-      "author_name": "Jean Bexon",
-      "published_at": "2026-12-01 13:07",
-      "text": "[Retweet de @jean_bexon] Gallia est omnis divisa in partes tres"
-    },
-    {
-      "author_name": "Thaïs d’Escufon",
-      "published_at": "2026-12-01 13:08",
-      "text": "[Retweet de @Smermesnil1] Three officers and you have the entire ethnic makeup of the French people"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-01 13:09",
-      "text": "Mondiaux petit bassin : or et record du monde pour Léon Marchand sur 200 m quatre nages https://ow.ly/Nebt106K5Xc"
-    },
-    {
-      "author_name": "Thaïs d’Escufon",
-      "published_at": "2026-12-01 13:09",
-      "text": "[Retweet de @JimmyThomist] I believe I have found the platonic ideal of the Gaulic man."
-    },
-    {
-      "author_name": "Florian Philippot",
-      "published_at": "2026-12-01 13:09",
-      "text": "Devant l’Assemblée nationale : inversion totale des valeurs ➡️ les paysans arrêtés alors que les racailles pillent et brûlent tranquille !",
-      "also_by": [
-        "Cercle Aristote"
-      ]
-    },
-    {
-      "author_name": "Le Figaro Culture",
-      "published_at": "2026-12-01 13:10",
-      "text": "Michel Déon : le témoignage exceptionnel d’une époque d’amitiés, de voyages et de lectures https://l.lefigaro.fr/dyAz"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-01 13:10",
-      "text": "Les aliments ultra-transformés (AUT) sont aujourd’hui omniprésents dans le frigo des Français ➡️ https://mrf.lu/2W2sB"
-    },
-    {
-      "author_name": "Florian Philippot",
-      "published_at": "2026-12-01 13:11",
-      "text": "Avec Me Protat l’avocate de Kyria \n\nSituation lunaire !",
-      "also_by": [
-        "Les Patriotes"
-      ]
-    },
-    {
-      "author_name": "Jean-Yves Le Gallou",
-      "published_at": "2026-12-01 13:11",
-      "text": "[Retweet de @EddyCasterman] 🔴 Que faisait Alain Larrea, bâtonnier de l’ordre des avocats du barreau de Bayonne, aux côtés des milices d’extrême gauche qui attaquaient le banquet du @CanonFrancais? \n\nUn avocat, à fortiori un bâtonnier, est un auxiliaire de justice.\n\nIl ne doit donc pas prendre part à un"
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-01 13:12",
-      "text": "Léon Marchand décroche le premier titre mondial de sa carrière en petit bassin. →https://l.lefigaro.fr/Uvqb"
-    },
-    {
-      "author_name": "Jean-Yves Le Gallou",
-      "published_at": "2026-12-01 13:12",
-      "text": "[Retweet de @_polemia] Pour l'historien David Engels, nous ne réussissons pas à faire aimer notre civilisation aux immigrés parce que beaucoup d'Européens la méconnaissent ou la détestent eux-mêmes. Il faut recréer une majorité attachée à notre patrimoine, à notre musique, à notre pensée et à notre",
-      "also_by": [
-        "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱"
-      ]
-    },
-    {
-      "author_name": "Thaïs d’Escufon",
-      "published_at": "2026-12-01 13:12",
-      "text": "[Retweet de @francispouliot_] Le normand \nLe breton\nLe franc"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-01 13:13",
-      "text": "VIH : les personnes porteuses du virus victime d’une sérophobie persistante en France\n➡️ https://l.leparisien.fr/2lVI"
-    },
-    {
-      "author_name": "CourrierDesStratèges",
-      "published_at": "2026-12-01 13:13",
-      "text": "‼️\nhttps://x.com/FT/status/2127705511235555435?a=lhkDCu0vyum1Rh22UyU&s=20\n[Cite @FT] Ford to end German car production after 100-year history https://ft.trib.al/V9m976X"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-01 13:15",
-      "text": "Une recherche de longue haleine ➡️ https://mrf.lu/2W2z7"
-    },
-    {
-      "author_name": "Gouvernement",
-      "published_at": "2026-12-01 13:16",
-      "text": "[Retweet de @Elysee] EN DIRECT | Commémoration du 110e anniversaire de la bataille de Verdun. https://x.com/i/broadcasts/2POgbMaAvvVJyK",
-      "also_by": [
-        "Ministère des Armées et des Anciens combattants"
-      ]
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-02 13:17",
+      "text": "🗣️ @StephaneSimon_1 :\"La société influence le crime, mais le crime va être le déclencheur de projets de loi et de grandes discussions\" #LaFranceDansTousSesEtats\n\n📻 Suivez le direct sur https://sudradio.fr"
     },
     {
       "author_name": "Radio Courtoisie",
-      "published_at": "2026-12-01 13:16",
-      "text": "🎙️ SOCIÉTÉ, SÉCURITÉ & ORDRE PUBLIC\n\n« Guérilla urbaine : ils veulent le chaos, nous perdons le territoire » : le cri d'alarme de @le_jarl chez Jean-Étienne Pauzat !\n\n🚨 🚨 Au sommaire :\n\n• Ensauvagement & tactiques : De la délinquance à la logique de guérilla dans les cités."
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-01 13:17",
-      "text": "🗣🍽️ Les prochains banquets du Canon français affichent complet malgré la polémique\nhttps://www.sudradio.fr/sud-radio/les-prochains-banquets-du-canon-francais-affichent-complet-malgre-la-polemique"
-    },
-    {
-      "author_name": "Thaïs d’Escufon",
-      "published_at": "2026-12-01 13:17",
-      "text": "[Retweet de @lockhardien] Nous revenons sur nos anciens standards, nature is healing"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-01 13:17",
-      "text": "Incendie criminel d’un lycée de Salon-de-Provence : condamné à 18 mois de prison ferme, le prévenu plaide l’« influence des réseaux sociaux »\n➡️ https://l.leparisien.fr/AAXS"
-    },
-    {
-      "author_name": "LCP",
-      "published_at": "2026-12-01 13:18",
-      "text": ".@BeatriceBellay sur Teddy Riner: \"J'ai dit dans un élan peut-être antillais [...] que j'étais prête à lui donner un parrainage.\" Toutefois, \"ce n'est pas une candidature qui correspond à mes valeurs\", dit-elle. Quant à sa campagne, \"c'est gaffe sur gaffe\"."
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-01 13:19",
-      "text": "Propos d'Éric Dupond-Moretti sur l'immigration : l'ancien garde des Sceaux «ouvre enfin les yeux», se réjouit un auditeur https://ow.ly/uKNg106K5XE"
-    },
-    {
-      "author_name": "Ligne Droite • La matinale de RC",
-      "published_at": "2026-12-01 13:19",
-      "text": "💥 \"Vox prône une ligne très dure en matière d’immigration : remigration systématique de tous les délinquants étrangers, en situation irrégulière ou non.\"\n\n🗣️ @MeriadecRaffray, rédacteur en chef de VA Monde, décrypte le retour au pouvoir de la droite en Espagne et le programme de"
+      "published_at": "2026-12-02 13:18",
+      "text": "https://x.com/i/broadcasts/2ZBWPkpmWVXnrm"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-01 13:20",
-      "text": "Les Championnats du monde de natation en petit bassin se tiennent jusqu’au dimanche 6 décembre à Pékin ➡️ https://mrf.lu/2W2mw"
+      "published_at": "2026-12-02 13:18",
+      "text": "Un sacristain roué de coups dans une église, l'analyse du psychiatre Gilles-Marie Valet dans #PoliceJustice24H\n\nToute l'info est à retrouver sur https://cnews.fr"
     },
     {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-01 13:21",
-      "text": "Fabien Roussel: « L'immigration est utilisée pour peser sur le coût du travail », « Cette vision utilitariste je la refuse »\n\n« Certains disent qu'il faut les renvoyer dans leurs pays, mais par contre ils sont bien contents quand ils les servent dans les restaurants ou apportent"
+      "author_name": "Institut ILIADE",
+      "published_at": "2026-12-02 13:20",
+      "text": "Pourquoi les Celtes font-ils débat ? avec Anne Lehoërff\n\nLes Celtes occupent une place singulière dans notre imaginaire : ils nous semblent à la fois familiers, tout en étant entourés de mystères et de controverses. Mais que recouvre exactement ce nom ? Un ensemble de peuples,"
     },
     {
       "author_name": "Jean Bexon",
-      "published_at": "2026-12-01 13:22",
-      "text": "Sur le réseau des losers (bluesky), iels sont persuadés qu'il y a eu un hommage national pour Quentin aux Invalides. \n\n1 \"blousque\" sur deux mentionne Quentin. \n\nIls sont ravagés."
+      "published_at": "2026-12-02 13:21",
+      "text": "[Retweet de @jean_bexon] DOCUMENT BV | La police technique et scientifique de Lyon a bien procédé à des prélévements ADN 🧬. \n\nLes enquêteurs armés d'écouvillons et en tenue d'hygiène ont récupéré les traces biologiques.\n\nÀ l'aide des vidéos surveillance 📸, ils ont repéré là où les militants"
     },
     {
-      "author_name": "Polémia",
-      "published_at": "2026-12-01 13:22",
-      "text": "🔒 L’Arcom vient de mettre en demeure Meta, Telegram et X de bloquer en France les comptes de médias et de personnalités russes. Après les chaînes et 54 sites, les réseaux sociaux !\n\nL’Arcom a annoncé cette mise en demeure lundi 30 novembre, en s’appuyant sur les pouvoirs que lui"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-01 13:23",
-      "text": "Fusillade mortelle dans le Doubs : un homme de 26 ans, soupçonné d’être le tireur, et sa compagne de 28 ans, interpellés\n➡️ https://l.leparisien.fr/1RUR"
-    },
-    {
-      "author_name": "Sarah Knafo",
-      "published_at": "2026-12-01 13:25",
-      "text": "[Retweet de @ZemmourEric] On me disait extrême ?\n\n79 % des Français veulent que l'État maîtrise l'immigration, 61 % la fin du droit du sol, 67 % l'expulsion de tous les clandestins, 71 % pour ne plus renouveler le titre de séjour d'un étranger qui menace l'ordre public (Ifop).\n\nCe n'est pas l'extrêmisme,"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-01 13:26",
-      "text": "🗣️ Alex Jordanov, journaliste d’investigation :\"Les policiers de terrain travaillent très bien, mais c’est toujours tout en haut, au dernier étage, que l’incompétence règne\" #LaFranceDansTousSesEtats\n\n📻 Suivez le direct sur https://sudradio.fr"
+      "author_name": "Occidentis",
+      "published_at": "2026-12-02 13:21",
+      "text": "🚨⚡️ Le parquet annonce l’ouverture d’une enquête à la suite de la plainte déposée par Jordan Bardella contre Mediapart pour faux et usage de faux. (AFP)"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-01 13:26",
-      "text": "«Je n'ai pas à payer les pots cassés de l'incurie de l'État», lance le maire de Béziers Robert Ménard, jugé pour avoir refusé de marier un Algérien sous OQTF\n\nToute l'info est à retrouver sur https://cnews.fr"
+      "published_at": "2026-12-02 13:21",
+      "text": "Des enfants sèment le chaos dans un village du Var, le maire de Besse-sur-Issole est dépassé dans #PoliceJustice24H\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Agence France-Presse",
+      "published_at": "2026-12-02 13:21",
+      "text": "🇨🇱 Chili : 14 sportifs français ont été arrêtés pour être entrés illégalement sur la colline sacrée du Géant de Tarapacá, un site archéologique protégé dans le désert d'Atacama. Ils doivent comparaître mercredi devant la justice pour détérioration d'un monument national ⤵️"
+    },
+    {
+      "author_name": "Observatoire du journalisme (Ojim)",
+      "published_at": "2026-12-02 13:22",
+      "text": "🚨ALERTE | En réponse à l'action de Reporters sans frontières contre CNews, @CercleDL saisit l'ARCOM et demande la SUSPENSION de France Inter et France Info pour manquement au pluralisme."
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-02 13:22",
+      "text": "Royaume-Uni : un sixième homme inculpé pour l'incendie d'ambulances de la communauté juive https://ow.ly/oHjN106Kgek"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-02 13:23",
+      "text": "Présidentielle 2027 : « Je le soutiens, mais… » Édouard Philippe bientôt lâché par la vice-présidente de son parti Horizons pour David Lisnard ? https://l.leparisien.fr/43Qm"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-02 13:23",
+      "text": "🔴 Les « Epstein files » bientôt diffusés dans leur intégralité ?\nhttps://www.sudradio.fr/politique/les-epstein-files-bientot-diffuses-dans-leur-integralite"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-02 13:23",
+      "text": "Pierre-Henri Bovis, avocat pénaliste, analyse les images de l'agression d'un sacristain dans l’église de Notre-Dame de la Chapelle.à Bruxelles et déplore que «la transgression du sacré est manifeste» dans #PoliceJustice24H"
     },
     {
       "author_name": "Le Point",
-      "published_at": "2026-12-01 13:26",
-      "text": "La Bretonne a été jugée coupable d’association de malfaiteurs terroriste criminelle pour avoir rejoint par deux fois l’État islamique en Syrie, et en avoir notamment fait la propagande.\n\nPar @S__Buisson\n➡️ https://l.lepoint.fr/FZi"
+      "published_at": "2026-12-02 13:24",
+      "text": "« Je faisais confiance » : au procès Saint-Genès, la culpabilité d’une mère face aux défaillances de l’école https://l.lepoint.fr/v4P"
     },
+    {
+      "author_name": "Ligne Droite • La matinale de RC",
+      "published_at": "2026-12-02 13:24",
+      "text": "[Retweet de @louiselzeu] ⬇️⬇️⬇️ d’utilité publique"
+    },
+    {
+      "author_name": "Kontre Kulture",
+      "published_at": "2026-12-02 13:27",
+      "text": "🎁 Cette année, Kontre Kulture a réuni ses livres en six coffrets de Noël\n\nDes récits fondateurs de l’Europe aux grilles de lecture de l’actualité, chacun rassemble des titres qui se répondent — à prix nettement réduit.\n\n👉🏻 Les coffrets de Noël https://kontrekulture.com/categorie-produit/coffrets-de-noel"
+    }
+  ],
+  "context": [
     {
       "author_name": "Radio Courtoisie",
       "published_at": "2026-12-01 13:28",
@@ -3218,6 +3162,11 @@
     {
       "author_name": "Les Patriotes",
       "published_at": "2026-12-01 13:51",
+      "text": "[Retweet de @f_philippot] Avec Me Protat l’avocate de Kyria \n\nSituation lunaire !"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-01 13:51",
       "text": "[Retweet de @f_philippot] Et dire que ces neuneus tyrannoïdes sont chargés de voter les lois : ça fait peur !"
     },
     {
@@ -3249,6 +3198,11 @@
       "author_name": "Cercle Aristote",
       "published_at": "2026-12-01 13:56",
       "text": "[Retweet de @Diane_Lagrange] Au rassemblement de la fin de La Marche à Suivre de @LaTableDeGaya. Hallucinant dispositif policier par rapport aux manifestants, ambiance baba cool bon enfant… la police a donné l’ordre de disperser et escorté les participants jusqu’au boulevard Saint Germain, je suis partie"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-01 13:57",
+      "text": "[Retweet de @f_philippot] Devant l’Assemblée nationale : inversion totale des valeurs ➡️ les paysans arrêtés alors que les racailles pillent et brûlent tranquille !"
     },
     {
       "author_name": "Jean-Yves Le Gallou",
@@ -3631,6 +3585,11 @@
       "text": "\"Congé climatique\": \"Une nouvelle entrave au travail, aux entrepreneurs et une consécration de l'absentéisme\", cingle @Tache_Emmanuel au sujet de la proposition défendue par le groupe Écologiste et social"
     },
     {
+      "author_name": "Ministère des Armées et des Anciens combattants",
+      "published_at": "2026-12-01 14:31",
+      "text": "[Retweet de @Elysee] EN DIRECT | Commémoration du 110e anniversaire de la bataille de Verdun. https://x.com/i/broadcasts/2POgbMaAvvVJyK"
+    },
+    {
       "author_name": "Collectif Némésis",
       "published_at": "2026-12-01 14:32",
       "text": "UNE FEMME VICTIME D'UNE AGRESSION D'UNE RARE VIOLENCE À VIERZON"
@@ -3895,6 +3854,11 @@
       "author_name": "Boulevard Voltaire",
       "published_at": "2026-12-01 14:54",
       "text": "[BRÈVE] Lyon : une nouvelle journaliste de BFMTV agressée | Par Boulevard Voltaire\nLes faits se sont déroulés près de deux semaines après une première agression d’une équipe de BFMTV à Lyon. \n \nhttps://www.bvoltaire.fr/breve-lyon-une-nouvelle-journaliste-de-bfmtv-agressee/"
+    },
+    {
+      "author_name": "Jean Bexon",
+      "published_at": "2026-12-01 14:54",
+      "text": "[Retweet de @jean_bexon] Sur le réseau des losers (bluesky), iels sont persuadés qu'il y a eu un hommage national pour Quentin aux Invalides. \n\n1 \"blousque\" sur deux mentionne Quentin. \n\nIls sont ravagés."
     },
     {
       "author_name": "Fdesouche.com est une revue de presse",
@@ -7381,6 +7345,11 @@
       "text": "[Retweet de @harddis61809291] Un grand plaisir de revoir François Asselineau chez Thinkerview ! \nSortie de l'Union Européenne ou la mort ? [EN DIRECT] https://www.youtube.com/live/dePAn-neqbw?si=7AsDlqXFVQDuC0mW"
     },
     {
+      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
+      "published_at": "2026-12-01 19:50",
+      "text": "[Retweet de @_polemia] Pour l'historien David Engels, nous ne réussissons pas à faire aimer notre civilisation aux immigrés parce que beaucoup d'Européens la méconnaissent ou la détestent eux-mêmes. Il faut recréer une majorité attachée à notre patrimoine, à notre musique, à notre pensée et à notre"
+    },
+    {
       "author_name": "CNEWS",
       "published_at": "2026-12-01 19:50",
       "text": "[Retweet de @CNEWS_Sport] Sho Sekihara comptait 14 victoires pour 6 défaites en carrière ➡️ https://mrf.lu/2WxRh"
@@ -8845,6 +8814,11 @@
       "author_name": "Le Parisien",
       "published_at": "2026-12-02 03:52",
       "text": "« Un entrepôt humain » : record de détenus dans les prisons françaises, débordées par la surpopulation carcérale\n➡️ https://l.leparisien.fr/C5TG"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-02 04:07",
+      "text": "Fusillade mortelle dans le Doubs : un homme de 26 ans, soupçonné d’être le tireur, et sa compagne de 28 ans, interpellés\n➡️ https://l.leparisien.fr/cG1z"
     },
     {
       "author_name": "Régis Le Sommier",
