@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-02 06:25",
-  "period": "du 2026-12-01 06:25 au 2026-12-02 06:25",
-  "new_period": "du 2026-12-01 20:00 au 2026-12-02 06:25",
-  "context_period": "du 2026-12-01 06:25 au 2026-12-01 20:00",
+  "generated_at": "2026-12-02 06:55",
+  "period": "du 2026-12-01 06:55 au 2026-12-02 06:55",
+  "new_period": "du 2026-12-01 20:00 au 2026-12-02 06:55",
+  "context_period": "du 2026-12-01 06:55 au 2026-12-01 20:00",
   "coverage_complete": false,
-  "new_count": 307,
-  "context_count": 1546,
-  "duplicates_merged": 139,
+  "new_count": 322,
+  "context_count": 1534,
+  "duplicates_merged": 140,
   "empty_removed": 10,
   "new": [
     {
@@ -1650,69 +1650,87 @@
       "author_name": "Le Point",
       "published_at": "2026-12-02 06:23",
       "text": "FOG – David Lisnard est-il une bulle ?\n\n🖋️ L'ÉDITO de @fogiesbert https://l.lepoint.fr/B3t"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-01 06:30",
-      "text": "Éric Ciotti adresse une «pensée amicale sincère» à l’ancien président condamné à cinq ans de prison → https://l.lefigaro.fr/nHpK"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-01 06:31",
-      "text": "🚨Prochain match à huis-clos pour l'OM en Ligue Europa !\n\nOn connaît les sanctions après les incidents survenus en tribune lors de la rencontre face au Levski Sofia\n\nhttps://www.sudradio.fr/sport-rugby/sport/ligue-europa-om-celta-vigo-a-huis-clos-apres-les-incidents-contre-le-levski-sofia-uefa"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-01 06:33",
-      "text": "« La maison commune est salie » : sur l’île d’Oléron, consternation avant le procès d’un maire pour violences sur des femmes de son entourage\n➡️ https://l.leparisien.fr/dYR8"
-    },
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-01 06:34",
-      "text": "[Retweet de @AMK_Mapping_] A journalist for Israeli Channel 12 accidentally forwarded messages detailing Israeli strikes against Iran into the Israeli Knesset Spokesperson's Office WhatsApp channel.\n\nThe messages, which were hastily deleted afterwards, outlined planned Israeli attacks on Iranian nuclear"
-    },
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-01 06:35",
-      "text": "[Retweet de @jaredkushner] Very positive discussions today, building on the extensive work our teams have been doing together over the past several months. \n\nWe have had an intense and serious exchange of ideas but as we define details, we are moving closer to a shared vision of a stable postwar security"
-    },
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-01 06:35",
-      "text": "[Retweet de @MarioNawfal] 🇺🇦 Most Ukrainians are done with this war: 66% told Gallup they want a negotiated end as soon as possible\n\nBack in 2024, Dimitri Lascaris predicted Ukraine's army would collapse. He owns it now:\n\n\"I'm very impressed by the resilience. I was wrong in 2024. I should not have"
+      "published_at": "2026-12-02 06:29",
+      "text": "🔴@Menard_off condamné à 10 000€ d'amende et un an d'inéligibilité pour avoir refusé de marier un Algérien sous OQTF\n\n👉Faut-il changer la loi pour permettre aux maires de le faire ? \n\n📻Vos réactions seront reprises dans le #GrandMatin de 7h à 10h"
     },
     {
       "author_name": "Europe 1",
-      "published_at": "2026-12-01 06:36",
-      "text": "Les négociations annuelles entre industriels de l'agroalimentaire et distributeurs s'annoncent encore une fois tendues https://ow.ly/GsCB106K4lp"
+      "published_at": "2026-12-02 06:30",
+      "text": "Présidentielle 2027 : Édouard Philippe mise-t-il sur l'hypothèse d'une non-participation du RN ? https://ow.ly/tWYL106Kf24"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-02 06:30",
+      "text": "Davantage de garçons dans les universités. →\nhttps://l.lefigaro.fr/EmgK"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-01 06:42",
-      "text": "🍾Insolite : des bouteilles de vins vieilles de 300 à 400 ans découvertes en Bretagne ! \n\n🗣️Michel de Grave (propriétaire du château) : \"On les a trouvées en creusant, on va les mettre aux enchères\" #PetitMatin\n\n📻https://www.sudradio.fr/"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-01 06:46",
-      "text": "L'organisation d'une primaire reste compromise  https://mrf.lu/294_R"
-    },
-    {
-      "author_name": "Médias-Presse-Info",
-      "published_at": "2026-12-01 06:50",
-      "text": "⛪ Revivez le puissant sermon du Révérend Père Joseph d'Avallon pour le 800e anniversaire du sacre de saint Louis à Reims. Plongez au cœur de cette commémoration historique ! \n\n#sacredereims #saintlouis #tradition https://www.medias-presse.info/sacre-de-saint-louis-sermon-du-reverend-pere-joseph/254724/"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-01 06:53",
-      "text": "✈️🐕 Noël 2026 : Comment prendre l'avion avec son animal de compagnie ?\n\n🗣️\"Utiliser le zylkène, c'est sans ordonnance\", les explications d'Anne-Laure Brami, vétérinaire #PetitMatin\n\n☎️Posez lui vos questions sur vos animaux au 0826 300 300 \n📻https://www.sudradio.fr/"
+      "published_at": "2026-12-02 06:33",
+      "text": "🚨 Un retour d'Emmanuel Macron à l'Élysée en 2032 ? Il \"ne dit pas non\" !\n\nhttps://www.sudradio.fr/societe/retour-a-lelysee-macron-ne-dit-pas-non-sans-savoir-sil-sera-la-bonne-personne-au-bon-moment"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-01 06:55",
-      "text": "Jean-Michel Trogneux, frère de Brigitte Macron, est mort à l’âge de 81 ans\n➡️ https://l.leparisien.fr/AAXI"
+      "published_at": "2026-12-02 06:34",
+      "text": "« Je regrette d’avoir fait ces études » : Lotfi, jeune graphiste désabusé face à l’essor de l’IA\n➡️ https://l.leparisien.fr/qu4W"
     },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-02 06:35",
+      "text": "Warren Buffett meurt à 96 ans, le monde de la finance en deuil https://ow.ly/1E83106Kf2n"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-02 06:40",
+      "text": "«Gaffe sur gaffe» : anatomie d'un début de campagne (très) compliqué pour Teddy Riner https://ow.ly/CMGv106Kf2S"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-02 06:41",
+      "text": "Emmanuel Macron n’a pas fermé la porte à une nouvelle candidature à l'Élysée https://mrf.lu/2W3HX"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-02 06:44",
+      "text": "💥 Une association demande le retrait d'une crèche de Noël en mairie : \"c'est lamentable\"\n\n🗣️ Guillaume Taddio (maire RN de Bédarrides) : \"Ils prennent le bouclier de la laïcité pour faire disparaître toutes nos traditions\" #PetitMatin \n\n📻 https://www.sudradio.fr/"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-02 06:45",
+      "text": "« Naïveté, aveuglement », don suspicieux à Donald Trump… Ce qu’il faut retenir de l’audition du PDG de Nvidia devant le Congrès des États-Unis\n➡️ https://l.leparisien.fr/C5Tm",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-02 06:51",
+      "text": "« On n’imagine pas ça à 30 ans » : Coralie a perdu son conjoint, Mathieu, d’un cancer du cerveau très agressif\n➡️ https://l.leparisien.fr/aCdY"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-02 06:51",
+      "text": "Silencieuses, invisibles, les mines marines comptent parmi les armes les plus redoutables de la guerre navale  https://mrf.lu/2W3_j"
+    },
+    {
+      "author_name": "Dreuz",
+      "published_at": "2026-12-02 06:52",
+      "text": "Warren Buffett a prouvé qu'avaler des McDonald's et cinq Coca par jour ne tue pas ; \nIl a prouvé également qu'on peut devenir le plus grand philanthrope au monde (158 milliards de dons pour les pauvres), sans jamais comprendre l'art culinaire.\n\nQu'il repose en paix."
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-02 06:55",
+      "text": "Affaire libyenne : un policier charge Nicolas Sarkozy dans un livre en dépit du secret professionnel https://ow.ly/2yiy106Kf4l"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-02 06:55",
+      "text": "💻 Est-il important de savoir \"réseauter\" pour réussir professionnellement ?\n\n🗣️ \"Le réseau c'est donnant-donnant, les petits coups de main restent en mémoire\", les explications de @pymtwit, expert travail #PetitMatin\n\n📻 https://www.sudradio.fr/"
+    }
+  ],
+  "context": [
     {
       "author_name": "CNEWS",
       "published_at": "2026-12-01 06:59",
