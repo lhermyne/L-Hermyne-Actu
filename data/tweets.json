@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-02T04:19:29.266Z",
+  "updated_at": "2026-12-02T04:25:33.870Z",
   "window_hours": 24,
-  "window_start": "2026-12-01T04:19:29.266Z",
+  "window_start": "2026-12-01T04:25:33.870Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -13,8 +13,34 @@
       "minutes": 4
     }
   ],
-  "count": 1999,
+  "count": 2001,
   "tweets": [
+    {
+      "id": "2127982459862065301",
+      "created_at": "2026-12-02T04:25:29.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "Milliardaire aux goûts simples, critique de Donald Trump : qui était Warren Buffett, cet investisseur de génie mort à l’âge de 96 ans ?\n➡️ https://l.leparisien.fr/7WwN",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2127982459862065301"
+    },
+    {
+      "id": "2127981206205567146",
+      "created_at": "2026-12-02T04:20:30.000Z",
+      "author": "alainpaulweber",
+      "author_name": "Alain Weber",
+      "type": "quote",
+      "text": "Encore et toujours la droite la plus bête du monde !\n\nCe spectacle est proprement navrant.\n\nCe sont des combats de coqs, ou plutôt d’égos… alors que la seule chose qui devrait les animer est l’intérêt de la France.\n\nOn notera que les 2 anciens premiers ministre de Macron sont",
+      "retweeted_author": null,
+      "quoted_author": "24hPujadas",
+      "quoted_text": "📢 « Droite : un dîner, cinq égos, zéro accord », le parti pris de notre éditorialiste politique Ruth Elkrief @ruthelkrief\n\n« Conclusion : il n’y a pas de terrain commun pour trouver, in fine, un seul candidat. »\n\n#24hPujadas #LCI #Larcher #Primaire #Lisnard #Philippe #Attal",
+      "lang": "fr",
+      "url": "https://x.com/alainpaulweber/status/2127981206205567146"
+    },
     {
       "id": "2127978874780746005",
       "created_at": "2026-12-02T04:11:14.000Z",
