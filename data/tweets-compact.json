@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-03 00:04",
-  "period": "du 2026-12-02 00:04 au 2026-12-03 00:04",
-  "new_period": "du 2026-12-02 20:00 au 2026-12-03 00:04",
-  "context_period": "du 2026-12-02 00:04 au 2026-12-02 20:00",
+  "generated_at": "2026-12-03 00:34",
+  "period": "du 2026-12-02 00:34 au 2026-12-03 00:34",
+  "new_period": "du 2026-12-02 20:00 au 2026-12-03 00:34",
+  "context_period": "du 2026-12-02 00:34 au 2026-12-02 20:00",
   "coverage_complete": false,
-  "new_count": 255,
-  "context_count": 1459,
-  "duplicates_merged": 129,
+  "new_count": 266,
+  "context_count": 1442,
+  "duplicates_merged": 126,
   "empty_removed": 5,
   "new": [
     {
@@ -1289,7 +1289,10 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-03 00:00",
-      "text": "États-Unis : un Salvadorien arrêté par la police de l’immigration après avoir gagné 1 million de dollars au loto\n➡️ https://l.leparisien.fr/fqIV"
+      "text": "États-Unis : un Salvadorien arrêté par la police de l’immigration après avoir gagné 1 million de dollars au loto\n➡️ https://l.leparisien.fr/fqIV",
+      "also_by": [
+        "Le Parisien"
+      ]
     },
     {
       "author_name": "Le Figaro",
@@ -1300,117 +1303,68 @@
       "author_name": "Le Parisien",
       "published_at": "2026-12-03 00:04",
       "text": "Présidentielle 2027 : « Un coup de poignard », l’accord Mélenchon-Tondelier menace les sièges à l’Assemblée des « purgés » de LFI https://l.leparisien.fr/tQ6I"
+    },
+    {
+      "author_name": "Le Jarl",
+      "published_at": "2026-12-03 00:06",
+      "text": "« Le RN doit gagner pour le symbole… » \nC’est sûr que là le symbole envoyé sera extrêmement clair. \nLa fin de la récré ?\n[Cite @Le_Crapaud47] @janvinz Le RN doit gagner. Pas parce que je pense qu’il sauvera le pays avec son programme, mais pour le symbole. Que tu le veuilles ou non, dans la tête des gens qui ne passent pas leurs journées sur X comme nous, le RN, c’est le parti du ras-le-bol et le parti anti-immigration. Le fait"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-03 00:06",
+      "text": "De Beers ose le diamant sans facettes https://l.lepoint.fr/gpl"
+    },
+    {
+      "author_name": "Tribune Populaire🌐",
+      "published_at": "2026-12-03 00:09",
+      "text": "📱🇷🇺 FLASH INFO - Pavel Durov, le PDG de Telegram, annonce une nouvelle fonctionnalité intégrée à l'application nommée Newsfeed. \n\nElle semble concurrencer X et se présente sous la forme d'un onglet dédié regroupant les contenus des chaînes suivies ainsi qu'une section « Pour"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-03 00:22",
+      "text": "Test sur l’embryon : la France va-t-elle enfin rattraper ses voisins ?\n\nPar @Heloiserambert @CarolineTourbe https://l.lepoint.fr/FOh"
+    },
+    {
+      "author_name": "Alain Weber",
+      "published_at": "2026-12-03 00:26",
+      "text": "Toujours Ceuta, cela fait tellement plaisir de voir que l’ordre peut se rétablir extrêmement rapidement !\n\nLes élections étaient dimanche, lundi matin, les premières remigration commençaient…"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-03 00:30",
+      "text": "Selon nos informations, les autorités planchent depuis plusieurs mois sur la création d’une Brigade de répression de l’action violente motorisée, plus connue sous le nom de « Brav-M », à Marseille. \nhttps://l.lefigaro.fr/GhI0"
+    },
+    {
+      "author_name": "Tribune Populaire🌐",
+      "published_at": "2026-12-03 00:30",
+      "text": "🚨💻 ALERTE - La NSA recommande à TOUTES les organisations de migrer vers des techniques de cryptographie post-quantique.\n\nLa NSA vient de publier il y a quelques heures Le communiqué de presse suivant :\n\n« Des entreprises de pointe en intelligence artificielle (Frontier AI) ont"
+    },
+    {
+      "author_name": "ThinkerView",
+      "published_at": "2026-12-03 00:31",
+      "text": "[Retweet de @Elo_Dvt87] Pas un mot à retirer à cette juste sidération de Fabrice Arfi face au naufrage politico-médiatique autour de l’affaire Sarkozy !\n\nIl est temps de se réveiller en effet !"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-03 00:31",
+      "text": "Présidentielle 2027 : « Jamais nous n’avons été aussi faibles »… Le camp d’Édouard Philippe se fissure https://l.leparisien.fr/TEQv"
+    },
+    {
+      "author_name": "Marion Maréchal",
+      "published_at": "2026-12-03 00:31",
+      "text": "[Retweet de @JonathanGery_AN] Belle soirée hier soir à l’Assemblée nationale autour du Beaujolais nouveau, pour mettre à l’honneur les vins et les terroirs de ma région et de l’Ain !\n\nUn honneur d’accueillir @MarionMarechal , intronisée aux côtés des députés @WEBERFrederic1 et @Marc_Chavent \n\n#beaujolais #rn"
+    },
+    {
+      "author_name": "Jean Bexon",
+      "published_at": "2026-12-03 00:32",
+      "text": "Opinion personnelle - je trouve qu'il n'y a rien de plus con que des dissolutions.\n[Cite @Frontieresmedia] 🚨 ALERTE - Le ministère de l'Intérieur a engagé une PROCÉDURE de DISSOLUTION à l'encontre de l'organisation d’extrême gauche : Unité communiste.\n\nLe groupuscule est accusé de ⤵️\n\n👉 Liens avec des groupes dissous.\n👉 Appels à la lutte armée.\n👉 Apologie de l'émeute et du"
     }
   ],
   "context": [
     {
-      "author_name": "ThinkerView",
-      "published_at": "2026-12-02 00:05",
-      "text": "[Retweet de @audelorriaux] Des jeunes de la cité de la Grande Borne ont passé des années en prison pour rien, à la suite de faux fabriqués par des policiers, mais la justice demande... qu’il n’y ait aucune poursuite contre les policiers https://www.mediapart.fr/journal/france/261126/innocents-de-viry-chatillon-le-parquet-reconnait-que-les-policiers-ont-redige-de-faux-proces-verbaux-mais"
-    },
-    {
-      "author_name": "Observatoire de l'immigration et de la démographie",
-      "published_at": "2026-12-02 00:05",
-      "text": "[Retweet de @CharlesAslangul] 🇫🇷Passionnante conférence ce soir à Bry-sur-Marne de @NPM_OID dernières @ObservatoireID sur l’immigration, ses mythes et réalités, et les mesures à prendre pour enrayer la dynamique folle des dernières décennies. \n\n📍70% des Français sont pour réduire fortement l’immigration. Il"
-    },
-    {
-      "author_name": "Actu & Politique",
-      "published_at": "2026-12-02 00:09",
-      "text": "⚫️ FLASH - L’homme d’affaire américain Warren Buffett est mort à l’âge de 96 ans. (CNN)"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-02 00:10",
-      "text": "Mexique : une voiture piégée explose dans le bastion du narcotrafic de Zacatecas, le cartel de Jalisco soupçonné\n➡️ https://l.leparisien.fr/1RUF"
-    },
-    {
       "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-02 00:10",
-      "text": "Grenoble met fin à son jumelage avec la ville israélienne de Rehovot en raison de la « gravité des crimes commis à Gaza »\n➡️ https://l.leparisien.fr/9F5v",
-      "also_by": [
-        "Le Parisien"
-      ]
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-02 00:10",
-      "text": "[Retweet de @Grogneur] Merci à @Valeurs de m’avoir accordé ma première interview !"
-    },
-    {
-      "author_name": "Jean-Yves Le Gallou",
-      "published_at": "2026-12-02 00:11",
-      "text": "Cette histoire de fanzine d’ultra a 30 ans, @LaureLavalette Tout cela est bien secondaire  au regard des problèmes immenses de la France aujourd’hui : dette, effondrement scolaire, insécurité hors de contrôle, #GrandRemplacement : ne les laissez pas voler la présidentielle !\n[Cite @LaureLavalette] Il y a 30 ans, j’ai laissé passer des écrits et un dessin degueulasses dans un fanzine étudiant. Je ne les cautionne pas. C’était une erreur, une négligence de jeunesse, et je présente mes excuses à ceux qui ont été heurté."
-    },
-    {
-      "author_name": "Jean-Yves Le Gallou",
-      "published_at": "2026-12-02 00:11",
-      "text": "[Retweet de @noellelenoir] Affaire @Menard_off selon @Conseil_constit decision 93-325 DC du 13/08/1993 « la liberté du mariage» y compris des #etrangers  doit « être conciliée avec la sauvegarde de l'ordre public »; or cette sauvegarde n’est pas assurée par un #OQTF resté illégalement sur le territoire!"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-02 00:12",
-      "text": "Comment « décoiffer » Simone de Beauvoir et l'offrir à un nouveau public ? \n\nLauréates du Prix Wolinski 2026, les réalisatrices et autrices Valérie Urrea et Nathalie Masduraud racontent la genèse de la BD « Beauvoir Made in America », dessinée par Lisa Chetteau et publiée chez"
-    },
-    {
-      "author_name": "Jean-Yves Le Gallou",
-      "published_at": "2026-12-02 00:13",
-      "text": "[Retweet de @mvalet_officiel] Sur BFMTV, j’ai eu le malheur d’évoquer la mort de Quentin Deranque, et là, ça a mis la gauche et l’extrême gauche en sueur.\n\nBanaliser la mort d’un gamin de 23 ans au prétexte qu’il aurait été néonazi, c’est à vomir : je persiste et je signe.\n\nUn député PS m’apostrophe en ces"
-    },
-    {
-      "author_name": "Jean-Yves Le Gallou",
-      "published_at": "2026-12-02 00:13",
-      "text": "[Retweet de @LierdeXavier] Libéral en peau de lapin, Lisnard est amoureux des règlements tatillons, des indicateurs de gestion, des normes mesquines, des contrôles de conformité, des formulaires, du reporting et du flicage… En un mot, comme tous les prétendus libéraux qui n'ont jamais créé d'entreprise,"
-    },
-    {
-      "author_name": "Jon De Lorraine",
-      "published_at": "2026-12-02 00:14",
-      "text": "🔴🇺🇸 ALERTE INFO — Warren Buffett, milliardaire américain et figure emblématique de l’investissement mondial, est décédé à l’âge de 96 ans.\n\nSurnommé « l’oracle d’Omaha », il a dirigé Berkshire Hathaway pendant plusieurs décennies."
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-02 00:15",
-      "text": "[Retweet de @Kristof_Poland] @alainpaulweber Plus récemment :"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-02 00:17",
-      "text": "Claude Moniquet, spécialiste terrorisme et renseignements, commente la vague migratoire qui touche la Grèce. #SoirInfo\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Cercle Aristote",
-      "published_at": "2026-12-02 00:23",
-      "text": "Le système est en marche.\n\nIl panique à l’idée du 2nd tour MLP-Mélenchon.\n\nAlors il crée la dynamique Lisnard comme il a créé macron il y a 10 ans. Même recette, même fausse transgression.\n[Cite @BFMTV] 🔴 EN DIRECT\nPrésidentielle 2027: David Lisnard donné au second tour face à Marine Le Pen s'il était candidat unique de la droite et du centre, selon un sondage\nhttps://l.bfmtv.com/46FI"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-02 00:26",
-      "text": "Il n’a jamais pris son vol retour : Jacob Kent, un Américain de 43 ans en vacances en France, porté disparu depuis le 13 novembre à Nice\n➡️ https://l.leparisien.fr/Rbpf"
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-02 00:26",
-      "text": "Warren Buffett est décédé. → https://l.lefigaro.fr/MteW"
-    },
-    {
-      "author_name": "Jordan Bardella",
-      "published_at": "2026-12-02 00:32",
-      "text": "Visite à la prison de Ducos en #Martinique pour apporter notre soutien au personnel pénitentiaire.\n\nPoliciers, gendarmes, surveillants pénitentiaires : nous aurons besoin de toutes nos forces de l'ordre pour rétablir l'autorité de l’État et la sûreté de nos rues, face au fléau de",
-      "also_by": [
-        "Rassemblement National"
-      ]
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-02 00:32",
-      "text": "Cyberattaque au Canada : des données du gouvernement ont été « compromises » selon Mark Carney\n➡️ https://l.leparisien.fr/7Wwg",
-      "also_by": [
-        "Le Parisien | politique"
-      ]
-    },
-    {
-      "author_name": "Cercle Aristote",
-      "published_at": "2026-12-02 00:33",
-      "text": "2007 : enfumage Sarko. Travailler plus pour gagner plus, le Karcher, toussa. Cocus\n\n2017 : enfumage macron, 60 milliards d’économie/an, « révolution », toussa. Cocus.\n\n2027 : enfumage Lisnard, tronçonneuse, libéral, toussa. Cocus ?\n\nChanger l’homme mais pas l’idée (européiste)."
+      "published_at": "2026-12-02 00:40",
+      "text": "Cyberattaque au Canada : des données du gouvernement ont été « compromises » selon Mark Carney\n➡️ https://l.leparisien.fr/BNIj"
     },
     {
       "author_name": "Le Figaro",
@@ -1494,6 +1448,11 @@
       "also_by": [
         "Le Parisien"
       ]
+    },
+    {
+      "author_name": "Rassemblement National",
+      "published_at": "2026-12-02 01:45",
+      "text": "[Retweet de @J_Bardella] Visite à la prison de Ducos en #Martinique pour apporter notre soutien au personnel pénitentiaire.\n\nPoliciers, gendarmes, surveillants pénitentiaires : nous aurons besoin de toutes nos forces de l'ordre pour rétablir l'autorité de l’État et la sûreté de nos rues, face au fléau de"
     },
     {
       "author_name": "Rassemblement National",
@@ -2848,6 +2807,11 @@
       "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
       "published_at": "2026-12-02 09:33",
       "text": "[Retweet de @RadioGenoa] Brussels. Church of Notre-Dame de la Chapelle. A sacristan asks a young man to stop eating inside a place of worship. He is attacked inside his own church. He ended up in hospital."
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-02 09:34",
+      "text": "[Retweet de @Cercle_Aristote] 2007 : enfumage Sarko. Travailler plus pour gagner plus, le Karcher, toussa. Cocus\n\n2017 : enfumage macron, 60 milliards d’économie/an, « révolution », toussa. Cocus.\n\n2027 : enfumage Lisnard, tronçonneuse, libéral, toussa. Cocus ?\n\nChanger l’homme mais pas l’idée (européiste)."
     },
     {
       "author_name": "CNEWS",
