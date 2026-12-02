@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-02 03:55",
-  "period": "du 2026-12-01 03:55 au 2026-12-02 03:55",
-  "new_period": "du 2026-12-01 20:00 au 2026-12-02 03:55",
-  "context_period": "du 2026-12-01 03:55 au 2026-12-01 20:00",
+  "generated_at": "2026-12-02 04:25",
+  "period": "du 2026-12-01 04:25 au 2026-12-02 04:25",
+  "new_period": "du 2026-12-01 20:00 au 2026-12-02 04:25",
+  "context_period": "du 2026-12-01 04:25 au 2026-12-01 20:00",
   "coverage_complete": false,
-  "new_count": 285,
-  "context_count": 1561,
-  "duplicates_merged": 139,
+  "new_count": 286,
+  "context_count": 1560,
+  "duplicates_merged": 138,
   "empty_removed": 10,
   "new": [
     {
@@ -1528,17 +1528,14 @@
       "author_name": "Le Parisien",
       "published_at": "2026-12-02 03:52",
       "text": "« Un entrepôt humain » : record de détenus dans les prisons françaises, débordées par la surpopulation carcérale\n➡️ https://l.leparisien.fr/C5TG"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-02 04:07",
+      "text": "Fusillade mortelle dans le Doubs : un homme de 26 ans, soupçonné d’être le tireur, et sa compagne de 28 ans, interpellés\n➡️ https://l.leparisien.fr/cG1z"
     }
   ],
   "context": [
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-01 03:59",
-      "text": "« Des options concrètes en matière de garanties de sécurité » : Zelensky content de sa discussion avec le chef des forces américaines en Europe\n➡️ https://l.leparisien.fr/6aKl",
-      "also_by": [
-        "Le Parisien | politique"
-      ]
-    },
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-01 05:03",
