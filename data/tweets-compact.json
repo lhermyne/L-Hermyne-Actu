@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-02 02:24",
-  "period": "du 2026-12-01 02:24 au 2026-12-02 02:24",
-  "new_period": "du 2026-12-01 20:00 au 2026-12-02 02:24",
-  "context_period": "du 2026-12-01 02:24 au 2026-12-01 20:00",
+  "generated_at": "2026-12-02 02:54",
+  "period": "du 2026-12-01 02:54 au 2026-12-02 02:54",
+  "new_period": "du 2026-12-01 20:00 au 2026-12-02 02:54",
+  "context_period": "du 2026-12-01 02:54 au 2026-12-01 20:00",
   "coverage_complete": false,
-  "new_count": 276,
-  "context_count": 1563,
-  "duplicates_merged": 134,
+  "new_count": 278,
+  "context_count": 1561,
+  "duplicates_merged": 136,
   "empty_removed": 10,
   "new": [
     {
@@ -1088,7 +1088,10 @@
     {
       "author_name": "Jordan Bardella",
       "published_at": "2026-12-01 23:21",
-      "text": "Le message que je suis venu porter pour nos compatriotes en #Martinique, c'est un message d'espoir. \n\nJe suis convaincu que l'âge d'or de nos territoires d'outre-mer est devant nous !"
+      "text": "Le message que je suis venu porter pour nos compatriotes en #Martinique, c'est un message d'espoir. \n\nJe suis convaincu que l'âge d'or de nos territoires d'outre-mer est devant nous !",
+      "also_by": [
+        "Rassemblement National"
+      ]
     },
     {
       "author_name": "Reprenons le contrôle !",
@@ -1203,7 +1206,10 @@
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-01 23:51",
-      "text": "En Australie, un père se noie, sa femme et ses deux enfants retrouvés morts moins de 24 heures plus tard\n➡️ https://l.leparisien.fr/ewhJ"
+      "text": "En Australie, un père se noie, sa femme et ses deux enfants retrouvés morts moins de 24 heures plus tard\n➡️ https://l.leparisien.fr/ewhJ",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
     },
     {
       "author_name": "Jean-Yves Le Gallou",
@@ -1459,28 +1465,28 @@
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-02 02:22",
-      "text": "Après le tour de vis de Donald Trump sur l’immigration, la population des États-Unis va reculer en 2026, pour la première fois de l’histoire\n➡️ https://l.leparisien.fr/v2cw"
-    },
-    {
-      "author_name": "ThinkerView",
-      "published_at": "2026-12-02 02:24",
-      "text": "[Retweet de @bluetouff] Quoi qu’en dise Mediapart et avec tout le respect que j’aurais toujours pour leur travail… non ce n’est pas Karl Laske et Fabrice Arfi qui ont lancé l’alerte sur la Libye en 2012… \nReflets l’avait lancée un an avant.\nMais un grand merci pour votre travail 🙏\nÀ la tienne Nicolas"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-01 02:26",
-      "text": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours https://l.leparisien.fr/kKYN",
+      "text": "Après le tour de vis de Donald Trump sur l’immigration, la population des États-Unis va reculer en 2026, pour la première fois de l’histoire\n➡️ https://l.leparisien.fr/v2cw",
       "also_by": [
         "Le Parisien | politique"
       ]
     },
     {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-01 02:54",
-      "text": "🔵 EXCLUSIF | Le musicien et producteur Adam Vadel accuse le rappeur PLK de le sous-payer\n\n💬 «Les mecs se paient des Lamborghini et nous donnent 300€, c’est lunaire !»\n➡️ https://l.leparisien.fr/nD7v"
+      "author_name": "ThinkerView",
+      "published_at": "2026-12-02 02:24",
+      "text": "[Retweet de @bluetouff] Quoi qu’en dise Mediapart et avec tout le respect que j’aurais toujours pour leur travail… non ce n’est pas Karl Laske et Fabrice Arfi qui ont lancé l’alerte sur la Libye en 2012… \nReflets l’avait lancée un an avant.\nMais un grand merci pour votre travail 🙏\nÀ la tienne Nicolas"
     },
+    {
+      "author_name": "ThinkerView",
+      "published_at": "2026-12-02 02:28",
+      "text": "[Retweet de @TribunePop23] 🗳️🇫🇷 FLASH INFO – Un autre influenceur affirme s'être vu proposer de l'argent pour faire la promotion de David Lisnard !\n\nÇa commence à sentir l'ingérence intérieure, tout ça."
+    },
+    {
+      "author_name": "ThinkerView",
+      "published_at": "2026-12-02 02:43",
+      "text": "[Retweet de @ABC] BREAKING: The House has passed the Epstein Files Transparency Act II.\nhttps://abcnews.link/aZlJxDS"
+    }
+  ],
+  "context": [
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-01 03:59",
