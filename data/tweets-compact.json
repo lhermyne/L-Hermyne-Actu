@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-02 07:25",
-  "period": "du 2026-12-01 07:25 au 2026-12-02 07:25",
-  "new_period": "du 2026-12-01 20:00 au 2026-12-02 07:25",
-  "context_period": "du 2026-12-01 07:25 au 2026-12-01 20:00",
+  "generated_at": "2026-12-02 07:56",
+  "period": "du 2026-12-01 07:56 au 2026-12-02 07:56",
+  "new_period": "du 2026-12-01 20:00 au 2026-12-02 07:56",
+  "context_period": "du 2026-12-01 07:56 au 2026-12-01 20:00",
   "coverage_complete": false,
-  "new_count": 340,
-  "context_count": 1514,
-  "duplicates_merged": 142,
+  "new_count": 373,
+  "context_count": 1479,
+  "duplicates_merged": 139,
   "empty_removed": 10,
   "new": [
     {
@@ -1827,202 +1827,174 @@
       "author_name": "Europe 1",
       "published_at": "2026-12-02 07:25",
       "text": "Le chirurgien français Alain Carpentier, concepteur de la prothèse cardiaque Carmat, est décédé à 93 ans https://ow.ly/mzPT106Kfci"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Gabrielle Cluzel",
-      "published_at": "2026-12-01 07:26",
-      "text": "Pour Jean-Luc Mélenchon, la France n’existe pas. Au moins, c’est clair.\n[Cite @BVoltaire] Pour Jean-Luc Mélenchon, « la France est une invention, ça n’existe pas »."
-    },
-    {
-      "author_name": "Tocsin",
-      "published_at": "2026-12-01 07:27",
-      "text": "La Matinale 01/12  :  Présidentielle 2027 : « Ma dignité m'interdit de participer à ce théâtre » https://x.com/i/broadcasts/2jPmALmRdVvjmE"
-    },
-    {
-      "author_name": "Le Crapaud",
-      "published_at": "2026-12-01 07:27",
-      "text": "Chine 🇨🇳\n\nCe que les gens imaginent vs la réalité"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-01 07:28",
-      "text": "[Retweet de @62PATRIOTES] 👊Détraîtrisons La France\n➡️ https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-01 07:28",
-      "text": "[Retweet de @LaureAngeOrange] 🚨L'euroBigBrother de + en + INSUPPORTABLE!\n👉Les automobilistes à nouveau dans le viseur de Bruxelles.!\nStop à l'escrologie climatique de l'UE qui n'arrête pas, dans le même temps, de signer des accords de libre-échange désastreux pour nos paysans!\nFREXIT VITE avec F. PHILIPPOT!"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-01 07:28",
-      "text": "🏊‍♂️Mondiaux de natation en petit bassin : Léon Marchand de retour ! \n\n🗣️Vincent Gardeau (@dauphinsdutoec) : \"Il n'est pas au sommet de sa forme mais son premier chrono est encourageant !\" #GrandMatin\n\n📻https://www.sudradio.fr/"
+      "published_at": "2026-12-02 07:27",
+      "text": "🔴#AndreasMalm invité à la Sorbonne : Y a-t-il une complaisance en France pour la violence d’extrême-gauche ?\n\n👇Votre avis nous intéresse dans #LeGrandMatin ! Réagissez en commentaires."
     },
     {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-01 07:28",
-      "text": "[Retweet de @Patriotes71] https://youtu.be/aRur1Q5Ikzw?is=9k74n-mLVehkPDu1"
+      "author_name": "Europe 1",
+      "published_at": "2026-12-02 07:27",
+      "text": "Impôts et dépenses publiques en France : Trop c’est trop !\n\n➡️ Retrouvez l’édito éco de @MarcTouati chaque lundi et mercredi à 7h20 sur #Europe1"
     },
     {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-01 07:28",
-      "text": "[Retweet de @AMK_Mapping_] Slovyansk is being prepared for urban warfare."
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-01 07:28",
-      "text": "[Retweet de @SZYCH1] https://youtu.be/aRur1Q5Ikzw?is=9k74n-mLVehkPDu1"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-01 07:29",
-      "text": "[Retweet de @LesPatriotes21] https://youtu.be/aRur1Q5Ikzw?is=BRc7fJG5aOfIabna"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-01 07:29",
-      "text": "[Retweet de @f_philippot] @elonmusk Vidéo sur les incroyables révélations des fichiers USAID ! ➡️ https://youtu.be/aRur1Q5Ikzw?is=POLKWBle5vV05tpO"
+      "author_name": "Bruno Attal",
+      "published_at": "2026-12-02 07:30",
+      "text": "J’appelle avec force tous les policiers à voter pour notre syndicat : France Police – Policiers en colère !\n\nJe serai votre représentant à la table du ministre pour porter votre voix, défendre vos droits et faire entendre haut et fort votre colère !\n\nJamais un syndicat patriote"
     },
     {
       "author_name": "Le Figaro",
-      "published_at": "2026-12-01 07:30",
-      "text": "Rayane Gouider multiplie les prises de position controversées. → https://l.lefigaro.fr/kjcQ"
+      "published_at": "2026-12-02 07:30",
+      "text": "Le chirurgien Alain Carpentier, pionnier du cœur artificiel Carmat, est mort à l’âge de 93 ans → https://l.lefigaro.fr/3744"
     },
     {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-01 07:32",
-      "text": "#Présidentielle2027 : \"les divergences demeurent\", déplore Gérard Larcher, hôte des candidats de la droite et du centre\n\nhttps://www.sudradio.fr/societe/presidentielle-les-divergences-demeurent-deplore-larcher-hote-des-candidats-de-la-droite-et-du-centre"
+      "author_name": "CNEWS",
+      "published_at": "2026-12-02 07:30",
+      "text": "La chronique économique de Bérénice Deville Fleuriot du 02/12/2026 dans #LaMatinale"
     },
     {
-      "author_name": "Eric Zemmour",
-      "published_at": "2026-12-01 07:33",
-      "text": "En 2020, à Marseille, une femme de 19 ans a été tuée par une rafale de kalachnikov dans une guerre entre trafiquants de drogue. Ses assassins ont pris 20 ans : avec les remises de peine, ils sortiront dans 10 ans, et elle n’atteindra jamais ses 20 ans.\n\nLe trafic de drogue n’est"
+      "author_name": "Le Point",
+      "published_at": "2026-12-02 07:31",
+      "text": "[Retweet de @GeWoessner] Inflation alimentaire : pourquoi le psychodrame des négociations commerciales passe (encore) à côté du sujet... \n\"Nous allons encore assister, tout l’hiver, à un spectacle autour de négociations qui ne traitent qu’une petite partie du problème... Et largement hors sujet.\"👇"
     },
     {
-      "author_name": "Comité Trump France",
-      "published_at": "2026-12-01 07:36",
-      "text": "👇👇👇👇👇\n[Cite @davidlisnard] Je sors de mon - long, très agréable et productif - rdv avec Jacques Attali. Je crois que nous allons réussir à faire quelque chose de bien."
+      "author_name": "Le Point",
+      "published_at": "2026-12-02 07:31",
+      "text": "[Retweet de @Eberretta] Mort de Michael Caine, la légende du cinéma britannique.\nVous l'avez peut-être vu dans Interstellar... Parmi ses derniers rôles.\nhttps://www.lepoint.fr/culture/mort-de-michael-caine-leternel-dandy-du-cinema-britannique-SFZDK44EOJEC5IUXQZ7ZNCCRLI/\nvia @LePoint"
+    },
+    {
+      "author_name": "Tocsin",
+      "published_at": "2026-12-02 07:31",
+      "text": "La Matinale 02/12 : Arbitraire, racket et chantage : les méthodes de la Police de Macron  ! https://x.com/i/broadcasts/2KozpjpJRgPodQ"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-02 07:31",
+      "text": "[Retweet de @JohnPlissken] Mort de Michael Caine, la légende du cinéma britannique https://www.lepoint.fr/culture/mort-de-michael-caine-leternel-dandy-du-cinema-britannique-SFZDK44EOJEC5IUXQZ7ZNCCRLI/ #Culture via @LePoint"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-02 07:31",
+      "text": "[Retweet de @oubertalli] Le rap de Skepta, le piano d'Édouard Ferlet, le reggae de Che_Nous, la poésie d’Armand Hammer, le folk de Noël de Sufjan Stevens, la douceur de Sylvie, le maloya en fusion de Grèn Sémé... Mes derniers coups de coeur musicaux. #music #Musica\nhttps://www.lepoint.fr/culture/pomme-marine-adele-castillon-kings-of-leon-skepta-rnboi-leto-le-meilleur-et-le-pire-des-albums-de-CBEM37IDN5A65HO2YA633BL744/\nvia @LePoint"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-02 07:31",
+      "text": "[Retweet de @Eberretta] Exit la présidentielle, cap sur Davos : comment Christine Lagarde prépare l’après-BCE\nhttps://www.lepoint.fr/monde/exit-la-presidentielle-cap-sur-davos-comment-christine-lagarde-prepare-lapres-bce-EE3VU4TAVJBCLAM47HHHTRNSAA/\nvia @LePoint"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-02 07:32",
+      "text": "[Retweet de @daicaudouit] Pour qui voteront les 3% de protestants à l’élection présidentielle ?"
     },
     {
       "author_name": "Valeurs actuelles",
-      "published_at": "2026-12-01 07:36",
-      "text": "🗞️ Alors que les Français quittent les grandes métropoles, l’arrivée de populations immigrées compense les départs et contribue même à la croissance démographique des grandes villes, selon l’OCDE.\nhttps://l.valeursactuelles.com/YRq"
+      "published_at": "2026-12-02 07:33",
+      "text": "🗞️ Selon une étude de l'INSEE publiée le 22 novembre, la France devrait atteindre un pic démographique en 2037, avant d'entamer une lente décroissance. Un phénomène qui ne touchera pas toutes les régions de la même manière.\nhttps://l.valeursactuelles.com/4Pf"
     },
     {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-01 07:36",
-      "text": "La chronique économique de Bérénice Deville Fleuriot du 01/12/2026 dans #LaMatinale"
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-02 07:34",
+      "text": "[Retweet de @SZYCH1] https://youtu.be/73tKhBP2BkQ?is=EWIk_t3jeF0Swva5"
     },
     {
-      "author_name": "Le Point",
-      "published_at": "2026-12-01 07:39",
-      "text": "[Retweet de @StephDemorand] Envie de couette ? Non, l’automne ne vous transforme pas en ours (mais presque) https://www.lepoint.fr/sante/envie-de-couette-non-lautomne-ne-vous-transforme-pas-en-ours-mais-presque-WYVSYOQDRVC6VLBFOS3IE45WKE/ #Santé via @LePoint"
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-02 07:34",
+      "text": "[Retweet de @LesPatriotes21] 🔶 📢  Florian Philippot et Les Patriotes devant l’Assemblée nationale avec les paysans en lutte ce mardi !\n\n« On a voulu faire entendre la voix des citoyens et on est arrêtés ! »\n\nVoilà le message que KYRIA a voulu porter juste avant d’être embarquée.\n\nSoutien !\n\nEt regardez ça"
     },
     {
-      "author_name": "Le Point",
-      "published_at": "2026-12-01 07:39",
-      "text": "[Retweet de @Eberretta] En Suède, le Premier ministre sauvé par la volte-face des centristes sur l’extrême droite\nhttps://www.lepoint.fr/monde/en-suede-le-premier-ministre-sauve-par-la-volte-face-des-centristes-sur-lextreme-droite-CDETPOIVZRCAVKT3MQ64ZBCSDI/\nvia @LePoint"
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-02 07:34",
+      "text": "[Retweet de @LesPatriotes21] 🔶 📢 Décès de Jean-Michel Trogneux : ce qui se passe vraiment à l'Elysée ! 🤔\n\nhttps://youtube.com/watch?v=73tKhBP2BkQ&is=hjGjff-CK7p7nK0F"
     },
     {
-      "author_name": "Le Point",
-      "published_at": "2026-12-01 07:39",
-      "text": "[Retweet de @Barto_Simono] À Bagnolet, Rennes ou Toulouse, l’alliance entre LFI et des militants des quartiers se fissure. Et certains, comme Assa Traoré ou Almamy Kanouté, annoncent déjà se présenter aux législatives. La « Nouvelle France » échappera-t-elle à Mélenchon ? https://www.lepoint.fr/politique/la-nouvelle-france-echappera-t-elle-a-melenchon-P5Q75QRLBNECXDTHZ5NZKL7Y2U/"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-01 07:39",
-      "text": "[Retweet de @westernculturel] Drones ukrainiens, bases russes, pacte turc : la #Libye otage des rivalités.\nLETTRE DU MAGHREB. Miné par les  guerres claniques et la rapacité de ses dirigeants, le pays est devenu l’arrière-cour des crises mondiales. https://www.lepoint.fr/monde/drones-ukrainiens-bases-russes-pacte-turc-la-libye-otage-des-rivalites-Q2AH7TGOFZFMDOILZDV2XCUDXM/ #International via @LePoint"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-01 07:39",
-      "text": "[Retweet de @arminarefi] COUVERTURE. Plusieurs diplomates iraniens ont été discrètement expulsés de leur ambassade ces dernières semaines sur ordre des autorités en Suède, en Croatie et en Bosnie, dont Mahmoud Mohaghegh, attaché militaire à Zagreb, soupçonné d'être un gardien de la révolution... Nos"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-01 07:39",
-      "text": "[Retweet de @Eberretta] « On est prêts à mourir ! » : à Tirana, la révolte de la jeunesse albanaise tourne à l’affrontement https://www.lepoint.fr/monde/on-est-prets-a-mourir-a-tirana-la-revolte-de-la-jeunesse-albanaise-tourne-a-laffrontement-PCJ6O7MDDFH3HLRGLC674GCMCY/ #International via @LePoint"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-01 07:39",
-      "text": "[Retweet de @eschapasse] ➡️ Pourquoi vous devez courir au #ThéâtreTreize… La nouvelle pièce d’@HuguesDuchene prédit le résultat de la prochaine #élection présidentielle ⬇️ https://www.lepoint.fr/culture/une-piece-de-theatre-predit-le-resultat-de-la-prochaine-presidentielle-GIW43IQF4JFUZIXCTYUPNCDRZY/ #Culture #Politique via @LePoint"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-01 07:39",
-      "text": "[Retweet de @Eberretta] David Lisnard, le « politique rock » qui électrise la présidentielle\nhttps://www.lepoint.fr/politique/david-lisnard-le-politique-rock-qui-electrise-la-presidentielle-Y4R6BUEKIJBW3GFJE5WVKYEHGA/\nvia @LePoint"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-01 07:42",
-      "text": "\"Il y a un soulagement, mais avant tout il y a une déception, puisque ce que Nicolas Sarkozy attendait hier, c'était que la justice reconnaisse son innocence dans ce dossier\" déclare Maître Tristan Gautier, avocat de Nicolas Sarkozy #europe1matin"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-01 07:42",
-      "text": "Condamnation de Nicolas Sarkozy : «Il nous a demandé de continuer le combat», affirme son avocat Me Tristan Gauthier https://ow.ly/b2ib106K5uL"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-01 07:43",
-      "text": "Déremboursement en vue : les cures thermales ont-elles vraiment une efficacité médicale ? https://l.lepoint.fr/Str"
-    },
-    {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-01 07:44",
-      "text": "[Retweet de @DrTallinger] 45% av Danskar anser invanding är ett stort hot mot Danmark.\n\nDet är en stigning från 2022 då siffran var 34%.\n\nDet skulle vara intressant med motsvarande undersökning i Sverige där massinvandring faktiskt till stor del förstört hela samhället.\nhttps://www.bt.dk/politik/danskernes-kritiske-syn-paa-indvandring-stiger-kan-sammenlignes-med-befolkningsudskiftning"
-    },
-    {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-01 07:45",
-      "text": "[Retweet de @VaubanBooks] “Because of Hitler, because of the crimes that Hitler and his followers committed, the incomparable atrocities for which they were responsible, entire sections of knowledge, history, experience, judgment, indeed reason itself collapsed, disappeared, became impossible to even"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-01 07:46",
-      "text": "\"Ce qu'on souhaite aujourd'hui, c'est obtenir la cassation de cet arrêt (…) il nous a demandé de continuer le combat\" déclare Maître Tristan Gautier, avocat de Nicolas Sarkozy #europe1matin"
-    },
-    {
-      "author_name": "Tribune Populaire🌐",
-      "published_at": "2026-12-01 07:46",
-      "text": "📂🇺🇸FLASH INFO - JFK : une lettre de Jack Ruby accusant Lyndon Johnson authentifiée par une commission de la Chambre !\n\nLe groupe de travail de la Chambre des représentants américaine sur la déclassification des secrets fédéraux a publié le 30 novembre un rapport de 73 pages sur"
-    },
-    {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-01 07:47",
-      "text": "Le Jour ni l’Heure 9001 : Stanislas Lépine, 1835-1892, La Seine à Saint-Cloud, c. 1880, musée Sainte-Croix, Poitiers, Vienne, Poitou, Aquitaine, jeudi 29 octobre 2026, 11:59:04"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-01 07:48",
-      "text": "Affaire Nvidia : contrebande de puces électroniques, suspicion d’espionnage chinois… Jensen Huang auditionné devant le Congrès américain\n➡️ https://l.leparisien.fr/bOfe",
-      "also_by": [
-        "Le Parisien | politique"
-      ]
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-01 07:49",
-      "text": "La chronique économique de @MarcTouati du 01/12/2026 dans #LaMatinale"
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-02 07:34",
+      "text": "[Retweet de @LesPatriotes_77] 🇫🇷 Comment se faire soigner près de chez soi quand les médecins manquent ? Etcc.\nDans sa vidéo du 27 novembre, Florian Philippot présente huit propositions pour la santé dans son projet présidentiel.\n @reslp77 https://www.instagram.com/reel/Dgajl-FpuF9/?utm_source=ig_web_button_share_sheet&bqrl=MzJiMzQ5ZWQ2Mw=="
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-01 07:50",
-      "text": "🔴Hôtellerie-Restauration : \"On ne sait pas où on va, le Gouvernement ne nous entend pas\"\n\n🗣️Valentin Prudon (Vice-président @UMIH_France) interpelle les candidats : \"L'activité est en baisse. Nos entreprises ne sont plus rentables\" #GrandMatin\n\n📻https://www.sudradio.fr/"
+      "published_at": "2026-12-02 07:36",
+      "text": "🔴Condamnation de @Menard_off : \"il faut changer la loi !\"\n\n🗣️Antoine Savignat (@antoine7595), avocat de Robert Ménard : \"C'est inexplicable. Il fallait prendre les éléments de contexte du dossier, il n'avait pas d'autre alternative\" #GrandMatin\n\n📻 https://www.sudradio.fr/"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-02 07:36",
+      "text": "Robert Ménard, condamné pour avoir refusé de marier un OQTF : bienvenue en Absurdistan !\n\n➡️ Écoutez l'édito de @Laurent7Tessier dans #Europe1Matin #Europe1"
+    },
+    {
+      "author_name": "Tribune Populaire🌐",
+      "published_at": "2026-12-02 07:38",
+      "text": "📂🇺🇸FLASH INFO - « Eh bien, nous avons vu trois millions de dossiers, mais nous n’avons pas encore vu la justice [..] Les victimes méritent une justice qu’elles n’obtiennent pas. » déclare Thomas Massie sur les Epstein files juste avant le vote !\n[Cite @TribunePop23] 🚨🇺🇸 FLASH INFO\n\nCette nuit, la Chambre des représentants a adopté la deuxième loi de Thomas Massie sur une nouvelle publication des dossiers Epstein !\n\nProchaine étape : le Sénat."
+    },
+    {
+      "author_name": "Tribune Populaire🌐",
+      "published_at": "2026-12-02 07:42",
+      "text": "📂🇺🇸FLASH INFO - Thomas Massie remercie ceux qui ont voté en faveur des lois sur la transparence des dossiers Epstein : « Il a fallu beaucoup de courage de ce côté de l’hémicycle pour insister sur la transparence et la justice. »\n[Cite @TribunePop23] 🚨🇺🇸 FLASH INFO\n\nCette nuit, la Chambre des représentants a adopté la deuxième loi de Thomas Massie sur une nouvelle publication des dossiers Epstein !\n\nProchaine étape : le Sénat."
+    },
+    {
+      "author_name": "Ministère des Armées et des Anciens combattants",
+      "published_at": "2026-12-02 07:42",
+      "text": "[Retweet de @OliviaPenichou] [Saint-Cyr] Le 2 décembre, les Saint-Cyriens célèbrent le « 2S », une date symbole de mémoire, d'exigence et d'esprit de corps pour les Saints-Cyriens.\nPensée particulière pour tous les Saint-Cyriens, ceux qui sont tombés au service de la France et ceux qui servent aujourd'hui 🇫🇷"
+    },
+    {
+      "author_name": "Gabrielle Cluzel",
+      "published_at": "2026-12-02 07:43",
+      "text": "[Retweet de @jean_bexon] Ce militant antifa rappelle, à raison, ce que doit LFI à la Jeune garde. \n\nÀ LFI les élus, et aux antifas les gardes à vues. \n\nJe comprends son énervement (\"Reste concentrée Manon Aubry, on te le diras pas deux fois\"), Manon Aubry est prise ici en flagrant délit de lâche"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-02 07:45",
+      "text": "Présidentielle 2027 : David Lisnard, s’il était candidat unique de la droite et du centre, se qualifierait au second tour selon un sondage\n➡️ https://l.leparisien.fr/5vCM"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-02 07:45",
+      "text": "[Retweet de @JBollee] Le visuel utilisé par Macron pour sa propagande européiste est savoureux ! \n\nIl illustre à merveille toute l’arnaque de l’UE : s’attribuer les mérites des pays qui la composent alors qu’elle n’est pour rien dans leurs succès (qu’elle entrave d’ailleurs la plupart du temps !)."
+    },
+    {
+      "author_name": "Alain Weber",
+      "published_at": "2026-12-02 07:46",
+      "text": "[Retweet de @brivael] 🚨 Je ne m'étais pas encore prononcé sur le cas Lisnard. 🚨\n\nVoici ce que je pense, et voici ce qu'il doit clarifier.\n\nParce que sans clarification, tous ceux qui voteront pour lui seront complices de la destruction finale de la France.\n\nUn tweet de 2011 ressort ces jours-ci."
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-02 07:47",
+      "text": "⁉️Qui est Andreas Malm, \"figure des mouvements ultra-radicaux écologistes\", invité à La Sorbonne ?\n\n🗣️ @GeWoessner : \"La Palestine est le coeur de son engagement. Il marie écologie et antisémitisme\" #GrandMatin\n\n📻 https://www.sudradio.fr/"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-01 07:54",
-      "text": "«Plus les impôts augmentent, plus vous cassez la croissance», estime Marc Touati https://www.cnews.fr/france/2026-12-01/plus-les-impots-augmentent-plus-vous-cassez-la-croissance-estime-marc-touati"
+      "published_at": "2026-12-02 07:47",
+      "text": "Un iPhone mythique va bientôt devenir muet https://mrf.lu/2Wzh4"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-01 07:56",
-      "text": "La chronique santé du Dr Milhau du 01/12/2026"
+      "published_at": "2026-12-02 07:48",
+      "text": "La chronique économique de @MarcTouati du 02/12/2026 dans #LaMatinale"
     },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-02 07:51",
+      "text": "Malouines, la guerre offshore\n\n➡️ Retrouvez l’édito international de Vincent Hervouët du lundi au jeudi à 7h40 sur #Europe"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-02 07:53",
+      "text": "🔴#Présidentielle2027 : \"@DavidLisnard s'invite dans le jeu\"\n\n🗣️@NaomiHalll : \"Son potentiel électorat reste volatile.  C'est un peu la différence entre une vague et une marée. La vague fait du bruit et se retire. La marée, elle, reste.\" #GrandMatin \n\n📻https://www.sudradio.fr/"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-02 07:55",
+      "text": "Une large majorité des Français souhaite éviter si possible l'Ehpad, pour finir leurs vieux jours. Mais bien vieillir chez soi à partir de 65 ans, si l'on en croit ce 7e baromètre consacré au sujet, coûte de plus en plus cher.\n\nExplications ➡️ https://l.leparisien.fr/XoWW"
+    },
+    {
+      "author_name": "Gabrielle Cluzel",
+      "published_at": "2026-12-02 07:55",
+      "text": "[Retweet de @IDL_AvecMarion] ⤵️ De l’importance de médias tels que @BVoltaire… que nos voix soient relayées.\nMerci @gabriellecluzel 😉 !"
+    }
+  ],
+  "context": [
     {
       "author_name": "Sud Radio",
       "published_at": "2026-12-01 07:56",
@@ -2062,6 +2034,11 @@
       "author_name": "Valeurs actuelles",
       "published_at": "2026-12-01 08:00",
       "text": "🔴 [EXCLUSIF] Les rédactions se l'arrachent depuis des jours... tout le monde en parle mais personne ne sait qui il est.\n\n🐻 @Grogneur a accepté de nous livrer son premier entretien !"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-01 08:00",
+      "text": "Affaire Nvidia : contrebande de puces électroniques, suspicion d’espionnage chinois… Jensen Huang auditionné devant le Congrès américain\n➡️ https://l.leparisien.fr/yIGY"
     },
     {
       "author_name": "Ministère des Armées et des Anciens combattants",
@@ -2389,6 +2366,11 @@
       "author_name": "Régis Le Sommier",
       "published_at": "2026-12-01 08:41",
       "text": "Dieu que la politique est un monde cruel…\n[Cite @leparisien_pol] Présidentielle 2027 : Raphaël Glucksmann a fait « de la figuration » sur le tournage d’OSS 117 en 2005, raconte Bérénice Bejo\n➡️ https://l.leparisien.fr/uUgw"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-01 08:41",
+      "text": "La chronique économique de Bérénice Deville Fleuriot du 01/12/2026 dans #LaMatinale"
     },
     {
       "author_name": "Régis Le Sommier",
@@ -5770,6 +5752,11 @@
       "author_name": "Le Jarl",
       "published_at": "2026-12-01 14:20",
       "text": "Et avec l’aide de leurs professeurs ! Comme quoi, même eux en ont ras le bol de ceux qu’ils ont pourtant créés…. \nBravo la @CocardeEtud 👍🏻"
+    },
+    {
+      "author_name": "Le Crapaud",
+      "published_at": "2026-12-01 14:20",
+      "text": "[Retweet de @Le_Crapaud47] Chine 🇨🇳\n\nCe que les gens imaginent vs la réalité"
     },
     {
       "author_name": "Tocsin",
