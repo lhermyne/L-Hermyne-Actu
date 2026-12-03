@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-03T04:15:31.475Z",
+  "updated_at": "2026-12-03T04:37:20.736Z",
   "window_hours": 24,
-  "window_start": "2026-12-02T04:15:31.475Z",
+  "window_start": "2026-12-02T04:37:20.736Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -13,8 +13,21 @@
       "minutes": 3
     }
   ],
-  "count": 1830,
+  "count": 1826,
   "tweets": [
+    {
+      "id": "2128347515259097204",
+      "created_at": "2026-12-03T04:36:05.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "Une frappe russe vise l’Opéra national d’Ukraine en pleine répétition à Kiev, un musicien tué et de nombreux dégâts\n➡️ https://l.leparisien.fr/ewwT",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2128347515259097204"
+    },
     {
       "id": "2128341460475105500",
       "created_at": "2026-12-03T04:12:01.000Z",
@@ -23739,71 +23752,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/SudRadio/status/2127986700949537109"
-    },
-    {
-      "id": "2127985413755146515",
-      "created_at": "2026-12-02T04:37:13.000Z",
-      "author": "LeJDNews",
-      "author_name": "JDNews",
-      "type": "tweet",
-      "text": "Gilles-William Goldnadel : «Derrière chaque grand menteur, il y a un tueur» https://ow.ly/xwnK106KeOz",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/LeJDNews/status/2127985413755146515"
-    },
-    {
-      "id": "2127984136644399318",
-      "created_at": "2026-12-02T04:32:08.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Milliardaire aux goûts simples, critique de Donald Trump : qui était Warren Buffett, cet investisseur de génie mort à l’âge de 96 ans ?\n➡️ https://l.leparisien.fr/ewhg",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2127984136644399318"
-    },
-    {
-      "id": "2127983071114719571",
-      "created_at": "2026-12-02T04:27:54.000Z",
-      "author": "alainpaulweber",
-      "author_name": "Alain Weber",
-      "type": "quote",
-      "text": "Édouard Philippe est donc très proche sur les idées de Gabriel Attal et de Bruneau Retailleau, selon Loiseau.\n\nOn peut en déduire que Attal et Retailleau sont très proches.\n\nIls ne se payeraient pas un peu notre tête ?\nIls veulent refaire du \"en même temps\" ?\n\nTout cela est",
-      "retweeted_author": null,
-      "quoted_author": "OdessaSofia",
-      "quoted_text": "On ne gouvernera pas avec vous. 🫸",
-      "lang": "fr",
-      "url": "https://x.com/alainpaulweber/status/2127983071114719571"
-    },
-    {
-      "id": "2127982459862065301",
-      "created_at": "2026-12-02T04:25:29.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "Milliardaire aux goûts simples, critique de Donald Trump : qui était Warren Buffett, cet investisseur de génie mort à l’âge de 96 ans ?\n➡️ https://l.leparisien.fr/7WwN",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2127982459862065301"
-    },
-    {
-      "id": "2127981206205567146",
-      "created_at": "2026-12-02T04:20:30.000Z",
-      "author": "alainpaulweber",
-      "author_name": "Alain Weber",
-      "type": "quote",
-      "text": "Encore et toujours la droite la plus bête du monde !\n\nCe spectacle est proprement navrant.\n\nCe sont des combats de coqs, ou plutôt d’égos… alors que la seule chose qui devrait les animer est l’intérêt de la France.\n\nOn notera que les 2 anciens premiers ministre de Macron sont",
-      "retweeted_author": null,
-      "quoted_author": "24hPujadas",
-      "quoted_text": "📢 « Droite : un dîner, cinq égos, zéro accord », le parti pris de notre éditorialiste politique Ruth Elkrief @ruthelkrief\n\n« Conclusion : il n’y a pas de terrain commun pour trouver, in fine, un seul candidat. »\n\n#24hPujadas #LCI #Larcher #Primaire #Lisnard #Philippe #Attal",
-      "lang": "fr",
-      "url": "https://x.com/alainpaulweber/status/2127981206205567146"
     }
   ]
 }

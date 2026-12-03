@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-03 05:15",
-  "period": "du 2026-12-02 05:15 au 2026-12-03 05:15",
-  "new_period": "du 2026-12-02 20:00 au 2026-12-03 05:15",
-  "context_period": "du 2026-12-02 05:15 au 2026-12-02 20:00",
+  "generated_at": "2026-12-03 05:37",
+  "period": "du 2026-12-02 05:37 au 2026-12-03 05:37",
+  "new_period": "du 2026-12-02 20:00 au 2026-12-03 05:37",
+  "context_period": "du 2026-12-02 05:37 au 2026-12-02 20:00",
   "coverage_complete": false,
-  "new_count": 303,
-  "context_count": 1401,
-  "duplicates_merged": 121,
+  "new_count": 304,
+  "context_count": 1398,
+  "duplicates_merged": 119,
   "empty_removed": 5,
   "new": [
     {
@@ -1561,35 +1561,14 @@
       "author_name": "Le Parisien",
       "published_at": "2026-12-03 05:12",
       "text": "« J’ai peur que les gens pensent que je suis moche et que je pue » : plongée dans la tête des ados atteints de phobie scolaire\n➡️ https://l.leparisien.fr/AAHg"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-02 05:20",
-      "text": "Encore et toujours la droite la plus bête du monde !\n\nCe spectacle est proprement navrant.\n\nCe sont des combats de coqs, ou plutôt d’égos… alors que la seule chose qui devrait les animer est l’intérêt de la France.\n\nOn notera que les 2 anciens premiers ministre de Macron sont\n[Cite @24hPujadas] 📢 « Droite : un dîner, cinq égos, zéro accord », le parti pris de notre éditorialiste politique Ruth Elkrief @ruthelkrief\n\n« Conclusion : il n’y a pas de terrain commun pour trouver, in fine, un seul candidat. »\n\n#24hPujadas #LCI #Larcher #Primaire #Lisnard #Philippe #Attal"
     },
     {
       "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-02 05:25",
-      "text": "Milliardaire aux goûts simples, critique de Donald Trump : qui était Warren Buffett, cet investisseur de génie mort à l’âge de 96 ans ?\n➡️ https://l.leparisien.fr/7WwN",
-      "also_by": [
-        "Le Parisien"
-      ]
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-02 05:27",
-      "text": "Édouard Philippe est donc très proche sur les idées de Gabriel Attal et de Bruneau Retailleau, selon Loiseau.\n\nOn peut en déduire que Attal et Retailleau sont très proches.\n\nIls ne se payeraient pas un peu notre tête ?\nIls veulent refaire du \"en même temps\" ?\n\nTout cela est\n[Cite @OdessaSofia] On ne gouvernera pas avec vous. 🫸"
-    },
-    {
-      "author_name": "JDNews",
-      "published_at": "2026-12-02 05:37",
-      "text": "Gilles-William Goldnadel : «Derrière chaque grand menteur, il y a un tueur» https://ow.ly/xwnK106KeOz",
-      "also_by": [
-        "Le JDD"
-      ]
-    },
+      "published_at": "2026-12-03 05:36",
+      "text": "Une frappe russe vise l’Opéra national d’Ukraine en pleine répétition à Kiev, un musicien tué et de nombreux dégâts\n➡️ https://l.leparisien.fr/ewwT"
+    }
+  ],
+  "context": [
     {
       "author_name": "Sud Radio",
       "published_at": "2026-12-02 05:42",
@@ -2178,6 +2157,11 @@
       "also_by": [
         "Le JDD"
       ]
+    },
+    {
+      "author_name": "Le JDD",
+      "published_at": "2026-12-02 08:24",
+      "text": "Gilles-William Goldnadel : «Derrière chaque grand menteur, il y a un tueur» https://ow.ly/xwnK106KeOz"
     },
     {
       "author_name": "Europe 1",
