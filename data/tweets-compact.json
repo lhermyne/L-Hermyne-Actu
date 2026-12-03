@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-03 03:36",
-  "period": "du 2026-12-02 03:36 au 2026-12-03 03:36",
-  "new_period": "du 2026-12-02 20:00 au 2026-12-03 03:36",
-  "context_period": "du 2026-12-02 03:36 au 2026-12-02 20:00",
+  "generated_at": "2026-12-03 04:06",
+  "period": "du 2026-12-02 04:06 au 2026-12-03 04:06",
+  "new_period": "du 2026-12-02 20:00 au 2026-12-03 04:06",
+  "context_period": "du 2026-12-02 04:06 au 2026-12-02 20:00",
   "coverage_complete": false,
-  "new_count": 294,
-  "context_count": 1409,
-  "duplicates_merged": 122,
+  "new_count": 295,
+  "context_count": 1408,
+  "duplicates_merged": 123,
   "empty_removed": 5,
   "new": [
     {
@@ -1509,23 +1509,21 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-03 03:16",
-      "text": "Scandale Nvidia : Alice Huang a demandé à Jensen Huang de l’embaucher, avant que le directeur juridique ne le déconseille\n➡️ https://l.leparisien.fr/sVJ9"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-02 03:37",
-      "text": "Les députés américains adoptent une loi forçant l’administration Trump à diffuser tous les documents de l’affaire Epstein\n➡️ https://l.leparisien.fr/YiuW",
+      "text": "Scandale Nvidia : Alice Huang a demandé à Jensen Huang de l’embaucher, avant que le directeur juridique ne le déconseille\n➡️ https://l.leparisien.fr/sVJ9",
       "also_by": [
         "Le Parisien"
       ]
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-02 03:52",
-      "text": "« Un entrepôt humain » : record de détenus dans les prisons françaises, débordées par la surpopulation carcérale\n➡️ https://l.leparisien.fr/C5TG"
-    },
+      "published_at": "2026-12-03 03:59",
+      "text": "« On fera un business incroyable » : aux États-Unis, Donald Trump va créer une boutique… dans la salle de bal de la Maison Blanche\n➡️ https://l.leparisien.fr/J61p",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
+    }
+  ],
+  "context": [
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-02 04:07",
@@ -4771,6 +4769,11 @@
       "author_name": "L'Express",
       "published_at": "2026-12-02 13:00",
       "text": "Le dirigeant de Nvidia a été longuement interrogé mardi à huis clos par des membres de la Chambre des représentants. Ces élus ont regretté les réponses de Jensen Huang, qui révèlent selon eux une profonde incompréhension des préoccupations de sécurité nationale. ⤵️\n\n✍️"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-02 13:00",
+      "text": "Les députés américains adoptent une loi forçant l’administration Trump à diffuser tous les documents de l’affaire Epstein\n➡️ https://l.leparisien.fr/h1sm"
     },
     {
       "author_name": "Observatoire de l'immigration et de la démographie",
