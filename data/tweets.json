@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-02T23:34:54.925Z",
+  "updated_at": "2026-12-03T00:05:01.959Z",
   "window_hours": 24,
-  "window_start": "2026-12-01T23:34:54.925Z",
+  "window_start": "2026-12-02T00:05:01.959Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -13,8 +13,73 @@
       "minutes": 3
     }
   ],
-  "count": 1839,
+  "count": 1837,
   "tweets": [
+    {
+      "id": "2128278493217579212",
+      "created_at": "2026-12-03T00:01:48.000Z",
+      "author": "LePoint",
+      "author_name": "Le Point",
+      "type": "tweet",
+      "text": "Le cinéaste polonais signe son chef-d’œuvre avec ce film qui accompagne le grand romancier Thomas Mann lors de son retour en Allemagne en 1949.\n➡️ https://l.lepoint.fr/frg",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/LePoint/status/2128278493217579212"
+    },
+    {
+      "id": "2128277391147688372",
+      "created_at": "2026-12-02T23:57:26.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "« Le deuxième quinquennat d’Emmanuel Macron sera le plus raté de la Ve République » : Édouard Philippe acte sa rupture avec le président https://l.leparisien.fr/MPkb",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2128277391147688372"
+    },
+    {
+      "id": "2128275604990742590",
+      "created_at": "2026-12-02T23:50:20.000Z",
+      "author": "TribunePop23",
+      "author_name": "Tribune Populaire🌐",
+      "type": "quote",
+      "text": "💻🏴‍☠️ FLASH INFO - Plusieurs services grand publics utilisent déja la cryptographie post-quantique, en voici quelques exemples :\n\n- Signal\n- iMessage (Apple)\n- Les navigateurs modernes (Chrome, Edge, Safari, Firefox récents)\n- Cloudflare : une grande partie du trafic navigateur",
+      "retweeted_author": null,
+      "quoted_author": "TribunePop23",
+      "quoted_text": "🚨💻 ALERTE - La NSA recommande à TOUTES les organisations de migrer vers des techniques de cryptographie post-quantique.\n\nLa NSA vient de publier il y a quelques heures Le communiqué de presse suivant :\n\n« Des entreprises de pointe en intelligence artificielle (Frontier AI) ont",
+      "lang": "fr",
+      "url": "https://x.com/TribunePop23/status/2128275604990742590"
+    },
+    {
+      "id": "2128274950809137580",
+      "created_at": "2026-12-02T23:47:44.000Z",
+      "author": "LCP",
+      "author_name": "LCP",
+      "type": "tweet",
+      "text": "Logement: échec de la réunion de conciliation entre députés et sénateurs, quel avenir pour le projet de loi? https://lcp.fr/actualites/logement-echec-de-la-reunion-de-conciliation-entre-deputes-et-senateurs-quel-avenir-pour",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/LCP/status/2128274950809137580"
+    },
+    {
+      "id": "2128273917488095608",
+      "created_at": "2026-12-02T23:43:38.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« Le deuxième quinquennat d’Emmanuel Macron sera le plus raté de la Ve République » : Édouard Philippe acte sa rupture avec le président\n➡️ https://l.leparisien.fr/VzYS",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2128273917488095608"
+    },
     {
       "id": "2128271170411905207",
       "created_at": "2026-12-02T23:32:43.000Z",
@@ -23830,97 +23895,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2127917873477865503"
-    },
-    {
-      "id": "2127915846085247399",
-      "created_at": "2026-12-02T00:00:47.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Manifestation du 1er décembre : 100 000 personnes ont défilé en France selon la CGT, 48 000 d’après les autorités\n➡️ https://l.leparisien.fr/5vCl",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2127915846085247399"
-    },
-    {
-      "id": "2127915034768761007",
-      "created_at": "2026-12-01T23:57:33.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "Manifestation du 1er décembre : 100 000 personnes ont défilé en France selon la CGT, 48 000 d’après les autorités https://l.leparisien.fr/xX9s",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2127915034768761007"
-    },
-    {
-      "id": "2127914577728004248",
-      "created_at": "2026-12-01T23:55:44.000Z",
-      "author": "tanguy_france",
-      "author_name": "Tanguy David",
-      "type": "retweet",
-      "text": "❗️ [ 🇺🇸 ÉTATS-UNIS ]\n\n⚫️ Warren Buffett, milliardaire américain et figure légendaire du monde de la finance, est décédé à l'âge de 96 ans.",
-      "retweeted_author": "L_ThinkTank",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/tanguy_france/status/2127914577728004248"
-    },
-    {
-      "id": "2127913445517377589",
-      "created_at": "2026-12-01T23:51:14.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Warren Buffett, l’investisseur américain à succès, décède à l’âge de 96 ans\n➡️ https://l.leparisien.fr/bOfi",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2127913445517377589"
-    },
-    {
-      "id": "2127911671523897788",
-      "created_at": "2026-12-01T23:44:11.000Z",
-      "author": "J_Bardella",
-      "author_name": "Jordan Bardella",
-      "type": "tweet",
-      "text": "Chaque responsable politique, chaque Français, devrait écouter le témoignage de ce surveillant pénitentiaire martiniquais, sur la nécessité d'expulser les délinquants étrangers, de construire des places de prison, comme sur l'exemplarité de sa profession. #Martinique",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/J_Bardella/status/2127911671523897788"
-    },
-    {
-      "id": "2127911230807613804",
-      "created_at": "2026-12-01T23:42:26.000Z",
-      "author": "Le_Figaro",
-      "author_name": "Le Figaro",
-      "type": "tweet",
-      "text": "https://l.lefigaro.fr/Mtet",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "zxx",
-      "url": "https://x.com/Le_Figaro/status/2127911230807613804"
-    },
-    {
-      "id": "2127910694318391567",
-      "created_at": "2026-12-01T23:40:18.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "Cyberattaque au Canada : des données du gouvernement ont été « compromises » selon Mark Carney\n➡️ https://l.leparisien.fr/BNIj",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2127910694318391567"
     }
   ]
 }
