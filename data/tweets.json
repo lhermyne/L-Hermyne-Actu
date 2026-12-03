@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-03T04:07:14.733Z",
+  "updated_at": "2026-12-03T04:15:31.475Z",
   "window_hours": 24,
-  "window_start": "2026-12-02T04:07:14.733Z",
+  "window_start": "2026-12-02T04:15:31.475Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -13,8 +13,34 @@
       "minutes": 3
     }
   ],
-  "count": 1829,
+  "count": 1830,
   "tweets": [
+    {
+      "id": "2128341460475105500",
+      "created_at": "2026-12-03T04:12:01.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« J’ai peur que les gens pensent que je suis moche et que je pue » : plongée dans la tête des ados atteints de phobie scolaire\n➡️ https://l.leparisien.fr/AAHg",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2128341460475105500"
+    },
+    {
+      "id": "2128341031061966947",
+      "created_at": "2026-12-03T04:10:19.000Z",
+      "author": "NiONiPardon",
+      "author_name": "Ni Oubli Ni Pardon",
+      "type": "tweet",
+      "text": "04/2020 Un arrêté municipal a été pris par Clément Menet, maire de Vic-en-Bigorre et son équipe, pour port obligatoire d'un dispositif de protection buccale et nasale.\n\nhttps://www.ladepeche.fr/2020/11/13/vic-en-bigorre-des-masques-pour-les-ecoliers-9197683.php",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/NiONiPardon/status/2128341031061966947"
+    },
     {
       "id": "2128337828673462425",
       "created_at": "2026-12-03T03:57:35.000Z",
@@ -23778,19 +23804,6 @@
       "quoted_text": "📢 « Droite : un dîner, cinq égos, zéro accord », le parti pris de notre éditorialiste politique Ruth Elkrief @ruthelkrief\n\n« Conclusion : il n’y a pas de terrain commun pour trouver, in fine, un seul candidat. »\n\n#24hPujadas #LCI #Larcher #Primaire #Lisnard #Philippe #Attal",
       "lang": "fr",
       "url": "https://x.com/alainpaulweber/status/2127981206205567146"
-    },
-    {
-      "id": "2127978874780746005",
-      "created_at": "2026-12-02T04:11:14.000Z",
-      "author": "NiONiPardon",
-      "author_name": "Ni Oubli Ni Pardon",
-      "type": "tweet",
-      "text": "🔴 CoronaCircus\n\nCette séquence nous vient du Royaume-Uni… #CovidMonde🇬🇧\n\nTous les liens\n👉 https://linktr.ee/nionip",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/NiONiPardon/status/2127978874780746005"
     }
   ]
 }
