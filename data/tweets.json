@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-03T02:06:22.877Z",
+  "updated_at": "2026-12-03T02:36:29.014Z",
   "window_hours": 24,
-  "window_start": "2026-12-02T02:06:22.877Z",
+  "window_start": "2026-12-02T02:36:29.014Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -13,8 +13,21 @@
       "minutes": 3
     }
   ],
-  "count": 1834,
+  "count": 1830,
   "tweets": [
+    {
+      "id": "2128312272237822395",
+      "created_at": "2026-12-03T02:16:02.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "Scandale Nvidia : Alice Huang a demandé à Jensen Huang de l’embaucher, avant que le directeur juridique ne le déconseille\n➡️ https://l.leparisien.fr/sVJ9",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2128312272237822395"
+    },
     {
       "id": "2128307896236617867",
       "created_at": "2026-12-03T01:58:39.000Z",
@@ -23791,71 +23804,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/leparisien_pol/status/2127955265626439929"
-    },
-    {
-      "id": "2127953552454942894",
-      "created_at": "2026-12-02T02:30:37.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Les députés américains adoptent une loi forçant l’administration Trump à diffuser tous les documents de l’affaire Epstein\n➡️ https://l.leparisien.fr/h1st",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2127953552454942894"
-    },
-    {
-      "id": "2127950513773650148",
-      "created_at": "2026-12-02T02:18:32.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "« Des altérations » dans « un site archéologique très fragile » : les 14 Français arrêtés au Chili devant un juge ce mercredi\n➡️ https://l.leparisien.fr/43QR",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2127950513773650148"
-    },
-    {
-      "id": "2127949055422529836",
-      "created_at": "2026-12-02T02:12:44.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "« Des altérations » dans « un site archéologique très fragile » : les 14 Français arrêtés au Chili devant un juge ce mercredi\n➡️ https://l.leparisien.fr/N0BZ",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2127949055422529836"
-    },
-    {
-      "id": "2127948488235200623",
-      "created_at": "2026-12-02T02:10:29.000Z",
-      "author": "Thinker_View",
-      "author_name": "ThinkerView",
-      "type": "retweet",
-      "text": "Morgen willen regeringen van lidstaten ongerichte ChatControl massasurveillance van jouw chatberichten goedkeuren, zelfs als je deze versleuteld hebt! 😱\n#EU🇪🇺#ChatControl👁️#surveillance🕵️#privacy\n\nStop deze draconische ChatControle!\nKom in actie: https://fightchatcontrol.eu ✍️",
-      "retweeted_author": "Piratenpartij",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "nl",
-      "url": "https://x.com/Thinker_View/status/2127948488235200623"
-    },
-    {
-      "id": "2127947716248633839",
-      "created_at": "2026-12-02T02:07:25.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "« C’est la tronçonneuse et la déchiqueteuse » : Dominique De Villepin critique le projet politique de David Lisnard https://l.leparisien.fr/kKYV",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2127947716248633839"
     }
   ]
 }
