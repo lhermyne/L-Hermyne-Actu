@@ -1,13 +1,13 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-04 06:31",
-  "period": "du 2026-12-03 06:31 au 2026-12-04 06:31",
-  "new_period": "du 2026-12-03 20:00 au 2026-12-04 06:31",
-  "context_period": "du 2026-12-03 06:31 au 2026-12-03 20:00",
+  "generated_at": "2026-12-04 06:47",
+  "period": "du 2026-12-03 06:47 au 2026-12-04 06:47",
+  "new_period": "du 2026-12-03 20:00 au 2026-12-04 06:47",
+  "context_period": "du 2026-12-03 06:47 au 2026-12-03 20:00",
   "coverage_complete": true,
-  "new_count": 271,
-  "context_count": 1359,
+  "new_count": 280,
+  "context_count": 1353,
   "duplicates_merged": 111,
   "empty_removed": 4,
   "new": [
@@ -1361,7 +1361,10 @@
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-04 06:01",
-      "text": "En graciant d’anciens trafiquants de drogue, Donald Trump entend se racheter aux yeux des Américains et des minorités\n➡️ https://l.leparisien.fr/N0yd"
+      "text": "En graciant d’anciens trafiquants de drogue, Donald Trump entend se racheter aux yeux des Américains et des minorités\n➡️ https://l.leparisien.fr/N0yd",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
     },
     {
       "author_name": "Europe 1",
@@ -1428,42 +1431,54 @@
       "author_name": "Le Figaro",
       "published_at": "2026-12-04 06:30",
       "text": "«Personne ne nous dictera notre posture militaire alors que nous avons une frontière de 1340 km avec la Russie, et le président Poutine le sait parfaitement», assure-t-il dans un entretien au «Figaro». →https://l.lefigaro.fr/374O"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-03 06:33",
-      "text": "[Retweet de @CNEWS] Régis Le Sommier : «Emmanuel Macron cherche à exister», dans #LHeureInter\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-03 06:35",
-      "text": "Après trois mois de recherches, les 3900 disparus dans les inondations au Népal déclarés morts, le bilan monte à 5366 décès\n➡️ https://l.leparisien.fr/uUGQ"
-    },
-    {
-      "author_name": "JDNews",
-      "published_at": "2026-12-03 06:38",
-      "text": "Xenia Fedorova : «L'église des Cent Portes, joyau byzantin dans les Cyclades» https://ow.ly/PfuN106KmSI",
-      "also_by": [
-        "Le JDD"
-      ]
     },
     {
       "author_name": "Europe 1",
-      "published_at": "2026-12-03 06:38",
-      "text": "Livre d’un enquêteur de l’affaire libyenne : l’embarras des policiers face à ses sorties médiatiques https://ow.ly/CSWZ106KmSJ"
+      "published_at": "2026-12-04 06:32",
+      "text": "Municipales à Saint-Denis : enquête ouverte sur les liens entre l'entourage de Bally Bagayoko et des narcotrafiquants https://ow.ly/uQ2g106KrtJ"
     },
     {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-03 06:40",
-      "text": "Juliette Briens a parfaitement raison. Je ne comprends pas pourquoi Attal a été accepté dans cette primaire de la droite, qui n’aura pas lieu !\n\nMais le fait qu’elle n’ait pas lieu, ne change rien au problème. Attal, plus encore qu’Edouard Phillipe, incarne la macronie et son"
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-04 06:32",
+      "text": "« De nombreuses victimes cherchent à retrouver leur agresseur » : comment Sonia a identifié sur TikTok celle qui l’a défigurée\n➡️ https://l.leparisien.fr/C5Xu"
     },
     {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-03 06:42",
-      "text": "À Madrid dans le métro.\nQuelque chose me dit que ces images ne vont pas durer…"
+      "author_name": "JDNews",
+      "published_at": "2026-12-04 06:37",
+      "text": "Repas de Noël : cinq tentations pour les gourmets https://ow.ly/Trsr106Kru5"
     },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-04 06:43",
+      "text": "📦 Un couple crée un point relais colis à domicile : \"on a voulu changer complètement de vie, c'était un ras-le bol\"\n\n🗣️Laurence Denlinger (gérante du point relais) : \"de grandes enseignes veulent travailler avec nous !\" #PetitMatin\n\n📻https://www.sudradio.fr/"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-04 06:43",
+      "text": "En Guadeloupe, Jordan Bardella a été victime d'un guet-apens : «C'est une atteinte très grave à la démocratie», estime Yohann Gillet, député RN du Gard, dans #LaMatinale\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-04 06:43",
+      "text": "« Je suis toujours follement amoureuse de lui » : depuis onze ans, Larysa se bat pour libérer son époux détenu par la Russie\n➡️ https://l.leparisien.fr/1RS3"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-04 06:45",
+      "text": "Une cérémonie attendue ➡️ https://mrf.lu/24CwQ"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-04 06:46",
+      "text": "🚨 Affaire Marion Wagon : les fouilles s'arrêtent près d'Agen\n\n👇Une paire de sandales et trois véhicules saisis\n\nhttps://www.sudradio.fr/societe/disparition-de-marion-wagon-fin-des-fouilles-un-autre-cold-case-en-arriere-plan"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-04 06:46",
+      "text": "[Retweet de @vtremolet] «C’est sympa l’Assemblée mais, bordel, c’est quand même plus concret la rue» : nos révélations sur les messages de Raphaël Arnault après le lynchage de Quentin Deranque. \nhttps://www.lefigaro.fr/faits-divers/c-est-sympa-l-assemblee-mais-bordel-c-est-quand-meme-plus-concret-la-rue-nos-revelations-sur-les-messages-de-raphael-arnault-apres-le-lynchage-de-quentin-deranque-20261204?utm_source=app&utm_medium=share&utm_campaign=android_Figaro"
+    }
+  ],
+  "context": [
     {
       "author_name": "Europe 1",
       "published_at": "2026-12-03 06:48",
