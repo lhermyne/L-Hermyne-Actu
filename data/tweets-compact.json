@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-04 06:17",
-  "period": "du 2026-12-03 06:17 au 2026-12-04 06:17",
-  "new_period": "du 2026-12-03 20:00 au 2026-12-04 06:17",
-  "context_period": "du 2026-12-03 06:17 au 2026-12-03 20:00",
+  "generated_at": "2026-12-04 06:31",
+  "period": "du 2026-12-03 06:31 au 2026-12-04 06:31",
+  "new_period": "du 2026-12-03 20:00 au 2026-12-04 06:31",
+  "context_period": "du 2026-12-03 06:31 au 2026-12-03 20:00",
   "coverage_complete": true,
-  "new_count": 266,
-  "context_count": 1365,
-  "duplicates_merged": 110,
+  "new_count": 271,
+  "context_count": 1359,
+  "duplicates_merged": 111,
   "empty_removed": 4,
   "new": [
     {
@@ -1399,40 +1399,38 @@
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-04 06:16",
-      "text": "DIRECT. Hommage national aux victimes de l’attentat de Trappes et La Verrière : suivez la cérémonie aux Invalides https://l.leparisien.fr/iLD2"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-03 06:18",
-      "text": "Présidentielle 2027 : propulsé au second tour dans les sondages, David Lisnard doit désormais s'entourer et structurer sa campagne https://ow.ly/5gfs106KmJc"
+      "text": "DIRECT. Hommage national aux victimes de l’attentat de Trappes et La Verrière : suivez la cérémonie aux Invalides https://l.leparisien.fr/iLD2",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
     },
     {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-03 06:23",
-      "text": "Présidentielle 2027 : percutée par la dynamique Lisnard, la campagne d'Édouard Philippe vacille https://ow.ly/CHFH106KmJy"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-03 06:25",
-      "text": "Une frappe russe vise l’Opéra national d’Ukraine en pleine répétition à Kiev, un musicien tué et de nombreux dégâts\n➡️ https://l.leparisien.fr/iLDu"
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-04 06:18",
+      "text": "🔴 Organisé à Vannes ce week-end, les syndicats appellent à manifester contre le banquet du @CanonFrancais \n\nhttps://www.sudradio.fr/societe/appel-a-manifester-contre-un-banquet-du-canon-francais-a-vannes"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-03 06:28",
-      "text": "Une nouvelle journée d’initiative de l’opposition. ➡️ https://mrf.lu/2WMpB"
+      "published_at": "2026-12-04 06:19",
+      "text": "«Les traditions françaises sont-elles menacées ?» : l'édito de Mathieu Bock-Côté dans #Facealinfo"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-04 06:22",
+      "text": "Présidentielle 2027 : en dynamique dans les sondages, David Lisnard pourrait attirer de nouveaux soutiens https://ow.ly/bi8u106Krti"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-04 06:24",
+      "text": "🎙️La question du jour : Grippe, covid, bronchiolite… Le port du masque vous semble-t-il nécessaire ?\nVotez ici ➡️ https://l.cnews.fr/6pqd"
     },
     {
       "author_name": "Le Figaro",
-      "published_at": "2026-12-03 06:30",
-      "text": "Guerre mondiale, superintelligence : pour assurer la survie de l’humanité, Elon Musk propose de stocker «tout le savoir de la Terre» dans l’espace → https://l.lefigaro.fr/OC97"
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-03 06:31",
-      "text": "[Retweet de @marc_vanguard] 🛑✋ \"FAKE NEWS\"\n\nCe Tweet d'un célèbre fact-checkeur comporte :\n- un argument mensonger\n- une erreur factuelle\n\nEn 4 lignes. C'est complètement renversant.\n\nJe vous explique tout ça, vous allez voir, c'est édifiant 🧵👇"
-    },
+      "published_at": "2026-12-04 06:30",
+      "text": "«Personne ne nous dictera notre posture militaire alors que nous avons une frontière de 1340 km avec la Russie, et le président Poutine le sait parfaitement», assure-t-il dans un entretien au «Figaro». →https://l.lefigaro.fr/374O"
+    }
+  ],
+  "context": [
     {
       "author_name": "Régis Le Sommier",
       "published_at": "2026-12-03 06:33",
