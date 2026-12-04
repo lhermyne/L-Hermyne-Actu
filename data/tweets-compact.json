@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-04 03:16",
-  "period": "du 2026-12-03 03:16 au 2026-12-04 03:16",
-  "new_period": "du 2026-12-03 20:00 au 2026-12-04 03:16",
-  "context_period": "du 2026-12-03 03:16 au 2026-12-03 20:00",
+  "generated_at": "2026-12-04 03:46",
+  "period": "du 2026-12-03 03:46 au 2026-12-04 03:46",
+  "new_period": "du 2026-12-03 20:00 au 2026-12-04 03:46",
+  "context_period": "du 2026-12-03 03:46 au 2026-12-03 20:00",
   "coverage_complete": true,
   "new_count": 236,
-  "context_count": 1389,
-  "duplicates_merged": 104,
+  "context_count": 1388,
+  "duplicates_merged": 107,
   "empty_removed": 4,
   "new": [
     {
@@ -1235,11 +1235,6 @@
     }
   ],
   "context": [
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-03 03:39",
-      "text": "Scandale Nvidia : Alice Huang a demandé à Jensen Huang de l’embaucher, avant que le directeur juridique ne le déconseille\n➡️ https://l.leparisien.fr/v22B"
-    },
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-03 03:59",

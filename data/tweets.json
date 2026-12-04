@@ -1,14 +1,53 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-04T02:16:39.280Z",
+  "updated_at": "2026-12-04T02:46:45.492Z",
   "window_hours": 24,
-  "window_start": "2026-12-03T02:16:39.280Z",
+  "window_start": "2026-12-03T02:46:45.492Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1733,
+  "count": 1735,
   "tweets": [
+    {
+      "id": "2128681218426208752",
+      "created_at": "2026-12-04T02:42:06.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "La députée RN Laure Lavalette sommée de rembourser une partie d’un dîner payé avec ses frais de mandat https://l.leparisien.fr/EJa7",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2128681218426208752"
+    },
+    {
+      "id": "2128678957021360601",
+      "created_at": "2026-12-04T02:33:06.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "Présidentielle 2027 : vers un retour du front républicain ? Le rejet du Rassemblement national progresse selon un sondage https://l.leparisien.fr/8mF3",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2128678957021360601"
+    },
+    {
+      "id": "2128675558716580076",
+      "created_at": "2026-12-04T02:19:36.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« C’est la chose dont je suis la plus fière » : Zendaya se confie sur la sobriété de Tom Holland\n➡️ https://l.leparisien.fr/KxWT",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2128675558716580076"
+    },
     {
       "id": "2128669778940154147",
       "created_at": "2026-12-04T01:56:38.000Z",
@@ -22524,19 +22563,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2128323239156002873"
-    },
-    {
-      "id": "2128318065167241581",
-      "created_at": "2026-12-03T02:39:03.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Scandale Nvidia : Alice Huang a demandé à Jensen Huang de l’embaucher, avant que le directeur juridique ne le déconseille\n➡️ https://l.leparisien.fr/v22B",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2128318065167241581"
     }
   ]
 }
