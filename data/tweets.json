@@ -1,14 +1,40 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-05T03:23:30.639Z",
+  "updated_at": "2026-12-05T03:35:51.857Z",
   "window_hours": 24,
-  "window_start": "2026-12-04T03:23:30.639Z",
+  "window_start": "2026-12-04T03:35:51.857Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1882,
+  "count": 1883,
   "tweets": [
+    {
+      "id": "2129055564009218436",
+      "created_at": "2026-12-05T03:29:37.000Z",
+      "author": "LeSommierRgis",
+      "author_name": "Régis Le Sommier",
+      "type": "retweet",
+      "text": "🚨🇺🇸🇮🇷 No crew, no captain: an unmanned American boat rescued the F-16 pilot downed near the Strait of Hormuz\n\nTwo US officials confirm a Saronic Corsair drone boat reached the pilot after the jet went down today, and one says a surface-to-air missile is the likely cause.\n\nTrump",
+      "retweeted_author": "MarioNawfal",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "en",
+      "url": "https://x.com/LeSommierRgis/status/2129055564009218436"
+    },
+    {
+      "id": "2129054618403611070",
+      "created_at": "2026-12-05T03:25:51.000Z",
+      "author": "LePoint",
+      "author_name": "Le Point",
+      "type": "tweet",
+      "text": "C’est la somme dévoilée par Jonathan Dassin, le fils aîné de la star, qui prépare un biopic sur son père disparu en 1980. De quoi entretenir la légende et arrondir les royalties.\n➡️ https://l.lepoint.fr/V8E",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/LePoint/status/2129054618403611070"
+    },
     {
       "id": "2129051485044351362",
       "created_at": "2026-12-05T03:13:24.000Z",
@@ -24461,19 +24487,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/SudRadio/status/2128695196707962996"
-    },
-    {
-      "id": "2128694562352660767",
-      "created_at": "2026-12-04T03:35:07.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Sondage présidentielle 2027 : une enquête classe les candidats suscitant le plus de rejet https://l.leparisien.fr/uUGc",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2128694562352660767"
     }
   ]
 }
