@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-05 19:59",
-  "period": "du 2026-12-04 19:59 au 2026-12-05 19:59",
-  "new_period": "du 2026-12-05 08:00 au 2026-12-05 19:59",
-  "context_period": "du 2026-12-04 19:59 au 2026-12-05 08:00",
+  "generated_at": "2026-12-05 20:29",
+  "period": "du 2026-12-04 20:29 au 2026-12-05 20:29",
+  "new_period": "du 2026-12-05 08:00 au 2026-12-05 20:29",
+  "context_period": "du 2026-12-04 20:29 au 2026-12-05 08:00",
   "coverage_complete": true,
-  "new_count": 977,
-  "context_count": 322,
-  "duplicates_merged": 71,
+  "new_count": 1027,
+  "context_count": 285,
+  "duplicates_merged": 73,
   "empty_removed": 5,
   "new": [
     {
@@ -3540,7 +3540,10 @@
     {
       "author_name": "Agence France-Presse",
       "published_at": "2026-12-05 15:42",
-      "text": "🇾🇪 Les combattants houthis du Yémen ont affirmé qu'ils allaient frapper un gratte-ciel emblématique de Riyad ainsi que le siège du géant pétrolier Aramco dans la capitale saoudienne, appelant les employés des deux sites à évacuer immédiatement."
+      "text": "🇾🇪 Les combattants houthis du Yémen ont affirmé qu'ils allaient frapper un gratte-ciel emblématique de Riyad ainsi que le siège du géant pétrolier Aramco dans la capitale saoudienne, appelant les employés des deux sites à évacuer immédiatement.",
+      "also_by": [
+        "Régis Le Sommier"
+      ]
     },
     {
       "author_name": "Le JDD",
@@ -4396,7 +4399,10 @@
     {
       "author_name": "OMERTA",
       "published_at": "2026-12-05 18:14",
-      "text": "🇪🇬 ÉGYPTE : RETOUR DE TERRAIN\nL’équipe d’Omerta rentre du Caire, où elle vient de réaliser un documentaire sur les chiffonniers du Caire et l’action des humanitaires français auprès d’eux. Débrief devant la caméra du reportage.  https://youtu.be/u5XAUF14ZRc"
+      "text": "🇪🇬 ÉGYPTE : RETOUR DE TERRAIN\nL’équipe d’Omerta rentre du Caire, où elle vient de réaliser un documentaire sur les chiffonniers du Caire et l’action des humanitaires français auprès d’eux. Débrief devant la caméra du reportage.  https://youtu.be/u5XAUF14ZRc",
+      "also_by": [
+        "Régis Le Sommier"
+      ]
     },
     {
       "author_name": "Jon De Lorraine",
@@ -4677,7 +4683,10 @@
     {
       "author_name": "Polémia",
       "published_at": "2026-12-05 19:01",
-      "text": "La Hongrie a voulu contrôler la frontière extérieure de l'espace Schengen. Mal lui en a pris.\n\nCondamnée deux fois par la Cour de justice de l'UE, elle s'est vu infliger une astreinte d'un million d'euros par jour et a déjà payé, selon Olivier Bault (Ordo Iuris), un milliard"
+      "text": "La Hongrie a voulu contrôler la frontière extérieure de l'espace Schengen. Mal lui en a pris.\n\nCondamnée deux fois par la Cour de justice de l'UE, elle s'est vu infliger une astreinte d'un million d'euros par jour et a déjà payé, selon Olivier Bault (Ordo Iuris), un milliard",
+      "also_by": [
+        "Jean-Yves Le Gallou"
+      ]
     },
     {
       "author_name": "Jean Bexon",
@@ -4697,7 +4706,10 @@
     {
       "author_name": "Boulevard Voltaire",
       "published_at": "2026-12-05 19:04",
-      "text": "[Retweet de @jean_bexon] Un des suspects du meurtre admet ici avoir mis KO (« dodo») sa victime. \n\nLe service d'ordre Lfi savait que Quentin était en détresse vitale."
+      "text": "[Retweet de @jean_bexon] Un des suspects du meurtre admet ici avoir mis KO (« dodo») sa victime. \n\nLe service d'ordre Lfi savait que Quentin était en détresse vitale.",
+      "also_by": [
+        "Jean Bexon"
+      ]
     },
     {
       "author_name": "Fdesouche.com est une revue de presse",
@@ -5016,202 +5028,262 @@
       "author_name": "Marine Le Pen",
       "published_at": "2026-12-05 19:56",
       "text": "Je ne suis pas pour l'interdiction de la France insoumise.\n\nMais si le Rassemblement national troublait l'ordre public tous les jours, s'il attaquait à des meetings, le gouvernement ne mettrait pas beaucoup de temps à réfléchir à l'interdiction du mouvement."
-    }
-  ],
-  "context": [
-    {
-      "author_name": "LCP",
-      "published_at": "2026-12-04 19:59",
-      "text": "\"Réponse par la répression\", \"caricature du mouvement\", \"compter sur le pourrissement\": le député du bloc central, @G_GouffierVal, déplore les choix du gouvernement pour gérer le mouvement lycéen"
     },
     {
-      "author_name": "Jordan Bardella",
-      "published_at": "2026-12-04 19:59",
-      "text": "Nous sommes ici en #Guadeloupe pour évoquer les défaillances du réseau d'eau qui privent un tiers des habitants d'eau courante, la lutte contre la vie chère et la lutte contre l'insécurité, trois grandes problématiques qui touchent nos compatriotes ici."
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-05 19:59",
+      "text": "Mme Panot demande aux petits-enfants de dire aux grands-parents : si tu ne votes pas la France insoumise, je ne viens pas à Noël. J'ai été affreusement choquée par ce propos hideux.\n\nC'est une méthode : ils veulent tout conflictualiser, y compris les relations familiales."
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-05 20:00",
+      "text": "France en 2070 : dans près de neuf départements sur dix, au moins un habitant sur trois aurait 65 ans ou plus (Insee)\n https://www.fdesouche.com/2026/12/05/france-en-2070-dans-pres-de-neuf-departements-sur-dix-au-moins-un-habitant-sur-trois-aurait-65-ans-ou-plus-insee/"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-05 20:00",
+      "text": "🎙️Alexandre Smia, réalisateur du film Jupiter, un thriller politique dans lequel un président français est confronté à une menace nucléaire russe, sera demain l'invité de Sud Radio, de 8h40 à 8h55, au micro de @JFAchilli\n\n📻 https://sudradio.fr\n☎️ 0 826 300 300"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-04 19:59",
-      "text": "Budget 2027 : comment Sébastien Lecornu veut tenter de passer par le 49.3\n➡️ https://l.leparisien.fr/kKRN"
-    },
-    {
-      "author_name": "Gouvernement",
-      "published_at": "2026-12-04 20:00",
-      "text": "Ce 4 décembre 2026, le Premier ministre, @seblecornu, a présidé une cérémonie en hommage aux victimes de l’attentat terroriste à caractère raciste du 23 octobre 2026 à Trappes et La Verrière.\nhttps://www.info.gouv.fr/actualite/hommage-national-aux-victimes-de-l-attentat-de-trappes-et-la-verriere"
-    },
-    {
-      "author_name": "Police nationale",
-      "published_at": "2026-12-04 20:00",
-      "text": "[Retweet de @NunezLaurent] En ce jour de Sainte-Barbe, j'ai présidé la cérémonie officielle des sapeurs-pompiers de Seine-et-Marne. J’ai salué leur engagement de jour comme de nuit, au service de la population.\n\nJ’ai remis au drapeau du corps départemental la médaille pour acte de courage et de dévouement."
-    },
-    {
-      "author_name": "Jordan Bardella",
-      "published_at": "2026-12-04 20:01",
-      "text": "Il y a ici en #Guadeloupe une explosion de l'insécurité. \n\nNous allons radicalement changer notre politique pénale : nous allons mettre en place des peines minimales; mettre fin au remise automatique de peines, expulser systématiquement lesdélinquants et criminels étrangers."
+      "published_at": "2026-12-05 20:00",
+      "text": "🔵 INFO LE PARISIEN | Expulsé vers Stockholm, Andreas Malm voulait revenir en France, mais la requête du militant propalestinien suédois a été rejetée\n\n➡️ https://l.leparisien.fr/UpMh"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-04 20:01",
-      "text": "Philippe de Villiers : «C’est une décision politique d’une justice politisée», dans #FaceaPhilippedeVilliers\n\nToute l'info est à retrouver sur https://cnews.fr"
+      "published_at": "2026-12-05 20:00",
+      "text": "«C’est absolument scandaleux» https://mrf.lu/244j9"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-05 20:00",
+      "text": "Si par la violence on empêche les autres de faire campagne, on n'accepte pas le fonctionnement démocratique. Tout me fait dire que c'est organisé, c'est soutenu.\n\nAvez-vous entendu une fois la France insoumise condamner ces violences ? Jamais. Il y a clairement une complicité."
     },
     {
       "author_name": "Le Figaro",
-      "published_at": "2026-12-04 20:02",
-      "text": "RT @AlexDevecchio: Vingt et un ans après les émeutes de 2005, qui se souvient de Jean-Claude Irvoas, d’Alain Lambert et de Jean-Jacques Le…"
+      "published_at": "2026-12-05 20:00",
+      "text": "Une entreprise chinoise a démontré les capacités de son robot-soldat humanoïde jeudi 3 décembre, quelques jours avant le Salon international de l'aviation et de l'aérospatial dans la ville de Zhuhai."
     },
     {
-      "author_name": "Jordan Bardella",
-      "published_at": "2026-12-04 20:03",
-      "text": "Le fait de faire de la fête, de manger de la bonne bouffe française, d'écouter Michel Sardou est devenu pour l'extrême gauche quelque chose de \"raciste\", qui justifie des violences contre les braves gens.\n\nCe climat totalitaire, installé par l'extrême gauche, est insupportable !"
+      "author_name": "Le JDD",
+      "published_at": "2026-12-05 20:02",
+      "text": "Pompiers en grève, avenir de l’école, victoire de l’enseignement catholique… Les brèves du JDD https://ow.ly/bMr2106KwNE"
     },
     {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-04 20:06",
-      "text": "Les médias nous manipulent.\nL’AFP est un repaire de gauchistes, qu’il faudra dissoudre !\n\nLa presse qui maquille la violence prépare son propre naufrage !\n\nJe suis sidéré par la manipulation dont nous sommes victimes de la part de la presse. \n\nIndignation sélective, mensonges par"
+      "author_name": "Le JDD",
+      "published_at": "2026-12-05 20:02",
+      "text": "Pluralisme : le Cercle Droit & Liberté réclame trois mois de suspension de France Inter et Franceinfo https://ow.ly/UC76106KwNF"
     },
     {
-      "author_name": "Tribune Populaire🌐",
-      "published_at": "2026-12-04 20:07",
-      "text": "💸🇫🇷 FLASH INFO – Jacques Attali déclare : « Moi, ça fait des années que je dis qu'il y aura une révolution dans ce pays […] si j'avais votre âge, je serais révolutionnaire ! »"
+      "author_name": "Samuel Lafont",
+      "published_at": "2026-12-05 20:04",
+      "text": "Et vous, que pensez-vous du Club Remigration ?\n[Cite @grm_off] Je suis assez partagé sur la séquence du Club Remigration lancée par Éric Zemmour.\n\nDepuis plusieurs mois, il semblait privilégier la notion d’« immigration négative », qui permettait de formuler un objectif démographique quantifiable et de sortir quelque peu du registre"
     },
     {
-      "author_name": "Eric Ciotti",
-      "published_at": "2026-12-04 20:08",
-      "text": "En ce jour de la Sainte-Barbe, je tiens à rendre hommage à nos sapeurs-pompiers qui, chaque jour, s’engagent avec courage et dévouement pour protéger nos vies.\n\nNotre reconnaissance est à la hauteur de leur engagement au service des autres.\n\nBonne fête de la Sainte-Barbe à tous !"
+      "author_name": "Rassemblement National",
+      "published_at": "2026-12-05 20:04",
+      "text": "[Retweet de @MLP_officiel] À la veille de ma venue à @Atreju2024_, où je tiendrai un discours sur la Renaissance de l’Europe, je répondrai demain, à partir de 19h30, en direct de Rome, aux questions de @DariusRochebin."
     },
     {
-      "author_name": "LCP",
-      "published_at": "2026-12-04 20:09",
-      "text": "Mouvement lycéen et étudiant: \"J'ai été insulté pendant quatre heures dans un groupe de promotion\", témoigne Paul, opposé aux blocus et au \"10 améliorable\", qui déplore le \"manque de dialogue\" avec les partisans de la mobilisation"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-04 20:10",
-      "text": "« J’ai vécu l’horreur et je me souviens de rien »\n\nEntendues devant la cour criminelle de la Gironde, plusieurs jeunes filles ont témoigné des agressions sexuelles dont elles disent avoir été victimes dans leur sommeil et des séquelles qu’elles en gardent.\n➡️"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-04 20:10",
-      "text": "Le cycliste français Aurélien Paret-Peintre annonce souffrir d’un cancer et avoir commencé les traitements à base de chimiothérapie ➡️ https://l.leparisien.fr/uUGD"
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-04 20:11",
-      "text": "«Un incident involontaire pourrait déclencher un conflit ouvert» : le Soudan accuse l’Éthiopie de servir de base arrière aux rebelles des FSR\n\nLes autorités soudanaises reprochent à leur voisin de fournir un appui aux FSR dans la région du Nil Bleu.\nhttps://www.lefigaro.fr/international/un-incident-involontaire-pourrait-declencher-un-conflit-ouvert-le-soudan-accuse-l-ethiopie-de-servir-de-base-arriere-aux-rebelles-des-fsr-20261204"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-04 20:12",
-      "text": "[Retweet de @FrancoisDESCAM7] 👊Détraîtrisons la 🇫🇷FRANCE\n https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf"
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-05 20:05",
+      "text": "🏅 @Pauljouffreau  se lance dans un projet entrepreneurial. Il dispense des cours de conduite sportive aux particuliers.\n\n⏱️ Paul Jouffreau a une minute pour expliquer son projet\n\n🎙️ Champions avec @BrindelleFrdric  et Thomas Binet\n🤝🏼 En partenariat avec @cic \n🗓️ Tous les samedis"
     },
     {
       "author_name": "Europe 1",
-      "published_at": "2026-12-04 20:12",
-      "text": "Convocation des ambassadeurs français et britannique à Moscou : Paris et Londres dénoncent un faux grossier et une manœuvre du Kremlin https://ow.ly/NbL6106Kt6n"
+      "published_at": "2026-12-05 20:05",
+      "text": "«Macron et Lecornu, ils sont moches !» : en meeting au Havre, Mélenchon assume les outrances de son parti https://ow.ly/ueWR106KwOC"
     },
     {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-04 20:12",
-      "text": "[Retweet de @FrancoisDESCAM7] 👉Ç’est maintenant ! ⏰\nRejoignez-nous ! 👇\nLien chaîne : https://youtube.com/@FLORIANPHILIPPOT1?si=_jc2KgFM67nmbL3q"
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-05 20:05",
+      "text": "Un militant politique, ce n'est pas quelqu'un de violent : c'est quelqu'un qui distribue des tracts et colle des affiches.\n\nJean-Luc Mélenchon joue le rôle de celui qui est brutal et insulte : après avoir été sénateur socialiste toute sa vie, tout ça, c'est du fake."
     },
     {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-04 20:12",
-      "text": "[Retweet de @LIreLand1984] Venez nombreux, c'est passionnant !\nhttps://www.youtube.com/live/OF-DqpC7VVM?si=yf5mfczdaBvbu1Yb"
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-05 20:06",
+      "text": "À gauche et à l'extrême gauche, dans la magistrature et les médias, ils se crispent parce qu'ils ne supportent pas l'idée de l'alternance.\n\nSi nous étions à 15 %, on n'assisterait pas à ça : c'est la perspective d'une victoire à la présidentielle qui les rend fébriles."
     },
     {
-      "author_name": "LCP",
-      "published_at": "2026-12-04 20:13",
-      "text": "\"Deux mois de cours perdus, des blessés en pagaille, des dégâts humains à tous les niveaux\": Emmanuel Garot, président de la PEEP, regrette un \"immense gâchis\" après plusieurs semaines de mobilisation lycéenne"
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-05 20:06",
+      "text": "[Retweet de @jean_bexon] La juge d'instruction a libéré le meurtrier présumé qui a pris cette photo. \n\nLe parquet de Lyon s'y opposait."
     },
     {
-      "author_name": "Une Bonne Droite 👊🏻",
-      "published_at": "2026-12-04 20:15",
-      "text": "Les repas de famille qui font plaisir ✌️"
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-05 20:06",
+      "text": "[Retweet de @IrisBridier] « La crise du monde moderne est une crise de dignité et de grandeur. Le relativisme moral produit des générations de personnes diminuées : sans passé, sans patrie, sans famille et sans Dieu. Nous devons nous redresser et révéler la grandeur pour laquelle nous avons été créés »"
     },
     {
-      "author_name": "Jean Bexon",
-      "published_at": "2026-12-04 20:15",
-      "text": "[Retweet de @raphpaillot] La séquence médiatique récente est aussi l'occasion d'en apprendre un peu plus sur le fonctionnement des médias. Qu'on le veuille ou non, les médias dominants ont encore de l'influence, ils sont des institutions reconnus et la plupart des gens vont là-bas pour s'informer. Dans la"
+      "author_name": "Gilbert Collard",
+      "published_at": "2026-12-05 20:07",
+      "text": "\"Pour sa vengeance, le gouvernement d’Israël a décidé de nous faire battre à Marseille, Toulouse, Roubaix, Paris (…) C'est à vous de dire, on vous a vus, on sait qui vous êtes » : bientôt, il va les accuser d'empoisonner les puits !"
     },
     {
-      "author_name": "Jean Bexon",
-      "published_at": "2026-12-04 20:16",
-      "text": "[Retweet de @jean_bexon] Raphaël Arnault a des liens avec l’ensemble des suspects du meurtre de Quentin."
+      "author_name": "Le JDD",
+      "published_at": "2026-12-05 20:08",
+      "text": "«C’est la loi des bloqueurs» : le désarroi des parents de lycéens à Paris https://ow.ly/z1as106KwOT"
     },
     {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-04 20:18",
-      "text": "En Russie, une explosion mortelle sur un site militaire nucléaire et des questions\n➡️ https://l.leparisien.fr/7W8m",
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-05 20:08",
+      "text": "Meta, la maison mère de Facebook, supprime 1,8 million de comptes de « sextorsion » au Nigeria et en Côte d’Ivoire\n https://www.fdesouche.com/2026/12/05/meta-la-maison-mere-de-facebook-supprime-18-million-de-comptes-de-sextorsion-au-nigeria-et-en-cote-divoire/"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-05 20:09",
+      "text": "Qui est Nidal Hasan, cet ancien psychiatre militaire fusillé par un peloton de l’armée ce samedi au Texas ?\n➡️ https://l.leparisien.fr/quuR",
       "also_by": [
-        "Le Parisien | politique"
+        "Le Parisien"
       ]
     },
     {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-04 20:20",
-      "text": "[Retweet de @LesPatriotes_06] Venez vite, c'est vraiment de la vraie politique ⤵️\nhttps://www.youtube.com/live/OF-DqpC7VVM?si=8BO3XBHNafFwr1Pp"
+      "author_name": "Le Point",
+      "published_at": "2026-12-05 20:09",
+      "text": "🏥 PALMARÈS DES HÔPITAUX. Au sein du service de chirurgie digestive et hépatobiliaire de l’hôpital Cochin-Port Royal, à Paris, la chirurgie mini-invasive a permis des progrès majeurs dans le cancer du foie : moins de complications et une récupération plus rapide.\n\n➡️"
     },
     {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-04 20:20",
-      "text": "[Retweet de @Chr63391Chris] Coup de tonnerre : Poutine vient de « régler le cas Macron » ! https://www.youtube.com/live/OF-DqpC7VVM?is=ByGloq0l77otuioa via @YouTube"
+      "author_name": "Jean Bexon",
+      "published_at": "2026-12-05 20:10",
+      "text": "C'est à la toute fin du lynchage, après que l'antifa Chaintreuil ait donné un terrible coup de pied et que Quentin a reçu 12 coups au niveau de la tête. \n\nLe salarié de Raphaël Arnault se saisit de la chaussure pillée sur le corps inerte d'une autre victime, un camarade de\n[Cite @jean_bexon] 🔴🔴 EXCLUSIVITÉ Boulevard Voltaire | Meurtre de Quentin | \n\nVoici une des photos que le député Raphaël Arnault (La France insoumise) a fait supprimer. \n\nOn y voit la chaussure, dépouillée sur une autre victime, qui a été utilisée par le salarié de Raphaël Arnault (LFI) pour"
     },
     {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-04 20:20",
-      "text": "[Retweet de @LaureAngeOrange] \"L'Europe c'est la paix\"...🤡\nSTOP EUROMACRONISTAN!\nFrexit Vite avec Florian Président!🇫🇷🧡"
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-05 20:11",
+      "text": "J'espère que notre pays n'est pas dans un tel état que la Cour de cassation et le Conseil constitutionnel placeraient leurs opinions politiques avant le droit qu'ils sont censés dire.\n\nL'état de droit, ils parlent beaucoup, mais il ne l'appliquent que peu."
     },
     {
-      "author_name": "Tocsin",
-      "published_at": "2026-12-04 20:21",
-      "text": "⚠️ « Il n’y aura pas un gouvernement RN ! »\n\n🫂 « Même si on est majoritaires, on élargira. Notre projet est un projet d’union nationale, il n’y aura pas un gouvernement RN, comme il n’y aura pas un État RN. Il y aura un État et un redressement avec tous les Français qui le"
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-05 20:15",
+      "text": "🏅@Pauljouffreau propose des cours de conduite sportives, des séances de\npilotage en immersion : et l'aspect économique ?\n\n🗣️ \"On a un budget qui tourne autour de 160 000 euros hors taxes par an\"\n\n🎙️ Champions avec @BrindelleFrdric et Thomas Binet\n🤝🏼 En partenariat avec @cic \n🗓️"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-05 20:15",
+      "text": "Mayotte (976) : 20 mois ferme pour un homme de 19 ans en situation irrégulière, récidiviste d’agression sexuelle sur mineure ; il invoque un envoûtement\n https://www.fdesouche.com/2026/12/05/mayotte-19-ans-agression-sexuelle-mineure-20-mois-ferme-sursis-revoque-envoutement/"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-04 20:22",
-      "text": "Moins humanisées, mais potentiellement plus sécurisées https://mrf.lu/248VL"
-    },
-    {
-      "author_name": "Samuel Lafont",
-      "published_at": "2026-12-04 20:22",
-      "text": "Air France et Club Remigration en Tendance 👀"
+      "published_at": "2026-12-05 20:15",
+      "text": "Pierre-Henri Baert, avocat du Canon français, revient sur les polémiques et l'effervescence médiatique autour des banquets de ces dernières semaines : «Ce qu’il s’est passé à Biarritz, c’est parce que le Canon français a cristallisé.» #HDPros2WE\n\nhttps://cnews.fr"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-04 20:24",
-      "text": "Le leader parisien se déplace à Toulouse, ce vendredi à 20h45 pour le match d’ouverture de la 13e journée de Ligue 1\n\nSuivez le match d’ouverture en live\n\nNotre direct➡️ https://l.leparisien.fr/IHx9"
+      "published_at": "2026-12-05 20:16",
+      "text": "« Star Academy » : pourquoi le vote des élèves est déjà supprimé pour sauver les nommés ?\n\n➡️ https://l.leparisien.fr/YiLc"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-05 20:18",
+      "text": "Le droit en France n'est pas arbitraire : on ne peut pas avoir le droit de faire ce que les autres n'ont pas le droit de faire.\n\nMon référendum sur l'immigration, fondé sur l'article 11, je le rendrai public au début de l'année : les Français sauront ce que je veux faire."
+    },
+    {
+      "author_name": "Jean Bexon",
+      "published_at": "2026-12-05 20:18",
+      "text": "Les trois mois se sont écoulés. \n\nLes avocats des meurtriers ont aujourd'hui accès au contenu des téléphones des victimes perquisitionnées + de leurs auditions + des éléments retrouvés à leur domicile. \n\nJe n'ai pas de doute sur le fait que les avocats des meurtriers présumés\n[Cite @jean_bexon] Dans moins de trois mois, des avocats des meurtriers présumés auront accès à l'enquête portant sur le groupe de Quentin du 12/02, des notes du renseignements sur certains d'entre eux, des éléments de vie privé ainsi que des conversations internes.\n\nNul doute que ces éléments ne"
+    },
+    {
+      "author_name": "Jon De Lorraine",
+      "published_at": "2026-12-05 20:18",
+      "text": "🔴🇫🇷 ALERTE INFO - Marine Le Pen souhaite que Von der Leyen DÉGAGE. (Elle a raison)"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-05 20:18",
+      "text": "Le Conseil constitutionnel n'est pas un contre-pouvoir au peuple : il n'est élu par personne, il est nommé. Nommer des copains du pouvoir est une très mauvaise habitude qui entache sa crédibilité.\n\nIl peut la rétablir en jugeant précisément en droit, et pas en politique."
+    },
+    {
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-12-05 20:19",
+      "text": "[Retweet de @MarioNawfal] 🇱🇧 It's not just civilians putting up posters of Hezbollah's leader in Lebanon anymore.\n\nThese appear to be soldiers from the Lebanese Army hanging up a portrait of Naim Qassem.\n\nThat tells you something about how complicated the situation in Lebanon has become.\n\nSource: MES on"
+    },
+    {
+      "author_name": "Étienne Chouard",
+      "published_at": "2026-12-05 20:19",
+      "text": "[Retweet de @LaTableDeGaya] Insulter de facho ceux qui sattaque au fascisme d'état? \n\nVous avez du chew gum dans le cerveau?"
     },
     {
       "author_name": "L'Observatoire des violences politiques",
-      "published_at": "2026-12-04 20:25",
-      "text": "👁️ Toulouse : blocages de l’extrême gauche, plus de 500 000 euros de préjudice, des vols et des soupçons de prostitution à la faculté du Mirail\nhttps://www.observatoire-violences.fr/articles/toulouse-blocages-de-lextreme-gauche-plus-de-500-000-euros-de-prejudice-des-vols-et-des-soupcons-de-prostitution-a-la-faculte-du-mirail"
+      "published_at": "2026-12-05 20:19",
+      "text": "👁️ Simon Gamelon, ancien membre de la la Jeune Garde Paris, est salarié de Mediapart. \n\nCe média tente désespérément de défendre ses amis antifas.\n[Cite @CordierAlice2] J’ai été contactée par Mediapart sur le meurtre de Quentin.\n\nOn me reproche d’avoir voulu « imposer un récit » … sauf que plus le temps passe, plus ce récit est littéralement celui des enquêteurs 🤷🏼‍♀️\n\nJe n’ai pas bougé une seule ligne depuis le début. \n \nAlors bon courage"
     },
     {
-      "author_name": "LCP",
-      "published_at": "2026-12-04 20:26",
-      "text": "Mouvement lycéen et étudiant: \"Plus de 100 000 jeunes sont exclus chaque année de Parcoursup\", souligne @TrouveAurelie qui défend la création de \"250 000 places\" dans l'Enseignement supérieur"
+      "author_name": "Jean Bexon",
+      "published_at": "2026-12-05 20:20",
+      "text": "[Retweet de @jean_bexon] Dans moins de trois mois, des avocats des meurtriers présumés auront accès à l'enquête portant sur le groupe de Quentin du 12/02, des notes du renseignements sur certains d'entre eux, des éléments de vie privé ainsi que des conversations internes.\n\nNul doute que ces éléments ne"
     },
     {
-      "author_name": "Samuel Lafont",
-      "published_at": "2026-12-04 20:26",
-      "text": "[Retweet de @Bob_Olmstein] @ZemmourEric Mais.. 😄🤣😂\n\"Promotion « élite de la nation » : vous bénéficiez de 66 % de réduction fiscale pour votre don. Donner 250 € ne vous revient qu'à 85 €.\""
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-05 20:20",
+      "text": "La présidentielle donne une force que ne donnent pas les législatives : quand les Français se choisissent un président, ils lui donnent une majorité. Il est très rare qu'il en soit autrement.\n\nJe suis en tout cas la seule à pouvoir l'avoir, c'est une certitude."
     },
     {
-      "author_name": "Causeur.fr",
-      "published_at": "2026-12-04 20:27",
-      "text": "\"Le \"Musée national du Patriarcat\" reprend-il un argument fallacieux prisé des islamo-gauchistes ?\"\n\nhttps://www.causeur.fr/voile-islamique-exposition-feministe-subvention-mairie-paris-338675"
+      "author_name": "Marc Vanguard",
+      "published_at": "2026-12-05 20:21",
+      "text": "[Retweet de @marc_vanguard] @makynMouchkil @DamienRieu Oui, les Français ont beaucoup de préjugés :"
     },
     {
-      "author_name": "Samuel Lafont",
-      "published_at": "2026-12-04 20:28",
-      "text": "[Retweet de @Tropicoxx] J'ai fait décoller 36 vols retour à l'heure au jeu du Club Remigration : 11300 points. Prenez 1 minute pour la Remigration ! https://www.clubremigration.fr/jeu"
+      "author_name": "CNEWS",
+      "published_at": "2026-12-05 20:21",
+      "text": "Un an après avoir rencontré un succès mondial avec sa publicité, Intermarché dévoile ce samedi 5 décembre un deuxième volet intitulé «Le Mal-Aimé 2»  https://mrf.lu/2449n"
     },
     {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-04 20:29",
-      "text": "🔵INFO LE PARISIEN | Julie Martinez, l’élue socialiste qui a révélé l’affaire des fausses procurations, agressée devant chez elle\n➡️ https://l.leparisien.fr/uUGe"
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-05 20:22",
+      "text": "Entre les deux tours, des gens feront un choix publiquement.\n\nIl faudra élargir notre future majorité à ceux qui sont d'accord avec nous sur l'immigration ou sur la baisse des impôts de production : comme futur Premier ministre, c'est Jordan qui s'attellera à cette tâche."
     },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-05 20:27",
+      "text": "Nous sommes ravis de notre alliance avec @eciotti, et d'autres auront envie de nous rejoindre : nous avons des marges de progression.\n\nJe n'ai pas de grandes inquiétudes sur notre capacité à nous élargir à d'autres."
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-05 20:27",
+      "text": "« On va gagner ! » : au Havre, Mélenchon se voit déjà au second tour\n\nPar @ElCottereau https://l.lepoint.fr/Gxj"
+    },
+    {
+      "author_name": "UNION ET DÉFENSE DE LA JEUNESSE",
+      "published_at": "2026-12-05 20:28",
+      "text": "[Retweet de @_beliyyaal_] Ils se préparent à te tuer pendant que tu penses encore à débattre avec eux."
+    },
+    {
+      "author_name": "Actu & Politique",
+      "published_at": "2026-12-05 20:28",
+      "text": "🔴 Marine Le Pen annonce qu’elle entame sa dernière campagne présidentielle en tant que candidate, « sauf si [elle] gagne ». (LCI)"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-05 20:28",
+      "text": "Je suis chrétienne, oui. Mais inscrire les racines chrétiennes dans la Constitution n'est pas utile : ce serait presque un aveu d'échec.\n\nJe veux qu'on y mette la défense du patrimoine et de la culture françaises, donc de nos racines chrétiennes. Personne ne les conteste."
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-05 20:29",
+      "text": "La France est un pays de racines chrétiennes : Noël, Pâques, le 15 août, tout est imprégné de cette culture judéo-chrétienne.\n\nJe suis frappée par la contestation qui monte : des sapins brûlés, des marchés de Noël attaqués. Ils s'attaquent à l'âme de notre pays."
+    },
+    {
+      "author_name": "Valeurs actuelles",
+      "published_at": "2026-12-05 20:29",
+      "text": "🗞️ Onze ans après les attentats du 13 novembre 2015, Matthieu Langlois, ancien médecin-chef du RAID, revient sur son intervention au Bataclan. Arrivé dans la salle de concert alors que la menace terroriste était toujours présente, il raconte l’évacuation… https://l.valeursactuelles.com/9xS"
+    },
+    {
+      "author_name": "Valeurs actuelles",
+      "published_at": "2026-12-05 20:29",
+      "text": "🔴 Intermarché a dévoilé sa nouvelle publicité de Noël, un an après son premier succès."
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-05 20:30",
+      "text": "🏅@Pauljouffreau propose des cours de conduite sportives, des séances de pilotage en immersion : il faut donc trouver des sponsors\n\n🔎 Découvrez les conseils de Thomas Binet\n\n🎙️ Champions, avec @BrindelleFrdric et Thomas Binet\n🤝🏼 En partenariat avec le @cic \n🗓️ Tous les samedis à"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-05 20:30",
+      "text": "Geoffroy Lejeune, journaliste le JDD, commente la différence entre les manifestants et les convives du banquet à Vannes : «Les opposants au Canon français ont vécu une vraie défaite dans la guerre culturelle.» #HDPros2WE\n\nToute l'info est à retrouver sur https://cnews.fr"
+    }
+  ],
+  "context": [
     {
       "author_name": "François Asselineau 🇫🇷",
       "published_at": "2026-12-04 20:29",
@@ -6246,6 +6318,11 @@
       "author_name": "Médias-Presse-Info",
       "published_at": "2026-12-05 01:35",
       "text": "⛪ Ce samedi 5 décembre, découvrez la vie de Saint Sabbas, grand patriarche des moines, et du Bienheureux Pierre de Sienne. Plongez au cœur de l'Avent et du sanctoral du jour. \n\n#eglisecatholique #saintsabbas #or不喜欢etmartyrologe https://www.medias-presse.info/samedi-5-decembre-de-la-ferie-saint-sabbas-abbe-bienheureux-pierre-de-sienne-artisan-confesseur-tiers-ordre-franciscain/253870/"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-05 01:36",
+      "text": "🔵INFO LE PARISIEN | Julie Martinez, l’élue socialiste qui a révélé l’affaire des fausses procurations, agressée devant chez elle\n➡️ https://l.leparisien.fr/m7ts"
     },
     {
       "author_name": "Reprenons le contrôle !",
