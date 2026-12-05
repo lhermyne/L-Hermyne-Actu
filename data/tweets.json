@@ -1,13 +1,13 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-05T02:23:18.360Z",
+  "updated_at": "2026-12-05T02:53:24.631Z",
   "window_hours": 24,
-  "window_start": "2026-12-04T02:23:18.360Z",
+  "window_start": "2026-12-04T02:53:24.631Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1887,
+  "count": 1885,
   "tweets": [
     {
       "id": "2129027087965257735",
@@ -24513,32 +24513,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/tanguy_france/status/2128685307495362930"
-    },
-    {
-      "id": "2128681218426208752",
-      "created_at": "2026-12-04T02:42:06.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "La députée RN Laure Lavalette sommée de rembourser une partie d’un dîner payé avec ses frais de mandat https://l.leparisien.fr/EJa7",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2128681218426208752"
-    },
-    {
-      "id": "2128678957021360601",
-      "created_at": "2026-12-04T02:33:06.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "Présidentielle 2027 : vers un retour du front républicain ? Le rejet du Rassemblement national progresse selon un sondage https://l.leparisien.fr/8mF3",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2128678957021360601"
     }
   ]
 }
