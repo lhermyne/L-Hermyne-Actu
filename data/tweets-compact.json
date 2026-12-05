@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-05 22:00",
-  "period": "du 2026-12-04 22:00 au 2026-12-05 22:00",
-  "new_period": "du 2026-12-05 20:00 au 2026-12-05 22:00",
-  "context_period": "du 2026-12-04 22:00 au 2026-12-05 20:00",
+  "generated_at": "2026-12-05 22:31",
+  "period": "du 2026-12-04 22:31 au 2026-12-05 22:31",
+  "new_period": "du 2026-12-05 20:00 au 2026-12-05 22:31",
+  "context_period": "du 2026-12-04 22:31 au 2026-12-05 20:00",
   "coverage_complete": true,
-  "new_count": 154,
-  "context_count": 1150,
-  "duplicates_merged": 79,
+  "new_count": 173,
+  "context_count": 1131,
+  "duplicates_merged": 75,
   "empty_removed": 5,
   "new": [
     {
@@ -792,132 +792,107 @@
       "author_name": "Valeurs actuelles",
       "published_at": "2026-12-05 22:00",
       "text": "🗞️ La France entre en guerre contre l’Allemagne hitlérienne à l’automne 1939. Le parti communiste français est dissous. Un revirement majeur.\nhttps://l.valeursactuelles.com/yjG"
-    }
-  ],
-  "context": [
+    },
     {
-      "author_name": "Jean Bexon",
-      "published_at": "2026-12-04 22:01",
-      "text": "[Retweet de @jean_bexon] 🔴 INFO | Selon mes informations, le député LFI Raphaël Arnault a eu plusieurs échanges téléphoniques avec Lelio Lebesson depuis le meurtre de Quentin.\n\nRaphaël Arnault a demandé à son interlocuteurs d'effacer toutes les données de ses appels, une fois les échanges effectués.",
-      "also_by": [
-        "Collectif Némésis"
-      ]
+      "author_name": "Causeur.fr",
+      "published_at": "2026-12-05 22:01",
+      "text": "\"Alors que les sondages donnent Mme Le Pen gagnante face à leur gourou Mélenchon en cas de duel au second tour, les Insoumis misent sur une curieuse stratégie de «conversion familiale» pendant les fêtes...\" @causeur https://www.causeur.fr/noel-chez-les-panot-338503"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-05 22:01",
+      "text": "«Lorsqu’on intervient sur le terrain, on secourt des personnes pour qui on ne peut plus faire grand-chose, à part les réconforter, leur tenir la main. On ne les abandonne jamais dans le silence : trop de gens meurent seuls», affirme l’ancien sapeur-pompier Ludovic Trollé dans"
+    },
+    {
+      "author_name": "Étienne Chouard",
+      "published_at": "2026-12-05 22:05",
+      "text": "[Retweet de @Branech] Selon les propos d'Emmanuel Todd :\n\n« L'Occident est une organisation criminelle et un champ de ruines intellectuel. »"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-05 22:05",
+      "text": "🤾‍♀Les Bleues soignent leur entrée\nhttps://www.sudradio.fr/sport-rugby/sport/euro-de-hand-les-bleues-soignent-leur-entree"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-04 22:04",
-      "text": "[Retweet de @lp_ecrans] Attentat de Trappes : CNews porte plainte contre le maire Ali Rabeh, qui accuse la chaîne de diffuser la « haine raciste »\n➡️ https://l.leparisien.fr/N0y3"
+      "published_at": "2026-12-05 22:07",
+      "text": "Présidentielle 2027 : « Ça manque un peu de finesse »... Marine Le Pen déplore le « côté un peu lourd » d’anciens tweets de David Lisnard\n➡️ https://l.leparisien.fr/UpM1"
     },
     {
-      "author_name": "Marion Maréchal",
-      "published_at": "2026-12-04 22:06",
-      "text": "Sur BFM, on en est à compter le nombre de fois où le @CanonFrancais a proposé du porc lors des 13 derniers banquets. \n\nBientôt des quotas maximum de consommation porcine par Français ? À partir de 3 fois par mois on est de droite ? 10 fois par mois d’extrême droite ? 20 fois",
-      "also_by": [
-        "Damien Rieu",
-        "Jean-Yves Le Gallou"
-      ]
+      "author_name": "Europe 1",
+      "published_at": "2026-12-05 22:07",
+      "text": "Marine Le Pen accuse LFI de «complicité» avec les violences https://ow.ly/eTTn106Ky01"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-05 22:10",
+      "text": "Présidentielle 2027 : « Ça manque un peu de finesse »... Marine Le Pen déplore le « côté un peu lourd » d’anciens tweets de David Lisnard https://l.leparisien.fr/gyvh"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-05 22:10",
+      "text": "Raphaël Satinville, journaliste le JDD, analyse le rétropédalage de LFI sur le chantage électoral. #100PolitiqueWE\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-05 22:11",
+      "text": "Excellent article de @ObservateursCH qui montre l’ampleur de la désinformation médiatique française sur la vie politique suisse. La Romandie est saturée de nos délires.\n https://lesobservateurs.ch/ingerence-francaise-en-suisse-romande-notre-rapport-chiffres-a-lappui/"
+    },
+    {
+      "author_name": "Tribune Populaire🌐",
+      "published_at": "2026-12-05 22:11",
+      "text": "📺🇫🇷FLASH INFO - Au Havre, Jean Luc Mélenchon a appelé à « démanteler les monopoles des médias » en visant Rodolphe Saadé, propriétaire de BFMTV, et la chaîne a coupé son meeting quelques minutes plus tard."
+    },
+    {
+      "author_name": "Marc Vanguard",
+      "published_at": "2026-12-05 22:12",
+      "text": "[Retweet de @Ced_haurus] @tristanmf Vous auriez dû brûler vos tokens pour corriger les innombrables erreurs de votre \"observatoire\". Vous auriez mieux employé votre temps et votre crédibilité.\n(et pas au frais du contribuable) \nLe débunk du débunk par le débunké, une belle histoire d'indépendance et de neutralité."
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-05 22:14",
+      "text": "[Retweet de @Cercle_Aristote] Un argument de moins."
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-05 22:14",
+      "text": "[Retweet de @Cercle_Aristote] Il est anormal que Raphaël Arnault ne soit pas plus inquiété par l’enquête.\n\nImaginons un député RN dans une boucle Signal après que son groupuscule ait tabassé à mort un homme dans la rue.\n\nCe serait chaîne info en boucle, macron sur place dans les 2 heures, les médias"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-05 22:17",
+      "text": "Caroline Pilastre, éditorialiste, revient sur le chantage électoral évoqué par LFI : «Je devrais être étonnée par autant de sectarisme, mais je ne le suis pas.» #100PolitiqueWE\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-05 22:20",
+      "text": "Le Planning familial a adopté en octobre une ligne « féministe décoloniale ». \n\nPlusieurs salariés et bénévoles témoignent auprès du « Point » de leur malaise. ➡️ https://l.lepoint.fr/3GX"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-04 22:09",
-      "text": "« Une parfaite raclure » : Donald Trump jubile après la condamnation de son ancien conseiller John Bolton\n➡️ https://l.leparisien.fr/8mFS",
+      "published_at": "2026-12-05 22:27",
+      "text": "Marine Le Pen annonce qu’elle ne se représentera plus à l’élection présidentielle en cas de défaite en 2027\n\n➡️ https://l.leparisien.fr/GgbD",
       "also_by": [
         "Le Parisien | politique"
       ]
     },
     {
-      "author_name": "Samuel Lafont",
-      "published_at": "2026-12-04 22:10",
-      "text": "[Retweet de @hudsuck3r] Je viens de rejoindre le Club Remigration pour une France française. Vous aussi, rejoignez le Club maintenant : https://www.clubremigration.fr"
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-05 22:28",
+      "text": "Tout le système s'est rangé derrière lui.\n\nLes gardiens du Temple ont lâché Édouard le Flemmard.\nEt le fameux révolutionnaire va prendre qui ?\n\nEn 2017, on a eu des Schiappa et des rebus du PS.\n\nLisnard prendrait des rebus de LR. Mais promis, on ne va pas continuer la même\n[Cite @jon_delorraine] Un \"anti-systeme\" n’a pas toute la presse du système avec lui."
     },
     {
-      "author_name": "Valeurs actuelles",
-      "published_at": "2026-12-04 22:14",
-      "text": "🗞️ CHRONIQUE. Dans la représentation de La Clémence de Titus donnée à l’Opéra de Paris, la princesse Bérénice est devenue africaine. https://l.valeursactuelles.com/xzh"
+      "author_name": "Le Crapaud",
+      "published_at": "2026-12-05 22:29",
+      "text": "[Retweet de @Le_Crapaud47] Italie 🇮🇹\n\nLes attentes vs la réalité"
     },
     {
-      "author_name": "Samuel Lafont",
-      "published_at": "2026-12-04 22:14",
-      "text": "[Retweet de @BaronGrenouille] Le candidat parfait n'existe p…"
-    },
-    {
-      "author_name": "Jon De Lorraine",
-      "published_at": "2026-12-04 22:16",
-      "text": "Je continuerai mon travail.\nAprès 2017 et 2022, je n’ai aucune envie de revoir le même scénario en 2027, avec le grand retour des castors et des macronistes."
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-04 22:17",
-      "text": "Ali Rabeh, le maire qui est la décence, ce que Marc Dutroux est à la protection de l’enfance…\n\nIl y a des circonstances dans lesquelles la décence commande de savoir se taire. Un hommage national en fait partie.\n\nMais Rabeh ne sait se taire.\nNe jamais rater une occasion de semer"
-    },
-    {
-      "author_name": "Marion Maréchal",
-      "published_at": "2026-12-04 22:18",
-      "text": "[Retweet de @MLP_officiel] Avec @GiorgiaMeloni, nous parlons la même langue, celle des patriotes.\n\nRetrouvez mon entretien au @Corriere : https://www.corriere.it/politica/26_dicembre_04/marine-le-pen-intervista-meloni-644f75d6-96ae-4883-88a4-d68ccc8b2xlk.shtml"
-    },
-    {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-04 22:22",
-      "text": "[Retweet de @VaubanBooks] “The Genocidal Bloc terms ‘far right’ any resistance to the genocide by substitution. It calls ‘hatred’ any mention of its crime (the crime against humanity of the 21st century).” - Renaud Camus"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-04 22:23",
-      "text": "Faut-il craindre les alertes sur l’IA et la cryptographie pour notre quotidien numérique ?\n➡️ https://l.leparisien.fr/DjjJ"
-    },
-    {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-04 22:25",
-      "text": "[Retweet de @pascalblaise166] @dobsky33 Non. \nLes 2 ont le même objectif : le Grand Remplacement."
-    },
-    {
-      "author_name": "Institut ILIADE",
-      "published_at": "2026-12-04 22:25",
-      "text": "[Retweet de @RomainEvenement] “Athéna apparaît comme celle qui médite. Vers quoi le regard méditatif de la déesse est-il tourné ? Vers la borne, la limite.”\nDominique Venner, Un samouraï d’Occident – Le Bréviaire d’un insoumis, Pierre-Guillaume de Roux, 2013"
-    },
-    {
-      "author_name": "Institut ILIADE",
-      "published_at": "2026-12-04 22:25",
-      "text": "[Retweet de @InstitutILIADE] ✨ Un véritable cabinet de curiosités vous attend au marché de Noël de l’Institut Iliade !\n\nMasques asiatiques, anciennes affiches décoratives, bijoux, vaisselle, tableaux, objets insolites, trésors de décoration et trouvailles pour les enfants… Ce stand regorge de pièces"
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-04 22:27",
-      "text": "En Espagne, les citoyens n’en peuvent plus après des années d’inaction.\n\nAujourd’hui ils aident la police à arrêter les voleurs, les agresseurs, les pickpockets et tous ceux qui leur pourrissent la vie depuis des années.\n\nAprès les actions qui ont commencé à Ceuta dès le"
-    },
-    {
-      "author_name": "Jean Bexon",
-      "published_at": "2026-12-04 22:27",
-      "text": "Intéressant ce message d’un des meurtriers présumés. \n\nLa partie que j’ai surlignée corrobore les témoignages que m’ont livrés les nationalistes. \n\nLes « fafs » présents sur place m’avaient dit que pendant le ligne contre ligne plusieurs de leur camarades s’évanouissait après les",
-      "also_by": [
-        "Boulevard Voltaire"
-      ]
-    },
-    {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-04 22:27",
-      "text": "[Retweet de @RMXnews] 🇩🇰🔴 Denmark’s left-wing PM is crystal clear in her opposition to immigration and says she doesn’t want her country to become like France or Sweden.\n\n“Too many people have come to Europe who don’t know how to behave properly, who commit crimes, and we’re sick of it. Yes, and"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-04 22:28",
-      "text": "Ski alpin : Marco Odermatt remporte la première descente de la saison à Beaver Creek, Cyprien Sarrazin abandonne pour son retour https://ow.ly/tYMf106Ktq0"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-04 22:28",
-      "text": "Alors que commence la production événement du Théâtre des Champs-Élysées, le chef d’orchestre Marc Minkowski et le metteur en scène Pierre-André Weitz nous livrent les clés de cette œuvre méconnue.\n➡️ https://l.lepoint.fr/Hn5"
-    },
-    {
-      "author_name": "Jon De Lorraine",
-      "published_at": "2026-12-04 22:29",
-      "text": "Il est toujours député car la justice dans notre pays est défaillante.\nC’est un scandale qui doit tourner en boucle à la TV chaque putain de seconde.\n[Cite @Le_Figaro] «C’est sympa l’Assemblée mais, bordel, c’est quand même plus concret la rue» : «Le Figaro» a eu accès à une conversation privée sur Signal. Elle montre que 4 heures seulement après l’agression mortelle de Quentin Deranque, Raphaël Arnault saluait les militants antifas."
-    },
-    {
-      "author_name": "Causeur.fr",
-      "published_at": "2026-12-04 22:30",
-      "text": "\"Reporters sans frontières (RSF) a demandé la suspension de CNews pour un mois1. Davantage qu’une erreur, nous avons ressenti cela comme une faute. En tout cas, la trahison de cette mission que nous avions voulue en créant RSF\" @causeur https://www.causeur.fr/les-quatre-fondateurs-de-reporters-sans-frontieres-il-faut-soutenir-cnews-quoi-quon-en-pense-338656"
-    },
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-05 22:30",
+      "text": "https://l.lefigaro.fr/TVFC"
+    }
+  ],
+  "context": [
     {
       "author_name": "Damien Rieu",
       "published_at": "2026-12-04 22:33",
@@ -1597,6 +1572,14 @@
       "author_name": "Ni Oubli Ni Pardon",
       "published_at": "2026-12-05 07:25",
       "text": "11/2023 Alena Buyx, présidente du Conseil d'éthique allemand pendant le Covid, déclare à Munich : « Il y a un besoin profond de chercher des coupables, et bien sûr aussi de dire : \"Vous, les femmes et hommes politiques\" — et d'ailleurs, vous n'êtes pas en dehors du cadre, vous le"
+    },
+    {
+      "author_name": "Damien Rieu",
+      "published_at": "2026-12-05 07:26",
+      "text": "[Retweet de @MarionMarechal] Sur BFM, on en est à compter le nombre de fois où le @CanonFrancais a proposé du porc lors des 13 derniers banquets. \n\nBientôt des quotas maximum de consommation porcine par Français ? À partir de 3 fois par mois on est de droite ? 10 fois par mois d’extrême droite ? 20 fois",
+      "also_by": [
+        "Jean-Yves Le Gallou"
+      ]
     },
     {
       "author_name": "Sud Radio",
@@ -2778,6 +2761,11 @@
       "author_name": "Boulevard Voltaire",
       "published_at": "2026-12-05 10:22",
       "text": "[Retweet de @jean_bexon] Je ne suis pas surpris que Raphaël Arnault ait déclaré aux suspects du meurtre de Quentin « Force à vous ». \n\nC'est cohérent. \n\nEn 2023, le député publiait une vidéo d'un chasseur alpin du 13e BCA lynché à coup de marteau à Chambéry (Savoie) par les antifascistes."
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-05 10:22",
+      "text": "[Retweet de @jean_bexon] Intéressant ce message d’un des meurtriers présumés. \n\nLa partie que j’ai surlignée corrobore les témoignages que m’ont livrés les nationalistes. \n\nLes « fafs » présents sur place m’avaient dit que pendant le ligne contre ligne plusieurs de leur camarades s’évanouissait après les"
     },
     {
       "author_name": "Boulevard Voltaire",
@@ -6074,6 +6062,11 @@
       "author_name": "Le JDD",
       "published_at": "2026-12-05 18:12",
       "text": "Warren Buffett, le dernier géant du rêve américain https://ow.ly/jIrq106KvUn"
+    },
+    {
+      "author_name": "Collectif Némésis",
+      "published_at": "2026-12-05 18:13",
+      "text": "[Retweet de @jean_bexon] 🔴 INFO | Selon mes informations, le député LFI Raphaël Arnault a eu plusieurs échanges téléphoniques avec Lelio Lebesson depuis le meurtre de Quentin.\n\nRaphaël Arnault a demandé à son interlocuteurs d'effacer toutes les données de ses appels, une fois les échanges effectués."
     },
     {
       "author_name": "OMERTA",
