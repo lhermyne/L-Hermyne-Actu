@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-05 13:25",
-  "period": "du 2026-12-04 13:25 au 2026-12-05 13:25",
-  "new_period": "du 2026-12-05 08:00 au 2026-12-05 13:25",
-  "context_period": "du 2026-12-04 13:25 au 2026-12-05 08:00",
+  "generated_at": "2026-12-05 13:36",
+  "period": "du 2026-12-04 13:36 au 2026-12-05 13:36",
+  "new_period": "du 2026-12-05 08:00 au 2026-12-05 13:36",
+  "context_period": "du 2026-12-04 13:36 au 2026-12-05 08:00",
   "coverage_complete": true,
-  "new_count": 516,
-  "context_count": 1005,
-  "duplicates_merged": 93,
+  "new_count": 533,
+  "context_count": 986,
+  "duplicates_merged": 90,
   "empty_removed": 8,
   "new": [
     {
@@ -2656,131 +2656,94 @@
       "author_name": "Bouli ☃️",
       "published_at": "2026-12-05 13:25",
       "text": "[Retweet de @FrcoisB_1] 🇲🇫 ÉQUIPE DE FRANCE U15 | LA LISTE DES 22 !"
-    }
-  ],
-  "context": [
+    },
+    {
+      "author_name": "Sarah Knafo",
+      "published_at": "2026-12-05 13:26",
+      "text": "🚨Alerte. La mairie socialiste de Paris veut encore frapper les automobilistes et le pouvoir d'achat. Voici ce qu'elle prépare pour le prochain Conseil de Paris.\n\n1️⃣ L'heure de stationnement passe de 6 à 8 euros dans le centre (Paris Centre et du 5e au 11e), et de 4 à 6 euros"
+    },
     {
       "author_name": "Europe 1",
-      "published_at": "2026-12-04 13:25",
-      "text": "Céline Dion en concert les 8 et 9 juillet à Londres https://ow.ly/mxi3106Ks70"
+      "published_at": "2026-12-05 13:28",
+      "text": "Mort de Quentin Deranque : « Il est impossible qu'on laisse siéger » Raphaël Arnault, dit Retailleau https://ow.ly/Nw7Z106KvAc"
     },
     {
-      "author_name": "ThinkerView",
-      "published_at": "2026-12-04 13:26",
-      "text": "[Retweet de @ANSSI_FR] 🔵 Découvrez l'avis de l’ANSSI relatif aux avancées permises par l’#IA et leur impact sur la #cryptographie :\n🔗 https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/"
+      "author_name": "Florian Philippot",
+      "published_at": "2026-12-05 13:28",
+      "text": "Le RN est (enfin) en train de comprendre ce que j’expliquais en vidéo dès le 11/07 : son pourvoi en cassation va possiblement mener tout droit Marine Le Pen vers l’inéligibilité !\n\nPourvoi sûrement « gentiment » conseillé par les macronistes d’ailleurs, comme les échanges de SMS"
     },
     {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-04 13:28",
-      "text": "Présidentielle 2027 : Fabien Roussel affirme qu’un « candidat unique de la gauche, ça ne permet pas de gagner » https://l.leparisien.fr/cGBM",
-      "also_by": [
-        "Le Parisien | politique"
-      ]
+      "author_name": "Le JDD",
+      "published_at": "2026-12-05 13:28",
+      "text": "Affaire Ménard : quand l’État organise sa propre impuissance https://ow.ly/ePBG106KvAf"
     },
     {
-      "author_name": "Eric Zemmour",
-      "published_at": "2026-12-04 13:28",
-      "text": "Bonne fête de la Sainte-Barbe à nos pompiers !\n\nProfessionnels ou volontaires, ils risquent leur vie pour sauver celle des autres.\n\nIls sont l’honneur de la France. Merci à eux. 🇫🇷"
-    },
-    {
-      "author_name": "ThinkerView",
-      "published_at": "2026-12-04 13:29",
-      "text": "[Retweet de @nym] \"We have no plans to ban VPNs\"\n\nWe only want to KYC everyone that uses one. \n\nMake it make sense...."
-    },
-    {
-      "author_name": "Tocsin",
-      "published_at": "2026-12-04 13:30",
-      "text": "🇫🇷 « En France, ce n’est pas celui qui a le meilleur produit qui gagne, c’est celui qui a le meilleur réseau ! »\n\n🏛️ « En France, on est dans un pays de capitalisme de connivence. Ça veut dire que ce n’est pas la meilleure boîte qui gagne, ce n’est pas celui qui a le meilleur"
-    },
-    {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-04 13:30",
-      "text": "« Raphaël Arnault est un menteur en série. Il ment depuis longtemps. Il a des liens avec l’ensemble des personnes placées en détention provisoire. »\n@jean_bexon sur @radiocourtoisie."
-    },
-    {
-      "author_name": "TVL",
-      "published_at": "2026-12-04 13:30",
-      "text": "🏗️ La crise du secteur de la construction se poursuit en France.\n\nSelon les chiffres publiés par l’INSEE, la production du secteur a de nouveau reculé de 0,8 % en octobre, après une baisse de 0,2 % en septembre.\n\nEntre août et octobre 2026, la production a chuté de 4,2 % par"
+      "author_name": "Jean Bexon",
+      "published_at": "2026-12-05 13:29",
+      "text": "Peut-elle être en chocolat svp ?\n[Cite @Regard_clair] Une médaille du meilleur journaliste de 2026 doit être remise à Jean Bexon à notre nom à tous ici."
     },
     {
       "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-04 13:30",
-      "text": "Paris : la justice annule les arrêtés interdisant les regroupements de consommateurs de crack, jugés « ni nécessaires, ni proportionnés »\n https://www.fdesouche.com/2026/12/04/paris-justice-annule-arretes-regroupements-consommateurs-crack/"
-    },
-    {
-      "author_name": "Damien Rieu",
-      "published_at": "2026-12-04 13:30",
-      "text": "[Retweet de @FrDesouche] Le plus frappant dans les révélations du Figaro sur Raphaël Arnault, c’est le silence, à cette heure, de l’AFP, de Mediapart et du Monde. C’est vrai qu’un député qui demande d’effacer une conversation au lendemain d’un lynchage mortel, c’est parfaitement anecdotique…",
-      "also_by": [
-        "Bouli ☃️"
-      ]
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-04 13:30",
-      "text": "Jean-Noël Barrot «affligé» par les propos de Teddy Riner sur l’Ukraine → https://l.lefigaro.fr/c2WS"
-    },
-    {
-      "author_name": "Revue éléments",
-      "published_at": "2026-12-04 13:31",
-      "text": "📢 Le marche de Noël, c'est demain !\nLe nouveau numéro de Krisis, consacré au post-libéralisme, sera disponible en exclusivité, aux côtés de numéros d’Éléments, de Nouvelle École et de Krisis, ainsi que de quelques surprises ! \n🎯 Le rendez-vous à ne pas manquer !\n[Cite @Revue_elements] 🎄J-2 avant le grand marché de Noël organisé par @InstitutILIADE et @LaNouvelleLibr1 !\n\n🎁Revues et livres bradés, nouveautés inédites et livres introuvables, objets d'art, bijoux… \nL'occasion parfaite pour vos cadeaux de Noël !\n\n🎟️Inscription : https://www.helloasso.com/associations/iliade-institut-pour-la-longue-memoire-europeenne/evenements/marche-de-noel-braderie-de-livres"
-    },
-    {
-      "author_name": "Occidentis",
-      "published_at": "2026-12-04 13:31",
-      "text": "🚨⚡️ Sur ses réseaux sociaux, La France insoumise Guadeloupe se réjouit du guet-apens contre Jordan Bardella en postant une vidéo de l'attaque, quelques heures après avoir appelé à manifester."
+      "published_at": "2026-12-05 13:30",
+      "text": "La France pourrait perdre 2,2 millions d’élèves entre 2017 et 2035 : la Cour des comptes appelle à anticiper le choc démographique\n https://www.fdesouche.com/2026/12/05/la-france-pourrait-perdre-22-millions-deleves-entre-2017-et-2035-la-cour-des-comptes-appelle-a-anticiper-le-choc-demographique/"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-04 13:31",
-      "text": "🇫🇷 #GenerationBercoff avec @andrebercoff et @alonzoceline : Eddie Barclay a découvert Charles Aznavour\n\n🗣️ André Bercoff :\"Aznavour a eu du mal à percer au début, mais il a persisté\"\n\n📻 Suivez le direct sur https://sudradio.fr et réagissez au 0 826 300 300"
+      "published_at": "2026-12-05 13:30",
+      "text": "🏉 Égalité femmes-hommes dans le sport : une proposition de loi pour « réduire les inégalités à tous les niveaux » ?https://www.sudradio.fr/sport-rugby/sport/egalite-femmes-hommes-dans-le-sport-une-proposition-de-loi-pour-reduire-les-inegalites-a-tous-les-niveaux"
     },
     {
-      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
-      "published_at": "2026-12-04 13:32",
-      "text": "Non mais Lisnard 2027, puis Macron 2032, ça a l'air chouette, tout ça. \nQu'est-ce qui pourrait mal se passer ?\nQuand on pense à tous ces idiots qui vont voter Zemmour ou Marine Le Pen, franchement...\nIl faut être sérieux pour parler de politique."
+      "author_name": "Le Figaro Culture",
+      "published_at": "2026-12-05 13:31",
+      "text": "« Le bonheur est dans l’assiette », par Éric Neuhoff, de l’Académie française https://l.lefigaro.fr/ZzBc"
     },
     {
-      "author_name": "Radio Courtoisie",
-      "published_at": "2026-12-04 13:33",
-      "text": "💥 \"Vous savez ce qu’est un tueur en série ? Avec Raphaël Arnault, on a un menteur en série. [...] Il a des liens avec l’ensemble des personnes placées en détention provisoire.\"\n\n🗣️ @jean_bexon, journaliste pour @BVoltaire, démonte les mensonges proférés par le député LFI sur le",
-      "also_by": [
-        "Jean Bexon"
-      ]
-    },
-    {
-      "author_name": "Frontières",
-      "published_at": "2026-12-04 13:33",
-      "text": "LFI Guadeloupe se réjouit du guet-apens contre Jordan Bardella en postant sur ses réseaux sociaux une vidéo de l'attaque. (@OccidentisMedia)"
-    },
-    {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-04 13:35",
-      "text": "« Raphaël Arnault a des liens avec l’ensemble des personnes placées en détention provisoire. Pas seulement ses collaborateurs parlementaires : il connaît celui qui a donné un coup d’une violence extrême sur la tête de Quentin par exemple. »\n@jean_bexon sur @radiocourtoisie.",
-      "also_by": [
-        "Jean Bexon"
-      ]
+      "author_name": "Le Crapaud",
+      "published_at": "2026-12-05 13:31",
+      "text": "In the near future in Great Britain 🇬🇧 :"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-04 13:35",
-      "text": "Elle n'en était pas à son coup d'essai et s'en vantait sur les réseaux...\n\nUne jeune mère de famille est parvenue à retrouver, au hasard d'une vidéo de la team Nasdas, sur la femme qui lui avait lacéré le visage à coups de tesson de bouteille ➡️ https://l.leparisien.fr/Djjp"
+      "published_at": "2026-12-05 13:32",
+      "text": "🔴 Léon Marchand domine la finale du 400 m 4 nages aux Mondiaux de natation en petit bassin, quatrième médaille de la compétition pour le Français\n\nSuivez notre DIRECT ➡️ https://l.leparisien.fr/7W8C"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-05 13:32",
+      "text": "Suivez notre direct. → https://l.lefigaro.fr/rbVW"
+    },
+    {
+      "author_name": "Bouli ☃️",
+      "published_at": "2026-12-05 13:32",
+      "text": "J'invite mes abonnés à convaincre leurs proches de ne pas voter LFI sous peine de ne «plus jamais leur rendre visite à l'hôpital psychiatrique».\n[Cite @Le_Figaro] La députée Mathilde Panot invite les militants à convaincre leurs proches de voter LFI sous peine de ne «plus jamais les voir». →https://l.lefigaro.fr/5OOF"
+    },
+    {
+      "author_name": "Agence France-Presse",
+      "published_at": "2026-12-05 13:33",
+      "text": "⛷️ Biathlon : Julia Simon a remporté la poursuite (10 km) de Hochfilzen, en Autriche, comptant pour la Coupe du monde, devant la Norvégienne Karoline Knotten (+ 6 sec) et l'Allemande Janina Hettich-Walz (+ 17 sec)."
+    },
+    {
+      "author_name": "Jon De Lorraine",
+      "published_at": "2026-12-05 13:34",
+      "text": "La police de la pensée. Regardez comme il insiste : \"Est ce que je peux vous demander pour qui vous votez ? De quel bord politique vous êtes?\" \n\nAlors qu’il y a des milices dehors qui n'attendent qu'une chose. C’est de s’en prendre aux convives. \nHonte à cette presse.\n[Cite @jon_delorraine] 🔴🇫🇷 FLASH - BFM va interroger directement les convives du banquet du Canon Français à Vannes."
+    },
+    {
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-12-05 13:35",
+      "text": "📌 Merci à tous les créateurs qui participent à faire vivre Ni Oubli Ni Pardon par leurs vidéos et leurs visuels. Ensemble, on n’oublie rien. 🖤👊\n\nhttps://www.youtube.com/watch?v=cFhzxD6lMZQ"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-04 13:35",
-      "text": "L’ancien Premier ministre était soupçonné de recel de détournement de fonds publics ➡️ https://mrf.lu/243Bw"
+      "published_at": "2026-12-05 13:36",
+      "text": "«LFI propose une société de délation dans laquelle on menace les grands-parents», assure Michel Onfray, essayiste et philosophe, dans #FaceaOnfray\n\nToute l'info est à retrouver sur https://cnews.fr"
     },
     {
-      "author_name": "Valeurs actuelles",
-      "published_at": "2026-12-04 13:36",
-      "text": "[Retweet de @wdeguerpel] 🔴 [EXCLUSIF] Présidentielle 2027 : des parlementaires veulent organiser une soirée avec les candidats de la droite et du centre - @Valeurs \nhttps://www.valeursactuelles.com/politique/exclusif-presidentielle-2027-des-parlementaires-veulent-organiser-une-soiree-avec-les-candidats-de-la-droite-et-du-centre"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-04 13:36",
-      "text": "🇮🇹 #GenerationBercoff avec @andrebercoff et @alonzoceline : Eddy Barclay a vu juste chez Dalida\n\n🗣️ André Bercoff :\"C'est lui qui l'a fabriqué Dalida\"\n\n📻 Suivez le direct sur https://sudradio.fr"
-    },
+      "author_name": "Le Média en 4⃣-4⃣-2⃣",
+      "published_at": "2026-12-05 13:36",
+      "text": "Inégalités mondiales : la fortune des milliardaires bondit de près de 25 % en un an https://lemediaen442.fr/inegalites-mondiales-la-fortune-des-milliardaires-bondit-de-pres-de-25-en-un-an/\n\nLe monde compte désormais 3 302 milliardaires en dollars dans les 47 marchés suivis par UBS. Selon le rapport relayé le 3 décembre, leur patrimoine cumulé frôle les 20 000"
+    }
+  ],
+  "context": [
     {
       "author_name": "Daniel Conversano ⏩ e/acc 🚀",
       "published_at": "2026-12-04 13:37",
@@ -2955,6 +2918,11 @@
     {
       "author_name": "Jean Bexon",
       "published_at": "2026-12-04 13:53",
+      "text": "[Retweet de @radiocourtoisie] 💥 \"Vous savez ce qu’est un tueur en série ? Avec Raphaël Arnault, on a un menteur en série. [...] Il a des liens avec l’ensemble des personnes placées en détention provisoire.\"\n\n🗣️ @jean_bexon, journaliste pour @BVoltaire, démonte les mensonges proférés par le député LFI sur le"
+    },
+    {
+      "author_name": "Jean Bexon",
+      "published_at": "2026-12-04 13:53",
       "text": "[Retweet de @jean_bexon] Chers abonnés, \n\nN’hésitez pas à relayer cette publication ! \n\nEn août, j’indiquais en exclu que Raphaël Arnault avait des échanges réguliers avec les suspects après le lynchage mortel de Quentin. \n\n+ qu’il leur avait demandé de faire du nettoyage des preuves."
     },
     {
@@ -3087,6 +3055,11 @@
       "author_name": "CNEWS",
       "published_at": "2026-12-04 14:05",
       "text": "42 membres auraient été recrutés. ➡️ https://mrf.lu/24zdN"
+    },
+    {
+      "author_name": "Jean Bexon",
+      "published_at": "2026-12-04 14:06",
+      "text": "[Retweet de @BVoltaire] « Raphaël Arnault a des liens avec l’ensemble des personnes placées en détention provisoire. Pas seulement ses collaborateurs parlementaires : il connaît celui qui a donné un coup d’une violence extrême sur la tête de Quentin par exemple. »\n@jean_bexon sur @radiocourtoisie."
     },
     {
       "author_name": "Damien Rieu",
@@ -7082,6 +7055,11 @@
       "author_name": "Jean Bexon",
       "published_at": "2026-12-04 22:44",
       "text": "Sur le réseau des losers (Bluesky), ils parlent tous les jours de Quentin pour expliquer qu'ils en ont marre d'entendre parler de Quentin. \nDes malades."
+    },
+    {
+      "author_name": "Bouli ☃️",
+      "published_at": "2026-12-04 22:46",
+      "text": "[Retweet de @FrDesouche] Le plus frappant dans les révélations du Figaro sur Raphaël Arnault, c’est le silence, à cette heure, de l’AFP, de Mediapart et du Monde. C’est vrai qu’un député qui demande d’effacer une conversation au lendemain d’un lynchage mortel, c’est parfaitement anecdotique…"
     },
     {
       "author_name": "Jean Bexon",
