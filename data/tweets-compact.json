@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-05 23:31",
-  "period": "du 2026-12-04 23:31 au 2026-12-05 23:31",
-  "new_period": "du 2026-12-05 20:00 au 2026-12-05 23:31",
-  "context_period": "du 2026-12-04 23:31 au 2026-12-05 20:00",
+  "generated_at": "2026-12-06 00:01",
+  "period": "du 2026-12-05 00:01 au 2026-12-06 00:01",
+  "new_period": "du 2026-12-05 20:00 au 2026-12-06 00:01",
+  "context_period": "du 2026-12-05 00:01 au 2026-12-05 20:00",
   "coverage_complete": true,
-  "new_count": 206,
-  "context_count": 1098,
-  "duplicates_merged": 76,
+  "new_count": 215,
+  "context_count": 1085,
+  "duplicates_merged": 75,
   "empty_removed": 5,
   "new": [
     {
@@ -652,7 +652,10 @@
     {
       "author_name": "Jean Bexon",
       "published_at": "2026-12-05 21:19",
-      "text": "Lors du lynchage mortel, chaque antifa du service d'ordre LFI tient un rôle précis dans la dynamique meurtrière."
+      "text": "Lors du lynchage mortel, chaque antifa du service d'ordre LFI tient un rôle précis dans la dynamique meurtrière.",
+      "also_by": [
+        "Boulevard Voltaire"
+      ]
     },
     {
       "author_name": "CNEWS",
@@ -1062,86 +1065,54 @@
       "author_name": "Bouli ☃️",
       "published_at": "2026-12-05 23:29",
       "text": "Drame en 2 actes."
-    }
-  ],
-  "context": [
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-04 23:32",
-      "text": "Miriam Djabali Larak : «L’extrême gauche essaye de mettre la chienlit partout», dans #SoirInfoWE\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-04 23:33",
-      "text": "Avner Doukhan : «C’est une véritable violation des moeurs», dans #SoirInfoWE\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Tribune Populaire🌐",
-      "published_at": "2026-12-04 23:35",
-      "text": "L’alliance cosmique semble toujours en désaccord sur les éléments de langage, mais les sondages sont positifs.\n\nMerci pour le divertissement 😂\n[Cite @TribunePop23] Sylvain Durif invite Teddy Riner à rejoindre son \"alliance sacrée\" avec Dieudonné et Francis Lalanne !\n\nIl l'invite à mettre ippon tout le système non-pacifique qui génocide la Palestine, l'Afrique et le reste du monde.\n\nTeddy répondra-t'il à l'appel du Grand Monarque ?"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-04 23:35",
-      "text": "Jeudi 3 décembre, une explosion dans le centre nucléaire de Sarov, ville fermée héritée de l’URSS, a fait cinq morts. Les explications lapidaires des autorités russes alimentent toutes les spéculations en Russie, et au-delà.\n➡️ https://l.lepoint.fr/759"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-04 23:41",
-      "text": "Meta supprime 1,8 million de comptes de « sextorsion » au Nigeria et en Côte d’Ivoire\n➡️ https://l.leparisien.fr/BNiD"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-04 23:45",
-      "text": "Jordan Bardella fustige « des manquements » de la part de l’État après avoir été chahuté en Guadeloupe https://l.leparisien.fr/Qtrk",
-      "also_by": [
-        "Le Parisien"
-      ]
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-04 23:47",
-      "text": "⚽Paris s'impose à Toulouse et reste leader \nhttps://www.sudradio.fr/sport-rugby/sport/ligue-1-le-psg-simpose-sans-forcer-ni-briller-a-toulouse"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-04 23:53",
-      "text": "Dix blessés dans une collision entre un tramway et une voiture près de Lyon\n➡️ https://l.leparisien.fr/v22K"
-    },
-    {
-      "author_name": "Cercle Aristote",
-      "published_at": "2026-12-04 23:56",
-      "text": "[Retweet de @RomainBESS85] @J_Bardella La lituanie touche chaque année 180 M€, La Lettonie 171 M € et l'Estonie 73 M€  pour la rénovation de leurs d'adduction en eau et de retraitement des eaux usées de la part de l'union européenne, quand nos DOM crèvent de soif.\nA part ça, le Frexit ne sert à rien..."
-    },
-    {
-      "author_name": "Cercle Aristote",
-      "published_at": "2026-12-04 23:56",
-      "text": "[Retweet de @RodolpheCart] Il y a dix ans, n’oubliez jamais qu’ils ont organisé une jogging au milieu des croix de nos Poilus de Verdun, dont celle de mon ancêtre."
-    },
-    {
-      "author_name": "Cercle Aristote",
-      "published_at": "2026-12-04 23:57",
-      "text": "L'UE et la démocratie ne vont pas ensemble.\n\nEncore un exemple.\n[Cite @bfmbusiness] Les Suédois sont majoritairement contre mais le nouveau gouvernement va étudier l'opportunité de rejoindre l'euro\nhttps://l.bfmtv.com/qE59"
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-04 23:58",
-      "text": "Je recommande de suivre le remarquable travail de @jean_bexon sur le meurtre de Quentin Derenque.\n[Cite @jean_bexon] Demain, je vous sors une info.\n\nC'est d'intérêt public. \n\nSi je dois en subir les conséquences, j'en subirais les conséquences.  \n\nLes faits. Rien que les faits. \nAbonnez-vous et activez la cloche \n@jean_bexon"
-    },
-    {
-      "author_name": "Tribune Populaire🌐",
-      "published_at": "2026-12-04 23:59",
-      "text": "📂🇺🇸FLASH INFO - Énorme séquence, Suge Knight affirme au téléphone sur TMZ que le cours de l’histoire aurait pu être radicalement différent si l’intégralité de l’interview de Tupac Shakur avait été publiée il y a 30 ans... \n\nIl affirme qu’il aurait réuni The Notorious B.I.G. et"
     },
     {
       "author_name": "Jean Bexon",
-      "published_at": "2026-12-04 23:59",
-      "text": "Il faut bien saisir. \n\nQuentin est entre la vie et la mort à ce moment et les antifas ont alors une longueur d’avance sur l’offensive informationnelle qu’ils initient. \n\nMention ici d’un premier élément de langage qui sera repris tel quel par ContreAttaque et Blast (‘les nazis",
-      "also_by": [
-        "Boulevard Voltaire",
-        "L'HERMYNE ⚜️"
-      ]
+      "published_at": "2026-12-05 23:33",
+      "text": "Nous avons tous été intoxiqués par les mensonges des meurtriers présumés. \n\nOn nous a fait croire que Quentin a agressé les antifas et qu'il est mort parce que le service d'ordre LFI se défendait. \n\nLa gauche radicale a aussi fait croire que toute personne privilégiant une vision"
     },
+    {
+      "author_name": "Ministère des Armées et des Anciens combattants",
+      "published_at": "2026-12-05 23:38",
+      "text": "Le ministère des Armées et des Anciens combattants dément catégoriquement les informations publiées ce jour par @RTLFrance selon lesquelles la France aurait ciblé des systèmes de télécommunications et des infrastructures énergétiques en représailles à des attaques informatiques"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-05 23:45",
+      "text": "Fumer du cannabis est « probablement cancérogène », selon une étude de l’OMS\n➡️ https://l.leparisien.fr/orhJ"
+    },
+    {
+      "author_name": "Clément Macchi",
+      "published_at": "2026-12-05 23:47",
+      "text": "Random tweet de Lisnard en 2010\n[Cite @n0vrae] Vive les seins vive les fesses vive les femmes"
+    },
+    {
+      "author_name": "Le JDD",
+      "published_at": "2026-12-05 23:51",
+      "text": "🗞️ À la Une du Journal du Dimanche du 6 décembre !\n➡️ David Lisnard : jusqu’où peut-il aller ?\n➡️ Canon Français : pourquoi tant de haine ?\n➡️ Jean Reno : entre planches et confidences, l’acteur se raconte au JDD\n➡️ Exclusif : rival ou allié de Philippe Diallo pour la Fifa ? Le"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-05 23:55",
+      "text": "Voitures entassées, torrents de boues… Au Portugal, d’impressionnantes inondations font cinq blessés\n➡️ https://l.leparisien.fr/FnZy"
+    },
+    {
+      "author_name": "Clément Macchi",
+      "published_at": "2026-12-05 23:59",
+      "text": "Du coup si Lisnard est élu en 2027, qui va animer N’oubliez pas les paroles et le Téléthon sur France 2 ?"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-06 00:00",
+      "text": "Urgence écologique, montée du masculinisme, essor fulgurant de l’intelligence artificielle… Le philosophe peut-il nous aider à penser la complexité de notre temps ?\n\n➡️ https://l.lepoint.fr/75e"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-06 00:00",
+      "text": "https://l.lefigaro.fr/QUl2"
+    }
+  ],
+  "context": [
     {
       "author_name": "Jean Bexon",
       "published_at": "2026-12-05 00:03",
@@ -1317,6 +1288,15 @@
       "author_name": "Reprenons le contrôle !",
       "published_at": "2026-12-05 01:40",
       "text": "[Retweet de @CH_Gallois] Peut-on encore faire des hommages nationaux avec des gens qui ne cherchent que la polémique et la division ?\n\nIls sont la haine et la violence et ne savent pratiquer que l’inversion accusatoire."
+    },
+    {
+      "author_name": "Jean Bexon",
+      "published_at": "2026-12-05 02:13",
+      "text": "[Retweet de @jean_bexon] Il faut bien saisir. \n\nQuentin est entre la vie et la mort à ce moment et les antifas ont alors une longueur d’avance sur l’offensive informationnelle qu’ils initient. \n\nMention ici d’un premier élément de langage qui sera repris tel quel par ContreAttaque et Blast (‘les nazis",
+      "also_by": [
+        "Boulevard Voltaire",
+        "L'HERMYNE ⚜️"
+      ]
     },
     {
       "author_name": "ThinkerView",
