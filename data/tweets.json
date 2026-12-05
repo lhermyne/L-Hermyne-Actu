@@ -1,14 +1,40 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-05T01:22:45.953Z",
+  "updated_at": "2026-12-05T01:52:52.608Z",
   "window_hours": 24,
-  "window_start": "2026-12-04T01:22:45.953Z",
+  "window_start": "2026-12-04T01:52:52.608Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
   "count": 1890,
   "tweets": [
+    {
+      "id": "2129027087965257735",
+      "created_at": "2026-12-05T01:36:27.000Z",
+      "author": "LeSommierRgis",
+      "author_name": "Régis Le Sommier",
+      "type": "retweet",
+      "text": "Footage showing the moment the U.S. F-16 fighter jet was shot down by an Iranian surface-to-air missile over the Strait of Hormuz.",
+      "retweeted_author": "AMK_Mapping_",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "en",
+      "url": "https://x.com/LeSommierRgis/status/2129027087965257735"
+    },
+    {
+      "id": "2129024606736388165",
+      "created_at": "2026-12-05T01:26:36.000Z",
+      "author": "Thinker_View",
+      "author_name": "ThinkerView",
+      "type": "retweet",
+      "text": "Ils ont tenté de m'éliminer.\n\nIls n'auraient pas dû essayer.\n\nLe système judiciaire français, ces dix dernières années, a fini de s'effondrer. \n\nLes compromissions des hauts magistrats avec le pouvoir, le manque de moyens de la masse, la violence qui ne cesse de s'accroître dans",
+      "retweeted_author": "anatolium",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Thinker_View/status/2129024606736388165"
+    },
     {
       "id": "2129013106156216498",
       "created_at": "2026-12-05T00:40:54.000Z",
@@ -24552,32 +24578,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/leparisien_pol/status/2128669392594522567"
-    },
-    {
-      "id": "2128668584255893783",
-      "created_at": "2026-12-04T01:51:53.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Présidentielle 2027 : vers un retour du front républicain ? Le rejet du Rassemblement national progresse selon un sondage https://l.leparisien.fr/h14l",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2128668584255893783"
-    },
-    {
-      "id": "2128664440056787334",
-      "created_at": "2026-12-04T01:35:25.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "L’argent était blanchi dans des laveries de Lille : dix personnes, dont cinq dockers de Dunkerque, arrêtés pour trafic de cocaïne\n➡️ https://l.leparisien.fr/PcdO",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2128664440056787334"
     }
   ]
 }
