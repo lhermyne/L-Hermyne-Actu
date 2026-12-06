@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-06 22:37",
-  "period": "du 2026-12-05 22:37 au 2026-12-06 22:37",
-  "new_period": "du 2026-12-06 20:00 au 2026-12-06 22:37",
-  "context_period": "du 2026-12-05 22:37 au 2026-12-06 20:00",
+  "generated_at": "2026-12-06 23:07",
+  "period": "du 2026-12-05 23:07 au 2026-12-06 23:07",
+  "new_period": "du 2026-12-06 20:00 au 2026-12-06 23:07",
+  "context_period": "du 2026-12-05 23:07 au 2026-12-06 20:00",
   "coverage_complete": true,
-  "new_count": 167,
-  "context_count": 1107,
-  "duplicates_merged": 75,
+  "new_count": 201,
+  "context_count": 1094,
+  "duplicates_merged": 68,
   "empty_removed": 5,
   "new": [
     {
@@ -848,124 +848,179 @@
       "author_name": "Eric Ciotti",
       "published_at": "2026-12-06 22:34",
       "text": "[Retweet de @Maxime_Michelet] Je représentais @MLP_officiel, ce samedi aprés-midi, au grand débat sur l'éducation organisé par l'enseignement catholique, en partenariat avec les autres organismes de l'enseignement libre.\n\nProtection de l'enfance, consolidation des savoirs fondamentaux, diversité des parcours"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Jean Bexon",
-      "published_at": "2026-12-05 22:40",
-      "text": "Paul Lachal, le client de M Méchin a filmé le corps inerte de Quentin alors que celui-ci était lynché au sol. \n\nPaul Lachal doit pouvoir être défendu comme tout justiciable.\n\nCela dit, son conseil n'a pas à expliquer aux journalistes de « droite » (sic) ce qu'ils doivent faire.",
-      "also_by": [
-        "Boulevard Voltaire"
-      ]
     },
     {
-      "author_name": "Tribune Populaire🌐",
-      "published_at": "2026-12-05 22:43",
-      "text": "Lewis Hamilton qui s’en prend aux milliardaires, je l’avais pas sur mon bingo 2026."
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-05 22:47",
-      "text": "États-Unis : Nidal Hasan fusillé au Texas pour le meurtre de soldats américains https://ow.ly/lE2R106Ky3C"
-    },
-    {
-      "author_name": "Mila ✨",
-      "published_at": "2026-12-05 22:48",
-      "text": "[Retweet de @jean_bexon] 🔴🔴 EXCLUSIVITÉ Boulevard Voltaire | Meurtre de Quentin | \n\nVoici une des photos que le député Raphaël Arnault (La France insoumise) a fait supprimer. \n\nOn y voit la chaussure, dépouillée sur une autre victime, qui a été utilisée par le salarié de Raphaël Arnault (LFI) pour",
-      "also_by": [
-        "Gabrielle Cluzel"
-      ]
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-05 22:48",
-      "text": "« Ces gens-là vont nous rendre des comptes » : BFMTV interrompt le discours de Jean-Luc Mélenchon après des critiques envers la chaîne\n➡️ https://l.leparisien.fr/OsmL"
-    },
-    {
-      "author_name": "Mila ✨",
-      "published_at": "2026-12-05 22:48",
-      "text": "[Retweet de @Margueritestern] Je viens d’entendre sur France Culture que les participants au Canon Français appartiennent à « une certaine catégorie de personnes » car « ils boivent du vin et mangent du porc ». \n\nBientôt on nous parlera des « Français non-musulmans » mdr."
-    },
-    {
-      "author_name": "Jean Bexon",
-      "published_at": "2026-12-05 22:48",
-      "text": "C'est une guerre de récit. Depuis le début. \n\nLa controffensive médiatique antifa va être violente. \n\nLeur maîtrise de la sphère informationnelle est impressionnante.",
-      "also_by": [
-        "Boulevard Voltaire"
-      ]
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-05 22:50",
-      "text": "Depuis dix ans, la galerie Scène Ouverte parie sur les jeunes signatures du design de collection. \n\nAvec un goût intact pour le risque et les caprices du beau. ⤵️\nhttps://l.lepoint.fr/CZ3"
-    },
-    {
-      "author_name": "Bouli ☃️",
-      "published_at": "2026-12-05 22:54",
-      "text": "[Retweet de @dryxxlovesyou] les codes en question :"
-    },
-    {
-      "author_name": "Mila ✨",
-      "published_at": "2026-12-05 23:00",
-      "text": "[Retweet de @CordierAlice2] Donc Raphaël Arnault a tenté de faire supprimer une pièce à conviction dans le cadre d’une enquête pour meurtre.\n\nSon immunité parlementaire doit être levée.\n\nSa place est en taule."
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-05 23:00",
-      "text": "Dans Les Engagés, Axelle Davezac raconte comment, suite à un échange avec une femme à la rue, elle s’est rendu compte que l'engagement commence par les petits actes d’attention envers l’autre. Rien qu'un sourire ou un bonjour peut tout changer.\n\nLe podcast Les Engagés est à"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-05 23:01",
-      "text": "« Ces gens-là vont nous rendre des comptes » : BFMTV interrompt le discours de Jean-Luc Mélenchon après des critiques envers la chaîne https://l.leparisien.fr/040E"
-    },
-    {
-      "author_name": "Mila ✨",
-      "published_at": "2026-12-05 23:02",
-      "text": "[Retweet de @Grouchenka2] 🔴 Extrait du rapport d'autopsie réalisé sur Quentin Deranque.\n\n⚠️ Attention, description sensible :\n\n« À l'hôpital Édouard-Herriot, les médecins constatent qu'une partie du cerveau arrière de Quentin est visible à l'œil nu. Le crâne a été fracassé par les chocs. Jusqu'alors, la"
-    },
-    {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-05 23:02",
-      "text": "[Retweet de @jean_bexon] Avant Quentin, Raphaël Arnault (LFI) avait déjà célébré le lynchage d'un jeune homme. \n\nLa victime était militaire au 13e Bataillon de chasseurs alpins à Annecy et avait été attaquée par des antifascistes à la sortie d'une boîte de nuit. \n\nLes antifas l'avait identifié et ciblé",
-      "also_by": [
-        "Jean Bexon"
-      ]
-    },
-    {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-05 23:02",
-      "text": "[Retweet de @jean_bexon] Lors du lynchage mortel, chaque antifa du service d'ordre LFI tient un rôle précis dans la dynamique meurtrière.",
-      "also_by": [
-        "Jean Bexon"
-      ]
-    },
-    {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-05 23:03",
-      "text": "[Retweet de @jean_bexon] C'est à la toute fin du lynchage, après que l'antifa Chaintreuil ait donné un terrible coup de pied et que Quentin a reçu 12 coups au niveau de la tête. \n\nLe salarié de Raphaël Arnault se saisit de la chaussure pillée sur le corps inerte d'une autre victime, un camarade de"
-    },
-    {
-      "author_name": "Jean Bexon",
-      "published_at": "2026-12-05 23:04",
-      "text": "Svp Qqun peut-il me clipper et m’envoyer en mp\n[Cite @CheyZanimaux] @jean_bexon L'avocate de Arnault sur BFM maintenant."
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-05 23:05",
-      "text": "« Il est de la génération des réseaux sociaux » : Laurent Ruquier se confie pour la première fois sur sa rupture avec Hugo Manos\n\n➡️ https://l.leparisien.fr/0404"
-    },
-    {
-      "author_name": "Jean Bexon",
-      "published_at": "2026-12-05 23:06",
-      "text": "Ca va être du niveau offensive du Têt\n[Cite @jean_bexon] C'est une guerre de récit. Depuis le début. \n\nLa controffensive médiatique antifa va être violente. \n\nLeur maîtrise de la sphère informationnelle est impressionnante."
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-06 22:40",
+      "text": "Je suis venue ici, dans notre belle Italie, porter un message d'espoir.\n\nLa période que nous vivons peut sembler pleine de tourments, de doutes et de menaces. Certains parlent d'un déclin inexorable : je ne le crois pas."
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-05 23:06",
-      "text": "Une nouvelle tragédie https://mrf.lu/24Jdm"
+      "published_at": "2026-12-06 22:41",
+      "text": "[Retweet de @CNEWS_Sport] Il a profité du tirage au sort des éliminatoires de l'Euro 2028 pour prononcer son premier grand discours de campagne https://mrf.lu/2nDQV"
     },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-06 22:42",
+      "text": "La crise que connaît l'Europe est d'une particulière gravité : l'effondrement économique, la submersion migratoire, les violences de rue, la démission des élites européennes, les perspectives de guerre."
+    },
+    {
+      "author_name": "Le Jarl",
+      "published_at": "2026-12-06 22:42",
+      "text": "Explication implacable. \nDonc finalement il vaut mieux une Lepen avec un gouvernement totalement de droite (dont Lisnard) qu’un Lisnard avec un gouvernement de gauche, du centre et de droite (sans Lepen) ?"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-06 22:43",
+      "text": "Ce que nous vivons est un grand basculement : face à lui, les fatalistes restent pantois, tandis que les volontaristes, comme @GiorgiaMeloni, en font un atout.\n\nCe n'est pas la fin de l'histoire, mais le commencement d'une autre histoire : un nouveau monde cherche à naître."
+    },
+    {
+      "author_name": "Clément Macchi",
+      "published_at": "2026-12-06 22:43",
+      "text": "Mélenchon qui arrive au second tour avec Lisnard à 20% qui appelle à voter Le Pen et Glucksmann qui met sur le même plan LFI et le RN\n[Cite @BFMTV] Hypothèse d'un duel Mélenchon/Le Pen au second tour: Raphaël Glucksmann, candidat PS-Place publique, évoque un \"second tour suicidaire, fureur contre fureur, meute contre meute, Poutine contre Poutine\""
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-06 22:44",
+      "text": "Les grandes transformations de l'histoire s'annoncent souvent par des crises.\n\nLa Renaissance n'est pas née dans un monde heureux : avant le Quattrocento, le continent européen subissait les épidémies, la peste, les guerres, les famines et des rivalités meurtrières."
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-06 22:44",
+      "text": "C'est convaincue que nous ne vivons pas une période de déclin, mais de transition, que j'ai placé ma campagne présidentielle sous le terme de la Renaissance.\n\nJe veux appeler l'Europe à cette renaissance, ici en Italie, sur cette terre qui vit naître ce mouvement."
+    },
+    {
+      "author_name": "Alain Weber",
+      "published_at": "2026-12-06 22:45",
+      "text": "Ça, c’est de la pièce à conviction…\n\nUn auto-collant trouvé en perquisitionnant chez des amis de Quentin Deranque !\n\nEt donc un policier a trouvé cela suffisamment compromettant pour l’enregistrer…\n\nQuelles étaient donc leurs consignes ?\nSalir à tout prix ?\nFaire de Quentin un\n[Cite @jean_bexon] Insolite, un autocollant Justin Bridou, une marque de saucisson, mascotte du Tour de France, a été photographié par un pandore lors de la perquisition."
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-06 22:45",
+      "text": "Renaître, ce n'est pas revenir à ce que nous étions avant : c'est concevoir le monde nouveau qui vient, avec nos valeurs nationales, nos valeurs de civilisation et nos aspirations pour l'avenir.\n\nLa Renaissance, c'est la remise à l'honneur du vrai, du beau, du juste."
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-06 22:47",
+      "text": "Inventer cet avenir pour nous et nos enfants, c'est imaginer et construire un nouveau modèle qui pousse l'homme à donner le meilleur de lui-même et nos sociétés à s'élever vers quelque chose que nous avons peut-être trop oublié, qui s'appelle la grandeur."
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-06 22:47",
+      "text": "Il faut réunifier les savoirs, casser les cloisons, faire dialoguer les disciplines, au moment où l'intelligence artificielle met l'intelligence humaine au défi et où la culture générale devient déterminante.\n\nL'Europe ne doit pas être un musée, mais un continent d'avenir."
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-06 22:49",
+      "text": "Frania Eisenbach Haverland, une des dernières rescapées de la Shoah, est décédée https://ow.ly/KGqq106KAEu"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-06 22:49",
+      "text": "L'Europe doit renouer avec la curiosité et l'audace de Léonard de Vinci et de Christophe Colomb, que l'Union européenne a perdues entre principe de précaution et logique de décroissance.\n\nCette folie verte nous impose le désarmement énergétique, industriel et agricole."
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-06 22:50",
+      "text": "Le David de Michel-Ange, à Florence, incarne pour moi notre Europe : la détermination avant l'action, la force de l'esprit, la fermeté du geste, l'harmonie des formes.\n\nCe monument de marbre donne l'idée de la grandeur humaine. Cette audace, l'Europe doit y renouer."
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-06 22:52",
+      "text": "Gutenberg a retiré aux autorités installées l'exclusivité de la diffusion du savoir. Aujourd'hui, Internet et les réseaux sociaux permettent l'échange direct des citoyens, sans le filtre des puissances installées.\n\nLes idées nationales triomphent aujourd'hui partout."
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-06 22:55",
+      "text": "L'Union européenne, engluée dans des certitudes datées, est prise de court : elle doit revoir son logiciel, sans imposer ses leçons de morale à un monde qui n'en veut pas.\n\nElle ne peut plus se comporter comme si le monde n'existait pas : elle doit accepter la nouvelle donne"
+    },
+    {
+      "author_name": "Damien Rieu",
+      "published_at": "2026-12-06 22:56",
+      "text": "[Retweet de @marc_vanguard] Le Figaro floute une banderole qui ne fait que demander l'expulsion de criminels étrangers.\n\nL'une des mesures les plus consensuelles dans l'opinion publique."
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-06 22:56",
+      "text": "L'Europe ne retrouvera sa crédibilité et donc sa place dans le monde du XXIe siècle qu'en étant elle-même, fidèle aux principes qui ont fait sa grandeur, en montrant du respect aux autres peuples du monde, en œuvrant à la paix."
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-06 22:57",
+      "text": "Lyon : la justice saisie pour une banderole de Némésis appelant à « remigrer » les « violeurs étrangers » lors de la Fête des Lumières\n➡️ https://l.leparisien.fr/5vrQ"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-06 22:58",
+      "text": "La renaissance, c'est aussi le combat contre l'obscurantisme islamiste, idéologie de mort qui prône la relégation sociale des femmes.\n\nEt contre celui d'une extrême gauche dont le seul projet est de faire advenir la violence politique et médiatique, verbale et physique."
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-06 23:00",
+      "text": "En France, avec la complaisance de certains médias, l'extrême gauche qui se présente à la présidentielle lance des milices cagoulées contre de simples banquets festifs, vandalise des églises incendie des sapins de Noël et lancent des pétitions pour interdire des chaînes de"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-06 23:00",
+      "text": "Le gouvernement songe à recourir au 49.3.\nhttps://l.lefigaro.fr/L8zN"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-06 23:00",
+      "text": "Il y a l'obscurantisme prétendument écologique, qui hérisse notre monde de nouveaux interdits, tous plus absurdes les uns que les autres : l'interdiction de fêter un joyeux Noël, de manger de la viande, d'organiser le Tour de France ou d'allumer un feu dans sa cheminée."
+    },
+    {
+      "author_name": "Jean Bexon",
+      "published_at": "2026-12-06 23:01",
+      "text": "[Retweet de @AurelienMarq] Le travail de @jean_bexon est d'utilité publique.\nEt il fait preuve d'autant de courage que de rigueur : chapeau bas, Monsieur !"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-06 23:02",
+      "text": "Notre optimisme est la meilleure réponse aux rabat-joie, aux censeurs, aux intolérants, aux sectaires, à tous ceux qui véhiculent la haine de notre héritage et de notre avenir.\n\nNous ne nous résoudrons jamais à cette vision nihiliste : nous sommes aujourd'hui debout."
+    },
+    {
+      "author_name": "Jon De Lorraine",
+      "published_at": "2026-12-06 23:02",
+      "text": "\"FUREUR CONTRE FUREUR\nMEUTE CONTRE MEUTE\nPOUTINE CONTRE POUTINE\"\n\n😂😂😂😂😂😂😂😂"
+    },
+    {
+      "author_name": "Jean Bexon",
+      "published_at": "2026-12-06 23:04",
+      "text": "À partager. \n\nC’est une guerre de récit initiée par les meurtriers présumés. Les avocats veulent imposer celui, mensonger, des suspects. \n\nLes faits, rien que les faits.\n[Cite @jean_bexon] ❌ ⚠️Propos mensongers de l’avocat de l’antifa Paul Lachal, le meurtrier présumé qui a filmé le visage de Quentin tout en le tabassant. \n\nAu bout des quatre minutes d’affrontement entre les deux groupes, en effet il y aurait pu avoir un mort du côté nationaliste comme du côté"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-06 23:04",
+      "text": "La Renaissance fut nationale avec l'apparition des langues vernaculaires, devenues nos langues nationales : l'italien avec Dante, le français avec Du Bellay ou Rabelais, le portugais avec Camões, l'espagnol avec Cervantes, l'anglais avec Shakespeare, l'allemand avec Dürer ou"
+    },
+    {
+      "author_name": "L'HERMYNE ⚜️",
+      "published_at": "2026-12-06 23:05",
+      "text": "[Retweet de @BonNationaliste] Personne ne nie que les libéraux espèrent en David Lisnard une rupture nette avec l’ère Macron.\n\nMais le ralliement récent de personnalités du bloc central, y compris des libéraux autoproclamés, pourrira le mouvement de l’intérieur. Les attentes des électeurs aussi."
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-06 23:05",
+      "text": "C'est la diversité nationale, ennemie de l'uniformité, qui nourrit l'esprit de création et d'innovation : nous la remettrons à l'honneur.\n\nLa seconde renaissance passe avant tout par la renaissance de nos nations. Il n'y a pas de message plus européen que la renaissance."
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-06 23:06",
+      "text": "«La France ne traverse pas une crise financière» https://mrf.lu/2nD9g"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-06 23:06",
+      "text": "J'espère, et croyez-moi j'y travaille, que la France pourra au prochain printemps être l'un des moteurs de ce grand mouvement de renaissance nationale et européenne.\n\nÀ nous de faire advenir une nouvelle majorité démocratique des peuples et des nations d'Europe."
+    },
+    {
+      "author_name": "Jean Bexon",
+      "published_at": "2026-12-06 23:07",
+      "text": "[Retweet de @jean_bexon] Côté victime, tout cela est très mal vécu. \n« On a l'impression d'être traité comme les assassins de Quentin. »"
+    }
+  ],
+  "context": [
     {
       "author_name": "Daniel Conversano ⏩ e/acc 🚀",
       "published_at": "2026-12-05 23:09",
@@ -1162,9 +1217,22 @@
       "text": "Présidentielle 2027 : « Nous verrons, mais les jeux ne sont pas faits », Bruno Retailleau n’exclut pas de se ranger derrière David Lisnard\n➡️ https://l.leparisien.fr/bOgi"
     },
     {
+      "author_name": "Jean Bexon",
+      "published_at": "2026-12-06 00:47",
+      "text": "[Retweet de @jean_bexon] Lors du lynchage mortel, chaque antifa du service d'ordre LFI tient un rôle précis dans la dynamique meurtrière."
+    },
+    {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-06 00:49",
       "text": "« Soyez prêts à marcher sur du verre pilé » : Marine Le Pen face au vertige de la fonction présidentielle https://l.leparisien.fr/z9fX"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-06 00:50",
+      "text": "[Retweet de @jean_bexon] C'est une guerre de récit. Depuis le début. \n\nLa controffensive médiatique antifa va être violente. \n\nLeur maîtrise de la sphère informationnelle est impressionnante.",
+      "also_by": [
+        "Jean Bexon"
+      ]
     },
     {
       "author_name": "Le Parisien",
@@ -1183,6 +1251,14 @@
       "author_name": "L'HERMYNE ⚜️",
       "published_at": "2026-12-06 01:23",
       "text": "[Retweet de @GODAN1001] 4 a macronistes a fuir"
+    },
+    {
+      "author_name": "Jean Bexon",
+      "published_at": "2026-12-06 01:25",
+      "text": "[Retweet de @jean_bexon] Paul Lachal, le client de M Méchin a filmé le corps inerte de Quentin alors que celui-ci était lynché au sol. \n\nPaul Lachal doit pouvoir être défendu comme tout justiciable.\n\nCela dit, son conseil n'a pas à expliquer aux journalistes de « droite » (sic) ce qu'ils doivent faire.",
+      "also_by": [
+        "Boulevard Voltaire"
+      ]
     },
     {
       "author_name": "L'HERMYNE ⚜️",
@@ -1258,9 +1334,19 @@
       "text": "\n[Cite @tzzzt123] Bon voilà je me suis aussi amusé à faire une tierlist"
     },
     {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-06 04:03",
+      "text": "« Ces gens-là vont nous rendre des comptes » : BFMTV interrompt le discours de Jean-Luc Mélenchon après des critiques envers la chaîne\n➡️ https://l.leparisien.fr/BNi8"
+    },
+    {
       "author_name": "Régis Le Sommier",
       "published_at": "2026-12-06 04:11",
       "text": "[Retweet de @MarioNawfal] 🇱🇧 Lebanese security forces are down on the pavement after Hezbollah supporters hit them with firecrackers in Beirut.\n\nThe footage shows officers lying injured after multiple clashes with protesters.\n\nSource: bintjbeilnews / Writer: Lucas"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-06 04:22",
+      "text": "« Ces gens-là vont nous rendre des comptes » : BFMTV interrompt le discours de Jean-Luc Mélenchon après des critiques envers la chaîne https://l.leparisien.fr/z9fi"
     },
     {
       "author_name": "Alain Weber",
@@ -2038,6 +2124,11 @@
       "author_name": "CNEWS",
       "published_at": "2026-12-06 08:50",
       "text": "🔴 Alerte Info ➡️ https://mrf.lu/2ntQh"
+    },
+    {
+      "author_name": "Gabrielle Cluzel",
+      "published_at": "2026-12-06 08:51",
+      "text": "[Retweet de @jean_bexon] 🔴🔴 EXCLUSIVITÉ Boulevard Voltaire | Meurtre de Quentin | \n\nVoici une des photos que le député Raphaël Arnault (La France insoumise) a fait supprimer. \n\nOn y voit la chaussure, dépouillée sur une autre victime, qui a été utilisée par le salarié de Raphaël Arnault (LFI) pour"
     },
     {
       "author_name": "Marc Vanguard",
@@ -2842,6 +2933,11 @@
       "author_name": "Samuel Lafont",
       "published_at": "2026-12-06 10:49",
       "text": "[Retweet de @Jules_Laurans] 🚨Meurtre de Quentin – On m’informe à l’instant qu’Alexandre Berteau, journaliste de Mediapart déjà visé par une plainte pour violation de la procédure, envoie actuellement des messages aux militantes de Némésis, victimes des violences d’extrême gauche dans l’affaire Quentin"
+    },
+    {
+      "author_name": "Jean Bexon",
+      "published_at": "2026-12-06 10:49",
+      "text": "[Retweet de @jean_bexon] Avant Quentin, Raphaël Arnault (LFI) avait déjà célébré le lynchage d'un jeune homme. \n\nLa victime était militaire au 13e Bataillon de chasseurs alpins à Annecy et avait été attaquée par des antifascistes à la sortie d'une boîte de nuit. \n\nLes antifas l'avait identifié et ciblé"
     },
     {
       "author_name": "Mila ✨",
