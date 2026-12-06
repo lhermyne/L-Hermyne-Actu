@@ -1,14 +1,27 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-06T01:32:16.864Z",
+  "updated_at": "2026-12-06T02:02:22.719Z",
   "window_hours": 24,
-  "window_start": "2026-12-05T01:32:16.864Z",
+  "window_start": "2026-12-05T02:02:22.719Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1371,
+  "count": 1372,
   "tweets": [
+    {
+      "id": "2129393165501104184",
+      "created_at": "2026-12-06T01:51:07.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« Star Academy » : pourquoi le vote des élèves est déjà supprimé pour sauver les nommés ?\n\n➡️ https://l.leparisien.fr/XoUF",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2129393165501104184"
+    },
     {
       "id": "2129388045535199354",
       "created_at": "2026-12-06T01:30:46.000Z",
@@ -1126,6 +1139,19 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/TribunePop23/status/2129322896594251832"
+    },
+    {
+      "id": "2129322890193502404",
+      "created_at": "2026-12-05T21:11:52.000Z",
+      "author": "marc_vanguard",
+      "author_name": "Marc Vanguard",
+      "type": "retweet",
+      "text": "Depuis 2012, on a imposé un nouveau standard d’interview : plus long, plus profond, plus franc, sans pub. \nDes conversations vraies, en direct, sans filtres, qui prennent le temps, et qui n’existent nulle part ailleurs.\nAujourd’hui, la liste d’attente d’invités est monstrueuse.",
+      "retweeted_author": "Thinker_View",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/marc_vanguard/status/2129322890193502404"
     },
     {
       "id": "2129322687503778114",
@@ -17818,19 +17844,6 @@
       "quoted_text": null,
       "lang": "en",
       "url": "https://x.com/LeSommierRgis/status/2129051485044351362"
-    },
-    {
-      "id": "2129027087965257735",
-      "created_at": "2026-12-05T01:36:27.000Z",
-      "author": "LeSommierRgis",
-      "author_name": "Régis Le Sommier",
-      "type": "retweet",
-      "text": "Footage showing the moment the U.S. F-16 fighter jet was shot down by an Iranian surface-to-air missile over the Strait of Hormuz.",
-      "retweeted_author": "AMK_Mapping_",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "en",
-      "url": "https://x.com/LeSommierRgis/status/2129027087965257735"
     }
   ]
 }
