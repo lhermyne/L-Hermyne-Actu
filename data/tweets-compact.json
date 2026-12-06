@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-06 02:01",
-  "period": "du 2026-12-05 02:01 au 2026-12-06 02:01",
-  "new_period": "du 2026-12-05 20:00 au 2026-12-06 02:01",
-  "context_period": "du 2026-12-05 02:01 au 2026-12-05 20:00",
+  "generated_at": "2026-12-06 02:32",
+  "period": "du 2026-12-05 02:32 au 2026-12-06 02:32",
+  "new_period": "du 2026-12-05 20:00 au 2026-12-06 02:32",
+  "context_period": "du 2026-12-05 02:32 au 2026-12-05 20:00",
   "coverage_complete": true,
-  "new_count": 237,
-  "context_count": 1053,
-  "duplicates_merged": 75,
+  "new_count": 240,
+  "context_count": 1052,
+  "duplicates_merged": 74,
   "empty_removed": 5,
   "new": [
     {
@@ -1226,23 +1226,24 @@
       "author_name": "François Asselineau 🇫🇷",
       "published_at": "2026-12-06 01:55",
       "text": "🚀 Déjà 𝟭𝟭𝟴.𝟬𝟬𝟬 𝘃𝘂𝗲𝘀 𝘀𝘂𝗿 𝗛𝗘𝗟𝗟𝗢𝗞𝗔𝗡𝗖𝗘\nhttps://youtu.be/7J2SWd2Di0U?is=fACsiZwumZv8BiVS\nAvez-vous bien vu cet entretien mené par Issame Benkhajjou, président-fondateur de la chaîne HELLOKANCE, mis en ligne le 25 novembre 2026 ?\n\nHELLOKANCE est un média digital indépendant français"
+    },
+    {
+      "author_name": "Le JDD",
+      "published_at": "2026-12-06 02:10",
+      "text": "David Lisnard : jusqu'où peut-il aller ? https://ow.ly/cHb9106Kykn"
+    },
+    {
+      "author_name": "Le JDD",
+      "published_at": "2026-12-06 02:26",
+      "text": "Mort de Quentin Deranque : les révélations qui fragilisent la version de LFI https://ow.ly/l0K7106KylO"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-06 02:30",
+      "text": "Mondiaux de natation en petit bassin : combien les titres et les records de Léon Marchand à Pékin vont-ils lui rapporter ?\n\n➡️ https://l.leparisien.fr/HfTo"
     }
   ],
   "context": [
-    {
-      "author_name": "Jean Bexon",
-      "published_at": "2026-12-05 02:13",
-      "text": "[Retweet de @jean_bexon] Il faut bien saisir. \n\nQuentin est entre la vie et la mort à ce moment et les antifas ont alors une longueur d’avance sur l’offensive informationnelle qu’ils initient. \n\nMention ici d’un premier élément de langage qui sera repris tel quel par ContreAttaque et Blast (‘les nazis",
-      "also_by": [
-        "Boulevard Voltaire",
-        "L'HERMYNE ⚜️"
-      ]
-    },
-    {
-      "author_name": "ThinkerView",
-      "published_at": "2026-12-05 02:26",
-      "text": "[Retweet de @anatolium] Ils ont tenté de m'éliminer.\n\nIls n'auraient pas dû essayer.\n\nLe système judiciaire français, ces dix dernières années, a fini de s'effondrer. \n\nLes compromissions des hauts magistrats avec le pouvoir, le manque de moyens de la masse, la violence qui ne cesse de s'accroître dans"
-    },
     {
       "author_name": "Régis Le Sommier",
       "published_at": "2026-12-05 02:36",
@@ -2694,6 +2695,14 @@
       "author_name": "Boulevard Voltaire",
       "published_at": "2026-12-05 10:23",
       "text": "[Retweet de @IrisBridier] \"On s'est trop habitué à la médiocrité, il nous faut retrouver le goût de la grandeur.\" \nPour sortir de la morosité, nous parlerons magnanimité avec mon invité Alexandre Dianine Havard.\nRendez-vous samedi à 18h sur @BVoltaire"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-05 10:23",
+      "text": "[Retweet de @jean_bexon] Il faut bien saisir. \n\nQuentin est entre la vie et la mort à ce moment et les antifas ont alors une longueur d’avance sur l’offensive informationnelle qu’ils initient. \n\nMention ici d’un premier élément de langage qui sera repris tel quel par ContreAttaque et Blast (‘les nazis",
+      "also_by": [
+        "L'HERMYNE ⚜️"
+      ]
     },
     {
       "author_name": "Boulevard Voltaire",
