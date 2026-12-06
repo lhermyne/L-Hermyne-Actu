@@ -1,25 +1,35 @@
 {
-  "updated_at": "2026-12-06 00:31",
+  "updated_at": "2026-12-06 01:01",
   "last_run": {
-    "run_at": "2026-12-06 00:31",
-    "run_at_utc": "2026-12-05T23:31:34.979Z",
-    "fetched": 86,
-    "new_tweets": 11,
-    "saturation": 0.13,
+    "run_at": "2026-12-06 01:01",
+    "run_at_utc": "2026-12-06T00:01:42.220Z",
+    "fetched": 81,
+    "new_tweets": 5,
+    "saturation": 0.06,
     "gap_detected": false,
     "gap_minutes": 0,
-    "message": "Aucun trou détecté : 11 nouveaux tweets sur 86 récupérés."
+    "message": "Aucun trou détecté : 5 nouveaux tweets sur 81 récupérés."
   },
   "last_24h": {
     "runs": 51,
     "runs_with_gap": 0,
     "total_gap": "0 min",
-    "new_tweets": 1379,
+    "new_tweets": 1376,
     "max_new_tweets_per_run": 73,
     "max_saturation": 0.75
   },
   "advice": "Fréquence suffisante : aucun trou sur les dernières 24 h.",
   "runs": [
+    {
+      "run_at": "2026-12-06 01:01",
+      "run_at_utc": "2026-12-06T00:01:42.220Z",
+      "fetched": 81,
+      "new_tweets": 5,
+      "saturation": 0.06,
+      "gap_detected": false,
+      "gap_minutes": 0,
+      "message": "Aucun trou détecté : 5 nouveaux tweets sur 81 récupérés."
+    },
     {
       "run_at": "2026-12-06 00:31",
       "run_at_utc": "2026-12-05T23:31:34.979Z",
@@ -3489,26 +3499,6 @@
       "gap_detected": false,
       "gap_minutes": 0,
       "message": "Aucun trou détecté : 1 nouveaux tweets sur 83 récupérés."
-    },
-    {
-      "run_at": "2026-11-29 00:58",
-      "run_at_utc": "2026-11-28T23:58:18.901Z",
-      "fetched": 88,
-      "new_tweets": 1,
-      "saturation": 0.01,
-      "gap_detected": false,
-      "gap_minutes": 0,
-      "message": "Aucun trou détecté : 1 nouveaux tweets sur 88 récupérés."
-    },
-    {
-      "run_at": "2026-11-29 00:56",
-      "run_at_utc": "2026-11-28T23:56:29.580Z",
-      "fetched": 88,
-      "new_tweets": 10,
-      "saturation": 0.11,
-      "gap_detected": false,
-      "gap_minutes": 0,
-      "message": "Aucun trou détecté : 10 nouveaux tweets sur 88 récupérés."
     }
   ]
 }
