@@ -1,25 +1,35 @@
 {
-  "updated_at": "2026-12-06 17:06",
+  "updated_at": "2026-12-06 17:36",
   "last_run": {
-    "run_at": "2026-12-06 17:06",
-    "run_at_utc": "2026-12-06T16:06:46.695Z",
-    "fetched": 92,
-    "new_tweets": 41,
-    "saturation": 0.45,
+    "run_at": "2026-12-06 17:36",
+    "run_at_utc": "2026-12-06T16:36:52.891Z",
+    "fetched": 93,
+    "new_tweets": 44,
+    "saturation": 0.47,
     "gap_detected": false,
     "gap_minutes": 0,
-    "message": "Aucun trou détecté : 41 nouveaux tweets sur 92 récupérés."
+    "message": "Aucun trou détecté : 44 nouveaux tweets sur 93 récupérés."
   },
   "last_24h": {
     "runs": 51,
     "runs_with_gap": 0,
     "total_gap": "0 min",
-    "new_tweets": 1352,
+    "new_tweets": 1356,
     "max_new_tweets_per_run": 60,
     "max_saturation": 0.65
   },
   "advice": "Fréquence suffisante : aucun trou sur les dernières 24 h.",
   "runs": [
+    {
+      "run_at": "2026-12-06 17:36",
+      "run_at_utc": "2026-12-06T16:36:52.891Z",
+      "fetched": 93,
+      "new_tweets": 44,
+      "saturation": 0.47,
+      "gap_detected": false,
+      "gap_minutes": 0,
+      "message": "Aucun trou détecté : 44 nouveaux tweets sur 93 récupérés."
+    },
     {
       "run_at": "2026-12-06 17:06",
       "run_at_utc": "2026-12-06T16:06:46.695Z",
@@ -3489,26 +3499,6 @@
       "gap_detected": false,
       "gap_minutes": 0,
       "message": "Aucun trou détecté : 59 nouveaux tweets sur 91 récupérés."
-    },
-    {
-      "run_at": "2026-11-29 17:32",
-      "run_at_utc": "2026-11-29T16:32:31.180Z",
-      "fetched": 95,
-      "new_tweets": 3,
-      "saturation": 0.03,
-      "gap_detected": false,
-      "gap_minutes": 0,
-      "message": "Aucun trou détecté : 3 nouveaux tweets sur 95 récupérés."
-    },
-    {
-      "run_at": "2026-11-29 17:29",
-      "run_at_utc": "2026-11-29T16:29:11.015Z",
-      "fetched": 94,
-      "new_tweets": 43,
-      "saturation": 0.46,
-      "gap_detected": false,
-      "gap_minutes": 0,
-      "message": "Aucun trou détecté : 43 nouveaux tweets sur 94 récupérés."
     }
   ]
 }
