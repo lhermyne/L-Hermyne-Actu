@@ -1,25 +1,35 @@
 {
-  "updated_at": "2026-12-06 23:38",
+  "updated_at": "2026-12-07 00:08",
   "last_run": {
-    "run_at": "2026-12-06 23:38",
-    "run_at_utc": "2026-12-06T22:38:04.385Z",
-    "fetched": 69,
-    "new_tweets": 12,
-    "saturation": 0.17,
+    "run_at": "2026-12-07 00:08",
+    "run_at_utc": "2026-12-06T23:08:10.455Z",
+    "fetched": 66,
+    "new_tweets": 3,
+    "saturation": 0.05,
     "gap_detected": false,
     "gap_minutes": 0,
-    "message": "Aucun trou détecté : 12 nouveaux tweets sur 69 récupérés."
+    "message": "Aucun trou détecté : 3 nouveaux tweets sur 66 récupérés."
   },
   "last_24h": {
     "runs": 51,
     "runs_with_gap": 0,
     "total_gap": "0 min",
-    "new_tweets": 1368,
+    "new_tweets": 1361,
     "max_new_tweets_per_run": 60,
     "max_saturation": 0.65
   },
   "advice": "Fréquence suffisante : aucun trou sur les dernières 24 h.",
   "runs": [
+    {
+      "run_at": "2026-12-07 00:08",
+      "run_at_utc": "2026-12-06T23:08:10.455Z",
+      "fetched": 66,
+      "new_tweets": 3,
+      "saturation": 0.05,
+      "gap_detected": false,
+      "gap_minutes": 0,
+      "message": "Aucun trou détecté : 3 nouveaux tweets sur 66 récupérés."
+    },
     {
       "run_at": "2026-12-06 23:38",
       "run_at_utc": "2026-12-06T22:38:04.385Z",
@@ -3489,26 +3499,6 @@
       "gap_detected": false,
       "gap_minutes": 0,
       "message": "Aucun trou détecté : 9 nouveaux tweets sur 85 récupérés."
-    },
-    {
-      "run_at": "2026-11-30 00:03",
-      "run_at_utc": "2026-11-29T23:03:54.764Z",
-      "fetched": 86,
-      "new_tweets": 20,
-      "saturation": 0.23,
-      "gap_detected": false,
-      "gap_minutes": 0,
-      "message": "Aucun trou détecté : 20 nouveaux tweets sur 86 récupérés."
-    },
-    {
-      "run_at": "2026-11-29 23:52",
-      "run_at_utc": "2026-11-29T22:52:06.275Z",
-      "fetched": 83,
-      "new_tweets": 24,
-      "saturation": 0.29,
-      "gap_detected": false,
-      "gap_minutes": 0,
-      "message": "Aucun trou détecté : 24 nouveaux tweets sur 83 récupérés."
     }
   ]
 }

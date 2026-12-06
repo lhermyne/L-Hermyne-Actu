@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-06 23:38",
-  "period": "du 2026-12-05 23:38 au 2026-12-06 23:38",
-  "new_period": "du 2026-12-06 20:00 au 2026-12-06 23:38",
-  "context_period": "du 2026-12-05 23:38 au 2026-12-06 20:00",
+  "generated_at": "2026-12-07 00:08",
+  "period": "du 2026-12-06 00:08 au 2026-12-07 00:08",
+  "new_period": "du 2026-12-06 20:00 au 2026-12-07 00:08",
+  "context_period": "du 2026-12-06 00:08 au 2026-12-06 20:00",
   "coverage_complete": true,
-  "new_count": 213,
-  "context_count": 1083,
-  "duplicates_merged": 62,
+  "new_count": 216,
+  "context_count": 1075,
+  "duplicates_merged": 61,
   "empty_removed": 5,
   "new": [
     {
@@ -1078,57 +1078,24 @@
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-06 23:37",
       "text": "« Meute contre meute, Poutine contre Poutine » : les propos de Glucksmann sur Mélenchon provoquent l’indignation de LFI https://l.leparisien.fr/J6BF"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Ministère des Armées et des Anciens combattants",
-      "published_at": "2026-12-05 23:38",
-      "text": "Le ministère des Armées et des Anciens combattants dément catégoriquement les informations publiées ce jour par @RTLFrance selon lesquelles la France aurait ciblé des systèmes de télécommunications et des infrastructures énergétiques en représailles à des attaques informatiques"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-05 23:45",
-      "text": "Fumer du cannabis est « probablement cancérogène », selon une étude de l’OMS\n➡️ https://l.leparisien.fr/orhJ"
-    },
-    {
-      "author_name": "Clément Macchi",
-      "published_at": "2026-12-05 23:47",
-      "text": "Random tweet de Lisnard en 2010\n[Cite @n0vrae] Vive les seins vive les fesses vive les femmes"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-05 23:51",
-      "text": "🗞️ À la Une du Journal du Dimanche du 6 décembre !\n➡️ David Lisnard : jusqu’où peut-il aller ?\n➡️ Canon Français : pourquoi tant de haine ?\n➡️ Jean Reno : entre planches et confidences, l’acteur se raconte au JDD\n➡️ Exclusif : rival ou allié de Philippe Diallo pour la Fifa ? Le"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-05 23:55",
-      "text": "Voitures entassées, torrents de boues… Au Portugal, d’impressionnantes inondations font cinq blessés\n➡️ https://l.leparisien.fr/FnZy",
-      "also_by": [
-        "Le Parisien"
-      ]
-    },
-    {
-      "author_name": "Clément Macchi",
-      "published_at": "2026-12-05 23:59",
-      "text": "Du coup si Lisnard est élu en 2027, qui va animer N’oubliez pas les paroles et le Téléthon sur France 2 ?"
+      "published_at": "2026-12-06 23:44",
+      "text": "Peut-on s'opposer à «l’empire Bolloré» et participer à «Loups-garous» sur Canal + ?\n\nÉtienne Jarrier, chef de l’Orchestre du Nouveau Monde et figure du mouvement de contestation en France, «assume pleinement ce paradoxe»\n➡️ https://l.leparisien.fr/yI9y"
     },
     {
       "author_name": "Le Point",
-      "published_at": "2026-12-06 00:00",
-      "text": "Urgence écologique, montée du masculinisme, essor fulgurant de l’intelligence artificielle… Le philosophe peut-il nous aider à penser la complexité de notre temps ?\n\n➡️ https://l.lepoint.fr/75e"
+      "published_at": "2026-12-06 23:46",
+      "text": "Révélation à Cannes, le film du duo Javier Ambrossi/Javier Calvo, qui réunit Glenn Close, Penélope Cruz et Garcia Lorca sur fond de guerre civile et d’amours interdites, signe le grand retour du cinéma espagnol sur la scène internationale.\n➡️ https://l.lepoint.fr/okX"
     },
     {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-06 00:00",
-      "text": "https://l.lefigaro.fr/QUl2"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-06 00:04",
-      "text": "Amiens (80) : pris à partie au marché de Noël par l'extrême gauche, Éric Zemmour s'est réfugié à la cathédrale avant d'être évacué par les CRS (3 interpellations). Il accuse le préfet, interpelle le ministre de l'Intérieur et assure qu'il « ne cédera pas »."
-    },
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-07 00:01",
+      "text": "« Meute contre meute, Poutine contre Poutine » : les propos de Glucksmann sur Mélenchon provoquent l’indignation de LFI\n➡️ https://l.leparisien.fr/cGy9"
+    }
+  ],
+  "context": [
     {
       "author_name": "Jean Bexon",
       "published_at": "2026-12-06 00:08",
@@ -1157,6 +1124,11 @@
       "author_name": "Artemis",
       "published_at": "2026-12-06 00:17",
       "text": "🎬 « C'est la passion liberticide de Jean-Luc Mélenchon, la passion de l'interdiction. » Face à Benjamin Lucas-Lundy, le député Horizons @JPatrierLeitus décrit « la Mélenchonie » : « En Mélenchonie, on interdit des banquets parce qu'ils ne nous plaisent pas ».\n\nSur ces banquets"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-06 00:19",
+      "text": "Voitures entassées, torrents de boues… Au Portugal, d’impressionnantes inondations font cinq blessés\n➡️ https://l.leparisien.fr/dYpf"
     },
     {
       "author_name": "Michel Onfray",
