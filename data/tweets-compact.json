@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-06 14:06",
-  "period": "du 2026-12-05 14:06 au 2026-12-06 14:06",
-  "new_period": "du 2026-12-06 08:00 au 2026-12-06 14:06",
-  "context_period": "du 2026-12-05 14:06 au 2026-12-06 08:00",
+  "generated_at": "2026-12-06 14:36",
+  "period": "du 2026-12-05 14:36 au 2026-12-06 14:36",
+  "new_period": "du 2026-12-06 08:00 au 2026-12-06 14:36",
+  "context_period": "du 2026-12-05 14:36 au 2026-12-06 08:00",
   "coverage_complete": true,
-  "new_count": 530,
-  "context_count": 743,
-  "duplicates_merged": 79,
+  "new_count": 559,
+  "context_count": 703,
+  "duplicates_merged": 78,
   "empty_removed": 4,
   "new": [
     {
@@ -2368,7 +2368,10 @@
     {
       "author_name": "Fdesouche.com est une revue de presse",
       "published_at": "2026-12-06 13:15",
-      "text": "Lyon (69) : le préfet annonce saisir la justice après le déploiement d’une banderole de Némésis à la Fête des Lumières\n https://www.fdesouche.com/2026/12/06/lyon-69-prefet-saisine-justice-banderole-nemesis-fete-des-lumieres/"
+      "text": "Lyon (69) : le préfet annonce saisir la justice après le déploiement d’une banderole de Némésis à la Fête des Lumières\n https://www.fdesouche.com/2026/12/06/lyon-69-prefet-saisine-justice-banderole-nemesis-fete-des-lumieres/",
+      "also_by": [
+        "Pierre Sautarel"
+      ]
     },
     {
       "author_name": "L'Express",
@@ -2457,6 +2460,11 @@
       "author_name": "Daniel Conversano ⏩ e/acc 🚀",
       "published_at": "2026-12-06 13:29",
       "text": "[Retweet de @Partokiya] یکی از عجیب‌ترین و جالبترین ویدئوهایی که دیدم"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-06 13:29",
+      "text": "[Retweet de @jean_bexon] DOCUMENTS BV | EXCLUSIF | \n\nLors de la perquisition chez certaines victimes des violences antifas du 12 février, les gendarmes ont photographiés des autocollants relatifs à la mouvance ultra-droite. \n\nCes photos sont ajoutés à la procédure  traitant du lynchage mortel de Quentin,"
     },
     {
       "author_name": "Le Figaro",
@@ -2656,7 +2664,10 @@
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-06 13:56",
-      "text": "« Avez-vous un trouble de la mémoire ? » : le patron de Nvidia a répondu 138 fois « je ne me souviens pas » lors de son audition au Congrès\n➡️ https://l.leparisien.fr/YiLF"
+      "text": "« Avez-vous un trouble de la mémoire ? » : le patron de Nvidia a répondu 138 fois « je ne me souviens pas » lors de son audition au Congrès\n➡️ https://l.leparisien.fr/YiLF",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
     },
     {
       "author_name": "Jean Bexon",
@@ -2717,225 +2728,149 @@
       "author_name": "TVL",
       "published_at": "2026-12-06 14:05",
       "text": "🎙️ « Quand on nous dit que les Russes vont essayer d’influencer la campagne électorale… Oui, c’est vrai, mais les Américains, les Chinois, les Européens aussi ! Souvenez-vous de Scholz et Obama qui disaient vouloir la victoire de Macron. C’est pas une campagne d’influence, ça ?"
-    }
-  ],
-  "context": [
+    },
+    {
+      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
+      "published_at": "2026-12-06 14:06",
+      "text": "[Retweet de @dannyconversano] @RevueHector @Tropicoxx Plutôt Dark que Romance."
+    },
+    {
+      "author_name": "Le Média en 4⃣-4⃣-2⃣",
+      "published_at": "2026-12-06 14:06",
+      "text": "Handicap : jusqu’à 584 euros de moins par mois pour les bénéficiaires du cumul AAH–ASS \nhttps://lemediaen442.fr/handicap-jusqua-584-euros-de-moins-par-mois-pour-les-beneficiaires-du-cumul-aah-ass/ \n\nLe Sénat a rejeté le 30 novembre un amendement visant à prolonger le cumul de l’allocation aux adultes handicapés et de l’allocation de solidarité spécifique. \n\nLa"
+    },
     {
       "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-05 14:08",
-      "text": "Paris : Attaqué à la matraque par des dizaines de militants d'extrême-gauche, le youtuber GoldenBoy répond et les fait reculer"
+      "published_at": "2026-12-06 14:08",
+      "text": "Suisse : à âge et sexe équivalents, les étrangers résidant dans le pays sont mis en cause par la police 70 % plus souvent que les Suisses\n https://www.fdesouche.com/2026/12/06/suisse-delinquance-statistiques-police-nationalite-age-sexe-2021-2025/"
+    },
+    {
+      "author_name": "Tribune Populaire🌐",
+      "published_at": "2026-12-06 14:08",
+      "text": "📺🇫🇷FLASH INFO - « Emmanuel Macron a été à la hauteur de la fonction présidentielle » déclare François Bayrou, ancien Premier ministre\n\nBayrou a fermé les yeux à Bétharram, et maintenant il vient nous dire qui est à la hauteur pour diriger le pays ?"
+    },
+    {
+      "author_name": "Le Jarl",
+      "published_at": "2026-12-06 14:08",
+      "text": "Calculé comme ça, c’est inquiétant non ? Ça signifie qu’on repart pour 5 ans avec un pays ingouvernable ?"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-06 14:08",
+      "text": "Des palaces aux maisons plus intimes, les pâtissiers revisitent le grand classique des fêtes. Tour d’horizon du cru 2026 des bûches de Noël.\n\n➡️ https://l.lepoint.fr/nbp"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-05 14:08",
-      "text": "«Méthodes de barbouzes», «choc, colère et émotion», «ignoble et intolérable»...\n\nVives réactions après l’agression de l’élue PS Julie Martinez devant son domicile à Clichy\n➡️ https://l.leparisien.fr/UpMA"
-    },
-    {
-      "author_name": "Eric Ciotti",
-      "published_at": "2026-12-05 14:08",
-      "text": "Comme le gouvernement n’a pas le courage de mettre hors d’état de nuire les bras armés de LFI, l’Etat doit mobiliser un dispositif de sécurité exceptionnel pour encadrer… un buffet chantant. \n\nCela pourrait être comique si nous n’étions pas face à d’apprentis bolchéviques.\n[Cite @le_Parisien] « Je ne comprends pas » : un responsable du Canon français stupéfait par le dispositif de sécurité « démesuré » pour le banquet de Vannes\n➡️ https://l.leparisien.fr/rBoT"
-    },
-    {
-      "author_name": "Valeurs actuelles",
-      "published_at": "2026-12-05 14:08",
-      "text": "3000 convives participent au @CanonFrancais  à Vannes malgré les pressions exercées par les antifas."
-    },
-    {
-      "author_name": "Cercle Aristote",
-      "published_at": "2026-12-05 14:09",
-      "text": "[Retweet de @Cercle_Aristote] Un Mozart de la finance ?"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-05 14:10",
-      "text": "👤 Flore intestinale : de sa richesse dépendent la vie et la mort \n\n🗣️ Patrick Martini :\"C'est un organe fonctionnel à part entière\" #ParlonsForme avec @alonzoceline et Patrick Martini\n\nhttps://youtu.be/aS9ZfyTT-VA"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-05 14:10",
-      "text": "«L'ambiance est excellente» : la fête bat son plein au banquet du Canon français à Vannes\n\nToute l'info est à retrouver sur https://cnews.fr"
+      "published_at": "2026-12-06 14:09",
+      "text": "[Retweet de @nicolasberrod] Je vous présente \"Perijove\" : c'est le surnom attribué au variant #Omicron PJ.2.1, en forte progression et associé (en France comme dans beaucoup d’autres pays) à une forte accélération de la circulation du virus. \n\nPetit fil ⤵️ @le_Parisien #Covid19\n\n1/5\n\n(graphique de"
     },
     {
       "author_name": "Frontières",
-      "published_at": "2026-12-05 14:10",
-      "text": "🚨 EN DIRECT DU CANON FRANÇAIS - Ambiance bonne enfant. Chant et danse des convives !\n\nPlus de 3000 personnes sont présentes à Vannes.",
-      "also_by": [
-        "Alain Weber"
-      ]
+      "published_at": "2026-12-06 14:10",
+      "text": "🚨 ALERTE - Mathieu Lefèvre, le porte-parole du gouvernement, appelle le député LFI RAPHAËL ARNAULT à DÉMISSIONER ou LFI à l'exclure de l'Assemblée nationale."
     },
     {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-05 14:13",
-      "text": "❤️ « On ne regarde pas que la maladie, on regarde aussi l'être humain »\n\n🎙️ Sandra Sisley s'engage auprès des malades du cancer et organise le gala « Une soirée pour la vie ». #ParlonsFemmes, au micro de @judith_beller \n\n📺 https://SudRadio.fr"
-    },
-    {
-      "author_name": "RECONQUÊTE !",
-      "published_at": "2026-12-05 14:13",
-      "text": "🎂 Il y a 5 ans, jour pour jour, Eric Zemmour créait Reconquête et scellait avec les Français le Serment de Villepinte.\n\nAujourd’hui, après 5 ans supplémentaires de macronisme, la situation de la France est encore plus critique.\n\nAujourd’hui plus que jamais, Reconquête et Éric",
-      "also_by": [
-        "Eric Zemmour"
-      ]
-    },
-    {
-      "author_name": "Agence France-Presse",
-      "published_at": "2026-12-05 14:13",
-      "text": "🇫🇷 Sébastien Lecornu tiendra lundi une conférence de presse lors de laquelle il promet des \"annonces importantes\" pour les lycéens et les étudiants qui seront \"intégrées au budget\" 2027, incitant ce faisant les députés à ne pas le censurer pour que ce budget puisse être adopté."
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-05 14:15",
-      "text": "Lyon (69) : l’extrême gauche appelle à s’infiltrer dans la foule pour perturber la Fête des Lumières ce samedi soir ; « Venez habillés de manière discrète »\n https://www.fdesouche.com/2026/12/05/lyon-extreme-gauche-appel-perturber-fete-des-lumieres/"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-05 14:15",
-      "text": "🏆 Natation : nouveau titre et nouveau record du monde pour Léon Marchand au Water Cube de Pékin\n\n➡️ https://l.lepoint.fr/xMh"
-    },
-    {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-05 14:15",
-      "text": "🔴 RAPPEL 🥳"
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-05 14:15",
-      "text": "Yannick Jadot et la tentation de la censure\n\nYannick Jadot réclame désormais le retrait de la fréquence TNT de CNews, multipliant les accusations de racisme, de xénophobie, d’homophobie et de sexisme.\n\nBien entendu sans citer le moindre exemple.\n\nCette surenchère accusatoire\n[Cite @yjadot] CNews ne respecte pas ses obligations de pluralisme. Les sanctions financières, Vincent Bolloré n’en a strictement rien à faire. Face à la répétition des propos racistes, xénophobes, homophobes et sexistes, CNews doit perdre sa fréquence TNT."
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-05 14:15",
-      "text": "«LFI propose une société de délation dans laquelle on menace les grands-parents», a assuré Michel Onfray, essayiste et philosophe ➡️ https://mrf.lu/24Mhf"
-    },
-    {
-      "author_name": "Quenel+",
-      "published_at": "2026-12-05 14:16",
-      "text": "[Retweet de @MbalaDieudo] DIEUDO ET LE CHRIST COSMIQUE RIGOLENT !\n\nOn va faire quelques saynètes et peut-être quelques miracles (sans garantie) la semaine prochaine à Nantes et au Mans !\n\nRÉSERVATIONS SUR https://dieudosphere.com/"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-05 14:18",
-      "text": "Canon français : «Il y a une disproportion incompréhensible pour un esprit rationnel», constate le journaliste Jonathan Siksou dans #100Actu\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-05 14:18",
-      "text": "🥇 Natation : Maxime Grousset champion du monde du 100 m papillon au Water Cube de Pékin\n\n➡️ https://l.lepoint.fr/frs"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-05 14:18",
-      "text": "Marseille (13) : un étudiant britannique de 21 ans meurt dans une explosion lors d’un feu de rue ; les riverains alertaient depuis des semaines\n https://www.fdesouche.com/2026/12/05/marseille-13-un-etudiant-britannique-de-21-ans-meurt-dans-une-explosion-lors-dun-feu-de-rue-les-riverains-alertaient-depuis-des-semaines/"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-05 14:18",
-      "text": "« Nous sommes architectes, et voici les 7 erreurs d’agencement que nous voyons partout » https://l.lepoint.fr/gpV"
-    },
-    {
-      "author_name": "Frontières",
-      "published_at": "2026-12-05 14:18",
-      "text": "🤩 Quelle ambiance au Canon Français.\n\nLes convives s’amusent en musique !\n\nFrontières est présent depuis l’intérieur de l’événement, à Vannes."
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-06 14:10",
+      "text": "Les Françaises remportent le premier relais de la saison à Hochfilzen\n➡️ https://l.leparisien.fr/kKR7"
     },
     {
       "author_name": "L'Express",
-      "published_at": "2026-12-05 14:20",
-      "text": "\"Le Rappel des oiseaux\" a remporté le Grand prix du roman de l’Académie française. Un livre contemplatif qui nous emmène en pèlerinage à Assise.\n\n➡️ https://l.lexpress.fr/Tan https://l.lexpress.fr/Tan"
-    },
-    {
-      "author_name": "Gilbert Collard",
-      "published_at": "2026-12-05 14:20",
-      "text": "La fête sous protection policière ! pour voir ça, il aura fallu Macron, ses domestiques politiques, la droite honteuse, la gauche gamelleuse, les fous de LFI, le radicalisme religieux militant et les complicités entre tous : qui nous sauvera ?"
-    },
-    {
-      "author_name": "Samuel Lafont",
-      "published_at": "2026-12-05 14:25",
-      "text": "[Retweet de @JackdEliz] Je viens de prendre la carte OR !"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-05 14:25",
-      "text": "«Les gens, ici, ne parlent pas de politique», constate Aziliz Le Corre, journaliste au JDD, actuellement présente au banquet du Canon français à Vannes\n\nToute l'info est à retrouver sur https://cnews.fr"
+      "published_at": "2026-12-06 14:13",
+      "text": "Pékin aurait testé une arme spatiale capable de neutraliser un missile depuis l’orbite. Une avancée qui pourrait rebattre les cartes de la rivalité militaire entre la Chine et les Etats-Unis.\n\n➡️ https://l.lexpress.fr/5Gm"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-05 14:25",
-      "text": "Un sourire éclatant pour 45 euros ? « De la fumisterie ! », les dentistes scandalisés par les bars à blanchiment en plein centre commercial\n➡️ https://l.leparisien.fr/m7tK"
+      "published_at": "2026-12-06 14:15",
+      "text": "⚫Frania Eisenbach-Haverland, rescapée de la Shoah, s’est éteinte à l’âge de 100 ans\n➡️ https://l.leparisien.fr/RbNP"
     },
     {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-05 14:25",
-      "text": "DIRECT. Présidentielle 2027 : suivez le meeting de Jean-Luc Mélenchon au Havre sur les terres d'Édouard Philippe https://l.leparisien.fr/1RSW"
+      "author_name": "Le JDD",
+      "published_at": "2026-12-06 14:15",
+      "text": "Paris : un homme armé d'un couteau et d'un revolver interpellé après avoir menacé des passants https://ow.ly/GfR3106KzPK"
     },
     {
-      "author_name": "Pierre Sautarel",
-      "published_at": "2026-12-05 14:26",
-      "text": "[Retweet de @magnuscampus] @FrDesouche La, les grands reporters (bfm) a la recherche d'un fasciste, demandent aux convives pour qui ils votent...incroyable mais  vrai."
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-05 14:27",
-      "text": "✊ « Je suis évidemment féministe dans mes démarches mais je ne suis absolument pas contre les hommes non plus il ne faut pas polariser »\n\n🎙️ Pour Sandra Sisley, défendre les femmes ne doit pas signifier opposer les sexes. Elle se confie dans #ParlonsFemmes au micro de"
-    },
-    {
-      "author_name": "Samuel Lafont",
-      "published_at": "2026-12-05 14:28",
-      "text": "[Retweet de @VirginieTBx] J’ai looté la carte du Club ✈️\n🥂 Stuffée pour la campagne 🇫🇷"
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-12-06 14:15",
+      "text": "🔴 RAPPEL"
     },
     {
       "author_name": "Le Figaro",
-      "published_at": "2026-12-05 14:29",
-      "text": "La vie de son enfant à naître est menacée. → https://l.lefigaro.fr/iFEu"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-05 14:30",
-      "text": "👤 La flore intestinale et le cerveau\n\n🗣️ Patrick Martini :\"Elle participe au bon fonctionnement du cerveau et l'influence\" #ParlonsForme avec @alonzoceline et Patrick Martini\n\nhttps://youtu.be/aS9ZfyTT-VA"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-05 14:30",
-      "text": "Mulhouse et Colmar (68) : ARTE filme de l’intérieur un programme judiciaire de déradicalisation, entre suivi psychologique et dialogue théologique\n https://www.fdesouche.com/2026/12/05/mulhouse-colmar-programme-judiciaire-deradicalisation-documentaire-arte/"
+      "published_at": "2026-12-06 14:15",
+      "text": "Samedi 5 décembre, BFMTV a interrompu la retransmission du meeting du leader de LFI après des critiques envers la chaîne. → https://www.lefigaro.fr/medias/ces-gens-la-vont-nous-rendre-des-comptes-bfmtv-interrompt-le-discours-de-jean-luc-melenchon-apres-des-critiques-envers-la-chaine-20261205"
     },
     {
       "author_name": "Jon De Lorraine",
-      "published_at": "2026-12-05 14:30",
-      "text": "🔴🇫🇷 Selon Le Nouvel Obs, Marine Le Pen envisage de retirer son pourvoi en cassation pour sécuriser sa candidature à l’élection présidentielle de 2027.\n\nDidier Guérin, ancien président de la chambre criminelle de la Cour de cassation, estime que la candidate du RN reste sous le"
-    },
-    {
-      "author_name": "Damien Rieu",
-      "published_at": "2026-12-05 14:30",
-      "text": "Le nombre de contrôles du travail clandestin dans les exploitations agricoles s’est effondré  de 57%. \n\n(Lu dans Le Grand Silence - Woessner/Seznec)"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-05 14:31",
-      "text": "Et si l'une des plus grandes énigmes de l'Antiquité était sur le point d'être résolue ? ➡️ https://mrf.lu/24Mg3"
-    },
-    {
-      "author_name": "Frontières",
-      "published_at": "2026-12-05 14:31",
-      "text": "🤩 Magnifique tête de cochon servie aux 3000 convives du Canon Français à Vannes."
-    },
-    {
-      "author_name": "Jean-Yves Le Gallou",
-      "published_at": "2026-12-05 14:32",
-      "text": "[Retweet de @_polemia] 🇪🇸 En Espagne, Vox accuse le patronat de défendre l’immigration pour empêcher les salaires de monter. Le patron de la CEOE (équivalent du MEDEF) répond qu’il faut plus de travailleurs étrangers !\n\nLe porte-parole logement de Vox, Carlos Hernández Quero, a visé le 2 décembre"
+      "published_at": "2026-12-06 14:18",
+      "text": "🔴🇫🇷 FLASH - Édouard Philippe appelle à un débat à 4 comme Gérard Larcher. Mais David Lisnard refuse encore."
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-05 14:32",
-      "text": "Mort de Quentin Deranque à Lyon : Raphaël Arnault « était informé », il est « impossible qu’on laisse siéger », dit Bruno Retailleau\n➡️ https://l.leparisien.fr/TEQw"
+      "published_at": "2026-12-06 14:25",
+      "text": "Batteries de vélo électrique Bosch en panne : pourquoi elles finissent au recyclage alors que leurs cellules fonctionnent souvent encore\n➡️ https://l.leparisien.fr/fqIA"
     },
     {
-      "author_name": "Jean-Yves Le Gallou",
-      "published_at": "2026-12-05 14:32",
-      "text": "[Retweet de @DamienRieu] « Bonjour, Albert Londres, du service investigation de BFMTV. Puis-je vous interroger sur votre consommation de porc ?\n\nLa qualifieriez-vous de régulière ? Sous quelle forme habituelle ? Le pâté en croûte ? Les grattons ? La salade de museau ? Vos invités sont-ils obligés de"
+      "author_name": "Frontières",
+      "published_at": "2026-12-06 14:26",
+      "text": "Le Vatican déclare la Fraternité Saint-Pie X schismatique et l’excommunie officiellement \n\nhttps://www.frontieresmedia.fr/societe/le-vatican-verrouille-la-rupture-rome-declare-la-fraternite-saint-pie-x-schismatique---21213"
     },
     {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-05 14:35",
-      "text": "Alléluia, l’AFP a enfin retrouvé la parole !\n\nIl aura fallu attendre que Bruno Retailleau intervienne sur franceinfo pour que l’Agence France-Presse se décide enfin à consacrer une dépêche aux derniers rebondissements de l’affaire du meurtre de Quentin Deranque.\n\nDepuis plusieurs"
+      "author_name": "Pierre Sautarel",
+      "published_at": "2026-12-06 14:28",
+      "text": "[Retweet de @jon_delorraine] Alain Minc, un des premiers mentors de Macron, soutient.... (énorme suspense) David Lisnard."
     },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-06 14:30",
+      "text": "Comment les Cassini ont cartographié le royaume de France au XVIIIe siècle : une entreprise scientifique titanesque de plus de 70 ans\n https://www.fdesouche.com/2026/12/06/comment-les-cassini-ont-cartographie-le-royaume-de-france-au-xviiie-siecle-une-entreprise-scientifique-titanesque-de-plus-de-70-ans/"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-06 14:30",
+      "text": "Inauguré en 2019 pour les 30 ans du Parc Astérix, le film vidéo 4D « Attention menhir ! » plonge ses spectateurs dans un univers vibrant, odorant… et bluffant !\n\n➡️ https://l.lepoint.fr/W2w\nPar @ThibaultCealic"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-06 14:30",
+      "text": "Le récit des journalistes américains. → https://l.lefigaro.fr/c2UU"
+    },
+    {
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-12-06 14:30",
+      "text": "🔴 CoronaCircus\n\n04/2026 Des scientifiques britanniques ont identifié un nouveau type de coronavirus capable d'infecter l'homme, dans des recherches publiées le 22 avril 2026 dans la revue Nature. Le virus provient de la « chauve-souris au nez en cœur », espèce typique d'Afrique"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-06 14:31",
+      "text": "[Retweet de @BVoltaire] Quand Lola-Fleur Whitakker se fait remettre en place par Stella Kamnga | Par Marie Delarue\nC’est un grand moment quand une “racisée“, pour employer la terminologie LFI, renvoie une professionnelle de la chouinerie à sa place. \n \nhttps://www.bvoltaire.fr/quand-lola-fleur-whitakker-se-fait-remettre-en-place-par-stella-kamnga/"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-06 14:31",
+      "text": "Un hiver sous les effets d'El Niño ➡️ https://mrf.lu/2n1lB"
+    },
+    {
+      "author_name": "Tribune Populaire🌐",
+      "published_at": "2026-12-06 14:31",
+      "text": "📂🇵🇱FLASH INFO - En Pologne, l'État pourra bientôt geler les comptes et les biens de personnes accusées de « manipulation de l'information », sans décision d'un juge. \n\nAdoptée par le Parlement, la loi « 3003 » permet au ministre de l'Intérieur d'inscrire des particuliers ou des"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-06 14:32",
+      "text": "Qui est Malik Oussekine, cet étudiant tué par la police en 1986 dont une rue va prendre le nom ?\n\n➡️ https://l.leparisien.fr/cGBW"
+    },
+    {
+      "author_name": "Pierre Sautarel",
+      "published_at": "2026-12-06 14:33",
+      "text": "Alain Minc a successivement soutenu Mitterrand, Balladur, Jospin, Bayrou, Sarkozy, Juppé, Macron, Pécresse, Édouard Philippe et désormais Lisnard. C’est la rupture dans toute sa continuité. https://x.com/jon_delorraine/status/2129340979878736373\n[Cite @jon_delorraine] Alain Minc, un des premiers mentors de Macron, soutient.... (énorme suspense) David Lisnard."
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-06 14:35",
+      "text": "📚 Les coups de cœur des libraires avec @valerie_expert et @collardgerard : 'Le Carnet de recettes de famille' d’Élodie et Jean-François Piège\n\n🗣️ \"C’est un des livres les plus malins et les plus intelligents qu’il soit : de vraies recettes familiales, sans chichi ni prétention,"
+    }
+  ],
+  "context": [
     {
       "author_name": "Le Jarl",
       "published_at": "2026-12-05 14:38",
@@ -3168,6 +3103,11 @@
       "author_name": "Frontières",
       "published_at": "2026-12-05 15:17",
       "text": "Céline Dion mise à l’honneur au Canon Français ! Petit concert privé au micro de notre journaliste @Guillaume_fcqt"
+    },
+    {
+      "author_name": "Alain Weber",
+      "published_at": "2026-12-05 15:20",
+      "text": "[Retweet de @Frontieresmedia] 🚨 EN DIRECT DU CANON FRANÇAIS - Ambiance bonne enfant. Chant et danse des convives !\n\nPlus de 3000 personnes sont présentes à Vannes."
     },
     {
       "author_name": "Le Parisien | politique",
@@ -4410,6 +4350,11 @@
       "author_name": "Frontières",
       "published_at": "2026-12-05 18:38",
       "text": "[Retweet de @Jules_Laurans] 🚨Meurtre de Quentin – On m’informe à l’instant qu’Alexandre Berteau, journaliste de Mediapart déjà visé par une plainte pour violation de la procédure, envoie actuellement des messages aux militantes de Némésis, victimes des violences d’extrême gauche dans l’affaire Quentin"
+    },
+    {
+      "author_name": "Eric Zemmour",
+      "published_at": "2026-12-05 18:38",
+      "text": "[Retweet de @Reconquete_off] 🎂 Il y a 5 ans, jour pour jour, Eric Zemmour créait Reconquête et scellait avec les Français le Serment de Villepinte.\n\nAujourd’hui, après 5 ans supplémentaires de macronisme, la situation de la France est encore plus critique.\n\nAujourd’hui plus que jamais, Reconquête et Éric"
     },
     {
       "author_name": "CNEWS",
