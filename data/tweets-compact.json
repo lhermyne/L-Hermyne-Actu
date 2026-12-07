@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-07 05:09",
-  "period": "du 2026-12-06 05:09 au 2026-12-07 05:09",
-  "new_period": "du 2026-12-06 20:00 au 2026-12-07 05:09",
-  "context_period": "du 2026-12-06 05:09 au 2026-12-06 20:00",
+  "generated_at": "2026-12-07 05:39",
+  "period": "du 2026-12-06 05:39 au 2026-12-07 05:39",
+  "new_period": "du 2026-12-06 20:00 au 2026-12-07 05:39",
+  "context_period": "du 2026-12-06 05:39 au 2026-12-06 20:00",
   "coverage_complete": true,
-  "new_count": 246,
-  "context_count": 1038,
-  "duplicates_merged": 64,
+  "new_count": 249,
+  "context_count": 1034,
+  "duplicates_merged": 65,
   "empty_removed": 6,
   "new": [
     {
@@ -1259,7 +1259,10 @@
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-07 04:58",
-      "text": "« Il doit être puni comme il se doit » : aux États-Unis, les parents de Luigi Mangione réclament une sanction exemplaire pour leur fils\n➡️ https://l.leparisien.fr/yI9O"
+      "text": "« Il doit être puni comme il se doit » : aux États-Unis, les parents de Luigi Mangione réclament une sanction exemplaire pour leur fils\n➡️ https://l.leparisien.fr/yI9O",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
     },
     {
       "author_name": "Sud Radio",
@@ -1270,29 +1273,24 @@
       "author_name": "Le JDD",
       "published_at": "2026-12-07 05:03",
       "text": "Notre-Dame de Paris : les vitraux du fait accompli https://ow.ly/5anl106KBWT"
+    },
+    {
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-12-07 05:10",
+      "text": "07/2020 Daniel Fasquelle, maire Les Républicains du Touquet-Paris-Plage : « Je crois qu'il faudrait imposer le port du masque partout où la fréquentation est très importante. Il ne faut pas attendre d'avoir un cluster pour réagir et imposer le port du masque. »"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-07 05:25",
+      "text": "🔵 INFO LE PARISIEN | Comment un élu d’Antony s’est fait écarter de l’armée de l’air en étudiant le russe et l’iranien dans de potentiels «nids à espions»\n\nPassionné «depuis tout petit» par les langues, Fabien Hubert se défend mais son recours vient d’être rejeté\n➡️"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-07 05:34",
+      "text": "Guerre en Ukraine : « Poutine a peur de Trump », Zelensky appelle le Congrès américain à maintenir la pression sur Moscou\n➡️ https://l.leparisien.fr/kKpb"
     }
   ],
   "context": [
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-06 05:20",
-      "text": "Présidentielle 2027 : retraites, impôts, finances publiques… L’austère programme économique du RN https://l.leparisien.fr/VzYV"
-    },
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-06 05:26",
-      "text": "[Retweet de @AnthonySamrani] #Liban #Hezbollah THREAD 1/8\nLes événements au Liban ne suscitent pas l’attention médiatique qu’ils mériteraient. Nous sommes pourtant à un moment décisif, qui rappelle le bras de fer de 2005-2008 entre l’État et le Hezbollah, conclu par la victoire du second."
-    },
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-06 05:30",
-      "text": "[Retweet de @LOrientLeJour] Le commandant en chef de l’armée libanaise, Rodolphe Haykal, s’est rendu dans le secteur de Salim Salam, à Beyrouth, théâtre de nouveaux affrontements entre des partisans du Hezbollah et les forces de l’ordre au cours de la soirée."
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-06 05:35",
-      "text": "Meloni, Le Pen, Abascal : tous les chemins des droites européennes mènent à Rome https://ow.ly/hVTk106KyPV"
-    },
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-06 05:42",
