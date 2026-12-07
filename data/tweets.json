@@ -1,14 +1,27 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-07T01:28:18.479Z",
+  "updated_at": "2026-12-07T01:38:41.728Z",
   "window_hours": 24,
-  "window_start": "2026-12-06T01:28:18.479Z",
+  "window_start": "2026-12-06T01:38:41.728Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1355,
+  "count": 1356,
   "tweets": [
+    {
+      "id": "2129750436152561786",
+      "created_at": "2026-12-07T01:30:47.000Z",
+      "author": "Valeurs",
+      "author_name": "Valeurs actuelles",
+      "type": "tweet",
+      "text": "🗞️ Introduction en Bourse ratée d'Anthropic, dette cachée des géants du cloud, chute des valeurs technologiques : les signaux d'une bulle de l'IA se multiplient. Le secteur enregistre pourtant des revenus stratosphériques. https://l.valeursactuelles.com/4PP",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Valeurs/status/2129750436152561786"
+    },
     {
       "id": "2129747632398422288",
       "created_at": "2026-12-07T01:19:39.000Z",
@@ -840,6 +853,19 @@
       "quoted_text": "Insolite, un autocollant Justin Bridou, une marque de saucisson, mascotte du Tour de France, a été photographié par un pandore lors de la perquisition.",
       "lang": "fr",
       "url": "https://x.com/alainpaulweber/status/2129693655195631978"
+    },
+    {
+      "id": "2129693637751562677",
+      "created_at": "2026-12-06T21:45:05.000Z",
+      "author": "RNational_off",
+      "author_name": "Rassemblement National",
+      "type": "retweet",
+      "text": "C'est convaincue que nous ne vivons pas une période de déclin, mais de transition, que j'ai placé ma campagne présidentielle sous le terme de la Renaissance.\n\nJe veux appeler l'Europe à cette renaissance, ici en Italie, sur cette terre qui vit naître ce mouvement.",
+      "retweeted_author": "MLP_officiel",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/RNational_off/status/2129693637751562677"
     },
     {
       "id": "2129693595175436619",
@@ -17610,19 +17636,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2129393165501104184"
-    },
-    {
-      "id": "2129388045535199354",
-      "created_at": "2026-12-06T01:30:46.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Mondiaux de natation en petit bassin : combien les titres et les records de Léon Marchand à Pékin vont-ils lui rapporter ?\n\n➡️ https://l.leparisien.fr/HfTo",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2129388045535199354"
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-07 02:28",
-  "period": "du 2026-12-06 02:28 au 2026-12-07 02:28",
-  "new_period": "du 2026-12-06 20:00 au 2026-12-07 02:28",
-  "context_period": "du 2026-12-06 02:28 au 2026-12-06 20:00",
+  "generated_at": "2026-12-07 02:38",
+  "period": "du 2026-12-06 02:38 au 2026-12-07 02:38",
+  "new_period": "du 2026-12-06 20:00 au 2026-12-07 02:38",
+  "context_period": "du 2026-12-06 02:38 au 2026-12-06 20:00",
   "coverage_complete": true,
-  "new_count": 237,
-  "context_count": 1053,
-  "duplicates_merged": 59,
+  "new_count": 238,
+  "context_count": 1052,
+  "duplicates_merged": 60,
   "empty_removed": 6,
   "new": [
     {
@@ -899,7 +899,10 @@
     {
       "author_name": "Marine Le Pen",
       "published_at": "2026-12-06 22:44",
-      "text": "C'est convaincue que nous ne vivons pas une période de déclin, mais de transition, que j'ai placé ma campagne présidentielle sous le terme de la Renaissance.\n\nJe veux appeler l'Europe à cette renaissance, ici en Italie, sur cette terre qui vit naître ce mouvement."
+      "text": "C'est convaincue que nous ne vivons pas une période de déclin, mais de transition, que j'ai placé ma campagne présidentielle sous le terme de la Renaissance.\n\nJe veux appeler l'Europe à cette renaissance, ici en Italie, sur cette terre qui vit naître ce mouvement.",
+      "also_by": [
+        "Rassemblement National"
+      ]
     },
     {
       "author_name": "Alain Weber",
@@ -1213,14 +1216,14 @@
       "author_name": "Jon De Lorraine",
       "published_at": "2026-12-07 02:19",
       "text": "Ce compte de merde se fait passer pour @BonneDroite.\nCe compte macroniste dégage\n[Cite @UneBonneDroite_] @jon_delorraine Les influenceurs \"de droite\" célèbre les scores de Mélanchon maintenant\n\nQuelle honte"
+    },
+    {
+      "author_name": "Valeurs actuelles",
+      "published_at": "2026-12-07 02:30",
+      "text": "🗞️ Introduction en Bourse ratée d'Anthropic, dette cachée des géants du cloud, chute des valeurs technologiques : les signaux d'une bulle de l'IA se multiplient. Le secteur enregistre pourtant des revenus stratosphériques. https://l.valeursactuelles.com/4PP"
     }
   ],
   "context": [
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-06 02:30",
-      "text": "Mondiaux de natation en petit bassin : combien les titres et les records de Léon Marchand à Pékin vont-ils lui rapporter ?\n\n➡️ https://l.leparisien.fr/HfTo"
-    },
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-06 02:51",
