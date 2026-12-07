@@ -1,14 +1,27 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-07T01:08:35.666Z",
+  "updated_at": "2026-12-07T01:28:18.479Z",
   "window_hours": 24,
-  "window_start": "2026-12-06T01:08:35.666Z",
+  "window_start": "2026-12-06T01:28:18.479Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1356,
+  "count": 1355,
   "tweets": [
+    {
+      "id": "2129747632398422288",
+      "created_at": "2026-12-07T01:19:39.000Z",
+      "author": "jon_delorraine",
+      "author_name": "Jon De Lorraine",
+      "type": "quote",
+      "text": "Ce compte de merde se fait passer pour @BonneDroite.\nCe compte macroniste dégage",
+      "retweeted_author": null,
+      "quoted_author": "UneBonneDroite_",
+      "quoted_text": "@jon_delorraine Les influenceurs \"de droite\" célèbre les scores de Mélanchon maintenant\n\nQuelle honte",
+      "lang": "fr",
+      "url": "https://x.com/jon_delorraine/status/2129747632398422288"
+    },
     {
       "id": "2129736492969046203",
       "created_at": "2026-12-07T00:35:23.000Z",
@@ -17610,32 +17623,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2129388045535199354"
-    },
-    {
-      "id": "2129386854512222497",
-      "created_at": "2026-12-06T01:26:02.000Z",
-      "author": "leJDD",
-      "author_name": "Le JDD",
-      "type": "tweet",
-      "text": "Mort de Quentin Deranque : les révélations qui fragilisent la version de LFI https://ow.ly/l0K7106KylO",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leJDD/status/2129386854512222497"
-    },
-    {
-      "id": "2129382829385457787",
-      "created_at": "2026-12-06T01:10:03.000Z",
-      "author": "leJDD",
-      "author_name": "Le JDD",
-      "type": "tweet",
-      "text": "David Lisnard : jusqu'où peut-il aller ? https://ow.ly/cHb9106Kykn",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leJDD/status/2129382829385457787"
     }
   ]
 }
