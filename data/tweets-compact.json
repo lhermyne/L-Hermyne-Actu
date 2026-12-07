@@ -1,13 +1,13 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-07 11:29",
-  "period": "du 2026-12-06 11:29 au 2026-12-07 11:29",
-  "new_period": "du 2026-12-07 08:00 au 2026-12-07 11:29",
-  "context_period": "du 2026-12-06 11:29 au 2026-12-07 08:00",
+  "generated_at": "2026-12-07 11:41",
+  "period": "du 2026-12-06 11:41 au 2026-12-07 11:41",
+  "new_period": "du 2026-12-07 08:00 au 2026-12-07 11:41",
+  "context_period": "du 2026-12-06 11:41 au 2026-12-07 08:00",
   "coverage_complete": true,
-  "new_count": 339,
-  "context_count": 1008,
+  "new_count": 368,
+  "context_count": 993,
   "duplicates_merged": 78,
   "empty_removed": 6,
   "new": [
@@ -1717,84 +1717,154 @@
       "author_name": "Europe 1",
       "published_at": "2026-12-07 11:28",
       "text": "\"On est en train de 'muséifier' Notre-Dame\", estime @Vero_Jacquier au sujet de l'installation des nouveaux vitraux sur #ChristopheBordetEtVous #Europe1"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-06 11:30",
-      "text": "[Retweet de @BVoltaire] Hommage aux victimes de Trappes : les élus du RN mis à l’écart ? | Par  @jeankastoff\nAux Invalides, Lecornu se prête à une séquence polémique autour d'une prétendue exclusion des élus RN. \n@diaz_edwige \nhttps://www.bvoltaire.fr/hommage-aux-victimes-de-trappes-les-elus-du-rn-mis-a-lecart/"
-    },
-    {
-      "author_name": "Causeur.fr",
-      "published_at": "2026-12-06 11:30",
-      "text": "[Causeur #151 Robert Ménard : bon sens et mauvais esprit] Retrouvez comme chaque mois les carnets d'Ivan Rioufol, dans notre magazine. Disponible à la vente sur le site et chez votre marchand de journaux !\n\nhttps://www.causeur.fr/remis-en-liberte-les-carnets-d-ivan-rioufol-decembre-338472"
     },
     {
       "author_name": "Le Figaro",
-      "published_at": "2026-12-06 11:30",
-      "text": "La plus grande fanfare au monde. → https://l.lefigaro.fr/Cl0r"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-06 11:30",
-      "text": "Quentin Deranque : \"Ils disent que c'était un néo-nazi, comme pour banaliser sa mort. Et ça, c'est quelque chose de proprement ignoble, insupportable\", déclare @GeorgesFENECH #EliotDevalEtVous @deval_eliot #Europe1"
-    },
-    {
-      "author_name": "TVL",
-      "published_at": "2026-12-06 11:31",
-      "text": "🎙️[Terres de Mission] Jésus influenceur ? \n\nTerres de mission reçoit Frère Benjamin, prêtre salésien de Don Bosco et éducateur, pour son livre \"Les punchlines de Jésus\" (Fayard), puis Arnaud Bouan du Chef du Bos évoque la vie magnifiquement illustrée de Saint Denys, premier"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-06 11:35",
-      "text": "Affaire Deranque : si les révélations sont exactes, «c’est un délit puni de trois ans d’emprisonnement », rappelle Georges Fenech https://ow.ly/m4TH106KzKq"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-06 11:35",
-      "text": "Le porte-parole du gouvernement charge LFI ➡️ https://mrf.lu/2n5kM"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-06 11:37",
-      "text": "Mort de Quentin Deranque : \"Non seulement ils l'ont tué, mais ils le tuent aussi dans sa propre mort\", s'indigne Frédéric, auditeur de #EliotDevalEtVous @deval_eliot #Europe1"
-    },
-    {
-      "author_name": "ThinkerView",
-      "published_at": "2026-12-06 11:37",
-      "text": "[Retweet de @Telegraph] Private companies will hunt Russian submarines and could carry out strikes on enemy vessels under Labour plans to outsource part of the British fleet.\n\n🔗: https://www.telegraph.co.uk/world-news/2026/12/05/private-companies-hunt-russian-subs-labour-wes-streeting/?WT.mc_id=tmgoff_tw_video_russian-subs-labour-wes-streeting/"
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-06 11:37",
-      "text": "[Retweet de @celine_pina] Alors ex compagnons de route socialistes, vous ne le voyez toujours pas l’antisémitisme obsessionnel de Melenchon? \n\nVous êtes toujours prêt à vous allier avec lui? Vous comptez faire barrage au RN en votant pour quelqu’un qui se serait bien entendu avec Hitler quant au choix de"
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-06 11:37",
-      "text": "Samedi 5 décembre, BFMTV a interrompu la retransmission du meeting du leader de LFI après des critiques envers la chaîne. \nhttps://tvmag.lefigaro.fr/programme-tv/actu-tele/bfmtv-n-a-jamais-insulte-la-france-insoumise-la-chaine-d-information-reagit-aux-accusations-de-jean-luc-melenchon-20261206"
+      "published_at": "2026-12-07 11:29",
+      "text": "Une série de vidéos retrouvées dans le téléphone de Robin Chalendard, assistant parlementaire du député Insoumis, accrédite l’hypothèse d’une poursuite des activités du mouvement malgré son interdiction.→https://www.lefigaro.fr/faits-divers/mort-de-quentin-deranque-les-images-de-raphael-arnault-menant-l-assaut-dans-un-entrainement-au-combat-de-rue-apres-la-dissolution-de-la-jeune-garde-20261207"
     },
     {
       "author_name": "Le JDD",
-      "published_at": "2026-12-06 11:38",
-      "text": "Mondiaux de natation en petit bassin : Maxime vole, Léon survole https://ow.ly/G0PS106KzKv"
+      "published_at": "2026-12-07 11:29",
+      "text": "Figure de l’aile droite du macronisme, le député de Nouvelle-Calédonie Nicolas Metzdorf annonce au JDD son ralliement à David Lisnard pour la présidentielle de 2027.\n\nSans renier son soutien passé à Emmanuel Macron, il appelle à une recomposition de la droite autour du maire de"
     },
     {
-      "author_name": "ThinkerView",
-      "published_at": "2026-12-06 11:38",
-      "text": "[Retweet de @epelboin] TL;DR - Guerre hybride : la France a riposté à l'attaque iranienne sur les frigos européens. https://www.rtl.fr/actu/international/on-leur-a-rendu-la-monnaie-de-leur-piece-comment-la-france-a-riposte-en-secret-apres-l-attaque-des-frigos-de-supermarches-attribuee-a-l-iran-7900704083"
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-07 11:30",
+      "text": "[Retweet de @BVoltaire] Faux artistiques : une loi vieille de 130 ans enfin réformée | Par Eric de Mascureau\nÀ l'origine de cette législation, une célèbre victime : Alexandre Dumas fils, dupé par un faux Corot. \n \nhttps://www.bvoltaire.fr/faux-artistiques-une-loi-vieille-de-130-ans-enfin-reformee/"
     },
     {
-      "author_name": "Agence France-Presse",
-      "published_at": "2026-12-06 11:38",
-      "text": "⛷️ L'absence d'Emilien Jacquelin, devenu cycliste professionnel après les Jeux d'hiver 2026, va donner du fil à retordre à l'encadrement de l'équipe de France de biathlon pour composer un relais masculin aussi compétitif que celui sacré champion olympique en Italie.\n\n➡️"
+      "author_name": "Frontières",
+      "published_at": "2026-12-07 11:30",
+      "text": "Le Figaro révèle les images de Raphaël Arnault « menant l’assaut » lors d’un « entraînement au combat de rue » après la dissolution du groupuscule de la Jeune Garde."
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-07 11:30",
+      "text": "🚨Mort de Quentin Deranque : les messages privés de Raphaël Arnault révélés\n\n🗣️ @MehdyR7 au micro de @stephdemuru : « Raphaël Arnault doit proposer sa démission ! » \n\n📺 https://SudRadio.fr"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-06 11:39",
-      "text": "Mathieu Lefèvre, porte-parole du gouvernement : «Le bilan du président de la République est bon et on lui rendra grâce ultérieurement». #LeGrandRDV\n\nToute l'info est à retrouver sur https://cnews.fr"
+      "published_at": "2026-12-07 11:31",
+      "text": "Il a inscrit son nom dans l’histoire du jeu ➡️ https://mrf.lu/2n0ps"
     },
+    {
+      "author_name": "Institut pour la Justice",
+      "published_at": "2026-12-07 11:31",
+      "text": "[Retweet de @CNEWS] Pierre-Marie Sève, directeur de l'Institut pour la justice, dans #100Actu : «Les élus LFI savent qu'ils ne gagneront pas par les urnes, donc leur meilleure chance est de mettre le chaos»\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-12-07 11:33",
+      "text": "[Retweet de @AJENews] BREAKING: Israel’s Eisenkot told Netanyahu and Trump that he was open to a joint military operation against Iran, Yashar Party says\n\n🔴 LIVE updates: https://aje.news/tk31dh?update=5221318"
+    },
+    {
+      "author_name": "Collectif Némésis",
+      "published_at": "2026-12-07 11:34",
+      "text": "[Retweet de @Astridnmss] Ils ne font les révolutionnaires que derrière leurs téléphones. En face ça bégaye sévère chez @Mediapart"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-07 11:34",
+      "text": "Dans quelques instants, à 11h45 j’interviendrai sur @LCP pour répondre aux questions de l’Association de la presse présidentielle."
+    },
+    {
+      "author_name": "CNIP",
+      "published_at": "2026-12-07 11:34",
+      "text": "Faire vivre nos idées ! \nNous avons besoin de vous pour cela en faisant un don à : https://www.cnip.fr/product-category/don/"
+    },
+    {
+      "author_name": "LCP",
+      "published_at": "2026-12-07 11:34",
+      "text": "\"J'ai perdu énormément d'influence, en particulier chez les jeunes, en refusant pour des questions de principe d'aller sur Tiktok\", souligne @rglucks1, qui évoque au travers du \"contrôle absolu des algorithmes\", \"un système qui est en train littéralement de miner nos démocraties\""
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-07 11:35",
+      "text": "Raphaël Arnault : «Il y a une inversion sémantique de La France Insoumise», déplore Jules Laurans, journaliste, dans #HDPros\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-07 11:35",
+      "text": "Notre-Dame : un auditeur assure être choqué par ces nouveaux vitraux et indique que \"le Président va contre les décisions de la Commission nationale du patrimoine et de l'architecture et la décision de l'UNESCO\""
+    },
+    {
+      "author_name": "LCP",
+      "published_at": "2026-12-07 11:37",
+      "text": "\"Il ne faut pas que Jean-Luc Mélenchon dirige la France\": Raphaël Glucksmann met en cause ses positions sur l’Ukraine https://lcp.fr/actualites/il-ne-faut-pas-que-jean-luc-melenchon-dirige-la-france-raphael-glucksmann-met-en-cause"
+    },
+    {
+      "author_name": "Le JDD",
+      "published_at": "2026-12-07 11:37",
+      "text": "Élection à la Fifa : Kohzo Tashima «restera candidat jusqu’au bout» https://ow.ly/xWHf106KENn"
+    },
+    {
+      "author_name": "Le JDD",
+      "published_at": "2026-12-07 11:37",
+      "text": "Pierre Vermeren : «Pour Jean-Luc Mélenchon, la vraie bataille se joue dans la rue» https://ow.ly/2UiJ106KENo"
+    },
+    {
+      "author_name": "Florian Philippot",
+      "published_at": "2026-12-07 11:37",
+      "text": "Quelle honte ! (cf vidéo ⤵️)\n\nÀ l’instant Macron avec Brigitte inaugure à Notre Dame ses « vitraux Macron » qui remplacent les six verrières « Viollet-le-Duc » sur le bas-côté sud de la nef, qui dataient de 1864 !\n\nAlors que celles-ci n’avaient même pas été endommagées par"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-07 11:38",
+      "text": "« Je n’aime pas que les gens soient dans le mal » : les jeunes de l’île de Ré à la recherche de boîtes de Noël solidaires\n➡️ https://l.leparisien.fr/6aeH"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-07 11:38",
+      "text": "Des vidéos retrouvées dans le téléphone de son assistant parlementaire.→https://l.lefigaro.fr/aof5"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-07 11:38",
+      "text": "Présidentielle 2027 : «Quand on appartient à une même famille, on ne lave pas son linge sale en public», souligne Paul Amar https://ow.ly/RQI9106KENx"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-07 11:39",
+      "text": "Mort de Quentin Deranque : selon Le Figaro, Raphaël Arnault (LFI) s’entraînait au combat de rue 17 jours après la dissolution de la Jeune Garde (MàJ)\n https://www.fdesouche.com/2026/12/07/meurtre-de-quentin-deranque-des-conversations-signal-relancent-les-questions-sur-ce-que-savait-le-depute-lfi-raphael-arnault/"
+    },
+    {
+      "author_name": "Comité Trump France",
+      "published_at": "2026-12-07 11:39",
+      "text": "Vous pensez quoi de ce remplacement des vitraux de Notre-Dame de Paris par les macronistes dégénérés ?"
+    },
+    {
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-12-07 11:40",
+      "text": "🔴 RAPPEL 🥳\n\n#CoronaCircus"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-07 11:40",
+      "text": "Un échange musclé ➡️ https://mrf.lu/2n0wY"
+    },
+    {
+      "author_name": "Le Crapaud",
+      "published_at": "2026-12-07 11:40",
+      "text": "Il y a des gens qui passent devant ces blocs de béton installés pour protéger les marchés de Noël et qui continuent pourtant à voter pour ceux dont ils soutiennent les politiques migratoires, sans jamais s’interroger sur le lien entre ces politiques et les menaces qui rendent ces"
+    },
+    {
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-12-07 11:40",
+      "text": "[Retweet de @SweeneySteve] Protesters hold a Lebanese solider aloft on their shoulders while Army Chief Rudolf Haykal was greeted with chants of “God Save You Rudolf” when he arrived at the scene on Saturday. Naim Qassem said over the weekend that the resistance and its supporters don’t seek confrontation"
+    },
+    {
+      "author_name": "LCP",
+      "published_at": "2026-12-07 11:40",
+      "text": "\"Ce n'est pas le même registre, ce ne sont pas les mêmes électeurs ni les mêmes soutiens\", affirme @ZemmourEric à propos de la comparaison entre lui et David Lisnard, qualifiant ce dernier de \"nouveau candidat du bloc central\""
+    },
+    {
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-12-07 11:40",
+      "text": "[Retweet de @TIME] U.N. peacekeepers are preparing to leave southern Lebanon, where Israeli troops remain and Hezbollah resists disarmament.\nhttps://time.com/article/2026/12/06/the-challenge-facing-lebanon-s-army-as-u-n-peacekeepers-prepare-to-leave/?utm_source=twitter&utm_medium=social&utm_campaign=editorial&utm_content=061226"
+    }
+  ],
+  "context": [
     {
       "author_name": "Les Patriotes",
       "published_at": "2026-12-06 11:41",
