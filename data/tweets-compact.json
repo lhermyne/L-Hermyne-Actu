@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-07 03:38",
-  "period": "du 2026-12-06 03:38 au 2026-12-07 03:38",
-  "new_period": "du 2026-12-06 20:00 au 2026-12-07 03:38",
-  "context_period": "du 2026-12-06 03:38 au 2026-12-06 20:00",
+  "generated_at": "2026-12-07 04:09",
+  "period": "du 2026-12-06 04:09 au 2026-12-07 04:09",
+  "new_period": "du 2026-12-06 20:00 au 2026-12-07 04:09",
+  "context_period": "du 2026-12-06 04:09 au 2026-12-06 20:00",
   "coverage_complete": true,
-  "new_count": 239,
-  "context_count": 1049,
-  "duplicates_merged": 61,
+  "new_count": 241,
+  "context_count": 1047,
+  "duplicates_merged": 62,
   "empty_removed": 6,
   "new": [
     {
@@ -912,7 +912,10 @@
     {
       "author_name": "Marine Le Pen",
       "published_at": "2026-12-06 22:45",
-      "text": "Renaître, ce n'est pas revenir à ce que nous étions avant : c'est concevoir le monde nouveau qui vient, avec nos valeurs nationales, nos valeurs de civilisation et nos aspirations pour l'avenir.\n\nLa Renaissance, c'est la remise à l'honneur du vrai, du beau, du juste."
+      "text": "Renaître, ce n'est pas revenir à ce que nous étions avant : c'est concevoir le monde nouveau qui vient, avec nos valeurs nationales, nos valeurs de civilisation et nos aspirations pour l'avenir.\n\nLa Renaissance, c'est la remise à l'honneur du vrai, du beau, du juste.",
+      "also_by": [
+        "Rassemblement National"
+      ]
     },
     {
       "author_name": "Marine Le Pen",
@@ -1226,19 +1229,19 @@
       "author_name": "Le Parisien",
       "published_at": "2026-12-07 02:46",
       "text": "« Ça sent le sarrasin » : un membre de l’OGC Nice arrêté lors du match à Marseille après des propos qui choquent le foot français\n➡️ https://l.leparisien.fr/OsDa"
-    }
-  ],
-  "context": [
+    },
     {
-      "author_name": "L'HERMYNE ⚜️",
-      "published_at": "2026-12-06 03:59",
-      "text": "\n[Cite @tzzzt123] Bon voilà je me suis aussi amusé à faire une tierlist"
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-07 03:55",
+      "text": "Présidentielle 2027 : « Ça va être très difficile »… En eaux troubles, Teddy Riner face au défi « d’aller jusqu’au bout » https://l.leparisien.fr/7WIu"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-06 04:03",
-      "text": "« Ces gens-là vont nous rendre des comptes » : BFMTV interrompt le discours de Jean-Luc Mélenchon après des critiques envers la chaîne\n➡️ https://l.leparisien.fr/BNi8"
-    },
+      "published_at": "2026-12-07 03:57",
+      "text": "« Un système que je refuse de cautionner » : le non à Trump du maire de Toulouse, qui refuse de recevoir l’ambassadeur des États-Unis\n➡️ https://l.leparisien.fr/z9gf"
+    }
+  ],
+  "context": [
     {
       "author_name": "Régis Le Sommier",
       "published_at": "2026-12-06 04:11",
