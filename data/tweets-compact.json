@@ -1,15 +1,15 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-08 20:23",
-  "period": "du 2026-12-07 20:23 au 2026-12-08 20:23",
-  "new_period": "du 2026-12-08 08:00 au 2026-12-08 20:23",
-  "context_period": "du 2026-12-07 20:23 au 2026-12-08 08:00",
+  "generated_at": "2026-12-08 20:53",
+  "period": "du 2026-12-07 20:53 au 2026-12-08 20:53",
+  "new_period": "du 2026-12-08 08:00 au 2026-12-08 20:53",
+  "context_period": "du 2026-12-07 20:53 au 2026-12-08 08:00",
   "coverage_complete": false,
-  "new_count": 1494,
-  "context_count": 403,
-  "duplicates_merged": 119,
-  "empty_removed": 13,
+  "new_count": 1518,
+  "context_count": 357,
+  "duplicates_merged": 122,
+  "empty_removed": 11,
   "new": [
     {
       "author_name": "France Elects 🇫🇷",
@@ -7580,7 +7580,10 @@
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-08 20:12",
-      "text": "Sébastien Lecornu dégaine le 49.3 pour faire passer le budget : la fin d’un « grand jeu de dupes » ?\n➡️ https://l.leparisien.fr/ew8B"
+      "text": "Sébastien Lecornu dégaine le 49.3 pour faire passer le budget : la fin d’un « grand jeu de dupes » ?\n➡️ https://l.leparisien.fr/ew8B",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
     },
     {
       "author_name": "Les Patriotes",
@@ -7676,247 +7679,132 @@
       "author_name": "Sud Radio",
       "published_at": "2026-12-08 20:23",
       "text": "❓ Vous avez manqué #LesVraiesVoix ? Retrouvez le replay de l'émission du 8 décembre 2026\n\n📺 Le replay : https://youtu.be/d6fd6UFnGgo"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-07 20:24",
-      "text": "⁉️ Vous avez manqué #LesVraiesVoix ? Retrouvez le replay de l'émission du 7 décembre 2026\n\n📺 Le replay : https://youtu.be/vrWUfF_BQd8"
-    },
-    {
-      "author_name": "Le Crayon",
-      "published_at": "2026-12-07 20:25",
-      "text": "Vincent Bolloré giflé avant son procès : qui est Michel Bosio et pourquoi s’en est-il pris au milliardaire ?\n\nL’ingénieur, fondateur d’Africarail et proche de Michel Rocard, est en conflit depuis plusieurs années avec le groupe Bolloré autour d’un projet ferroviaire en Afrique de"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-07 20:25",
-      "text": "BHL – Au Havre, Mélenchon pitoyable et dégueulasse\n\n🖋️ LA CHRONIQUE de @BHL https://l.lepoint.fr/xMf"
-    },
-    {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-07 20:26",
-      "text": "À Nîmes, Valentin est une nouvelle victime de la \"violence banalisée\" | Par  @VicRiquetti\nEn plein centre-ville, en rentrant de soirée, le jeune homme de 22 ans a été tué à l'arme blanche. \n \nhttps://www.bvoltaire.fr/a-nimes-valentin-est-une-nouvelle-victime-de-la-violence-banalisee/"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-07 20:27",
-      "text": "Révélations sur l’affaire Deranque : des vidéos montrent Raphaël Arnault à un entraînement au combat avec des membres de la Jeune Garde après sa dissolution https://ow.ly/f25T106KH9S"
-    },
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-07 20:27",
-      "text": "[Retweet de @pati_marins64] When I say that an operation against Cuba has its plans well advanced, I’m not talking about another war.\n I mean they are planning an operation very similar to the one carried out in Venezuela.\nAnd what are the chances of this operation unfolding exactly as planned, identical"
-    },
-    {
-      "author_name": "Valeurs actuelles",
-      "published_at": "2026-12-07 20:29",
-      "text": "🗞️ Tandis que l’Iran et le Hezbollah soutiennent les Houthis, l’Arabie Saoudite mobilise un vaste réseau d’alliés, de Washington à Islamabad, en passant par Paris et Damas. Une escalade potentielle du conflit yéménite.\nhttps://l.valeursactuelles.com/Meg"
-    },
-    {
-      "author_name": "L’Infiltré",
-      "published_at": "2026-12-07 20:30",
-      "text": "« Raphaël Arnault a une autre responsabilité dans l’affaire Quentin, c’est celle d’avoir maintenu son groupe violent de La Jeune Garde, groupuscule dissous »\n\n👉 @Jules_Laurans revient sur les révélations concernant le député LFI."
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-07 20:30",
-      "text": "Mojtaba Khamenei n'a pas donné à ce stade son aval à la tenue de pourparlers sur le nucléaire, selon le chef de l'Organisation de l'énergie atomique de l'Iran. →https://l.lefigaro.fr/Mtck"
-    },
-    {
-      "author_name": "Comité Trump France",
-      "published_at": "2026-12-07 20:31",
-      "text": "Trump avertit que les États-Unis seront contraints de retirer leurs troupes de différentes régions du monde et de suspendre toute aide étrangère, y compris à l’Ukraine, si un nouveau blocage du budget fédéral se produit."
-    },
-    {
-      "author_name": "Observatoire du journalisme (Ojim)",
-      "published_at": "2026-12-07 20:32",
-      "text": "🚨BFMTV décide de ne plus inviter LFI \"jusqu’à nouvel ordre\" et ne diffusera plus les discours de Jean-Luc Mélenchon."
-    },
-    {
-      "author_name": "Clément Macchi",
-      "published_at": "2026-12-07 20:32",
-      "text": "Tous les sondages qui sont publiés sont clairement biaisés par l’absence de Xavier Bertrand."
-    },
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-07 20:32",
-      "text": "[Retweet de @RyanRozbiani] Tucker Carlson FULL Interviews Iran’s Foreign Minister Dr. Abbas Araghchi\n\nKEY Statements:\n• Dr. Araghchi says the nuclear fatwa no longer exists following the assassination of the Supreme Leader.\n\n• Iran has NEVER communicated with Marco Rubio and has stopped direct"
-    },
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-07 20:32",
-      "text": "[Retweet de @MarioNawfal] 🇮🇷 Araghchi says Tehran stopped talking directly to Washington because every diplomatic outreach was publicly portrayed as a sign of Iranian desperation.\n\nRather than give the Americans more ammunition for that narrative, Iran decided to conduct all communication through"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-07 20:33",
-      "text": "Israël : avec Eisenkot à la tête du gouvernement, la page Netanyahou se tourne… Jusqu’où ?\n➡️ https://l.leparisien.fr/SS0x"
-    },
-    {
-      "author_name": "Frontières",
-      "published_at": "2026-12-07 20:34",
-      "text": "Affaire Quentin Deranque : La France insoumise joue sur deux confusions pour défendre Raphaël Arnault.\n\nhttps://www.frontieresmedia.fr/politique/affaire-quentin-deranque-la-france-insoumise-joue-sur-deux-confusions-pour-defendre-raphael-arnaul---21247"
-    },
-    {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-07 20:35",
-      "text": "[POINT DE VUE] Avocate coiffée d’un bandeau à Lyon : deux France irréconciliables | Par Arnaud Florac\nLors de sa prestation de serment, la jeune femme a été sommée de retirer son bandeau. \n \nhttps://www.bvoltaire.fr/point-de-vue-avocate-coiffee-dun-bandeau-a-lyon-deux-france-irreconciliables/"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-07 20:35",
-      "text": "Une voix qui pourrait compter à la gauche de l’Hémicycle ➡️ https://mrf.lu/2nFbP"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-07 20:36",
-      "text": "[Retweet de @CNEWS_Sport] Il a donné quelques indications ➡️ https://mrf.lu/2nvmJ"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-07 20:36",
-      "text": "[Retweet de @CNEWS_Sport] L’UEFA a tranché ➡️ https://mrf.lu/2npqs"
-    },
-    {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-07 20:36",
-      "text": "🔴 RAPPEL"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-07 20:37",
-      "text": "Gilles-William Goldnadel au sujet de Jean-Luc Mélenchon sur #HDPros2 : «Je lui reproche son ingratitude»\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-07 20:37",
-      "text": "« Un sommet d’absurdité administrative ! » : après 4 ans de travail et 51 000 euros, le dossier de restauration d’une église rejeté… en une minute\n➡️ https://l.leparisien.fr/nDCz"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-07 20:38",
-      "text": "Une série d’espionnage connaît un immense succès au Japon au moment où le pays réorganise en profondeur ses services de renseignement. Avec ce résultat : un immense scandale en Chine.\n\nPar @RomainGubert\n➡️ https://l.lepoint.fr/Uyt"
-    },
-    {
-      "author_name": "Jean-Yves Le Gallou",
-      "published_at": "2026-12-07 20:38",
-      "text": "[Retweet de @_polemia] Aliette Espieux a travaillé deux ans dans le logement social. La région proposait une subvention à son association à condition de loger en priorité d'anciens mineurs non accompagnés, alors que des familles françaises attendaient un logement depuis des années.\n\nRévoltant non ?"
-    },
-    {
-      "author_name": "RECONQUÊTE !",
-      "published_at": "2026-12-07 20:39",
-      "text": "🟣 Ce week-end, les militants de Reconquête étaient mobilisés partout en France pour défendre le projet d’Eric Zemmour et Sarah Knafo pour que notre avenir reste français. Merci !\n\n👉 Soutenez la mobilisation, engagez-vous : https://ericzemmour.fr"
-    },
-    {
-      "author_name": "Jean-Yves Le Gallou",
-      "published_at": "2026-12-07 20:40",
-      "text": "[Retweet de @visegrad24] BREAKING:\n\nThe Denmark Democrats becomes the first established Danish party to call for the withdrawal from the European Convention on Human Rights (ECHR)\n\nThe party leader Inger Støjberg and the party's Member of the European Parliament @KristofferStorm are both of the opinion"
-    },
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-07 20:40",
-      "text": "[Retweet de @MarioNawfal] 🇮🇷 Tucker Carlson asks Araghchi whether he believes the U.S. has considered using nuclear weapons against Iran.\n\nIran's foreign minister doubts it and hopes the speculation is false, warning that even a nuclear strike wouldn't force Tehran to surrender and that the consequences"
-    },
-    {
-      "author_name": "Tribune Populaire🌐",
-      "published_at": "2026-12-07 20:41",
-      "text": "📂🇺🇸FLASH INFO - Au Nouveau-Mexique, le procureur Raúl Torrez attend toujours les dossiers fédéraux liés à un signalement anonyme de 2019 dans l’affaire Epstein !\n\nCe courriel, jamais vérifié, évoque deux jeunes filles tuées et enterrées près du ranch d'Epstein. \n\nLa fouille de"
     },
     {
       "author_name": "L'Observatoire des violences politiques",
-      "published_at": "2026-12-07 20:45",
-      "text": "👁️ Alors que #LFI continue de défendre l'indéfendable, c'est-à-dire Raphaël Arnault et la Jeune Garde, L'Observatoire republie sa compilation des violences du groupuscule antifasciste désormais dissous.\n\nLes agressions sont nombreuses, mais le décompte n'est même pas exhaustif."
+      "published_at": "2026-12-08 20:25",
+      "text": "👁️ Paris : agressé par une horde de militants d’extrême gauche, le youtubeur GoldenBoy les met en déroute\nhttps://www.observatoire-violences.fr/articles/paris-agresse-par-une-horde-de-militants-dextreme-gauche-le-youtubeur-goldenboy-les-met-en-deroute"
     },
     {
-      "author_name": "Les Braves",
-      "published_at": "2026-12-07 20:45",
-      "text": "🔴 BRAVACTU : Arnault taclé dans la surface : ON CONTINUE LE PRESSING ! https://x.com/i/broadcasts/2vyaWOMBpZPgPJ"
+      "author_name": "LCP",
+      "published_at": "2026-12-08 20:25",
+      "text": "\"Le SAMU, je l'ai vu peu de fois mis en cause, on entend peu d'affaires problématiques, c'est difficile d'arriver à un risque zéro. Est-ce que le régulateur a posé les bonnes questions ?\", dit @JoelleMelinRN (RN), ancienne médecin, qui reconnaît que \"c'est un art difficile\""
     },
     {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-07 20:46",
-      "text": "[Retweet de @alainavello] Macron aura abaissé et ravagé la France.\n\nIl aura notamment réussi ce que l'incendie de 2019 n'avait pas fait : retirer de Notre-Dame six vitraux de 1864, voulus par Viollet-le-Duc et restés intacts...\n\nEt cela malgré deux avis unanimes contraires de la Commission nationale du"
+      "author_name": "Le Jarl",
+      "published_at": "2026-12-08 20:25",
+      "text": "Tu postes sur le RN, les zemmouriens et les lisnardiens te tombent dessus. Tu postes sur Lisnard, ce sont les zemmouriens et les lepénistes qui s’y mettent. Tu postes sur Sarah Knafo, les lisnardiens et les lepénistes prennent le relais.\n\nOn partage beaucoup de convictions. Et"
     },
     {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-07 20:46",
-      "text": "[Retweet de @62PATRIOTES] En ce moment, DIVULGATION TOTALE des documents EPSTEIN aux 🇺🇸 avec plein pouvoir en cas d’obstruction.\n➡️Il est INDISPENSABLE qu’une Commission d’enquête soit ENFIN créée en 🇫🇷France sur le volet français de cette affaire !\n\n➡️PÉTITION NATIONALE : https://les-patriotes.fr/pour-une-commi…   🇫🇷"
+      "author_name": "Le Média en 4⃣-4⃣-2⃣",
+      "published_at": "2026-12-08 20:26",
+      "text": "Viols d’enfants âgés de dix mois à dix ans filmés en direct aux Philippines : 14 interpellations en France  https://lemediaen442.fr/viols-enfants-direct-philippines-interpellations-france/\n\nDes internautes sont soupçonnés d’avoir payé des intermédiaires aux Philippines pour faire commettre des violences sexuelles sur des enfants et y"
     },
     {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-07 20:46",
-      "text": "[Retweet de @ThierryWoz39267] L'UE est une saloperie: vous ne lui plaisez pas, elle vous efface. Après, ça ira donner des leçons de démocratie au monde entier. Français, réveillez-vous. Vive le Frexit et vive la France libre ! 👍🙏🙏😘🇨🇵🇨🇵🇨🇵 https://youtu.be/Vk7RbsmfhpE?is=ouilTZ7du4sl7rPc"
+      "author_name": "LCP",
+      "published_at": "2026-12-08 20:28",
+      "text": "\"Les drames aux urgences se multiplient depuis un certain nombre d'années (...) Dès 2019, vous aviez déjà des urgentistes qui avaient porté plainte contre l'État pour carence fautive\", réagit @damienmaudt (LFI)"
     },
     {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-07 20:47",
-      "text": "[Retweet de @raphaeldubouch1] « L’UE a tué une famille de 4 enfants ! » : Tucker Carlson balance un énorme dossier‼️\nhttps://youtu.be/Vk7RbsmfhpE?is=Xo4FyIqksDcm-jfP via @YouTube"
+      "author_name": "Frontières",
+      "published_at": "2026-12-08 20:30",
+      "text": "\"On fait la fête ! On s'en fout gauche, droite, centre, on fait la fête tous ensemble, mélangés… et c'est ce qu'on veut !\" : un participant au Canon Français témoigne au micro de @Guillaume_fcqt.\n\n👉 Reportage : https://youtu.be/b4bZIOsdl3M?si=0_YWV3E-m2sncjJC"
     },
     {
-      "author_name": "Marion Maréchal",
-      "published_at": "2026-12-07 20:47",
-      "text": "Imaginez demain @GiorgiaMeloni et @MLP_officiel côte à côte pour prendre en main le destin de l’Europe."
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-08 20:30",
+      "text": "Alors que Gadi Eisenkot entend former un gouvernement pour succéder à Benyamin Netanyahou, le chef de la diplomatie française a salué mardi «une page qui se tourne». →https://l.lefigaro.fr/EmGe"
     },
     {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-07 20:48",
-      "text": "«Une tradition précieuse» : le pape Léon XIV défend la présence de crèches sur les places publiques https://ow.ly/cr4p106KHcN"
+      "author_name": "Ministère des Armées et des Anciens combattants",
+      "published_at": "2026-12-08 20:32",
+      "text": "[Retweet de @RufoAlice] Échange avec Sophie Adenot, Colonel de l’@Armee_de_lair et de l’Espace et astronaute de l’@esa.\n\nNous avons échangé ensemble sur les enjeux du domaine spatial pour la France, pour l’Europe et pour l’exploration scientifique spatiale.\n\nL'espace doit nous réunir et cette mission"
     },
     {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-07 20:48",
-      "text": "Un contexte sanitaire sous surveillance ➡️ https://mrf.lu/2nFy8"
+      "author_name": "Jean Bexon",
+      "published_at": "2026-12-08 20:33",
+      "text": "[Retweet de @TonyPittaro] 🚨𝗠𝗜𝗦𝗘 𝗔̀ 𝗝𝗢𝗨𝗥 - Avant l’inauguration des vitraux de Notre-Dame, nous avons dévoilé avec La Tribune de l’Art un vitrail en avant-première.\n\n👆❌La source qui a transmis la photo a demandé à l’IA un recadrage, pour ne pas être identifiée. L’outil IA a modifié le visage de"
     },
     {
-      "author_name": "Aldo Sterone",
-      "published_at": "2026-12-07 20:50",
-      "text": "Afin de ne pas offenser, la ville de Bradford au Royaume-Uni a installé un sapin de Noel appelé \"Arbre Multiconfessionnel\". \n\nLa mairie ne voulait pas offenser les musulmans, elle a fini par offenser les chrétiens et elle a dû retirer l'arbre. \n\nLe Royaume-Uni devient une farce !"
+      "author_name": "Tribune Populaire🌐",
+      "published_at": "2026-12-08 20:38",
+      "text": "Sur les réseaux, on finit par reconnaître les mêmes profils d'une élection à l'autre. \n\nIl y a l'ancien marcheur de 2017, celui qui nous jurait que Macron allait enterrer le vieux monde et faire de la France une start-up nation. Aujourd'hui, il nous vend avec la même ferveur, et"
     },
     {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-07 20:50",
-      "text": "«Une banderole ciblant les viols jugée \"xénophobe\"» : l'édito de Mathieu Bock-Côté dans #Facealinfo"
+      "author_name": "LCP",
+      "published_at": "2026-12-08 20:40",
+      "text": "Appels à la démission de Raphaël Arnault, pérennisation des courses avec les tickets-resto, hommage des députés au \"Père de la Sécu\" : l'actualité de l'Assemblée par @MarcoPaumier"
     },
     {
-      "author_name": "Florian Philippot",
-      "published_at": "2026-12-07 20:50",
-      "text": "[Retweet de @LaureAngeOrange] 😱Contre l'ENFER des sanctions européennes qui s'appliquent sans procès, une seule solution permettra à la France de redevenir une grande puissance souveraine, libre, DE PAIX: le FREXIT!\nVoici une version épurée de mon clip de l'appel à l'Union Sacrée de Florian Philippot!🇫🇷",
+      "author_name": "L’Infiltré",
+      "published_at": "2026-12-08 20:42",
+      "text": "« 230 millions d'€ ont été alloués par l'État en 2025 à des associations, des syndicats et des réseaux militants qui, pour certains, préparent la bataille de 2027 parfois pour la gauche, souvent contre la droite » : @JulesTorres17 \n\nGrande enquête à la Une de L’Infiltré :"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-08 20:44",
+      "text": "Il provoque la mort d’un adolescent à 8 000 km de chez lui : « White Tiger », prédateur du Web, condamné en Allemagne\n➡️ https://l.leparisien.fr/GgdZ",
       "also_by": [
-        "Les Patriotes"
+        "Le Parisien | politique"
       ]
     },
     {
+      "author_name": "Valeurs actuelles",
+      "published_at": "2026-12-08 20:44",
+      "text": "🗞️ En engageant la responsabilité de son gouvernement sur le budget de la Sécurité sociale via le 49-3, Sébastien Lecornu joue la survie d'un gouvernement las devant une Assemblée nationale épuisée, déjà tout entière tournée vers la présidentielle. https://l.valeursactuelles.com/cb7"
+    },
+    {
       "author_name": "Jon De Lorraine",
-      "published_at": "2026-12-07 20:51",
-      "text": "Quotidien ADORE les nouveaux vitraux immondes.\n(Signe que c’est vraiment moche)"
+      "published_at": "2026-12-08 20:44",
+      "text": "🔴🇫🇷 ALERTE INFO - Yaël Braun-Pivet n'assume plus d’être macroniste."
     },
     {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-07 20:52",
-      "text": "François Hollande voit des « avancées » dans le plan pour la jeunesse du gouvernement et dit qu'il ne votera pas la censure du budget https://ow.ly/l86a106KHej"
+      "author_name": "Objectif Remigration",
+      "published_at": "2026-12-08 20:44",
+      "text": "Sardoche est tellement occupé à cracher sur les politiques qui font de l’immigration leur priorité qu’il en oublierai presque que Valentin s’est fait assassiné par des racailles. \n\nC’est ça qui importe, c’est la survie de notre peuple. Pas 10% d’impôts en moins.\n[Cite @Sardoche] Marine ne donne jamais de podcast et choisit pour ce format important de le faire avec Jean-Jacques Bourdin.\n\nL’incarnation d’une classe politique fatiguée et à l’agonie.\n\nIls s’étonnent d’être doublés par Lisnard qui doit déjà être en train d’enregistrer un épisode de LEGEND"
     },
     {
-      "author_name": "Bouli ☃️",
-      "published_at": "2026-12-07 20:52",
-      "text": "- Vient du PS\n- Supporte l'OM\n- Ferme les centrales nucléaires\n- Veut faire venir tout le Tiers-Monde\n- Ruine la France"
+      "author_name": "LCP",
+      "published_at": "2026-12-08 20:45",
+      "text": "Budget 2027: comment le gouvernement a fait de la \"réversibilité\" un argument de la non-censure https://lcp.fr/actualites/budget-2027-comment-le-gouvernement-a-fait-de-la-reversibilite-un-argument-de-la-non"
     },
     {
-      "author_name": "TVL",
-      "published_at": "2026-12-07 20:52",
-      "text": "🎙️ « Le carré des fidèles de Macron, ce sont huit personnes qui ont été positionnées aux postes clés du pouvoir : Ferrand, Montchalin, Moulin, Guillaume, Maugüé, Boone, Ajdari, Sichel. » - Bernard Monot\n\nPol&Eco sur TVL 🔻\nhttps://youtu.be/oxi_zuWutCQ"
+      "author_name": "Thaïs d’Escufon",
+      "published_at": "2026-12-08 20:46",
+      "text": "If you want (and can) join, a demonstration is organized in Nîmes, the city where Valentin was brutally murdered by hateful immigrants simply for being white.\n\nThank you for sharing, and for Valentin’s family. They are counting on us.\n[Cite @ThaisEscufon] ANTI-WHITE RACISM has killed again in France. ‼️🇫🇷 \n\nValentin was 22. He was STABBED repeatedly and left for dead on a street corner by you-know-who.\n\nWay to many French people have been sacrificed for this absurd multiculturalist ideology that forces the French to live alongside"
     },
     {
-      "author_name": "L'Express",
-      "published_at": "2026-12-07 20:52",
-      "text": "Dans son dernier avis en tant que président du Comité consultatif national d’éthique (CCNE) publié ce lundi, le Pr Jean-François Delfraissy veut faire passer la bioéthique du soin à la prévention....\n\n➡️ https://l.lexpress.fr/Hqi par @stephaniebenz @yohanblavignat"
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-08 20:49",
+      "text": "[Retweet de @jean_bexon] J'AVAIS DIT QUOI."
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-08 20:49",
+      "text": "Le procès au pénal du milliardaire breton Vincent Bolloré est suivi de près au Togo. Car cette affaire mêlant contrats portuaires et campagne présidentielle de 2010 trouve ses racines dans le pays.\n\nPar @VivianeForson\n➡️ https://l.lepoint.fr/KUC"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-08 20:49",
+      "text": "[Retweet de @YannMontero] J’ai effectivement interrogé @Portes_Thomas sans succès cette après-midi aux 4 colonnes. \nPar contre @BVoltaire n’appartient pas à Bolloré et dépend uniquement de ses donateurs privés"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-08 20:49",
+      "text": "[Retweet de @YannMontero] Question basique \n@ArnaultRaphael est-il toujours rémunéré par l’Assemblée Nationale depuis le temps qu’il n’a pas mis les pieds au Palais Bourbon ?"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-08 20:51",
+      "text": "« Remigration » : Vox en fait une condition, le préfet de Lyon un signalement  | Par Quitterie de Prémesnil\nÀ Lyon, Némésis déploie une banderole pour la remigration. Le préfet la signale au procureur.  \n \nhttps://www.bvoltaire.fr/remigration-vox-en-fait-une-condition-le-prefet-de-lyon-un-signalement/"
     },
     {
       "author_name": "Cercle Aristote",
-      "published_at": "2026-12-07 20:53",
-      "text": "🔴 FACE À PYR 🔴\n\nDe conseiller de Glucksman à opposant au mondialisme, Félix Marquardt est face à @rougeyronpierre.\n\nhttps://youtu.be/dFhTR-144pY?si=etyL7y41jE_0Gm9I"
-    },
+      "published_at": "2026-12-08 20:52",
+      "text": "La mère du fameux concept « ingérence intérieure » veut se rapprocher du bon David. Ils étaient tous deux LR d’ailleurs.\n\nEncore du preuve de « libéralisme » (non). Ou de macronisme (oui).\n[Cite @AgnesEvren] Ce sondage montre que nos électeurs de droite refusent d'être pris en otage entre 2 projets irresponsables pour la France : le projet démagogique de MLP et idéologue de JLM. @davidlisnard incarne cette alternative . Il constitue aussi un espoir à droite pour tous ceux qui veulent"
+    }
+  ],
+  "context": [
     {
       "author_name": "Jordan Bardella",
       "published_at": "2026-12-07 20:54",
@@ -8554,6 +8442,11 @@
       "author_name": "Les Patriotes",
       "published_at": "2026-12-07 22:24",
       "text": "[Retweet de @patriotes_93] Depuis trop longtemps, on nous impose une seule ligne : celle de la surenchère guerrière. On nous dit que « la guerre d’Ukraine est la nôtre ».\n\nL’opération Colombe 🕊️ 📈Nous faisons entendre notre voix : Paix ! Paix ! Paix !\n\nRDV 12/12/2026 15h Place Jacques Rueff à Paris."
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-07 22:24",
+      "text": "[Retweet de @LaureAngeOrange] 😱Contre l'ENFER des sanctions européennes qui s'appliquent sans procès, une seule solution permettra à la France de redevenir une grande puissance souveraine, libre, DE PAIX: le FREXIT!\nVoici une version épurée de mon clip de l'appel à l'Union Sacrée de Florian Philippot!🇫🇷"
     },
     {
       "author_name": "Les Patriotes",
