@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-08T00:46:45.009Z",
+  "updated_at": "2026-12-08T01:17:17.134Z",
   "window_hours": 24,
-  "window_start": "2026-12-07T00:46:45.009Z",
+  "window_start": "2026-12-07T01:17:17.134Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -13,8 +13,60 @@
       "minutes": 2
     }
   ],
-  "count": 1791,
+  "count": 1795,
   "tweets": [
+    {
+      "id": "2130108989744541768",
+      "created_at": "2026-12-08T01:15:33.000Z",
+      "author": "gregtabibian",
+      "author_name": "J'SUIS PAS CONTENT TV",
+      "type": "quote",
+      "text": "Haha je la connaissais pas celle la",
+      "retweeted_author": null,
+      "quoted_author": "Pistach27",
+      "quoted_text": "Ce moment était un délice...",
+      "lang": "fr",
+      "url": "https://x.com/gregtabibian/status/2130108989744541768"
+    },
+    {
+      "id": "2130108200158441565",
+      "created_at": "2026-12-08T01:12:25.000Z",
+      "author": "gregtabibian",
+      "author_name": "J'SUIS PAS CONTENT TV",
+      "type": "quote",
+      "text": "CULOT - définition :",
+      "retweeted_author": null,
+      "quoted_author": "YaelBRAUNPIVET",
+      "quoted_text": "Consulter les Français pour ensuite ignorer leur avis n'a aucun sens ! \n\nDepuis des années, je défends le recours au référendum : les Français doivent pouvoir participer réellement aux décisions qui engagent leur avenir.",
+      "lang": "fr",
+      "url": "https://x.com/gregtabibian/status/2130108200158441565"
+    },
+    {
+      "id": "2130107554445570488",
+      "created_at": "2026-12-08T01:09:51.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Le chanteur Miky Ding La, victime d’une tentative de meurtre en Essonne, se confie avant le procès\n➡️ https://l.leparisien.fr/h1us",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2130107554445570488"
+    },
+    {
+      "id": "2130102295438270650",
+      "created_at": "2026-12-08T00:48:57.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "« Nous rendrons justice » : vif émoi à New York où deux adolescents de 13 et 17 ans sont accusés de meurtre dans le métro\n➡️ https://l.leparisien.fr/aC3O",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2130102295438270650"
+    },
     {
       "id": "2130101771750011109",
       "created_at": "2026-12-08T00:46:52.000Z",
