@@ -1,15 +1,15 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-08 17:22",
-  "period": "du 2026-12-07 17:22 au 2026-12-08 17:22",
-  "new_period": "du 2026-12-08 08:00 au 2026-12-08 17:22",
-  "context_period": "du 2026-12-07 17:22 au 2026-12-08 08:00",
+  "generated_at": "2026-12-08 17:52",
+  "period": "du 2026-12-07 17:52 au 2026-12-08 17:52",
+  "new_period": "du 2026-12-08 08:00 au 2026-12-08 17:52",
+  "context_period": "du 2026-12-07 17:52 au 2026-12-08 08:00",
   "coverage_complete": false,
-  "new_count": 1146,
-  "context_count": 690,
-  "duplicates_merged": 114,
-  "empty_removed": 9,
+  "new_count": 1218,
+  "context_count": 646,
+  "duplicates_merged": 119,
+  "empty_removed": 10,
   "new": [
     {
       "author_name": "France Elects 🇫🇷",
@@ -1521,7 +1521,10 @@
     {
       "author_name": "Marine Le Pen",
       "published_at": "2026-12-08 10:44",
-      "text": "Les frais de tenue de compte ont bondi de plus de 200 % entre 2012 et 2024. Cette dérive doit cesser.\n\nSi je suis élue présidente de la République, nous rendrons gratuits les services bancaires essentiels, interdirons les frais abusifs, rétablirons le droit au petit découvert,"
+      "text": "Les frais de tenue de compte ont bondi de plus de 200 % entre 2012 et 2024. Cette dérive doit cesser.\n\nSi je suis élue présidente de la République, nous rendrons gratuits les services bancaires essentiels, interdirons les frais abusifs, rétablirons le droit au petit découvert,",
+      "also_by": [
+        "Eric Ciotti"
+      ]
     },
     {
       "author_name": "Ni Oubli Ni Pardon",
@@ -1882,7 +1885,10 @@
     {
       "author_name": "Revue éléments",
       "published_at": "2026-12-08 11:16",
-      "text": "Les poètes en savent-ils plus que les philosophes❓️\nÀ l'occasion de la parution de son nouveau livre « L'Âme état physique » (éditions @LaNouvelleLibr1), entretien avec le philosophe @remi_soulie ⤵️\nhttps://www.revue-elements.com/remi-soulie-les-poetes-en-savent-ils-plus-que-les-philosophes/"
+      "text": "Les poètes en savent-ils plus que les philosophes❓️\nÀ l'occasion de la parution de son nouveau livre « L'Âme état physique » (éditions @LaNouvelleLibr1), entretien avec le philosophe @remi_soulie ⤵️\nhttps://www.revue-elements.com/remi-soulie-les-poetes-en-savent-ils-plus-que-les-philosophes/",
+      "also_by": [
+        "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱"
+      ]
     },
     {
       "author_name": "LCP",
@@ -3625,7 +3631,10 @@
     {
       "author_name": "Gouvernement",
       "published_at": "2026-12-08 13:52",
-      "text": "[Retweet de @EmmanuelMacron] Annonces importantes pour l’avenir."
+      "text": "[Retweet de @EmmanuelMacron] Annonces importantes pour l’avenir.",
+      "also_by": [
+        "Élysée"
+      ]
     },
     {
       "author_name": "Radio Courtoisie",
@@ -3823,7 +3832,8 @@
       "published_at": "2026-12-08 14:17",
       "text": "Violences dans le périscolaire : « Il n'y a pas de changement avec Emmanuel Grégoire à la mairie de Paris », regrette Inès de Raguenel https://ow.ly/iiMI106KMvh",
       "also_by": [
-        "Gabrielle Cluzel"
+        "Gabrielle Cluzel",
+        "Boulevard Voltaire"
       ]
     },
     {
@@ -5653,7 +5663,10 @@
     {
       "author_name": "Florian Philippot",
       "published_at": "2026-12-08 16:59",
-      "text": "Lecornu vient d’annoncer son tout premier 49-3 cette année ! (cf vidéo ⤵️)\n\nLa motion de censure s’impose !"
+      "text": "Lecornu vient d’annoncer son tout premier 49-3 cette année ! (cf vidéo ⤵️)\n\nLa motion de censure s’impose !",
+      "also_by": [
+        "Les Patriotes"
+      ]
     },
     {
       "author_name": "RECONQUÊTE !",
@@ -5848,7 +5861,10 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-08 17:17",
-      "text": "États-Unis : Alexandria Ocasio-Cortez ne vise pas la Maison Blanche en 2028, la gauche du Parti démocrate cherche un nouveau candidat\n➡️ https://l.leparisien.fr/v2Aa"
+      "text": "États-Unis : Alexandria Ocasio-Cortez ne vise pas la Maison Blanche en 2028, la gauche du Parti démocrate cherche un nouveau candidat\n➡️ https://l.leparisien.fr/v2Aa",
+      "also_by": [
+        "Le Parisien"
+      ]
     },
     {
       "author_name": "Tocsin",
@@ -5884,253 +5900,372 @@
       "author_name": "Le Point",
       "published_at": "2026-12-08 17:22",
       "text": "Le souvenir le plus précis est parfois aussi le plus faux https://l.lepoint.fr/EgM"
-    }
-  ],
-  "context": [
+    },
     {
       "author_name": "Le Figaro",
-      "published_at": "2026-12-07 17:22",
-      "text": "Francis Heaulme est mort ce lundi. À 67 ans, celui que l’on surnomme «le routard du crime» purgeait une peine à perpétuité pour le meurtre d'au moins 11 personnes, hommes, femmes, enfants. Il échappe ainsi à un ultime procès pour l'assassinat en 1989 d'un agriculteur de 60 ans."
+      "published_at": "2026-12-08 17:23",
+      "text": "[Retweet de @LeFigaroTV] «En Syrie, l'État islamique est très affaibli mais les djihadistes sont toujours en capacité de commettre des attentats contre les forces gouvernementales ou la population. Les chrétiens d'Alep ont été ciblés l'année dernière, par exemple», estime @SimNasr dans Points de Vue."
     },
     {
-      "author_name": "Eric Ciotti",
-      "published_at": "2026-12-07 17:23",
-      "text": "À la suite de l’article publié ce jour dans Nice-Matin concernant la réorganisation des services, nous avons été destinataires de deux courriels émanant de syndicats qui se désolidarisent du traitement médiatique de ce sujet.\nLa CFTC dénonce une « instrumentalisation » de ses"
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-08 17:23",
+      "text": "Le Canard enchaîné ce sont  des désinformateurs : la mort de .#Quentin n’est pas la conséquence d’un «  affrontement  » ou d’une «  rixe » mais celle d’ un guet apens meurtrier .\n[Cite @canardenchaine] Une enquête judiciaire sur un groupuscule nationaliste lyonnais dresse un portrait édifiant des ultras d’extrême droite présents le jour de l’affrontement qui a entrainé la mort de Quentin Deranque. Surprise : le parquet refuse la communication d'une partie des pièces à la juge"
     },
     {
-      "author_name": "Jean Bexon",
-      "published_at": "2026-12-07 17:24",
-      "text": "[Retweet de @jean_bexon] 🔴 EXCLU | INFO AFFAIRE QUENTIN | \nComment les antifas ont passé une semaine en cavale après avoir tué Quentin | \n\nLa nuit est tombée, il vient de quitter le corps inerte de sa victime dont la tête a été fracassée en pleine rue. \n\nLe 12/02 Dimitry V., militant Jeune garde, a"
+      "author_name": "CourrierDesStratèges",
+      "published_at": "2026-12-08 17:23",
+      "text": "🇫🇷➡️Saint-Maur-des-Fossés, 02/12. Plus de 300 personnes pour une réunion publique de Nouvelle Énergie, le parti de D. Lisnard, et des gens debout au fond. Une lectrice du Courrier y était. Son verdict tient en quatre mots : « C'était très vertical. » ↘️\nhttps://www.lecourrierdesstrateges.fr/lisnard-libertarien-dans-ses-reunions-la-parole-tombe-den-haut/"
+    },
+    {
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-08 17:23",
+      "text": "Ridicule\n[Cite @JulienAubert84] Quel jour indigne pour l’Allemagne et tous ceux qui se sont opposés au nazisme. \n\nVoilà où nous a amené la folle déification de l’Etranger, l’amour de la creolisation et la détestation de la Nation portée par les mondialistes :  à la résurrection d’un programme qui fleure bon les"
+    },
+    {
+      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
+      "published_at": "2026-12-08 17:24",
+      "text": "[Retweet de @Outofnone1] Deux responsables socio-démocrates danois, Inger Støjberg et Kristoffer Storm, demandent à ce que le Danemark quitte la Convention Européenne des Droits de l'Homme, qui empêche encore et encore le Danemark d'expulser des criminels et délinquants étrangers."
+    },
+    {
+      "author_name": "L'Observatoire des violences politiques",
+      "published_at": "2026-12-08 17:25",
+      "text": "👁️ Affaire Quentin Deranque : tueurs de Quentin identifiés, Jeune Garde reconstituée, réunion de crise chez #LFI\n\nMediapart, qui affirme avoir eu accès à l’intégralité du dossier d’instruction sur la mort de Quentin Deranque, a publié de nouvelles révélations concernant les"
     },
     {
       "author_name": "Causeur.fr",
-      "published_at": "2026-12-07 17:25",
-      "text": "En invitant ce que notre débat public comporte de personnalités les plus dingues, les débats de David Pujadas sur LCI font de plus en plus penser au « Jerry Springer show » ... @causeur https://www.causeur.fr/alice-coffin-grande-confrontation-lci-pujadas-canon-francais-338713"
+      "published_at": "2026-12-08 17:25",
+      "text": "Se souvenir de Michel Foucault ✍️ Jacques-Emile Miriel @causeur https://www.causeur.fr/se-souvenir-de-michel-foucault-338646"
     },
     {
-      "author_name": "Valeurs actuelles",
-      "published_at": "2026-12-07 17:25",
-      "text": "🗞️ « Honorer la mémoire d’une victime du racisme et des violences policières. »\n🔗 https://l.valeursactuelles.com/OfR"
+      "author_name": "Yann Vallerie (Breizh-Info)",
+      "published_at": "2026-12-08 17:25",
+      "text": "[Retweet de @jylgallou] Condamner à de la prison avec sursis juste  pour avoir repris une réplique humoristique d’un film culte ? Encore un délire judiciaire. La justice se désintéresse des violences physiques, sa priorité c’est la répression des crimes de la pensée .\n#Orwell #AnarchoTyrannie"
+    },
+    {
+      "author_name": "CourrierDesStratèges",
+      "published_at": "2026-12-08 17:25",
+      "text": "🇫🇷 #Mélanchon et la presse : Deux jours après avoir dénoncé BFMTV, Mélenchon promet de « briser » les groupes de presse privés et de créer un conseil de déontologie doté de « vrais pouvoirs ». ❗\nhttps://www.lecourrierdesstrateges.fr/melenchon-aux-patrons-de-presse-vos-groupes-seront-brises/"
+    },
+    {
+      "author_name": "Tribune Populaire🌐",
+      "published_at": "2026-12-08 17:26",
+      "text": "💸🇫🇷FLASH INFO - Alors que Lecornu dégaine le 49.3 sur le budget de la Sécu, la gauche (PS- Écologistes -LFI) dépose deux motions de censure pour faire tomber le gouvernement Lecornu !\n\nSi le RN joint ses voix à celles de la gauche, Lecornu est renversé."
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-08 17:27",
+      "text": "\"Faire quelques concessions utiles me paraît beaucoup plus intéressant que de mentir effrontément contre l'évidence.\" affirme @GWGoldnadel sur #Europe1 dans #PascalPraudEtVous @PascalPraud"
+    },
+    {
+      "author_name": "L'Express",
+      "published_at": "2026-12-08 17:28",
+      "text": "Dévalorisation des diplômes, revenus, IA, logement… Alors que les mobilisations lycéennes et étudiantes ont imposé dans le discours public l’idée que la génération Z serait la grande perdante...\n\n➡️ https://l.lexpress.fr/BSP"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-08 17:28",
+      "text": "Une Vierge Marie jetée au sol, une croix renversée, des tables retournées... Une église à Marck (42), a été vandalisée par un migrant clandestin soudanais qui a crié « Allah Akbar » (MàJ)"
+    },
+    {
+      "author_name": "Le JDD",
+      "published_at": "2026-12-08 17:29",
+      "text": "Budget au Sénat, livre d'Édouard Philippe, dédicaces de Jordan Bardella et Sarah Knafo... Les 4 infos dont vous allez entendre parler demain https://ow.ly/ZTN7106KNgx"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-08 17:29",
+      "text": "Repas de Noël : chapon, foie gras, saumon fumé... Ces produits qui vont vous coûter plus cher (ou moins cher !) cette année https://ow.ly/X2QH106KNgC"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-08 17:30",
+      "text": "«Le 49-3 est un énorme risque. Une ordonnance budgétaire aurait été plus prudente. Une censure serait épouvantable pour la France», analyse un autre poids lourd du camp présidentiel. →https://l.lefigaro.fr/26dz"
+    },
+    {
+      "author_name": "Agence France-Presse",
+      "published_at": "2026-12-08 17:30",
+      "text": "🇫🇷 Les nouvelles annonces gouvernementales destinées à apaiser la colère de la jeunesse, dont la création de 30.000 places dans le supérieur dès 2027, sont loin de convaincre tous les lycéens. Certains sont toujours mobilisés mardi ⤵️"
+    },
+    {
+      "author_name": "Sénat",
+      "published_at": "2026-12-08 17:31",
+      "text": "🙋‍♂️Votre commune a-t-elle perdu un ou plusieurs services de proximité ? Votre commune dispose-t-elle d’une officine de pharmacie ? D'un distributeur de billets ?\n\nPartout dans les territoires, les maires et élus locaux sont en première ligne face au recul des services de"
+    },
+    {
+      "author_name": "Jean Bexon",
+      "published_at": "2026-12-08 17:31",
+      "text": "Quentin a-t-il tué quelqu'un le 12 février ? \n\nNon. Il a défendu, au péril de sa vie, des jeunes femmes frappées et étranglées. \n\nEn tant que féministe, cela ne vous émeut pas ?\n[Cite @mariecchambel] « Deux semaines avant sa mort, l'étudiant de 23 ans (Quentin Deranque) participait à une formation aux techniques de combat avec de faux couteaux aux côtés de plusieurs militants d'Audace Lyon » - Mediapart. \n\nAlors ?"
+    },
+    {
+      "author_name": "Nicolas Dupont-Aignan",
+      "published_at": "2026-12-08 17:31",
+      "text": "TRISTE RECORD !\n32e 49.3 depuis 2017 ! La Macronie gouverne contre le peuple, sans majorité, et contourne une nouvelle fois le vote des députés ! Vivement 2027 !\n\nhttps://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html"
+    },
+    {
+      "author_name": "Yann Vallerie (Breizh-Info)",
+      "published_at": "2026-12-08 17:31",
+      "text": "[Retweet de @LionelBaland] L’interview que j’ai réalisée pour @Breizh_Info du député européen du parti patriotique portugais Chega António Tânger Corrêa :  @tangercorreamep\nhttps://www.breizh-info.com/2026/12/08/266056/immigration-au-portugal-antonio-tanger-correa-chega-je-decide-qui-jinvite-dans-ma-maison/"
+    },
+    {
+      "author_name": "TVL",
+      "published_at": "2026-12-08 17:31",
+      "text": "🇫🇷 Dimanche soir, un clandestin a été interpellé après avoir vandalisé l’église Saint-Martin de Marck, dans le Pas-de-Calais. Il a notamment jeté au sol une statue de la Vierge Marie et une croix en bois de plus d’un mètre de hauteur, avant de renverser plusieurs tables.\n\nLors de"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-07 17:25",
-      "text": "❌ \"Vos groupes seront brisés\" : Jean-Luc Mélenchon va-t-il trop loin sur la liberté de la presse ? #LesVraiesVoix\n\n🎙️ \"S'attaquer aux médias est ce qui caractérise un régime autoritaire : je ne veux pas de ça pour mon pays !\" @luc_gras\n\n📺 https://SudRadio.fr"
+      "published_at": "2026-12-08 17:31",
+      "text": "🔴 La progression de Lisnard : \"Je suis en train de déchanter\" #LesVraiesVoix\n\n🎙️ \"Aujourd'hui, on voit fleurir les mêmes méthodes qu'avec Macron : ça pue le macronisme et tout va trop vite pour lui\", Dominique, auditeur\n\n📺 https://SudRadio.fr"
+    },
+    {
+      "author_name": "Le Média en 4⃣-4⃣-2⃣",
+      "published_at": "2026-12-08 17:32",
+      "text": "OM–Nice : « Je suis désolé », dit Patrick Vallauri à la sortie du tribunal. Frédéric Braquet garde le silence \nhttps://lemediaen442.fr/om-nice-patrick-vallauri-excuses-frederic-braquet-tribunal/ \n\nÀ Marseille, Patrick Vallauri et Frédéric Braquet ont chacun accepté quatre mois de prison avec sursis après les propos racistes filmés au"
+    },
+    {
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-08 17:33",
+      "text": "L’#AFD qui vient de prendre la tête du gouvernement en Saxe-Anhalt à Magdebourg est couramment diffamée en France par l’extrême gauche et ses perroquets. Rappelons quelques faits.\n1️⃣Elle a été fondée par des libéraux/conservateurs critiques de l’Euro et de l’Union européenne"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-08 17:34",
+      "text": "Ils sont trois à se disputer le créneau d’une posture radicale, Marine Le Pen, Jean-Luc Mélenchon et David Lisnard. Les Français préféreront-ils le plus « convenable » des trois ?\n\n🖋️ LA CHRONIQUE de Sylvie Pierre-Brossolette\n➡️ https://l.lepoint.fr/l7h"
+    },
+    {
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-08 17:34",
+      "text": "[Retweet de @MartinSellner_] MASSIV\n\nDer ehemalige Thüringer CDU-Chef Mohring wird AfD-Staatssekretär\n\nMike Mohring war von 2014 bis 2020 Vorsitzender der CDU Thüringen, von 1999 bis 2024 Mitglied des Thüringer Landtags, dort von 2008 bis 2020 Vorsitzender der CDU-Landtagsfraktion.\n\nDie Brandmauer ist out,"
+    },
+    {
+      "author_name": "Valeurs actuelles",
+      "published_at": "2026-12-08 17:35",
+      "text": "📊 18% des électeurs d'Eric Zemmour choisiraient David Lisnard.\n🔗 https://l.valeursactuelles.com/nNC"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-08 17:35",
+      "text": "Justice sur le succès de la B.O. de « GTA 6 » : « C’était peut-être le pire morceau qu’on pouvait proposer pour le streaming »\n➡️ https://l.leparisien.fr/iLhq"
     },
     {
       "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-07 17:25",
-      "text": "« Il devrait démissionner de son mandat » : la pression monte sur Raphaël Arnault à l’Assemblée nationale\n➡️ https://l.leparisien.fr/Pc5u",
+      "published_at": "2026-12-08 17:36",
+      "text": "Guerre en Ukraine : « Il ne faut pas commencer à 18 ans », la Russie pense à préparer les enfants au service militaire dès 10 ans\n➡️ https://l.leparisien.fr/h1uO",
       "also_by": [
         "Le Parisien"
       ]
     },
     {
-      "author_name": "Le Point",
-      "published_at": "2026-12-07 17:26",
-      "text": "Audiovisuel public, influenceurs, accréditations : le grand oral des candidats à l’Élysée devant la presse https://l.lepoint.fr/QLH"
-    },
-    {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-07 17:27",
-      "text": "Pour le député LFI Ugo Bernalicis sur Zawa Talk, le boulot de la police, « c’est d’aider les enfants à traverser, de secourir les gens sur les plages, de renseigner les gens »… Lutter contre la délinquance et l’insécurité n’a pas l’air d’être la priorité par contre."
-    },
-    {
-      "author_name": "ThinkerView",
-      "published_at": "2026-12-07 17:27",
-      "text": "[Retweet de @le_Parisien] Le 2 avril, Morgane s’éteignait d'une embolie pulmonaire seule dans son appartement de Grenoble, après avoir supplié le Samu de l’aider. \n\nSes parents viennent de déposer une plainte pour homicide involontaire ➡️ https://l.leparisien.fr/N0Qv"
-    },
-    {
       "author_name": "CNEWS",
-      "published_at": "2026-12-07 17:27",
-      "text": "Louis de Raguenel réagit aux propos de Sébastien Lecornu sur les études supérieures : «Il faut des formations plus professionnalisantes avec des études plus courtes» dans #Punchline \n\nToute l'info est à retrouver sur https://cnews.fr"
+      "published_at": "2026-12-08 17:36",
+      "text": "Le prince Harry joue la carte de l’apaisement https://mrf.lu/2K23M"
     },
     {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-07 17:28",
-      "text": "[Retweet de @pati_marins64] The unfolding situation in Cuba\n\nThe flight of a Kit leaving the United States and dropping leaflets over Havana is deeper and more organized than many people realize. Radar readiness and sensitivity were tested, as was the Cuban response time and, above all, the population’s"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-07 17:28",
-      "text": "[Retweet de @LesPatriotes64] 🔴Bill Gates qui tremble comme jamais ! La chute de Bill Gates, c'est la chute des mondialistes ! \n\n➡️Tous les détails dans cette vidéo ⤵️\n\nBill Gates et Epstein : la vérité éclate ! La prison ! https://youtu.be/eawz2WShFq8?si=70UhToN1SF6T-F8d via @YouTube"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-07 17:28",
-      "text": "[Retweet de @LesPatriotes64] 🔴Partagez cette vidéo massivement !⤵️\n\n« L’UE tue des gens ! » : Tucker Carlson balance un énorme dossier en di... https://youtu.be/Vk7RbsmfhpE?si=JtmuUlR8Q8FYHwyQ via @YouTube"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-07 17:30",
-      "text": "🔵 Ce mardi 8 décembre dans #LaGrandeITW #Europe1 - Cnews à 8h10\n\n➡️ @LaurenceFerrari reçoit @MontbrialAvocat, avocat, président du mouvement \"Concorde\""
-    },
-    {
-      "author_name": "Ligne Droite • La matinale de RC",
-      "published_at": "2026-12-07 17:30",
-      "text": "🤜 Rêver les yeux ouverts : la peinture sacrée et poétique d’Augustin Frison-Roche\n🗣️ Gabrielle Fouquet, auditrice à l'@InstitutILIADE \nChronique complète :\n👉 https://youtu.be/_lGhFgo-byc\n🎙️ Avec @RicharddeSeze sur @radiocourtoisie"
-    },
-    {
-      "author_name": "ThinkerView",
-      "published_at": "2026-12-07 17:30",
-      "text": "\"on peut se demander — et craindre — si les préoccupations politiques d’une génération plus jeune ne se reflètent pas dans les priorités des services de renseignement.\"\n[Cite @spectator] Even before Blaise Metreweli took to the podium at the Doha Forum on Saturday, her speech had been overshadowed by Tim Shipman revealing in this magazine that, according to an 'impeccable security source', the MI6 Chief had privately spoken of being most concerned not by Russia,"
-    },
-    {
-      "author_name": "Agence France-Presse",
-      "published_at": "2026-12-07 17:30",
-      "text": "🎥🏆 Avec neuf nominations, \"L'Odyssée\", l'adaptation du poème d'Homère par Christopher Nolan, s'est imposé comme le grand favori des Golden Globes, considérés comme un tremplin vers les Oscars."
-    },
-    {
-      "author_name": "Le Figaro Culture",
-      "published_at": "2026-12-07 17:30",
-      "text": "« Un moment exceptionnel » : Berlin restitue 8 000 vestiges préhistoriques spoliés par les Nazis à la Grèce https://l.lefigaro.fr/fsvm"
-    },
-    {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-07 17:31",
-      "text": "[Retweet de @jean_bexon] INFO BV | Les enquêteurs dressent plusieurs reproches aux victimes des violences antifas du 12/02 à Lyon. \n\nNotamment d’effectuer une entrave au bon déroulement de l’enquête. \n\n- Certaines victimes auraient supprimé certaines informations de leur téléphones\n\n- Certaines victimes"
-    },
-    {
-      "author_name": "Observatoire du journalisme (Ojim)",
-      "published_at": "2026-12-07 17:31",
-      "text": "🚨Mort de Quentin Deranque : après la révélation de messages consultés par le député LFI Raphaël Arnault, un journaliste de Mediapart a contacté des militantes de @Coll_Nemesis et leur a posé des questions... destinées à les faire passer pour responsables de la mort de Quentin."
-    },
-    {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-07 17:31",
-      "text": "[Retweet de @IrisBridier] Génération du vide"
-    },
-    {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-07 17:31",
-      "text": "[Retweet de @jean_bexon] Merci @deval_eliot !"
-    },
-    {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-07 17:31",
-      "text": "[Retweet de @Europe1] Présidentielle 2027 : «Je ne vois pas David Lisnard avoir une majorité à l’Assemblée», estime Gabrielle Cluzel https://ow.ly/ryOT106KF3H"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-07 17:33",
-      "text": "❌ \"Vos groupes seront brisés\" : Jean-Luc Mélenchon va-t-il trop loin sur la liberté de la presse ? #LesVraiesVoix\n\n🎙️ \"C'est cocasse de dire ça quand on sait qu'on lui déroule le tapis rouge sur Nova et le service public\" @PhDavidMtb\n\n📺 https://SudRadio.fr"
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-08 17:36",
+      "text": "On va assister à un numéro de claquettes où d’un côté ils vont dénoncer « un budget épouvantable » et de l’autre expliquer pourquoi il faut le laisser passer…\n\nEn avant les artistes !\n[Cite @jon_delorraine] 🔴🇫🇷 Le RN dit qu'il ne votera pas la motion de censure. (Thomas Ménagé, député RN à TF1 LCI)"
     },
     {
       "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-07 17:34",
-      "text": "Saint-Nazaire-les-Eymes (38) : le restaurant Gueuleton ravagé par les flammes cinq jours après son ouverture ; son gérant affirme qu’il avait déjà été visé par une tentative d’incendie\n https://www.fdesouche.com/2026/12/07/saint-nazaire-les-eymes-38-le-restaurant-gueuleton-ravage-par-les-flammes-cinq-jours-apres-son-ouverture-son-gerant-affirme-quil-avait-deja-ete-vise-par-une-tentative-dincendie/"
+      "published_at": "2026-12-08 17:37",
+      "text": "« J'ai l'impression qu'ils cherchaient délibérément la bagarre » : Roué de coups à la gare centrale de Zurich (Suisse), il dénonce l'inaction des passants https://www.fdesouche.com/2026/12/08/jai-limpression-quils-cherchaient-deliberement-la-bagarre-roue-de-coups-a-la-gare-centrale-de-zurich-suisse-il-denonce-linaction-des-passants/"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-08 17:39",
+      "text": "L’admiration qu’il suscite auprès de la droite bourgeoise (droite qui lit le Figaro comme le disait le Général) est un cas d’école.\n\nElle préférera toujours la rente et l’argent à l’intérêt national.\n[Cite @EugenieBastie] Le mépris que suscite David Lisnard parmi une partie de l’intelligentsia est un des moteurs de son succès. Plus on le traitera de populiste plus on le rendra sympathique."
+    },
+    {
+      "author_name": "Le JDD",
+      "published_at": "2026-12-08 17:39",
+      "text": "«Changer l’eau des fleurs», «Mariage au goût d’orange», «Le Chat chapeauté»... Nos coups de cœur ciné de la semaine https://ow.ly/bqMY106KNiq"
+    },
+    {
+      "author_name": "LCP",
+      "published_at": "2026-12-08 17:41",
+      "text": "📺À 20h40 dans DébatDoc, le doc inédit « Les archives de l'ombre, les dossiers secrets d'Hitler »\n👉Suivi d'un débat \"Dans les archives russes, les derniers secrets des nazis\" présenté par @AliBaddou avec\nJean-Christophe Brisard, réalisateur du doc\n@AKozovoi, professeur"
+    },
+    {
+      "author_name": "Élysée",
+      "published_at": "2026-12-08 17:42",
+      "text": "14 nouveaux réacteurs nucléaires EPR2 pour préparer notre avenir énergétique."
     },
     {
       "author_name": "L'Express",
-      "published_at": "2026-12-07 17:34",
-      "text": "Le Premier ministre a présenté lundi une série de mesures pour répondre aux revendications lycéennes. Parmi elles, la création de 60 000 places dans l'enseignement supérieur.\n\n➡️ https://l.lexpress.fr/wtN"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-07 17:35",
-      "text": "INFO E1 - Pas-de-Calais : un homme, se présentant comme le prophète Mahomet, interpellé après avoir jeté une statue de la Vierge Marie dans une église https://ow.ly/6Ubj106KFsN"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-07 17:35",
-      "text": "Paul Amar s'exprime au sujet des revendications de Jean-Luc Mélenchon dans #Punchline : «S'il passe au  pouvoir, de nombreux Français se retrouveront au chômage technique» \n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-07 17:37",
-      "text": "«Only Murders in the Building» débarque à Londres et le gratin britannique se mêle de l’enquête\n➡️ https://l.leparisien.fr/uU7n"
-    },
-    {
-      "author_name": "ThinkerView",
-      "published_at": "2026-12-07 17:38",
-      "text": "[Retweet de @jon_delorraine] 🔴🇫🇷 FLASH - Isabelle Saporta très énervée sur LCI : \n\"Je préfères ne rien dire pour rester sur cette antenne\"\n\"La menace des journalistes, c’est quelque chose qui est bien partagé par TOUT L’ARC PRÉTENDUMENT RÉPUBLICAIN.\"\nLes autres personnes sur le plateau demandent plus de"
-    },
-    {
-      "author_name": "L'HERMYNE ⚜️",
-      "published_at": "2026-12-07 17:38",
-      "text": "[Retweet de @Bretagne2Droite] Les fous rires de #MarineLePen 😊\nIl faut dire que les autres candidats 🤡 donnent de la matière ... 😂\nTiktok : tynshlak30k"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-07 17:40",
-      "text": "Un milliard de dollars malgré les sanctions : comment l’Iran passe entre les mailles du blocus américain\n\nPar @arminarefi https://l.lepoint.fr/PzD"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-07 17:42",
-      "text": "Amiens (80) : six personnes en garde à vue après cinq épisodes de tirs en moins d’un mois dans les quartiers nord de la ville (MàJ)\nhttps://www.fdesouche.com/?p=2017663"
-    },
-    {
-      "author_name": "Jean Bexon",
-      "published_at": "2026-12-07 17:43",
-      "text": "Nouvelle règle | J'ai pas le droit de solliciter des témoignages de victimes\n[Cite @kig_ha] @jean_bexon Et le secret de l'instruction alors, ce n'est que dans un sens ?\n\nComment ça se fait que vous savez ce que pensent les \"victimes\" ? Elles se confient à vous ? \n\nJe vous rappelle qu'elles sont aussi poursuivies dans une enquête parallèle..."
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-07 17:44",
-      "text": "[Retweet de @LeFigaroTV] «Avec son mode opératoire, son idéologie, sa volonté d'intimider et de semer la peur dans la société, l'ultragauche n'est pas loin du concept de terrorisme», souligne @Eric_Delbecque dans Points de Vue."
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-07 17:44",
-      "text": "Le secrétaire général de Renaissance a reconnu ce lundi l’impasse des négociations sur une primaire du centre et de la droite en vue de 2027. →https://l.lefigaro.fr/L8zM"
-    },
-    {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-07 17:45",
-      "text": "« Quand un suspect du meurtre de Quentin Deranque dit \"faites bon dodo\", il admet que la victime est inanimée et donc en situation de détresse vitale. Raphaël Arnault avait lui-même célébré le lynchage d’un chasseur alpin sur son compte officiel. »\n@jean_bexon sur @Europe1.",
-      "also_by": [
-        "Jean Bexon"
-      ]
-    },
-    {
-      "author_name": "L'Observatoire des violences politiques",
-      "published_at": "2026-12-07 17:45",
-      "text": "👁️ Samedi à #Vannes, durant la manifestation contre le banquet du Canon français, un #antifa a été interpellé alors qu'il était cagoulé et armé d'une matraque télescopique. \n\nIl a reconnu les faits et, dans le cadre d'une reconnaissance préalable de culpabilité, il a été condamné"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-07 17:45",
-      "text": "Rachel Khan réagit aux accusations de Jean-Luc Mélenchon portant sur le nazisme dans #Punchline : «Il est dangereux, car il parle comme un gourou qui insuffle la terreur au sein de notre société»\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-07 17:45",
-      "text": "Victime d’une embolie pulmonaire en avril dernier, cette Grenobloise de 28 ans n’avait pas été prise au sérieux par l’opérateur, qui a cru à une crise d’angoisse. Ses parents veulent des réponses.\n\nPar @erwanseznec\n➡️ https://l.lepoint.fr/Pz9"
+      "published_at": "2026-12-08 17:42",
+      "text": "Le trentenaire, qui prône une politique radicalement anti-immigration, a été élu ce mardi ministre-président de Saxe-Anhalt, une région de l'est de l'Allemagne. Il devient ainsi le premier...\n\n➡️ https://l.lexpress.fr/dFI"
     },
     {
       "author_name": "Hexagone - La France en chiffres",
-      "published_at": "2026-12-07 17:46",
-      "text": "🔴 ALERTE INFO : La France est le SEUL pays de l'UE dont le PIB a reculé sur 12 mois. \n\nEurostat vient de publier un classement montrant que la France a la pire évolution de PIB de toute l'Union Européenne.",
-      "also_by": [
-        "Bouli ☃️"
-      ]
+      "published_at": "2026-12-08 17:43",
+      "text": "[Retweet de @Hexagone_org] 🔴 ALERTE INFO : La France est le SEUL pays de l'UE dont le PIB a reculé sur 12 mois. \n\nEurostat vient de publier un classement montrant que la France a la pire évolution de PIB de toute l'Union Européenne."
     },
     {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-07 17:47",
-      "text": "Sur le terrain, l'insécurité représente un obstacle majeur pour les équipes médicales ➡️ https://mrf.lu/2nH2l"
+      "author_name": "Le Point",
+      "published_at": "2026-12-08 17:43",
+      "text": "Indexation des retraites mais baisse de l’abattement : 6 millions de foyers pénalisés https://l.lepoint.fr/l71"
     },
     {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-07 17:47",
-      "text": "Lâchés par la gauche, les ouvriers votent aujourd’hui majoritairement pour le RN | Par Marie Delarue\nNi PS, ni PC, ni LFI… Les ouvriers ont choisi leur camp. \n \nhttps://www.bvoltaire.fr/laches-par-la-gauche-les-ouvriers-votent-aujourdhui-majoritairement-pour-le-rn/"
+      "author_name": "Louis de Bourbon",
+      "published_at": "2026-12-08 17:43",
+      "text": "Hier, à Paris, j’ai présidé la remise des prix de la Fondation de la Maison de Bourbon. \n\nFélicitations aux deux historiens lauréats pour ces travaux d'une rare qualité, qui contribuent à la présence et à l'actualité de la mémoire royale !\n[Cite @Maison_Bourbon] https://x.com/i/article/2130333902908633089"
     },
     {
-      "author_name": "Observatoire de l'immigration et de la démographie",
-      "published_at": "2026-12-07 17:47",
-      "text": "🇨🇭 Immigration en Suisse\n\nUne approche très différente de la France :\n\n1️⃣ Plus d'étrangers sur le territoire, mais plus européens\n\n2️⃣ Priorité au marché national du travail\n\n3️⃣ Des conditions drastiques d'acquisition de la nationalité"
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-08 17:43",
+      "text": "[Retweet de @InstitutILIADE] 🐻Une statuette en or représentant un ours vient d'être mise au jour dans un kourgane d'Almaty, au Kazakhstan. Datée des IVe-IIIe siècles avant notre ère, elle appartenait vraisemblablement à une coiffe cérémonielle saka. Unique en son genre sur le territoire kazakh, cette pièce"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-07 17:48",
-      "text": "Ce village italien pris d’assaut depuis la découverte d’une fresque du dictateur Mussolini\n➡️ https://l.leparisien.fr/EJPV"
+      "published_at": "2026-12-08 17:44",
+      "text": "Les récentes observations du ciel, aidées des derniers outils technologiques, interrogent les fondements de notre vision du cosmos\n\nFaudra-t-il bientôt dépasser la théorie de la relativité générale, décrite il y a plus d’un siècle par Albert Einstein ?\n➡️ https://l.leparisien.fr/MPYE"
     },
     {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-07 17:49",
-      "text": "[Retweet de @KhanNRachel] Eli Sharabi. Rescapé des tunnels de Gaza. 491 jours otage du Hamas. Sa femme et ses deux filles assassinées.\n\nHier à Paris, il a dit l’innommable. Et, face à la haine du Juif qui nous met une cible dans le dos, ses mots nous donnent de la force.\n\nLes révisionnistes n’effaceront"
+      "author_name": "Tocsin",
+      "published_at": "2026-12-08 17:44",
+      "text": "🔔🔔 DEMANDEZ LE PROGRAMME 🔔🔔\n\nDemain matin dès 7H30, retrouvez Clémence @Houdiakova et toute son équipe pour une matinale sans concession sur l’actualité !\n\n🔗 https://www.youtube.com/watch?v=s29t8_VbEeE\n\nAu menu :\n\n🚀 Vingt ans accro au crack : il est devenu aventurier !\n🔸 Antoine Pihen  \nChef"
     },
+    {
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-08 17:45",
+      "text": "[Retweet de @F_Desouche] BFMTV : Sarah Knafo face à quatre journalistes, puis à Jérôme Guedj — Revivez l’intégralité de l’émission (VIDÉO)\n https://www.fdesouche.com/2026/12/08/bfmtv-sarah-knafo-jerome-guedj-integralite-emission-7-decembre-2026/"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-08 17:45",
+      "text": "🎄 Thomas Séraphine répond aux polémiques sur les crèches de Noël : \"J'essaie de sauver Noël\" @cecile2menibus #LesVraiesVoix\n\n🎙️ \"Les Rois mages font de la redistribution en plus d'être les symboles de la diversité : ce sont les camarades mages\"\n\n📺 https://SudRadio.fr"
+    },
+    {
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-12-08 17:45",
+      "text": "🔴 RAPPEL"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-08 17:45",
+      "text": "[Retweet de @LesPatriotes_06] 🇨🇵🕊️ J- 4🕊️🇨🇵\n\nL’événement sera à portée nationale et internationale !\n\nLe grand rassemblement pour la PAIX\nce samedi 12 décembre \n15h Champ-de-Mars - place Jacques Rueff organisé par @_LesPatriotes avec les interventions notamment de :\n\n- Philippe de Villiers\n- Jean-Frédéric"
+    },
+    {
+      "author_name": "Le Figaro Culture",
+      "published_at": "2026-12-08 17:45",
+      "text": "La veste de Michael Jackson, portée dans le clip de Thriller, vendue à un montant record de 13,3 millions de dollars. →https://l.lefigaro.fr/VQ21"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-08 17:46",
+      "text": "[Retweet de @62PATRIOTES] Florian Philippot réclame des comptes à l’Elysée :\n-« IL FAUT QU’ILS ASSUMENT LEURS RESPONSABILITÉS DEVANT LE PEUPLE FRANÇAIS » !\n\nTéléchargez le projet présidentiel de Florian PHILIPPOT en PDF : https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-08 17:47",
+      "text": "Puget-sur-Argens : l’hommage de la mairie RN aux Français d’Algérie révulse les gauchistes | Par Arnaud Florac\nLe maire, G. Decard, a rendu hommage aux « Français d’Algérie » : rapatriés d’Algérie, harkis et autres pieds-noirs. \n \nhttps://www.bvoltaire.fr/puget-sur-argens-lhommage-de-la-mairie-rn-aux-francais-dalgerie-revulse-les-gauchistes/"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-08 17:49",
+      "text": "[Retweet de @BVoltaire] « S’il y a perte, ce n’est pas la faute des jeunes mais de ceux qui ne leur ont pas transmis. Il n’y a plus de peuple, de nation, de famille, de Dieu. Ne reste qu’une personne déracinée. »\nAlexandre Havard répondait aux questions d’@IrisBridier ⤵️\nhttps://www.bvoltaire.fr/linvite-on-sest-habitue-a-la-mediocrite-il-nous-faut-redecouvrir-le-gout-de-la-grandeur/"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-08 17:49",
+      "text": "La Nasa dévoile les premières images spectaculaires de son nouveau télescope spatial Roman https://ow.ly/v077106KNjB"
+    },
+    {
+      "author_name": "Jean Bexon",
+      "published_at": "2026-12-08 17:49",
+      "text": "[Retweet de @jean_bexon] Certains proches ont été auditionnés dans le cadre d'une enquête de personnalité sur Quentin. \n\nLes questions posées : \n\n- Quentin avait-il un côté SOMBRE ? \n- Quels étaient les opinions politiques de Quentin ? \n- Avait-il un.e petit.e ami.e ? \n\nUne enquête d'environnement de la"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-08 17:49",
+      "text": "[Retweet de @LesPatriotes78] Affichage aujourd'hui à Rambouillet"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-08 17:50",
+      "text": "Blois (41) : cinq ans de travaux et plus de 300 mécènes pour restaurer la plus ancienne église de la ville, construite dès le XIIe siècle\n https://www.fdesouche.com/2026/12/08/blois-eglise-saint-nicolas-saint-laumer-restauration-300-mecenes/"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-08 17:50",
+      "text": "[Retweet de @vetopatriote] Florian Philippot réclame des comptes à l’Elysée :\n-« IL FAUT QU’ILS ASSUMENT LEURS RESPONSABILITÉS DEVANT LE PEUPLE FRANÇAIS » !\n\nvia @FrancoisDESCAM7"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-08 17:50",
+      "text": "[Retweet de @MailletLucien] #Bruxelles  identifie 204 produits stratégiques pour lesquels l’#UE dépend d’un seul fournisseur.\nDans plus de 50 % des cas, c'est la #Chine.\n(cs.https://www.reuters.com/world/china/eu-plans-curb-reliance-china-critical-supplies-2026-12-08/)\nLe problème ce n'est pas d'avoir 1 seul fournisseur mais de n'avoir rien à lui vendre en échange !\n#Frexit"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-08 17:50",
+      "text": "[Retweet de @LesPatriotes64] Magnifique « opération colombe » !✨🕊️🌿\nNe jamais baisser les bras. Ne jamais renoncer. Tant que le courage nous anime, l’espoir demeure."
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-08 17:50",
+      "text": "[Retweet de @FrancoisDESCAM7] ⚠️Hausse du coût du logement : Pour les Français qui travaillent et n’arrivent plus à se loger, ce que propose Florian Philippot.\n\n[Florian Philippot était l’invité d’Igloo On Air pour l’Emission spéciale présidentielle 2027: https://youtu.be/-s3LwBKFeCQ]"
+    },
+    {
+      "author_name": "Tatiana Ventôse 🇫🇷🏹✨",
+      "published_at": "2026-12-08 17:50",
+      "text": "NOUVELLE VIDEO\nls traitent tout le monde de naz!s pour justifier la violence et les agressions…\nToujours prêts à servir le pouvoir en place, entre farce grotesque et dérive totalitaire, mesdames et messieurs : les gauchistes !\nhttps://youtu.be/0PfFtBD8FXQ?si=uy-gdoC4H4mXjoZd"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-08 17:50",
+      "text": "[Retweet de @vetopatriote] 🫵C’EST ÇÀ L'UNION EUROPÉENNE🇪🇺 ! \n - « Ce truc, il faut non seulement en sortir, \nil faut le détruire définitivement !\nEt que les nations libres et les peuples revivent ! »\n\nVia @FrancoisDESCAM7"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-08 17:51",
+      "text": "[Retweet de @62PATRIOTES] 💣Lisnard, Le Pen, Mélenchon : les masques tombent ! \nUn événement change tout et donne raison aux souverainistes que nous sommes !\n\n [⚠️VIDEO INTRODUCTIVE ➡️REGARDEZ LA VIDÉO COMPLÈTE sur https://youtu.be/iUqVdBgpoxA]"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-08 17:51",
+      "text": "[Retweet de @LesPatriotes92] Le RN arrange Macron."
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-08 17:51",
+      "text": "[Retweet de @FrancoisDESCAM7] 🫵Mesdames et Messieurs les député(e)s, il ne suffit pas de jouer votre comédie en quittant l'hémicycle ! \nPersonne n'y croit et c'est totalement improductif !\n😠LE PEUPLE VEUT que vous votiez la MOTION DE CENSURE !"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-08 17:51",
+      "text": "[Retweet de @FrancoisDESCAM7] 🟠Le BEAU dans l’URBANISME : qui doit avoir le dernier mot ?\n\n[Florian Philippot était l’invité d’Igloo On Air pour l’Emission spéciale présidentielle 2027: https://youtu.be/-s3LwBKFeCQ]"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-08 17:51",
+      "text": "[Retweet de @FrancoisDESCAM7] 🫵Hors de question de laisser les petites baronnies (par clientélisme ou délires idéologiques) décider pour les Français !\n\n[Florian Philippot était l’invité d’Igloo On Air pour l’Emission spéciale présidentielle 2027: https://youtu.be/-s3LwBKFeCQ]"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-08 17:51",
+      "text": "[Retweet de @FrancoisDESCAM7] 🟠Le rôle des départements et pourquoi faut-il supprimer l’intercommunalité ?\n\n[Florian Philippot était l’invité d’Igloo On Air pour l’Emission spéciale présidentielle 2027: https://youtu.be/-s3LwBKFeCQ]"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-08 17:52",
+      "text": "[Retweet de @FrancoisDESCAM7] 💡Les PROJETS de Florian PHILIPPOT pour les MAIRES et leur COMMUNE👇\n\n[Florian Philippot était l’invité d’Igloo On Air pour l’Emission spéciale présidentielle 2027: https://youtu.be/-s3LwBKFeCQ]"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-08 17:52",
+      "text": "[Retweet de @FrancoisDESCAM7] 🤔Marine Le Pen alignée avec le gouvernement Italien et le gouvernement Espagnol ?\n🧐Pourquoi c’est totalement faux et pourquoi ça n’aurait de toute façon aucun sens \n👇La preuve par les faits  ¯\\_(ツ)_/¯ \n\n [EXTRAIT VIDEO ➡️REGARDEZ LA VIDÉO COMPLÈTE sur https://youtu.be/iUqVdBgpoxA]"
+    },
+    {
+      "author_name": "TVL",
+      "published_at": "2026-12-08 17:52",
+      "text": "[Retweet de @LionelBaland] Mon passage dans le JT de TV Libertés, dans un sujet de Nicolas de Lamberterie, à propos de l'élection d'Ulrich Siegmund de l'AfD au poste de ministre-président de Saxe-Anhalt : @tvlofficiel \n\nhttps://youtu.be/UzQFtCo6SuE?t=133"
+    },
+    {
+      "author_name": "Frontières",
+      "published_at": "2026-12-08 17:52",
+      "text": "🚨 ALERTE - En Espagne, plus de 750 000€ de dépenses publiques ont été déboursées en deux mois pour transférer des clandestins depuis El Hierro et Tenerife. (La Bandera)"
+    }
+  ],
+  "context": [
     {
       "author_name": "Daniel Conversano ⏩ e/acc 🚀",
       "published_at": "2026-12-07 17:53",
@@ -6658,6 +6793,11 @@
       "author_name": "Le Parisien",
       "published_at": "2026-12-07 18:45",
       "text": "Sexe omniprésent, haine des victimes, inceste… Dans le journal intime d’un curé jugé pour agressions sexuelles\n➡️ https://l.leparisien.fr/DjvR"
+    },
+    {
+      "author_name": "Bouli ☃️",
+      "published_at": "2026-12-07 18:47",
+      "text": "[Retweet de @Hexagone_org] 🔴 ALERTE INFO : La France est le SEUL pays de l'UE dont le PIB a reculé sur 12 mois. \n\nEurostat vient de publier un classement montrant que la France a la pire évolution de PIB de toute l'Union Européenne."
     },
     {
       "author_name": "EuroLibertés",
@@ -8413,6 +8553,11 @@
       "text": "Champion, mon frère.\n[Cite @spectatorindex] Projected GDP growth in OECD countries, 2027.\n\n🇮🇱 Israel: 5.9%\n🇮🇪 Ireland: 4.4%\n🇹🇷 Turkey: 3.5%\n🇨🇷 Costa Rica: 3.2%\n🇰🇷 South Korea: 3.1%\n🇵🇱 Poland: 2.8%\n🇪🇪 Estonia: 2.5%\n🇳🇿 New Zealand: 2.5%\n🇺🇸 United States: 2.4%\n🇨🇱 Chile: 2.3%\n🇱🇹 Lithuania: 2.3%\n🇸🇮 Slovenia: 2.3%\n🇸🇪 Sweden:"
     },
     {
+      "author_name": "Observatoire de l'immigration et de la démographie",
+      "published_at": "2026-12-07 22:59",
+      "text": "[Retweet de @ObservatoireID] 🇨🇭 Immigration en Suisse\n\nUne approche très différente de la France :\n\n1️⃣ Plus d'étrangers sur le territoire, mais plus européens\n\n2️⃣ Priorité au marché national du travail\n\n3️⃣ Des conditions drastiques d'acquisition de la nationalité"
+    },
+    {
       "author_name": "Le Figaro",
       "published_at": "2026-12-07 23:00",
       "text": "En inaugurant, lundi, crèches et sapins de Noël installés au Vatican, le pape a rappelé l’enjeu de cette tradition à «préserver» pour la foi et la culture chrétienne. →https://l.lefigaro.fr/74jH"
@@ -8791,6 +8936,11 @@
       "author_name": "Le Figaro",
       "published_at": "2026-12-08 01:15",
       "text": "[Retweet de @VDuponchelle] VITRAUX DE NOTRE-DAME  par   Claire Tabouret,  le débat continue @Figaro_Culture @Le_Figaro https://video.lefigaro.fr/figarotv/emission/e-macron-inaugure-les-nouveaux-vitraux-de-la-cathedrale-notre-dame-20261207"
+    },
+    {
+      "author_name": "Jean Bexon",
+      "published_at": "2026-12-08 01:18",
+      "text": "[Retweet de @BVoltaire] « Quand un suspect du meurtre de Quentin Deranque dit \"faites bon dodo\", il admet que la victime est inanimée et donc en situation de détresse vitale. Raphaël Arnault avait lui-même célébré le lynchage d’un chasseur alpin sur son compte officiel. »\n@jean_bexon sur @Europe1."
     },
     {
       "author_name": "Médias-Presse-Info",
