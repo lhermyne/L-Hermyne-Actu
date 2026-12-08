@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-08 02:47",
-  "period": "du 2026-12-07 02:47 au 2026-12-08 02:47",
-  "new_period": "du 2026-12-07 20:00 au 2026-12-08 02:47",
-  "context_period": "du 2026-12-07 02:47 au 2026-12-07 20:00",
+  "generated_at": "2026-12-08 03:17",
+  "period": "du 2026-12-07 03:17 au 2026-12-08 03:17",
+  "new_period": "du 2026-12-07 20:00 au 2026-12-08 03:17",
+  "context_period": "du 2026-12-07 03:17 au 2026-12-07 20:00",
   "coverage_complete": false,
-  "new_count": 306,
+  "new_count": 308,
   "context_count": 1383,
-  "duplicates_merged": 96,
+  "duplicates_merged": 98,
   "empty_removed": 8,
   "new": [
     {
@@ -1093,7 +1093,10 @@
     {
       "author_name": "Identité Libertés",
       "published_at": "2026-12-07 22:39",
-      "text": "Quel meilleur lieu que Rome, cœur de la civilisation européenne, pour lancer cette révolution ?"
+      "text": "Quel meilleur lieu que Rome, cœur de la civilisation européenne, pour lancer cette révolution ?",
+      "also_by": [
+        "Marion Maréchal"
+      ]
     },
     {
       "author_name": "Le Parisien",
@@ -1581,7 +1584,20 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-08 02:46",
-      "text": "En Belgique, l’incroyable évasion d’une détenue, qui a quitté la prison après avoir enfilé les vêtements de sa fille en visite\n➡️ https://l.leparisien.fr/fqib"
+      "text": "En Belgique, l’incroyable évasion d’une détenue, qui a quitté la prison après avoir enfilé les vêtements de sa fille en visite\n➡️ https://l.leparisien.fr/fqib",
+      "also_by": [
+        "Le Parisien"
+      ]
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-08 03:00",
+      "text": "Miss France 2027 : faites le test de culture générale des candidates\n➡️ https://l.lepoint.fr/gpx"
+    },
+    {
+      "author_name": "Alain Weber",
+      "published_at": "2026-12-08 03:16",
+      "text": "La GPA \"altruiste\" : mais de qui se fout-on ?\n\nJe savais qu’ils finiraient par remettre cette abomination sur le tapis. Voilà qu’une partie du Comité consultatif national d’éthique entrouvre la porte à une GPA dite \"altruiste\".\n\nEn 2017, puis lors de la révision bioéthique de"
     }
   ],
   "context": [
