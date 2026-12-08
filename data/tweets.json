@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-08T01:17:17.134Z",
+  "updated_at": "2026-12-08T01:47:23.652Z",
   "window_hours": 24,
-  "window_start": "2026-12-07T01:17:17.134Z",
+  "window_start": "2026-12-07T01:47:23.652Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -13,8 +13,34 @@
       "minutes": 2
     }
   ],
-  "count": 1795,
+  "count": 1793,
   "tweets": [
+    {
+      "id": "2130116804362277264",
+      "created_at": "2026-12-08T01:46:36.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "En Belgique, l’incroyable évasion d’une détenue, qui a quitté la prison après avoir enfilé les vêtements de sa fille en visite\n➡️ https://l.leparisien.fr/fqib",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2130116804362277264"
+    },
+    {
+      "id": "2130109615543353502",
+      "created_at": "2026-12-08T01:18:02.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Hypertension, diabète… Les effets délétères des colorants dans les boissons et aliments pointés du doigt par deux études\n➡️ https://l.leparisien.fr/iLh5",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2130109615543353502"
+    },
     {
       "id": "2130108989744541768",
       "created_at": "2026-12-08T01:15:33.000Z",
@@ -23297,58 +23323,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/leparisien_pol/status/2129771774695141691"
-    },
-    {
-      "id": "2129754435530461672",
-      "created_at": "2026-12-07T01:46:41.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "« Ça sent le sarrasin » : un membre de l’OGC Nice arrêté lors du match à Marseille après des propos qui choquent le foot français\n➡️ https://l.leparisien.fr/OsDa",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2129754435530461672"
-    },
-    {
-      "id": "2129753722708533737",
-      "created_at": "2026-12-07T01:43:51.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "Sondage présidentielle 2027 : Lisnard talonne Mélenchon, Glucksmann en embuscade, les enseignements d’une nouvelle étude d’opinion https://l.leparisien.fr/YiT4",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2129753722708533737"
-    },
-    {
-      "id": "2129750436152561786",
-      "created_at": "2026-12-07T01:30:47.000Z",
-      "author": "Valeurs",
-      "author_name": "Valeurs actuelles",
-      "type": "tweet",
-      "text": "🗞️ Introduction en Bourse ratée d'Anthropic, dette cachée des géants du cloud, chute des valeurs technologiques : les signaux d'une bulle de l'IA se multiplient. Le secteur enregistre pourtant des revenus stratosphériques. https://l.valeursactuelles.com/4PP",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Valeurs/status/2129750436152561786"
-    },
-    {
-      "id": "2129747632398422288",
-      "created_at": "2026-12-07T01:19:39.000Z",
-      "author": "jon_delorraine",
-      "author_name": "Jon De Lorraine",
-      "type": "quote",
-      "text": "Ce compte de merde se fait passer pour @BonneDroite.\nCe compte macroniste dégage",
-      "retweeted_author": null,
-      "quoted_author": "UneBonneDroite_",
-      "quoted_text": "@jon_delorraine Les influenceurs \"de droite\" célèbre les scores de Mélanchon maintenant\n\nQuelle honte",
-      "lang": "fr",
-      "url": "https://x.com/jon_delorraine/status/2129747632398422288"
     }
   ]
 }
