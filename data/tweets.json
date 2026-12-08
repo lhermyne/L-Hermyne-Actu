@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-07T23:46:31.329Z",
+  "updated_at": "2026-12-08T00:00:15.702Z",
   "window_hours": 24,
-  "window_start": "2026-12-06T23:46:31.329Z",
+  "window_start": "2026-12-07T00:00:15.702Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -13,8 +13,21 @@
       "minutes": 2
     }
   ],
-  "count": 1780,
+  "count": 1779,
   "tweets": [
+    {
+      "id": "2130089776027951248",
+      "created_at": "2026-12-07T23:59:12.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "« Rendre l’enfance à nouveau possible » : au Royaume-Uni, les moins de 16 ans privés de réseaux sociaux dès mai 2027\n➡️ https://l.leparisien.fr/2l4A",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2130089776027951248"
+    },
     {
       "id": "2130086221527261567",
       "created_at": "2026-12-07T23:45:04.000Z",
@@ -23128,32 +23141,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2129733696223936729"
-    },
-    {
-      "id": "2129724971387613261",
-      "created_at": "2026-12-06T23:49:36.000Z",
-      "author": "jon_delorraine",
-      "author_name": "Jon De Lorraine",
-      "type": "tweet",
-      "text": "Allez dire que j’ai tort maintenant que Marc Vanguard confirme avec une infographie.\nSes soutiens, c’est donc bien la revanche des macronistes.",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/jon_delorraine/status/2129724971387613261"
-    },
-    {
-      "id": "2129724605522915827",
-      "created_at": "2026-12-06T23:48:08.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "Un « go fast » dans les Caraïbes : une frappe de l’armée américaine tue deux narcotrafiquants présumés sur un bateau\n➡️ https://l.leparisien.fr/quLC",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2129724605522915827"
     }
   ]
 }
