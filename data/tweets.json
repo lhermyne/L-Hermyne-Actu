@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-09T03:57:30.657Z",
+  "updated_at": "2026-12-09T04:27:36.612Z",
   "window_hours": 24,
-  "window_start": "2026-12-08T03:57:30.657Z",
+  "window_start": "2026-12-08T04:27:36.612Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -20,6 +20,45 @@
   ],
   "count": 1977,
   "tweets": [
+    {
+      "id": "2130519683702915516",
+      "created_at": "2026-12-09T04:27:30.000Z",
+      "author": "LeJDNews",
+      "author_name": "JDNews",
+      "type": "tweet",
+      "text": "Robert Ménard, trait d'union des droites https://ow.ly/RAoP106KQFL",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/LeJDNews/status/2130519683702915516"
+    },
+    {
+      "id": "2130515411976200635",
+      "created_at": "2026-12-09T04:10:31.000Z",
+      "author": "NiONiPardon",
+      "author_name": "Ni Oubli Ni Pardon",
+      "type": "tweet",
+      "text": "04/2021 Vaccination contre la Covid-19 : le record de France a été battu à Nice avec plus de 5 300 personnes au rendez-vous en un jour et en un même lieu. « Il en faut peu pour être heureux… »\n\nhttps://www.nicematin.com/societe/technologie/vaccination-contre-la-covid-19-le-record-de-france-a-ete-battu-a-nice-avec-plus-de-5-300-personnes-au-rendez-vous-668248",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/NiONiPardon/status/2130515411976200635"
+    },
+    {
+      "id": "2130513737501315517",
+      "created_at": "2026-12-09T04:03:52.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "« On n’avait pas fait un tel programme depuis les années 1970 » : Emmanuel Macron va donner le coup d’envoi du nouveau programme nucléaire en France https://l.leparisien.fr/7WIe",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2130513737501315517"
+    },
     {
       "id": "2130508534039421278",
       "created_at": "2026-12-09T03:43:12.000Z",
@@ -25681,45 +25720,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/SudRadio/status/2130157443460071890"
-    },
-    {
-      "id": "2130157128203555306",
-      "created_at": "2026-12-08T04:26:50.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "À New York, filmé en train de frapper une fillette d’un an dans un centre commercial, l’homme était déjà poursuivi pour deux autres agressions\n➡️ https://l.leparisien.fr/RbZe",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2130157128203555306"
-    },
-    {
-      "id": "2130155489795445235",
-      "created_at": "2026-12-08T04:20:19.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "À New York, filmé en train de frapper une fillette d’un an dans un centre commercial, l’homme était déjà poursuivi pour deux autres agressions\n➡️ https://l.leparisien.fr/ZktY",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2130155489795445235"
-    },
-    {
-      "id": "2130152971237310966",
-      "created_at": "2026-12-08T04:10:19.000Z",
-      "author": "NiONiPardon",
-      "author_name": "Ni Oubli Ni Pardon",
-      "type": "tweet",
-      "text": "09/2021 Philippe Herlin, économiste : « Lundi dernier j’étais testé positif au Covid, avec fièvre et douleurs. En trois jours j’étais guéri avec l’Ivermectine et l’Azithromycine. \n\n➡️ Je peux donc témoigner de l’efficacité réelle de ce traitement, et du caractère criminel du",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/NiONiPardon/status/2130152971237310966"
     }
   ]
 }

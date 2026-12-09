@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-09 04:57",
-  "period": "du 2026-12-08 04:57 au 2026-12-09 04:57",
-  "new_period": "du 2026-12-08 20:00 au 2026-12-09 04:57",
-  "context_period": "du 2026-12-08 04:57 au 2026-12-08 20:00",
+  "generated_at": "2026-12-09 05:27",
+  "period": "du 2026-12-08 05:27 au 2026-12-09 05:27",
+  "new_period": "du 2026-12-08 20:00 au 2026-12-09 05:27",
+  "context_period": "du 2026-12-08 05:27 au 2026-12-08 20:00",
   "coverage_complete": false,
-  "new_count": 283,
-  "context_count": 1566,
-  "duplicates_merged": 116,
+  "new_count": 286,
+  "context_count": 1564,
+  "duplicates_merged": 115,
   "empty_removed": 12,
   "new": [
     {
@@ -1473,22 +1473,24 @@
       "also_by": [
         "Le Parisien"
       ]
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-08 05:10",
-      "text": "09/2021 Philippe Herlin, économiste : « Lundi dernier j’étais testé positif au Covid, avec fièvre et douleurs. En trois jours j’étais guéri avec l’Ivermectine et l’Azithromycine. \n\n➡️ Je peux donc témoigner de l’efficacité réelle de ce traitement, et du caractère criminel du"
     },
     {
       "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-08 05:20",
-      "text": "À New York, filmé en train de frapper une fillette d’un an dans un centre commercial, l’homme était déjà poursuivi pour deux autres agressions\n➡️ https://l.leparisien.fr/ZktY",
-      "also_by": [
-        "Le Parisien"
-      ]
+      "published_at": "2026-12-09 05:03",
+      "text": "« On n’avait pas fait un tel programme depuis les années 1970 » : Emmanuel Macron va donner le coup d’envoi du nouveau programme nucléaire en France https://l.leparisien.fr/7WIe"
     },
+    {
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-12-09 05:10",
+      "text": "04/2021 Vaccination contre la Covid-19 : le record de France a été battu à Nice avec plus de 5 300 personnes au rendez-vous en un jour et en un même lieu. « Il en faut peu pour être heureux… »\n\nhttps://www.nicematin.com/societe/technologie/vaccination-contre-la-covid-19-le-record-de-france-a-ete-battu-a-nice-avec-plus-de-5-300-personnes-au-rendez-vous-668248"
+    },
+    {
+      "author_name": "JDNews",
+      "published_at": "2026-12-09 05:27",
+      "text": "Robert Ménard, trait d'union des droites https://ow.ly/RAoP106KQFL"
+    }
+  ],
+  "context": [
     {
       "author_name": "Sud Radio",
       "published_at": "2026-12-08 05:28",
