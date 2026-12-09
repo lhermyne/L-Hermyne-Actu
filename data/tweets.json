@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-09T01:26:36.780Z",
+  "updated_at": "2026-12-09T01:57:03.577Z",
   "window_hours": 24,
-  "window_start": "2026-12-08T01:26:36.780Z",
+  "window_start": "2026-12-08T01:57:03.577Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -20,6 +20,32 @@
   ],
   "count": 1977,
   "tweets": [
+    {
+      "id": "2130481113311371274",
+      "created_at": "2026-12-09T01:54:14.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« Quel message adresse-t-on ? »\n\nAccusé de violences conjugales, le streamer Fugu s’est vu proposer une procédure de « composition pénale » par le parquet de Créteil. Une alternative aux poursuites qui suscite la colère de la jeune femme\n\n➡️ https://l.leparisien.fr/2l4I",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2130481113311371274"
+    },
+    {
+      "id": "2130478000428732671",
+      "created_at": "2026-12-09T01:41:52.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "Présidentielle 2027 : pour Gabriel Attal et Bruno Retailleau, les temps sont durs https://l.leparisien.fr/TEV0",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2130478000428732671"
+    },
     {
       "id": "2130473564344381859",
       "created_at": "2026-12-09T01:24:14.000Z",
@@ -25694,32 +25720,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/LePoint/status/2130120283579457584"
-    },
-    {
-      "id": "2130117120780644653",
-      "created_at": "2026-12-08T01:47:51.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "En Belgique, l’incroyable évasion d’une détenue, qui a quitté la prison après avoir enfilé les vêtements de sa fille en visite\n➡️ https://l.leparisien.fr/ew82",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2130117120780644653"
-    },
-    {
-      "id": "2130116804362277264",
-      "created_at": "2026-12-08T01:46:36.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "En Belgique, l’incroyable évasion d’une détenue, qui a quitté la prison après avoir enfilé les vêtements de sa fille en visite\n➡️ https://l.leparisien.fr/fqib",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2130116804362277264"
     }
   ]
 }

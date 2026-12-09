@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-09 02:26",
-  "period": "du 2026-12-08 02:26 au 2026-12-09 02:26",
-  "new_period": "du 2026-12-08 20:00 au 2026-12-09 02:26",
-  "context_period": "du 2026-12-08 02:26 au 2026-12-08 20:00",
+  "generated_at": "2026-12-09 02:57",
+  "period": "du 2026-12-08 02:57 au 2026-12-09 02:57",
+  "new_period": "du 2026-12-08 20:00 au 2026-12-09 02:57",
+  "context_period": "du 2026-12-08 02:57 au 2026-12-08 20:00",
   "coverage_complete": false,
   "new_count": 278,
-  "context_count": 1571,
-  "duplicates_merged": 116,
+  "context_count": 1570,
+  "duplicates_merged": 117,
   "empty_removed": 12,
   "new": [
     {
@@ -1445,14 +1445,6 @@
     }
   ],
   "context": [
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-08 02:46",
-      "text": "En Belgique, l’incroyable évasion d’une détenue, qui a quitté la prison après avoir enfilé les vêtements de sa fille en visite\n➡️ https://l.leparisien.fr/fqib",
-      "also_by": [
-        "Le Parisien"
-      ]
-    },
     {
       "author_name": "Le Point",
       "published_at": "2026-12-08 03:00",
