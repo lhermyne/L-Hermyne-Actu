@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-09T02:57:17.947Z",
+  "updated_at": "2026-12-09T03:27:24.000Z",
   "window_hours": 24,
-  "window_start": "2026-12-08T02:57:17.947Z",
+  "window_start": "2026-12-08T03:27:24.000Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -18,8 +18,21 @@
       "minutes": 0
     }
   ],
-  "count": 1978,
+  "count": 1977,
   "tweets": [
+    {
+      "id": "2130497686486827284",
+      "created_at": "2026-12-09T03:00:05.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Les mystérieux atterrissages d’un avion gouvernemental américain à Moscou en trois jours\n➡️ https://l.leparisien.fr/8mbc",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2130497686486827284"
+    },
     {
       "id": "2130495103873831288",
       "created_at": "2026-12-09T02:49:50.000Z",
@@ -25707,32 +25720,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2130146336855179389"
-    },
-    {
-      "id": "2130139808504713258",
-      "created_at": "2026-12-08T03:18:01.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "Présidentielle 2027 : Glucksmann se défend de mettre Mélenchon et Le Pen « sur un pied d’égalité » https://l.leparisien.fr/uU7R",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2130139808504713258"
-    },
-    {
-      "id": "2130136999453450663",
-      "created_at": "2026-12-08T03:06:51.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "« Il se voyait jet-setteur à succès » : aux États-Unis, la folle histoire de cet ex-steward, déguisé en pilote, qui a pris 245 vols gratuits en quatre ans\n➡️ https://l.leparisien.fr/5vrW",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2130136999453450663"
     }
   ]
 }
