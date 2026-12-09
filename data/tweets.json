@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-09T03:27:24.000Z",
+  "updated_at": "2026-12-09T03:57:30.657Z",
   "window_hours": 24,
-  "window_start": "2026-12-08T03:27:24.000Z",
+  "window_start": "2026-12-08T03:57:30.657Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -20,6 +20,32 @@
   ],
   "count": 1977,
   "tweets": [
+    {
+      "id": "2130508534039421278",
+      "created_at": "2026-12-09T03:43:12.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« Exiger justice » : New York, traumatisée par la violence dans son métro, y déploie davantage de policiers\n➡️ https://l.leparisien.fr/04mB",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2130508534039421278"
+    },
+    {
+      "id": "2130508170330030467",
+      "created_at": "2026-12-09T03:41:45.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "« Exiger justice » : New York, traumatisée par la violence dans son métro, y déploie davantage de policiers\n➡️ https://l.leparisien.fr/iLh9",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2130508170330030467"
+    },
     {
       "id": "2130497686486827284",
       "created_at": "2026-12-09T03:00:05.000Z",
@@ -25694,32 +25720,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/NiONiPardon/status/2130152971237310966"
-    },
-    {
-      "id": "2130148012764914174",
-      "created_at": "2026-12-08T03:50:37.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "En Australie, un homme soupçonné d’avoir espionné pour la Chine des militants pro-démocratie hongkongais\n➡️ https://l.leparisien.fr/VzR9",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2130148012764914174"
-    },
-    {
-      "id": "2130146336855179389",
-      "created_at": "2026-12-08T03:43:57.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "En Australie, un homme soupçonné d’avoir espionné pour la Chine des militants pro-démocratie hongkongais\n➡️ https://l.leparisien.fr/UpkB",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2130146336855179389"
     }
   ]
 }
