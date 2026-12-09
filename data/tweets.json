@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-09T02:27:09.818Z",
+  "updated_at": "2026-12-09T02:57:17.947Z",
   "window_hours": 24,
-  "window_start": "2026-12-08T02:27:09.818Z",
+  "window_start": "2026-12-08T02:57:17.947Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -18,8 +18,47 @@
       "minutes": 0
     }
   ],
-  "count": 1976,
+  "count": 1978,
   "tweets": [
+    {
+      "id": "2130495103873831288",
+      "created_at": "2026-12-09T02:49:50.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "« Assez pour deux milliards de doses » de drogue : les États-Unis démantèlent un trafic en provenance de Chine, destiné aux cartels mexicains\n➡️ https://l.leparisien.fr/9Fao",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2130495103873831288"
+    },
+    {
+      "id": "2130493105363365941",
+      "created_at": "2026-12-09T02:41:53.000Z",
+      "author": "alainpaulweber",
+      "author_name": "Alain Weber",
+      "type": "retweet",
+      "text": "Pendant que le @prefetrhone porte plainte contre @Coll_Nemesis pour une banderole appellant à l’expulsion des violeurs étrangers, voici ce qui se passe à Venissieux.",
+      "retweeted_author": "DamienRieu",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/alainpaulweber/status/2130493105363365941"
+    },
+    {
+      "id": "2130492191521055027",
+      "created_at": "2026-12-09T02:38:15.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« Assez pour deux milliards de doses » de drogue : les États-Unis démantèlent un trafic en provenance de Chine, destiné aux cartels mexicains\n➡️ https://l.leparisien.fr/Pc5q",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2130492191521055027"
+    },
     {
       "id": "2130488052485124258",
       "created_at": "2026-12-09T02:21:48.000Z",
@@ -25694,19 +25733,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2130136999453450663"
-    },
-    {
-      "id": "2130129523236647013",
-      "created_at": "2026-12-08T02:37:08.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "« Il se voyait jet-setteur à succès » : aux États-Unis, la folle histoire de cet ex-steward, déguisé en pilote, qui a pris 245 vols gratuits en quatre ans\n➡️ https://l.leparisien.fr/tQjG",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2130129523236647013"
     }
   ]
 }
