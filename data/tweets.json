@@ -1,14 +1,40 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-10T10:45:11.767Z",
+  "updated_at": "2026-12-10T10:46:52.894Z",
   "window_hours": 24,
-  "window_start": "2026-12-09T10:45:11.767Z",
+  "window_start": "2026-12-09T10:46:52.894Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1951,
+  "count": 1950,
   "tweets": [
+    {
+      "id": "2130977343820734926",
+      "created_at": "2026-12-10T10:46:05.000Z",
+      "author": "alainpaulweber",
+      "author_name": "Alain Weber",
+      "type": "quote",
+      "text": "Le constat d’@EmmanuelleBris4 me paraît assez juste. \n\nBruno Retailleau est un homme pour lequel j’ai beaucoup de respect, mais je pense qu’il s’est fourvoyé en voulant cumuler la présidence des Républicains et ses fonctions ministérielles.\n\nLR était (est) un parti en souffrance,",
+      "retweeted_author": null,
+      "quoted_author": "EmmanuelleBris4",
+      "quoted_text": "Bruno Retailleau découvre les vertus du karma politique.\n\nDepuis son élection à la présidence de LR : des instances laissées à l’abandon, aucun tour de France des fédérations, un bureau politique dont on attend toujours la réunion depuis mars. À vouloir conquérir un parti sans",
+      "lang": "fr",
+      "url": "https://x.com/alainpaulweber/status/2130977343820734926"
+    },
+    {
+      "id": "2130977173649457159",
+      "created_at": "2026-12-10T10:45:24.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« On a payé la bouffe aux festivaliers ! » : en Eure-et-Loir, l’ardoise salée des food trucks de Stars’Terre\n➡️ https://l.leparisien.fr/J6yD",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2130977173649457159"
+    },
     {
       "id": "2130976936507650183",
       "created_at": "2026-12-10T10:44:27.000Z",
@@ -25332,45 +25358,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/RNational_off/status/2130615234192957440"
-    },
-    {
-      "id": "2130615117918216411",
-      "created_at": "2026-12-09T10:46:43.000Z",
-      "author": "SudRadio",
-      "author_name": "Sud Radio",
-      "type": "tweet",
-      "text": "🕊️ Mort de Valentin 22 ans à Nîmes : la justice condamne-t-elle assez ?\n\n🗣️ @LouisLeroy91 au micro de @stephdemuru : « La liste des gamins décédés pour des raisons futiles est longue. Il y a 10 000 agressions au couteau par an ! » \n\n📺 https://SudRadio.fr",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/SudRadio/status/2130615117918216411"
-    },
-    {
-      "id": "2130615002721558970",
-      "created_at": "2026-12-09T10:46:16.000Z",
-      "author": "ojim_france",
-      "author_name": "Observatoire du journalisme (Ojim)",
-      "type": "retweet",
-      "text": "🚨Meurtre de Quentin Deranque : Médiapart a eu accès à L’INTÉGRALITÉ du dossier d’instruction et a diffusé des éléments contenus dans le téléphone de Quentin. Le téléphone avait été confié aux JUGES. (@jean_bexon)",
-      "retweeted_author": "ojim_france",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/ojim_france/status/2130615002721558970"
-    },
-    {
-      "id": "2130614853866050019",
-      "created_at": "2026-12-09T10:45:40.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Emmanuel Macron demande à Laurent Nuñez de «nouvelles consultations» sur les dates de l'élection présidentielle 2027, aujourd'hui fixées au 18 avril et au 2 mai.\n\n🔴 Notre DIRECT ➡️ https://l.leparisien.fr/GgdH",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2130614853866050019"
     }
   ]
 }
