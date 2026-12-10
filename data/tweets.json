@@ -1,14 +1,40 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-10T01:11:46.045Z",
+  "updated_at": "2026-12-10T01:41:59.552Z",
   "window_hours": 24,
-  "window_start": "2026-12-09T01:11:46.045Z",
+  "window_start": "2026-12-09T01:41:59.552Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1953,
+  "count": 1951,
   "tweets": [
+    {
+      "id": "2130839167097766186",
+      "created_at": "2026-12-10T01:37:01.000Z",
+      "author": "dannyconversano",
+      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
+      "type": "retweet",
+      "text": "Trackside phone snatchers in India.",
+      "retweeted_author": "EnVeritasGhost",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "en",
+      "url": "https://x.com/dannyconversano/status/2130839167097766186"
+    },
+    {
+      "id": "2130837458405175589",
+      "created_at": "2026-12-10T01:30:13.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "Présidentielle 2027 : les socialistes sont « à nouveau tenus par La France insoumise », estime Gabriel Attal https://l.leparisien.fr/kKNI",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2130837458405175589"
+    },
     {
       "id": "2130831476958650472",
       "created_at": "2026-12-10T01:06:27.000Z",
@@ -25345,58 +25371,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2130481113311371274"
-    },
-    {
-      "id": "2130478000428732671",
-      "created_at": "2026-12-09T01:41:52.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "Présidentielle 2027 : pour Gabriel Attal et Bruno Retailleau, les temps sont durs https://l.leparisien.fr/TEV0",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2130478000428732671"
-    },
-    {
-      "id": "2130473564344381859",
-      "created_at": "2026-12-09T01:24:14.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "« Ils ont fait des USA un spectacle comique » : sa musique a été utilisée par la Maison Blanche, Bad Bunny se paie Donald Trump\n➡️ https://l.leparisien.fr/quLw",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2130473564344381859"
-    },
-    {
-      "id": "2130473518328410310",
-      "created_at": "2026-12-09T01:24:03.000Z",
-      "author": "dannyconversano",
-      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
-      "type": "quote",
-      "text": "Lisnard avait 41 ans en 2010.\nIl est absolument impossible qu'une personne tenant ce genre de propos fasse quelque chose de positif pour la France.\nC'est un boomer mental, un enfant de la bourgeoisie, et un mondialiste.",
-      "retweeted_author": null,
-      "quoted_author": "davidlisnard",
-      "quoted_text": "Je n'ai jamais trouvé paradoxal de donner une droite à un fascho.",
-      "lang": "fr",
-      "url": "https://x.com/dannyconversano/status/2130473518328410310"
-    },
-    {
-      "id": "2130470579438227899",
-      "created_at": "2026-12-09T01:12:23.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "« Ils ont fait des USA un spectacle comique » : sa musique a été utilisée par la Maison Blanche, Bad Bunny se paie Donald Trump\n➡️ https://l.leparisien.fr/HfXn",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2130470579438227899"
     }
   ]
 }
