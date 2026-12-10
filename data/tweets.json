@@ -1,14 +1,40 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-10T03:12:24.584Z",
+  "updated_at": "2026-12-10T03:42:31.461Z",
   "window_hours": 24,
-  "window_start": "2026-12-09T03:12:24.584Z",
+  "window_start": "2026-12-09T03:42:31.461Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1952,
+  "count": 1953,
   "tweets": [
+    {
+      "id": "2130869998335750198",
+      "created_at": "2026-12-10T03:39:31.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« Vous avez ma confiance » : Emmanuel Macron au soutien des forces de police, critiquées après les manifestations en France\n➡️ https://l.leparisien.fr/xXr3",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2130869998335750198"
+    },
+    {
+      "id": "2130865275989848533",
+      "created_at": "2026-12-10T03:20:46.000Z",
+      "author": "alainpaulweber",
+      "author_name": "Alain Weber",
+      "type": "quote",
+      "text": "Lors du grand oral de l’Association de la presse présidentiellel, Jean-Luc Mélenchon a répondu de manière particulièrement violente et méprisante à @frhaz, de @RadioJFrance. \n\nCe mépris n’était pas seulement de la vulgarité ou de l’agacement face à un journaliste critique :",
+      "retweeted_author": null,
+      "quoted_author": "frhaz",
+      "quoted_text": "« Les deux comptes Facebook de Jean-Luc Mélenchon ont partagé une demi-douzaine de posts antisémites et complotistes entre juin et septembre » révèle @Mediapart . Ma question à @JLMelenchon sur l’antisemitisme de @FranceInsoumise devant l’@APresidentielle etait donc tout à fait",
+      "lang": "fr",
+      "url": "https://x.com/alainpaulweber/status/2130865275989848533"
+    },
     {
       "id": "2130862784179286461",
       "created_at": "2026-12-10T03:10:51.000Z",
@@ -25371,19 +25397,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2130508534039421278"
-    },
-    {
-      "id": "2130508170330030467",
-      "created_at": "2026-12-09T03:41:45.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "« Exiger justice » : New York, traumatisée par la violence dans son métro, y déploie davantage de policiers\n➡️ https://l.leparisien.fr/iLh9",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2130508170330030467"
     }
   ]
 }
