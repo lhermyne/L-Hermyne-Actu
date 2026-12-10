@@ -1,14 +1,53 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-10T00:41:28.461Z",
+  "updated_at": "2026-12-10T01:11:46.045Z",
   "window_hours": 24,
-  "window_start": "2026-12-09T00:41:28.461Z",
+  "window_start": "2026-12-09T01:11:46.045Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1951,
+  "count": 1953,
   "tweets": [
+    {
+      "id": "2130831476958650472",
+      "created_at": "2026-12-10T01:06:27.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Le président des États-Unis et les parlementaires interdits de Bourse : les démocrates suspectent une manœuvre des républicains\n➡️ https://l.leparisien.fr/rBqz",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2130831476958650472"
+    },
+    {
+      "id": "2130829965700612339",
+      "created_at": "2026-12-10T01:00:27.000Z",
+      "author": "LePoint",
+      "author_name": "Le Point",
+      "type": "tweet",
+      "text": "En Polynésie, 15 000 personnes pourraient bientôt être reconnues victimes des essais nucléaires. Un chiffre que démentent les données scientifiques, alertent Patrice Baert, médecin spécialiste de radioprotection, et François-Marie Bréon, porte-parole de l’Afis.\n➡️",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/LePoint/status/2130829965700612339"
+    },
+    {
+      "id": "2130827296743227663",
+      "created_at": "2026-12-10T00:49:51.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "Le président des États-Unis et les parlementaires interdits de Bourse : les démocrates suspectent une manœuvre des républicains\n➡️ https://l.leparisien.fr/6ac6",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2130827296743227663"
+    },
     {
       "id": "2130824518268555616",
       "created_at": "2026-12-10T00:38:48.000Z",
@@ -25358,19 +25397,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/leparisien_pol/status/2130470579438227899"
-    },
-    {
-      "id": "2130467722941157410",
-      "created_at": "2026-12-09T01:01:01.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Donald Trump avait coupé les fonds d’un rapport de référence, il est finalement publié et dévoile un bilan terrible pour l’Arctique\n➡️ https://l.leparisien.fr/J6Bx",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2130467722941157410"
     }
   ]
 }
