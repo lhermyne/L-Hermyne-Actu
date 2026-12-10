@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-10 00:41",
-  "period": "du 2026-12-09 00:41 au 2026-12-10 00:41",
-  "new_period": "du 2026-12-09 20:00 au 2026-12-10 00:41",
-  "context_period": "du 2026-12-09 00:41 au 2026-12-09 20:00",
+  "generated_at": "2026-12-10 01:11",
+  "period": "du 2026-12-09 01:11 au 2026-12-10 01:11",
+  "new_period": "du 2026-12-09 20:00 au 2026-12-10 01:11",
+  "context_period": "du 2026-12-09 01:11 au 2026-12-09 20:00",
   "coverage_complete": true,
-  "new_count": 277,
-  "context_count": 1521,
-  "duplicates_merged": 135,
+  "new_count": 289,
+  "context_count": 1512,
+  "duplicates_merged": 134,
   "empty_removed": 11,
   "new": [
     {
@@ -1063,7 +1063,10 @@
     {
       "author_name": "Rassemblement National",
       "published_at": "2026-12-09 22:40",
-      "text": "🇫🇷 En Bourgogne aussi, la jeunesse est au rendez-vous aux côtés de Jordan Bardella !\n\nRejoignez-nous : en 2027, on gagne !\n\n 📖 Commandez « GOUVERNER » : https://www.amazon.fr/dp/2213736499"
+      "text": "🇫🇷 En Bourgogne aussi, la jeunesse est au rendez-vous aux côtés de Jordan Bardella !\n\nRejoignez-nous : en 2027, on gagne !\n\n 📖 Commandez « GOUVERNER » : https://www.amazon.fr/dp/2213736499",
+      "also_by": [
+        "Jordan Bardella"
+      ]
     },
     {
       "author_name": "Régis Le Sommier",
@@ -1461,74 +1464,78 @@
       "author_name": "ThinkerView",
       "published_at": "2026-12-10 00:40",
       "text": "[Retweet de @anatolium] Mediapart reproche à M. Mélenchon une publication sur Jordan Bardella affirmant qu'il n'a aucun diplôme.\n\nC'est en effet faux.\n\nM. Bardella a le baccalauréat.\n\nPour le reste, et pour comprendre en quoi cela ferait ou non de M. Mélenchon un antisémite et un complotiste, la"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-10 00:42",
+      "text": "Nom de code : David Lisnard.\n[Cite @le_Parisien] Présidentielle 2027 : une campagne de désinformation russe vise Édouard Philippe, premier candidat touché\n➡️ https://l.leparisien.fr/MpS2"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-10 00:42",
+      "text": "[Retweet de @Cercle_Aristote] \"Pourquoi on n'arrive pas à censurer les RS ? Pourquoi ne fait-on pour arrêter la fuite des citoyens vers les RS ?\nIl faut préserver nos rentes !\"\n\n#TraduisonsLes"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-10 00:42",
+      "text": "[Retweet de @Cercle_Aristote] On ne dira jamais assez que le bon Edwy (ou Joseph) est du côté du manche.\n\nDans \"l’enquête\" se trouve une vidéo de @LaurentOzon, nullement antisémite.\n\nMais comme on le disait tout à l’heure, il ne faut pas que Mélenchon atteigne le deuxième tour. Alors, le bon Edwy…"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-10 00:42",
+      "text": "[Retweet de @Cercle_Aristote] ⏳ 😍 😁"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-10 00:43",
+      "text": "Notre sélection de champagnes de vignerons https://l.lepoint.fr/W2G"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-10 00:43",
+      "text": "« Thierry Breton » 😂\n[Cite @LCI] ▶️ Si Marine Le Pen est élue présidente de la République, qui pourrait être à la table du Conseil des ministres ?, questionne @DariusRochebin\n\n🗣️ \"Rien ne me gêne quand il s’agit de redresser le pays. Toutes les bonnes volontés sont les bienvenues. Et si David Lisnard un jour"
+    },
+    {
+      "author_name": "ThinkerView",
+      "published_at": "2026-12-10 00:48",
+      "text": "[Retweet de @anthonyronning] Never forget."
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-10 00:49",
+      "text": "Une glycémie en hausse dès le début de l’âge adulte est associée à de moins bonnes performances cognitives à la cinquantaine, même sans diabète ➡️ https://l.lepoint.fr/W2o"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-10 00:50",
+      "text": "« Un nouveau chantage » : entre Marine Le Pen et Sébastien Lecornu, la guerre des nerfs a commencé https://l.leparisien.fr/N0Qm"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-10 00:50",
+      "text": "« On va transformer Bercy en une p*tain de rave-party ! » : pour son premier soir, Orelsan soulève l’Accor Arena\n➡️ https://l.leparisien.fr/bO7u"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-10 00:58",
+      "text": "« C’est l’année des redoublantes » : la moitié des candidates à Miss France 2027 avaient déjà tenté leur chance\n\n➡️ https://l.leparisien.fr/EJPg"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-10 01:06",
+      "text": "Signé Travis Knight, fils du cofondateur de l’empire Nike, le magnifique nouveau film du studio Laika est hanté par la douleur d’un deuil familial. Une splendeur kamikaze.\n\nPar @JohnPlissken\n➡️ https://l.lepoint.fr/19T"
     }
   ],
   "context": [
     {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-09 00:43",
-      "text": "[Retweet de @BrettErickson28] MAJOR BREAKING: Ansar Allah (Houthis) have just struck the KINGDOM TOWER in the Saudi capital of Riyadh according to reporting from both Reuters and AFP.\n\nThis is one of the Crown Jewels of Saudi Arabia, and the missile strikes come following the evacuation orders HOURS"
-    },
-    {
-      "author_name": "Jean Bexon",
-      "published_at": "2026-12-09 00:44",
-      "text": "Le JT de 20h du service public s’intéresse enfin au fait qu’un député ait demandé à supprimer des preuves d’un lynchage mortel. Cela confirme les éléments que je sortais en août dernier. \n\nQuelques euphémismes. France tv parle d’une mort au cours de la rixe, alors que le meurtre",
-      "also_by": [
-        "Boulevard Voltaire"
-      ]
-    },
-    {
-      "author_name": "Médias-Presse-Info",
-      "published_at": "2026-12-09 00:50",
-      "text": "⛪ Polémique autour de Notre-Dame : que cachent réellement ces nouveaux vitraux qualifiés de \"satanistes\" par certains observateurs ? Décryptage en dessin avec Ignace. \n\n#notredame #eglise #actualites https://www.medias-presse.info/ignace-pourquoi-ces-vitraux-satanistes-a-notre-dame/255012/"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-09 00:54",
-      "text": "Arabie saoudite : le Kingdom Center, tour emblématique de Riyad, touché par un projectile\n➡️ https://l.leparisien.fr/v2Af",
-      "also_by": [
-        "Le Parisien"
-      ]
-    },
-    {
-      "author_name": "Jean-Yves Le Gallou",
-      "published_at": "2026-12-09 00:57",
-      "text": "[Retweet de @WhitePapersPol] Today Germany's first pro-remigration premier, Ulrich Siegmund, was sworn in to govern in Saxony-Anhalt. \n\nHe said:\n\n\"Remigration is not just the deportation of illegal immigrants, but a large, comprehensive concept that focuses on asylum seekers, i.e., asylum fraudsters,"
-    },
-    {
-      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
-      "published_at": "2026-12-09 00:58",
-      "text": "[Retweet de @dannyconversano] Lui peut parler d'immigration (depuis 6 mois, autant dire, 5 minutes en temps politique) et personne ne le traite de fasciste.\nQuand tu as le droit de finir le jeu en mode \"facile\" et avec des cheats codes, c'est sûr que devenir président semble tout à coup moins compliqué."
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-09 00:59",
-      "text": "« Il est temps de taxer les plus riches » : le plan à 8 milliards de Zohran Mamdani à New York pour financer des programmes sociaux\n➡️ https://l.leparisien.fr/rBK1"
-    },
-    {
-      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
-      "published_at": "2026-12-09 01:04",
-      "text": "[Retweet de @jylgallou] @knafo_sarah demande officiellement au gouvernement de faire connaître aux Français le montant des aides sociales non contributives reçues par les étrangers."
-    },
-    {
-      "author_name": "Valeurs actuelles",
-      "published_at": "2026-12-09 01:06",
-      "text": "🗞️ Au « Forum de Doha », qui se tenait du 5 au 7 décembre au Qatar, tout le Moyen-Orient a plaidé pour la diplomatie avant qu’il ne soit trop tard.\nhttps://l.valeursactuelles.com/pvD"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-09 01:06",
-      "text": "Le coup de frein de l’économie argentine révèle les fragilités de la stratégie du président à la tronçonneuse, tiraillé entre rigueur budgétaire, ouverture commerciale et promesses d’investissements aux retombées incertaines.\n\nPar @oubertalli\n➡️ https://l.lepoint.fr/6is"
-    },
-    {
-      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
-      "published_at": "2026-12-09 01:08",
-      "text": "Mort d'un génie de l'art pop.\nReconnaissance pour le plaisir ressenti à la découverte de certaines de ses oeuvres.\nUn homme intelligent, hyper créatif, et qui pensait bien.\nRIP.\n[Cite @FrankMillerInk] It is with great sadness we share that legendary creator, Frank Miller, died on Sunday, December 6 in New York. He was 69 years old.\n\nIn lieu of flowers, Mr. Miller’s family kindly requests that donations be made in his honor to the Hero Initiative and Central Park Conservancy."
-    },
-    {
       "author_name": "Daniel Conversano ⏩ e/acc 🚀",
       "published_at": "2026-12-09 01:13",
       "text": "[Retweet de @ThaisEscufon] If you want (and can) join, a demonstration is organized in Nîmes, the city where Valentin was brutally murdered by hateful immigrants simply for being white.\n\nThank you for sharing, and for Valentin’s family. They are counting on us."
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-09 01:25",
+      "text": "Arabie saoudite : le Kingdom Center, tour emblématique de Riyad, touché par un projectile\n➡️ https://l.leparisien.fr/38cT"
     },
     {
       "author_name": "Le Parisien | politique",
@@ -1822,6 +1829,14 @@
       "author_name": "Jean Bexon",
       "published_at": "2026-12-09 06:49",
       "text": "[Retweet de @jean_bexon] ❌ Contrairement à ce que dit Mediapart, l’enquête judiciaire ne dément pas la thèse d’un guet apens tendu à Quentin.",
+      "also_by": [
+        "Boulevard Voltaire"
+      ]
+    },
+    {
+      "author_name": "Jean Bexon",
+      "published_at": "2026-12-09 06:50",
+      "text": "[Retweet de @jean_bexon] Le JT de 20h du service public s’intéresse enfin au fait qu’un député ait demandé à supprimer des preuves d’un lynchage mortel. Cela confirme les éléments que je sortais en août dernier. \n\nQuelques euphémismes. France tv parle d’une mort au cours de la rixe, alors que le meurtre",
       "also_by": [
         "Boulevard Voltaire"
       ]
