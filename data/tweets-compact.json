@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-10 05:12",
-  "period": "du 2026-12-09 05:12 au 2026-12-10 05:12",
-  "new_period": "du 2026-12-09 20:00 au 2026-12-10 05:12",
-  "context_period": "du 2026-12-09 05:12 au 2026-12-09 20:00",
+  "generated_at": "2026-12-10 05:43",
+  "period": "du 2026-12-09 05:43 au 2026-12-10 05:43",
+  "new_period": "du 2026-12-09 20:00 au 2026-12-10 05:43",
+  "context_period": "du 2026-12-09 05:43 au 2026-12-09 20:00",
   "coverage_complete": true,
-  "new_count": 310,
-  "context_count": 1497,
-  "duplicates_merged": 135,
+  "new_count": 311,
+  "context_count": 1493,
+  "duplicates_merged": 137,
   "empty_removed": 11,
   "new": [
     {
@@ -1230,7 +1230,10 @@
     {
       "author_name": "Jordan Bardella",
       "published_at": "2026-12-09 23:21",
-      "text": "L'extrême gauche de Jean-Luc Mélenchon fait peser une menace existentielle sur la prospérité de la France et les libertés économiques.\n\nDans ce livre, je dis clairement à nos compatriotes : nous protégerons le principe sacré de la propriété privée, nous abaisserons la fiscalité"
+      "text": "L'extrême gauche de Jean-Luc Mélenchon fait peser une menace existentielle sur la prospérité de la France et les libertés économiques.\n\nDans ce livre, je dis clairement à nos compatriotes : nous protégerons le principe sacré de la propriété privée, nous abaisserons la fiscalité",
+      "also_by": [
+        "Rassemblement National"
+      ]
     },
     {
       "author_name": "CNEWS",
@@ -1632,43 +1635,23 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-10 05:01",
-      "text": "Taylor Swift est-elle enceinte ? Pourquoi les rumeurs prennent de l’ampleur aux États-Unis\n➡️ https://l.leparisien.fr/tQvx"
+      "text": "Taylor Swift est-elle enceinte ? Pourquoi les rumeurs prennent de l’ampleur aux États-Unis\n➡️ https://l.leparisien.fr/tQvx",
+      "also_by": [
+        "Le Parisien"
+      ]
     },
     {
       "author_name": "Ni Oubli Ni Pardon",
       "published_at": "2026-12-10 05:10",
       "text": "06/2021 En Belgique, dans la région de Verviers, plusieurs centres de vaccination proposaient des animations combinées à une ouverture nocturne avec DJ. À la sortie, plusieurs food trucks proposent à manger, mais aussi à boire. L’organisateur parle d’un beau succès avec 300"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "JDNews",
-      "published_at": "2026-12-09 05:27",
-      "text": "Robert Ménard, trait d'union des droites https://ow.ly/RAoP106KQFL",
-      "also_by": [
-        "Le JDD"
-      ]
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-09 05:28",
-      "text": "Un adolescent algérien de 13 ans poignardé à Saint-Étienne, ses agresseurs ont pris la fuite\n➡️ https://l.leparisien.fr/SS0H"
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-09 05:28",
-      "text": "C’est navrant, totalement navrant…\n\nUn grand patron se fait gifler, et cela les fait rire.\n\nTrès certainement parce qu’il s’agit de Bolloré !\n\nAuraient-ils ri de la même manière, si Rodolphe Saadé s’était fait gifler ?"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-09 05:32",
-      "text": "🔴La mort de Valentin à #Nîmes révèle-t-elle la montée de l’ultraviolence ?\n\n👉Votre avis nous intéresse dans le #GrandMatin ! Réagissez en commentaires\n\n📻https://www.sudradio.fr/"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-09 05:34",
-      "text": "Royaume-Uni : le roi Charles III lance sa galerie en ligne pour vendre ses aquarelles\n➡️ https://l.leparisien.fr/BNxY"
-    },
+      "published_at": "2026-12-10 05:31",
+      "text": "🇬🇧🇫🇷 Marine Le Pen renonce à parler anglais et entend défendre la langue française\n\n👉Le prochain Président doit-il savoir parler anglais ?\n\n📻Votre avis nous intéresse dans le #GrandMatin ! Réagissez en commentaires."
+    }
+  ],
+  "context": [
     {
       "author_name": "Alain Weber",
       "published_at": "2026-12-09 05:43",
@@ -1737,6 +1720,11 @@
       "author_name": "CNEWS",
       "published_at": "2026-12-09 06:09",
       "text": "Météo : Cyril Bonnefoy, journaliste, revient sur les conditions de ce mercredi et précise qu'il y aura jusqu'à  5 cm (de neige) au-delà de 400 à 500 m d'altitude sur les hauteurs vosgiennes» dans #LaMatinaleToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Le JDD",
+      "published_at": "2026-12-09 06:11",
+      "text": "Robert Ménard, trait d'union des droites https://ow.ly/RAoP106KQFL"
     },
     {
       "author_name": "Le Parisien",
