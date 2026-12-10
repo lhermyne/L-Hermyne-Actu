@@ -1,15 +1,15 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-10 21:20",
-  "period": "du 2026-12-09 21:20 au 2026-12-10 21:20",
-  "new_period": "du 2026-12-10 08:00 au 2026-12-10 21:20",
-  "context_period": "du 2026-12-09 21:20 au 2026-12-10 08:00",
+  "generated_at": "2026-12-10 21:50",
+  "period": "du 2026-12-09 21:50 au 2026-12-10 21:50",
+  "new_period": "du 2026-12-10 08:00 au 2026-12-10 21:50",
+  "context_period": "du 2026-12-09 21:50 au 2026-12-10 08:00",
   "coverage_complete": true,
-  "new_count": 1384,
-  "context_count": 310,
+  "new_count": 1413,
+  "context_count": 287,
   "duplicates_merged": 100,
-  "empty_removed": 9,
+  "empty_removed": 11,
   "new": [
     {
       "author_name": "Nicolas Dupont-Aignan",
@@ -6666,7 +6666,10 @@
     {
       "author_name": "OMERTA",
       "published_at": "2026-12-10 20:15",
-      "text": "DEMAIN, NOUS VOULONS ALLER PLUS LOIN ... \nhttps://www.helloasso.com/associations/association-de-la-presse-francaise-libre/formulaires/9"
+      "text": "DEMAIN, NOUS VOULONS ALLER PLUS LOIN ... \nhttps://www.helloasso.com/associations/association-de-la-presse-francaise-libre/formulaires/9",
+      "also_by": [
+        "Régis Le Sommier"
+      ]
     },
     {
       "author_name": "Damien Rieu",
@@ -7029,7 +7032,10 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-10 21:11",
-      "text": "« Pas de jeux ici depuis 1 500 ans » : le youtubeur MrBeast a choisi le Colisée de Rome pour sa prochaine émission\n➡️ https://l.leparisien.fr/v2Jk"
+      "text": "« Pas de jeux ici depuis 1 500 ans » : le youtubeur MrBeast a choisi le Colisée de Rome pour sa prochaine émission\n➡️ https://l.leparisien.fr/v2Jk",
+      "also_by": [
+        "Le Parisien"
+      ]
     },
     {
       "author_name": "CNEWS",
@@ -7065,146 +7071,160 @@
       "author_name": "Pierre Sautarel",
       "published_at": "2026-12-10 21:19",
       "text": "[Retweet de @nathalielavi] C'est super marrant et très instructif !"
-    }
-  ],
-  "context": [
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-10 21:21",
+      "text": "Gadi Eisenkot devient le nouveau Premier ministre d'Israël et succède à Benjamin Netanyahou https://ow.ly/XRNy106KYw6"
+    },
+    {
+      "author_name": "Jon De Lorraine",
+      "published_at": "2026-12-10 21:21",
+      "text": "🔴🇫🇷 Pas de gouvernance pour David Lisnard avec le RN, mais OK AVEC LES MACRONISTES.\nIl serait ok également de travailler avec Ciotti s’il se désolidarise de Marine Le Pen.\n[Cite @jon_delorraine] 🔴🇫🇷 FLASH - David Lisnard refuse de dire que Marine Le Pen et le RN sont d’extrême droite, mais que \"Reconquête a des aspects plus d'extrême droite\".\nIl indique qu’il ne gouvernera jamais  avec Marine Le Pen et donc Reconquête."
+    },
+    {
+      "author_name": "Occidentis",
+      "published_at": "2026-12-10 21:24",
+      "text": "🚨⚡️ Sept tonnes de cocaïne ont été saisies par la Marine nationale dans l'Atlantique. Emmanuel Macron évoque un « coup majeur porté aux narcotrafiquants ». (AFP)"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-10 21:25",
+      "text": "La Courneuve (93) : colis de Noël sans vin, le maire LFI Aly Diouara dénonce une polémique « en raison de mon appartenance politique, de mon faciès »"
+    },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-09 21:23",
-      "text": "Hausse du salaire net, suppression du bac, fonds souverain… Natacha Polony dévoile ses mesures phares pour la présidentielle 2027\n➡️ https://l.leparisien.fr/dYN7",
+      "published_at": "2026-12-10 21:26",
+      "text": "🔴 Gadi Eisenkot devient le nouveau Premier ministre d’Israël après avoir obtenu la confiance de la Knesset, Benyamin Netanyahou prend la porte\n\n➡️ https://l.leparisien.fr/jTnU"
+    },
+    {
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-12-10 21:26",
+      "text": "[Retweet de @MarioNawfal] 🚨🇱🇧🇺🇸 Hezbollah reportedly DETAINED TWO U.S. Embassy employees in Beirut, then handed them over to Lebanese military intelligence.\n\nThe Lebanese nationals were carrying out embassy security duties when Hezbollah members stopped their vehicle near the airport.\n\nLocal reports say"
+    },
+    {
+      "author_name": "Eric Ciotti",
+      "published_at": "2026-12-10 21:27",
+      "text": "Seule la grande alliance des droites et des patriotes derrière @MLP_officiel peut gagner et redresser la France ! Je soutiens sa candidature avec force.\n\nLa seule voie pour gouverner à droite c’est notre alliance, @davidlisnard doit l’emprunter sans attendre et sortir de"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-10 21:28",
+      "text": "Gadi Eisenkot, 66 ans, fils d’immigrés marocains, est le premier chef de gouvernement séfarade d’Israël. Ce jeudi, les députés de la Knesset, lui ont accordé sa confiance. Sa personnalité tranche avec celle de son prédécesseur Benyamin Netanyahou. Si l’ancien chef d’état-major,"
+    },
+    {
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-12-10 21:29",
+      "text": "[Retweet de @bold_verity] Karpatska Sich openly shares SS Totenkopf symbols on social media and glorifies the SS. Their commander was awarded a medal by Zelensky.\nI don’t want to hear anymore that Ukraine can’t be a fascist country just because Zelensky is of Jewish descent."
+    },
+    {
+      "author_name": "Frontières",
+      "published_at": "2026-12-10 21:30",
+      "text": "\"Deux attachés parlementaires rémunérés par Raphaël Arnault sont mis en examen pour meurtre en bande organisée. La boucle Signal a été créée deux jours avant les faits. Ça montre qu’il y a eu une préméditation\" @MeFredPichon \n\nMagazine numérique sur abonnement :"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-10 21:30",
+      "text": "Toulouse (31) : six morts, 44 blessés et près de 1,3 tonne de cannabis saisie en 2026 ; des habitants racontent leur peur\n https://www.fdesouche.com/2026/12/10/toulouse-narcotrafic-bilan-2026-six-morts-44-blesses-debat-habitants/"
+    },
+    {
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-12-10 21:30",
+      "text": "🔴 CoronaCircus\n\n12/2020 À l’approche de Noël, Élisabeth et Claude Batisse de Meurthe-et-Moselle ont voulu marquer les esprits des passants, en affichant clairement un message de prévention sur la façade de leur habitation : des personnages masqués, du gel hydroalcoolique géant,"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-10 21:32",
+      "text": "Procès du RN : l’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, juste avant la présidentielle\n➡️ https://l.leparisien.fr/yIC6",
       "also_by": [
         "Le Parisien | politique"
       ]
     },
     {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-09 21:24",
-      "text": "«On ne doit pas rentrer en guerre, mais on a quand même un rôle à jouer», a déclaré Arno Klarsfeld. #LHeureInter\n\nToute l'info est à retrouver sur https://cnews.fr"
+      "author_name": "Jon De Lorraine",
+      "published_at": "2026-12-10 21:32",
+      "text": "Résumé de la soirée : \nOn avait raison."
     },
     {
-      "author_name": "Le Point",
-      "published_at": "2026-12-09 21:28",
-      "text": "La folle journée parisienne de John Ternus, le nouveau patron d’Apple\n\nPar @guillaumgrallet https://l.lepoint.fr/GxK"
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-12-10 21:32",
+      "text": "C’est juste quelques têtes de mort et quelques insignes héraldiques bizarres. Rien qui mérite notre attention bien sûr…\n[Cite @bold_verity] Karpatska Sich openly shares SS Totenkopf symbols on social media and glorifies the SS. Their commander was awarded a medal by Zelensky.\nI don’t want to hear anymore that Ukraine can’t be a fascist country just because Zelensky is of Jewish descent."
+    },
+    {
+      "author_name": "Sarah Knafo",
+      "published_at": "2026-12-10 21:32",
+      "text": "Les antifas pensaient avoir gagné en faisant annuler ma première séance de dédicaces en Bretagne.\n\nC’était mal nous connaître !\n\nMalgré les menaces et les intimidations, j’ai finalement pu rencontrer les Bretons. On ne fait pas plier si facilement un peuple à la tête aussi dure !"
+    },
+    {
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-12-10 21:33",
+      "text": "[Retweet de @AP] Gadi Eisenkot’s victory sends Benjamin Netanyahu into the opposition and disbands the most nationalist and religious government in Israeli history. https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-8058feabbbbea403437d9d1872545ffa"
+    },
+    {
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-12-10 21:33",
+      "text": "[Retweet de @MarioNawfal] 🚨 🇮🇱 And there it is. Gadi Eisenkot is sworn in as Israel's new prime minister.\n\nSource: rnintel on TG / Writer: Oliver"
+    },
+    {
+      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
+      "published_at": "2026-12-10 21:38",
+      "text": "[Retweet de @grm_off] C’était il y a cinq ans, jour pour jour.\n\nIl suffit de revoir ces images de Villepinte, d’entendre cette musique, de retrouver ce rythme, ces milliers de drapeaux français et cette jeunesse portée par un espoir politique pour se souvenir de ce que fut le lancement de Reconquête."
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-10 21:40",
+      "text": "[Retweet de @FrancoisDESCAM7] 👉Ç’est maintenant ! ⏰\nRejoignez-nous ! 👇\nLien chaîne : https://youtube.com/@FLORIANPHILIPPOT1?si=_jc2KgFM67nmbL3q"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-10 21:41",
+      "text": "[Retweet de @FrancoisDESCAM7] 📢Qu'on se le dise !\nLa présence de @f_philippot sur un plateau TV c’est toujours l’assurance de voir le débat s’élever !\nUne interview passionnée et passionnante en perspective !\n#Philippot 👍"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-10 21:41",
+      "text": "[Retweet de @LesPatriotes64] Une décision de justice vient de tomber en France et elle   change tout !\n\nTous les détails dans cette vidéo ! Partagez massivement cette information.⤵️\n\nAnnulation de l’élection présidentielle : un juge crache le morceau ! https://youtu.be/Y-dlWATju88?si=nQJgnvLuG-5FkGuq via @YouTube"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-10 21:41",
+      "text": "[Retweet de @FrancoisDESCAM7] Téléchargez le projet présidentiel de Florian PHILIPPOT en PDF : https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf"
+    },
+    {
+      "author_name": "Hexagone - La France en chiffres",
+      "published_at": "2026-12-10 21:42",
+      "text": "[Retweet de @Hexagone_org] 🔴 ALERTE INFO : l'OCDE vient de publier son dernier rapport.\n\nTaux de prélèvements par pays, évolution de la fiscalité française depuis 2017, situation exceptionnelle de la France... les enseignements sont riches ⤵️"
     },
     {
       "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-09 21:29",
-      "text": "Ginette Kolinka, l’une des dernières rescapées françaises de la Shoah, est morte à 101 ans\n➡️ https://l.leparisien.fr/GgdL",
+      "published_at": "2026-12-10 21:43",
+      "text": "« Il va peut-être nous faire une Dalida » : menacé de censure, Sébastien Lecornu prépare sa dernière bataille face à Marine Le Pen\n➡️ https://l.leparisien.fr/rBqC",
       "also_by": [
         "Le Parisien"
       ]
     },
     {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-09 21:29",
-      "text": "[Retweet de @308RL] @alainpaulweber @Pontifex_fr https://x.com/308rl/status/2130421151918948765"
-    },
-    {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-09 21:30",
-      "text": "🎁 La magie de Noël ! 🎄"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-09 21:30",
-      "text": "Régis Le Sommier revient sur les tensions entre la Russie et l'Allemagne. #LHeureInter\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-09 21:31",
-      "text": "À Clichy, l’agression de l’élue PS Julie Martinez condamnée à l’unisson\n\nUne centaine de personnes, dont la présidente de l’Assemblée nationale Yaël Braun-Pivet, sont venues témoigner leur soutien à celle qui a dénoncé l’affaire des fausses procurations\n➡️ https://l.leparisien.fr/uU71",
-      "also_by": [
-        "Le Parisien | politique"
-      ]
-    },
-    {
-      "author_name": "TVL",
-      "published_at": "2026-12-09 21:31",
-      "text": "🎙️ « La question fondamentale, c'est l'identité, l'essence de notre peuple. C'est infiniment plus important que la question de la superstructure. » - @Pierre_GTIL\n\nBistro Libertés sur TVL 🔻\nhttps://youtu.be/wgVmSUXbIAg"
-    },
-    {
-      "author_name": "Comité Trump France",
-      "published_at": "2026-12-09 21:33",
-      "text": "[Retweet de @SwordOfSalomon] 🚨🇫🇷 ALERTE : Hier soir sur Facebook, @JLMelenchon a republié un post antisémite issu d’un compte soralien, accusant les « banquiers khazars », comprendre les Juifs ashkénazes, de manipuler les guerres et la finance mondiale !\n\nAprès des années de polémiques et de déclarations"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-09 21:36",
-      "text": "🔵 EXCLUSIF | « Chaque produit doit justifier son prix » : les confidences de John Ternus, patron d’Apple, « grand cycliste » et fan de F1\n\nPour sa première visite en France en tant que PDG, le quinquagénaire se dévoile en interview\n\n➡️ https://l.leparisien.fr/RbZI"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-09 21:36",
-      "text": "Jean, poète graphique\n\nPar @C_Ono_dit_Biot https://l.lepoint.fr/3Gf"
-    },
-    {
-      "author_name": "Louis de Bourbon",
-      "published_at": "2026-12-09 21:37",
-      "text": "J'aime arpenter les allées du Royaume. Lundi, j'ai rencontré près de cent d'entre vous autour d'une soirée privée, organisée par le Cercle de l'Aurore. Sylvain Tesson a accepté de répondre aux questions de Marin de Viry. De son verbe fluide, incarné, il nous a régalés. Morceaux",
-      "also_by": [
-        "Cercle d'Action Légitimiste"
-      ]
-    },
-    {
-      "author_name": "Comité Trump France",
-      "published_at": "2026-12-09 21:37",
-      "text": "[Retweet de @Geronimuslll] Comment détruire une civilisation en très peu de temps :\n\n- Laisser venir des millions d’arabo-musulmans\n- Féminiser la magistrature à 75%\n- Politiser l’école publique"
-    },
-    {
-      "author_name": "Jean Bexon",
-      "published_at": "2026-12-09 21:37",
-      "text": "Raphaël Arnault a formé les suspects du meurtre de Quentin."
-    },
-    {
-      "author_name": "Tribune Populaire🌐",
-      "published_at": "2026-12-09 21:37",
-      "text": "🗳️🇫🇷 FLASH INFO – Francis Lalanne a rompu l’alliance cosmique avec Sylvain Durif !\n\n\"Il m'a interdit de prononcer son nom. Il a appelé un avocat. Il m'a confirmé que l'alliance était finie. Il m'a appelé très en colère. Il m'a crié dessus très fort.\""
-    },
-    {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-09 21:41",
-      "text": "[Retweet de @EtienneLombard1] Bientôt 14 nouveaux réacteurs en France : victoire éclatante du nucléaire ! https://www.bvoltaire.fr/bientot-14-nouveaux-reacteurs-en-france-victoire-eclatante-du-nucleaire/"
-    },
-    {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-09 21:41",
-      "text": "[Retweet de @jean_bexon] Quand l’analyse des échanges privés WhatsApp de Quentin se retrouve dans Mediapart."
-    },
-    {
-      "author_name": "Observatoire de l'immigration et de la démographie",
-      "published_at": "2026-12-09 21:44",
-      "text": "[Retweet de @ObservatoireID] 🔴🇪🇺 Un « opt-out » sur l'immigration ?\n\n71% des Français souhaitent que notre pays puisse, comme le Danemark, déroger à certaines règles migratoires de l'UE. \n\nRetrouvez le sondage @IfopOpinion pour notre Livre blanc de l’immigration ⬇️"
-    },
-    {
-      "author_name": "Médias-Presse-Info",
-      "published_at": "2026-12-09 21:45",
-      "text": "🎄 Et si Noël était plus inclusif qu'on ne le pense ? Découvrez le dessin du jour d'Ignace pour en rire un peu ! \n\n#ignace #noel #dessin https://www.medias-presse.info/ignace-noel-qui-a-dit-que-nest-pas-inclusif/255062/"
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-09 21:46",
-      "text": "Et si le second tour opposait Yaël Braun-Pivet au Christ cosmique, Sylvain Durif ?\n\nAttendons le prochain sondage. \n\nAvec une bonne dynamique médiatique…\n\nJ’imagine les interrogations pour le report des voix…\n\nPerso je vote Durif…"
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-10 21:45",
+      "text": "Alixan (26) : près de 40 mineurs érythréens contrôlés près de Valence-TGV en un mois ; la préfecture soupçonne un réseau de traite\n https://www.fdesouche.com/2026/12/10/alixan-valence-tgv-mineurs-erythreens-filiere-traite/"
     },
     {
       "author_name": "Europe 1",
-      "published_at": "2026-12-09 21:48",
-      "text": "Affaire libyenne : le policier ayant enquêté sur Nicolas Sarkozy visé par une enquête administrative https://ow.ly/4Owf106KSTT"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-09 21:48",
-      "text": "À la Fondation Louis-Vuitton, cet étrange monsieur Fayet https://l.lepoint.fr/l73"
-    },
-    {
-      "author_name": "Frontières",
-      "published_at": "2026-12-09 21:49",
-      "text": "🚨 Les comptes Facebook de Jean-Luc Mélenchon, dont sa page officielle aux 2 millions d’abonnés, ont relayé une demi-douzaine de publications à caractère antisémite et complotiste entre juin et septembre 2026.\n\nLe 28 septembre, sa page officielle a partagé en story une"
+      "published_at": "2026-12-10 21:46",
+      "text": "Le sabre de Napoléon porté à la bataille de Marengo vendu aux enchères pour 3,2 millions d'euros https://ow.ly/4h0v106KYJi"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-09 21:50",
-      "text": "Clichy : l’agresseur présumé de l’élue enceinte Julie Martinez mis en examen\n\n➡️ https://l.leparisien.fr/jTJc"
+      "published_at": "2026-12-10 21:49",
+      "text": "« Ce que je demande ce n’est rien d’autre que le droit » : obligée de retirer son bandeau pour prêter serment, une avocate s’indigne\n➡️ https://l.leparisien.fr/Osh0"
     },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-10 21:49",
+      "text": "💬 La réalisatrice et actrice iranienne, exilée à Londres, signe « Viendra la révolution », un bouleversant film documentaire, en salle depuis le 9 décembre, qui mêle histoire personnelle et collective.\n➡️ https://l.lepoint.fr/nbX"
+    }
+  ],
+  "context": [
     {
       "author_name": "Jordan Bardella",
       "published_at": "2026-12-09 21:52",
@@ -7217,6 +7237,14 @@
       "author_name": "Le Parisien",
       "published_at": "2026-12-09 21:53",
       "text": "« L’idée même de ce meurtre gratuit nous est insupportable » : à Nîmes, l’émotion reste vive après la mort de Valentin, 22 ans\n➡️ https://l.leparisien.fr/HfXD"
+    },
+    {
+      "author_name": "Cercle d'Action Légitimiste",
+      "published_at": "2026-12-09 21:54",
+      "text": "[Retweet de @Louis_DucAnjou] J'aime arpenter les allées du Royaume. Lundi, j'ai rencontré près de cent d'entre vous autour d'une soirée privée, organisée par le Cercle de l'Aurore. Sylvain Tesson a accepté de répondre aux questions de Marin de Viry. De son verbe fluide, incarné, il nous a régalés. Morceaux",
+      "also_by": [
+        "Louis de Bourbon"
+      ]
     },
     {
       "author_name": "Jordan Bardella",
@@ -8051,6 +8079,11 @@
       "author_name": "Ni Oubli Ni Pardon",
       "published_at": "2026-12-10 05:10",
       "text": "06/2021 En Belgique, dans la région de Verviers, plusieurs centres de vaccination proposaient des animations combinées à une ouverture nocturne avec DJ. À la sortie, plusieurs food trucks proposent à manger, mais aussi à boire. L’organisateur parle d’un beau succès avec 300"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-10 05:19",
+      "text": "Hausse du salaire net, suppression du bac, fonds souverain… Natacha Polony dévoile ses mesures phares pour la présidentielle 2027\n➡️ https://l.leparisien.fr/bO7K"
     },
     {
       "author_name": "Sud Radio",
