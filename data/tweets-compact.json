@@ -1,13 +1,13 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-10 03:12",
-  "period": "du 2026-12-09 03:12 au 2026-12-10 03:12",
-  "new_period": "du 2026-12-09 20:00 au 2026-12-10 03:12",
-  "context_period": "du 2026-12-09 03:12 au 2026-12-09 20:00",
+  "generated_at": "2026-12-10 03:42",
+  "period": "du 2026-12-09 03:42 au 2026-12-10 03:42",
+  "new_period": "du 2026-12-09 20:00 au 2026-12-10 03:42",
+  "context_period": "du 2026-12-09 03:42 au 2026-12-09 20:00",
   "coverage_complete": true,
-  "new_count": 304,
-  "context_count": 1504,
+  "new_count": 305,
+  "context_count": 1502,
   "duplicates_merged": 134,
   "empty_removed": 11,
   "new": [
@@ -1605,26 +1605,21 @@
       "also_by": [
         "Le Parisien"
       ]
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-10 03:23",
+      "text": "« Ils finiront en prison ou dans une tombe » : qui a voulu tuer le président de la Colombie, visé par un drone lors d’un voyage en hélicoptère ?\n➡️ https://l.leparisien.fr/lhU4",
+      "also_by": [
+        "Le Parisien"
+      ]
     }
   ],
   "context": [
     {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-09 03:21",
-      "text": "« Je vais continuer à entretenir mon jardin » : un Vendéen remporte douze millions d’euros au Loto\n➡️ https://l.leparisien.fr/XoS6"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-09 03:38",
-      "text": "« Assez pour deux milliards de doses » de drogue : les États-Unis démantèlent un trafic en provenance de Chine, destiné aux cartels mexicains\n➡️ https://l.leparisien.fr/Pc5q",
-      "also_by": [
-        "Le Parisien | politique"
-      ]
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-09 03:41",
-      "text": "[Retweet de @DamienRieu] Pendant que le @prefetrhone porte plainte contre @Coll_Nemesis pour une banderole appellant à l’expulsion des violeurs étrangers, voici ce qui se passe à Venissieux."
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-09 03:49",
+      "text": "« Assez pour deux milliards de doses » de drogue : les États-Unis démantèlent un trafic en provenance de Chine, destiné aux cartels mexicains\n➡️ https://l.leparisien.fr/9Fao"
     },
     {
       "author_name": "Le Parisien",
