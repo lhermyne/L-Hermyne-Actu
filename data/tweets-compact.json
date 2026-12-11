@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-11 03:22",
-  "period": "du 2026-12-10 03:22 au 2026-12-11 03:22",
-  "new_period": "du 2026-12-10 20:00 au 2026-12-11 03:22",
-  "context_period": "du 2026-12-10 03:22 au 2026-12-10 20:00",
+  "generated_at": "2026-12-11 03:52",
+  "period": "du 2026-12-10 03:52 au 2026-12-11 03:52",
+  "new_period": "du 2026-12-10 20:00 au 2026-12-11 03:52",
+  "context_period": "du 2026-12-10 03:52 au 2026-12-10 20:00",
   "coverage_complete": true,
-  "new_count": 295,
-  "context_count": 1417,
-  "duplicates_merged": 94,
+  "new_count": 296,
+  "context_count": 1416,
+  "duplicates_merged": 93,
   "empty_removed": 11,
   "new": [
     {
@@ -1530,17 +1530,14 @@
       "author_name": "Le Parisien",
       "published_at": "2026-12-11 03:14",
       "text": "Lisnard et Mélenchon dans le top 5, Macron et Hollande au plus bas… Voici les politiques préférés des Français en décembre\n➡️ https://l.leparisien.fr/YiXh"
+    },
+    {
+      "author_name": "Aldo Sterone",
+      "published_at": "2026-12-11 03:41",
+      "text": "Royaume-Uni : un policier a dit à un étranger : vous êtes un invité dans ce pays, comportez vous bien !\n\nIl a été dénoncé par un collègue. Ils l’ont passé devant une commission en mode accéléré. \n\nIls l’ont exclu à vie de la police."
     }
   ],
   "context": [
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-10 03:23",
-      "text": "« Ils finiront en prison ou dans une tombe » : qui a voulu tuer le président de la Colombie, visé par un drone lors d’un voyage en hélicoptère ?\n➡️ https://l.leparisien.fr/lhU4",
-      "also_by": [
-        "Le Parisien"
-      ]
-    },
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-10 04:04",

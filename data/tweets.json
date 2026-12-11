@@ -1,14 +1,27 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-11T02:22:04.178Z",
+  "updated_at": "2026-12-11T02:52:11.170Z",
   "window_hours": 24,
-  "window_start": "2026-12-10T02:22:04.178Z",
+  "window_start": "2026-12-10T02:52:11.170Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1817,
+  "count": 1816,
   "tweets": [
+    {
+      "id": "2131217735120191730",
+      "created_at": "2026-12-11T02:41:18.000Z",
+      "author": "AldoSterone111",
+      "author_name": "Aldo Sterone",
+      "type": "tweet",
+      "text": "Royaume-Uni : un policier a dit à un étranger : vous êtes un invité dans ce pays, comportez vous bien !\n\nIl a été dénoncé par un collègue. Ils l’ont passé devant une commission en mode accéléré. \n\nIls l’ont exclu à vie de la police.",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/AldoSterone111/status/2131217735120191730"
+    },
     {
       "id": "2131210948945801711",
       "created_at": "2026-12-11T02:14:20.000Z",
@@ -23603,32 +23616,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/leparisien_pol/status/2130861113235366270"
-    },
-    {
-      "id": "2130854217908703334",
-      "created_at": "2026-12-10T02:36:49.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "« Ils finiront en prison ou dans une tombe » : qui a voulu tuer le président de la Colombie, visé par un drone lors d’un voyage en hélicoptère ?\n➡️ https://l.leparisien.fr/C5zY",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2130854217908703334"
-    },
-    {
-      "id": "2130850905469649338",
-      "created_at": "2026-12-10T02:23:39.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "« Ils finiront en prison ou dans une tombe » : qui a voulu tuer le président de la Colombie, visé par un drone lors d’un voyage en hélicoptère ?\n➡️ https://l.leparisien.fr/lhU4",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2130850905469649338"
     }
   ]
 }
