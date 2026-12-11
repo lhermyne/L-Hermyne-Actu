@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-11 06:23",
-  "period": "du 2026-12-10 06:23 au 2026-12-11 06:23",
-  "new_period": "du 2026-12-10 20:00 au 2026-12-11 06:23",
-  "context_period": "du 2026-12-10 06:23 au 2026-12-10 20:00",
+  "generated_at": "2026-12-11 06:55",
+  "period": "du 2026-12-10 06:55 au 2026-12-11 06:55",
+  "new_period": "du 2026-12-10 20:00 au 2026-12-11 06:55",
+  "context_period": "du 2026-12-10 06:55 au 2026-12-10 20:00",
   "coverage_complete": true,
-  "new_count": 328,
-  "context_count": 1389,
-  "duplicates_merged": 94,
+  "new_count": 343,
+  "context_count": 1371,
+  "duplicates_merged": 90,
   "empty_removed": 11,
   "new": [
     {
@@ -1694,7 +1694,10 @@
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-11 06:22",
-      "text": "Écoles fermées, salariés en télétravail : le G20 de Donald Trump dans ses deux propriétés de Floride va provoquer le chaos sur les routes\n➡️ https://l.leparisien.fr/kKNv"
+      "text": "Écoles fermées, salariés en télétravail : le G20 de Donald Trump dans ses deux propriétés de Floride va provoquer le chaos sur les routes\n➡️ https://l.leparisien.fr/kKNv",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
     },
     {
       "author_name": "CNEWS",
@@ -1710,132 +1713,93 @@
       "author_name": "CNEWS",
       "published_at": "2026-12-11 06:25",
       "text": "[Retweet de @CNEWS_Sport] Le combat le plus attendu de ces dernières années. ➡️ https://mrf.lu/2JZf3"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-11 06:29",
+      "text": "GTA VI : le dernier opus de Rockstar Games remporte le prix du jeu vidéo de l'année https://ow.ly/zHkU106L21I"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-11 06:30",
+      "text": "Présidentielle 2027 : après sa percée dans les sondages jusqu’où peut aller David Lisnard ?\nhttps://l.lefigaro.fr/iFrT"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-11 06:32",
+      "text": "Marine Le Pen, retraites, Emmanuel Macron ou encore Jean-Luc Mélenchon, Yoann Usaï revient sur les informations politiques de ces dernières heures, dans #LaMatinaleWE\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-11 06:34",
+      "text": "INFO E1 – Affaire libyenne : troubles de l’humeur, état de stress… Les fragilités du commandant de police ayant enquêté sur Nicolas Sarkozy https://ow.ly/Ceov106L2ex"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-11 06:34",
+      "text": "Un Premier ministre soumis au vote des parlementaires. ➡️ https://mrf.lu/2JZbV"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-11 06:39",
+      "text": "🔎 ENQUÊTE « Son voyage n’a tout simplement jamais eu lieu » : contre-enquête sur le marathon fantôme d’une journaliste française en Corée du Nord https://l.lepoint.fr/nbr"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-11 06:40",
+      "text": "🎁\"Les gens sont attachés à leur terroir. Ce sont des box de repas avec des producteurs régionaux\"\n\n🧺 Le Groupe \"Aux bons vivants\" fort de plus de 390 000 membres, lance ses coffrets gastronomiques à l'approche de Noël #PetitMatin\n\n📻https://www.sudradio.fr/"
+    },
+    {
+      "author_name": "Pierre Sautarel",
+      "published_at": "2026-12-11 06:42",
+      "text": "[Retweet de @eurowatch2000] @FrDesouche Promenade pastorale poétique et apaisante, comme la voix du grand-père."
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-11 06:44",
+      "text": "Bois de Vincennes : une élue du RN prise pour cible par un groupe de militants antifas https://ow.ly/VekS106L2BL"
+    },
+    {
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-12-11 06:44",
+      "text": "[Retweet de @AMK_Mapping_] I think it's time for another one of these posts where I outline some of my positions on certain issues with the Ukraine war, formatted in a simple way:\n\nNeither Ukraine nor Russia fully controls Kostyantynivka, however Russia has significantly more control there than Ukraine."
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-11 06:46",
+      "text": "« Ce que vous dites n’est pas cohérent » : ChatGPT repère les signes d’un AVC au beau milieu d’une discussion sur un tout autre sujet\n➡️ https://l.leparisien.fr/sV1j"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-11 06:48",
+      "text": "«Emmanuel Macron a reconnu son échec aux Antilles, peut-être finira-t-il par reconnaître son bilan piteux en métropole», ironise Yoann Usaï https://www.cnews.fr/france/2026-12-11/emmanuel-macron-reconnu-son-echec-aux-antilles-peut-etre-finira-t-il-par"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-11 06:53",
+      "text": "🚗Voitures autonomes : \"c'est un peu flippant mais 500 000 trajets par semaine ont lieu aux Etats-Unis\"\n\n⁉️Pourquoi explosent-elles outre-Atlantique et ont du mal à s'imposer en France ? Les explications de @nicoheidet #PetitMatin\n\n📻https://www.sudradio.fr/"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-11 06:54",
+      "text": "Affaire Valentin : ce que les suspects ont dit aux enquêteurs https://ow.ly/1hXL106L2Sw"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-11 06:54",
+      "text": "Miss France 2027 : qui est Élise Escuriol, Miss Limousin ?\n➡️ https://l.leparisien.fr/cGQA"
     }
   ],
   "context": [
     {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-10 06:23",
-      "text": "« Sa seule erreur était d’être ma compagne » : le militant écologiste attend que justice soit faite après l’agression de son épouse\n➡️ https://l.leparisien.fr/sV1o"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-10 06:25",
-      "text": "Empêcher que la France ne soit à l’arrêt. ➡️ https://mrf.lu/2KVtr"
-    },
-    {
-      "author_name": "Aldo Sterone",
-      "published_at": "2026-12-10 06:25",
-      "text": "Colette Kress qui a servie comme CEO de NVIDIA pendant 11 jours, va recevoir un salaire de 35 millions, dont 20 millions en cash. \n\nMais c'est vrai qu'augmenter le salaire minimum peut ruiner l'économie !"
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-10 06:30",
-      "text": "Le Mexique a été le pays le plus meurtrier pour les journalistes sur les douze derniers mois, avec neuf tués, selon le bilan 2026 de Reporters sans frontières. →https://l.lefigaro.fr/iFrA"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-10 06:30",
-      "text": "« Tout le monde était sous emprise » : Léa Seydoux et Adèle Exarchopoulos racontent leur difficile expérience sur le tournage de La Vie d’Adèle\n➡️ https://l.leparisien.fr/aCaj",
-      "also_by": [
-        "Le Parisien"
-      ]
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-10 06:31",
-      "text": "✈️Groupe ADP signe 8,2 milliards d'euros d'investissements pour accroître Roissy\n\nhttps://www.sudradio.fr/societe/letat-signe-le-megacontrat-conteste-pour-accroitre-les-capacites-de-roissy"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-10 06:31",
-      "text": "Nvidia : Jensen Huang a réduit son salaire à 1 dollar et renoncé à 189 millions de dollars d'actions https://ow.ly/7AU0106KW8U"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-10 06:33",
-      "text": "Des dossiers brûlants. ➡️ https://mrf.lu/2KV16"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-10 06:36",
-      "text": "Le journaliste politique, Yoann Usaï, assure qu'Édouard Philippe, candidat \"Horizon\" à l'élection présidentielle, «revoit ses ambitions à la baisse» dans #LaMatinale\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-10 06:36",
-      "text": "«Vous aimez bien lécher les politiciens» : à son procès, Ritchy Thibault multiplie les provocations jusqu’à insulter l’institution judiciaire https://ow.ly/bS0C106KW9a"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-10 06:40",
-      "text": "Une visite hautement stratégique. ➡️ https://mrf.lu/2KVsC"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-10 06:43",
-      "text": "🗣️Johan Ricaut (@ShopopopFR) : \"On voulait apporter un peu de gourmandise, de bonheur !\"\n\n📦En partenariat avec Les Petits frères des pauvres, @ShopopopFR lance 600 boîtes solidaires pour rompre l'isolement des séniors ! #PetitMatin\n\n📻 https://www.sudradio.fr/"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-10 06:45",
-      "text": "Le maire de Cannes et celui du Havre ont des personnalités très différentes. A l'attitude familière du premier répond l'ironie grinçante du second.\n\n➡️ https://l.lexpress.fr/gjY par @chaulet_paul https://l.lexpress.fr/gjY"
-    },
-    {
-      "author_name": "JDNews",
-      "published_at": "2026-12-10 06:46",
-      "text": "Natasha St-Pier : «Sainte Thérèse m'a aidée à trouver ma place» https://ow.ly/1AIO106KWeq",
-      "also_by": [
-        "Le JDD"
-      ]
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-10 06:47",
-      "text": "Quand les bébés prématurés rentrent plus tôt à la maison https://l.lepoint.fr/DVe"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-10 06:48",
-      "text": "Le journaliste politique, Yoann Usaï, assure qu'Édouard Philippe, candidat \"Horizons\" à l'élection présidentielle, «revoit ses ambitions à la baisse» dans #LaMatinale\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-10 06:49",
-      "text": "Mort de G. Kolenka : dans #LaMatinale, Y. Usaï déclare qu'il a «la nausée en voyant la réaction d'une personne comme Thomas Portes»"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-10 06:49",
-      "text": "Des faits qui avaient eu lieu quelques jours après la rentrée scolaire. ➡️ https://mrf.lu/2KVLs"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-10 06:52",
-      "text": "✨🎄 Rouge, vert matcha, marron chromé... Avec quelles couleurs décorer sa table de fêtes ?\n\n🗣️Les conseils déco de Sandrine De Bruyne, directrice de la rédaction de @MaisonCreative #PetitMatin\n\n📻 https://www.sudradio.fr/"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-10 06:53",
-      "text": "🇫🇷 Vous êtes douanier. Vous avez 90 secondes pour sauver la France.\n\nTerroristes, trafiquants, criminels sous OQTF… À vous de les arrêter.\n\nMais l'administration vous met des bâtons dans les roues. Les procédures s'accumulent, les frontières deviennent incontrôlables, le pays se"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-10 06:53",
-      "text": "La chronique économique de Bérénice Deville Fleuriot du 10/12/2026 dans #LaMatinale"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-10 06:54",
-      "text": "Guerre en Ukraine : des soldats britanniques creusent en Estonie pour contrer une possible attaque russe, 22 km de tranchées déjà construites\n➡️ https://l.leparisien.fr/yICf",
-      "also_by": [
-        "Le Parisien | politique"
-      ]
-    },
-    {
       "author_name": "Europe 1",
       "published_at": "2026-12-10 06:55",
       "text": "🔵 [LA QUESTION DU JOUR] : Est-il juste de demander aux retraités de participer à l'effort budgétaire ?  \n\nRépondez ici 👉 https://ow.ly/bCve50Ybq9T"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-10 06:56",
+      "text": "Guerre en Ukraine : des soldats britanniques creusent en Estonie pour contrer une possible attaque russe, 22 km de tranchées déjà construites\n➡️ https://l.leparisien.fr/5v6O"
     },
     {
       "author_name": "Sud Radio",
@@ -2074,6 +2038,11 @@
       "author_name": "Les Patriotes",
       "published_at": "2026-12-10 07:31",
       "text": "[Retweet de @LesPatriotes_75] Le puits sans fond de la guerre:\nDes gens meurent.\nD'autres paient (nous)\nL'économie nationale est sabotée.\nDes gens profitent, s'engraissent.\nL'UE construit l'Europe fédérale, cette Eurodictature au service d'Etats profonds, du mondialisme financier:\n▶️Réagissons vite. Samedi ⤵️"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-10 07:31",
+      "text": "La chronique économique de Bérénice Deville Fleuriot du 10/12/2026 dans #LaMatinale"
     },
     {
       "author_name": "Les Patriotes",
@@ -6212,6 +6181,11 @@
       "text": "Baptiste Gilli : «Des éléments extérieurs viennent engrener : ce sont des professionnels du blocage et des dégradations qui bougent de lycée en lycée» ➡️ https://mrf.lu/2KPYL"
     },
     {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-10 15:22",
+      "text": "« Tout le monde était sous emprise » : Léa Seydoux et Adèle Exarchopoulos racontent leur difficile expérience sur le tournage de La Vie d’Adèle\n➡️ https://l.leparisien.fr/lhU8"
+    },
+    {
       "author_name": "Occidentis",
       "published_at": "2026-12-10 15:23",
       "text": "🚨⚡️ Après leur victoire en Saxe-Anhalt, les nationalistes allemands de l'AfD lancent une procédure pour résilier les contrats de l'audiovisuel public. (AFP)"
@@ -7986,6 +7960,11 @@
       "author_name": "CNEWS",
       "published_at": "2026-12-10 18:27",
       "text": "François de Rugy, ancien ministre et ancien président de l'Assemblée nationale s'interroge sur l'effervescence autour de la candidature de David Lisnard. #Punchline\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-10 18:27",
+      "text": "[Retweet de @F_Desouche] 🇫🇷 Vous êtes douanier. Vous avez 90 secondes pour sauver la France.\n\nTerroristes, trafiquants, criminels sous OQTF… À vous de les arrêter.\n\nMais l'administration vous met des bâtons dans les roues. Les procédures s'accumulent, les frontières deviennent incontrôlables, le pays se"
     },
     {
       "author_name": "Sud Radio",
