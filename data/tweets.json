@@ -1,14 +1,79 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-11T00:51:43.459Z",
+  "updated_at": "2026-12-11T01:21:50.396Z",
   "window_hours": 24,
-  "window_start": "2026-12-10T00:51:43.459Z",
+  "window_start": "2026-12-10T01:21:50.396Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1815,
+  "count": 1818,
   "tweets": [
+    {
+      "id": "2131197298562490829",
+      "created_at": "2026-12-11T01:20:06.000Z",
+      "author": "LePoint",
+      "author_name": "Le Point",
+      "type": "tweet",
+      "text": "Mis en service le 9 novembre entre Paris et Marseille, le TGV Nouvelle Génération dessert aussi Nice. Premier bilan : voyageurs conquis, quelques défauts de jeunesse et réservation à l’aveugle.\n\nPar @TVigoureux\n➡️ https://l.lepoint.fr/4oq",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/LePoint/status/2131197298562490829"
+    },
+    {
+      "id": "2131196914775499211",
+      "created_at": "2026-12-11T01:18:34.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Élections professionnelles : un trio FO-Unsa-FSU en tête dans la fonction publique de l’État, la participation sous les 50 %\n➡️ https://l.leparisien.fr/fqxz",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2131196914775499211"
+    },
+    {
+      "id": "2131192045368668223",
+      "created_at": "2026-12-11T00:59:13.000Z",
+      "author": "Thinker_View",
+      "author_name": "ThinkerView",
+      "type": "retweet",
+      "text": "They killed Aaron Swartz for trying to liberate the very knowledge AI labs are now racing to acquire through books.",
+      "retweeted_author": "amritwt",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "en",
+      "url": "https://x.com/Thinker_View/status/2131192045368668223"
+    },
+    {
+      "id": "2131191218747105714",
+      "created_at": "2026-12-11T00:55:56.000Z",
+      "author": "Thinker_View",
+      "author_name": "ThinkerView",
+      "type": "retweet",
+      "text": "know the copyright rules",
+      "retweeted_author": "kirstenrpomales",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "en",
+      "url": "https://x.com/Thinker_View/status/2131191218747105714"
+    },
+    {
+      "id": "2131190275489866175",
+      "created_at": "2026-12-11T00:52:11.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« Un acte de terrorisme transcendant les frontières » : l’assaillant de Rushdie écope d’une peine supplémentaire de 10 ans de prison\n➡️ https://l.leparisien.fr/sV18",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2131190275489866175"
+    },
     {
       "id": "2131189071716508130",
       "created_at": "2026-12-11T00:47:24.000Z",
@@ -23577,32 +23642,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/leparisien_pol/status/2130837458405175589"
-    },
-    {
-      "id": "2130831476958650472",
-      "created_at": "2026-12-10T01:06:27.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Le président des États-Unis et les parlementaires interdits de Bourse : les démocrates suspectent une manœuvre des républicains\n➡️ https://l.leparisien.fr/rBqz",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2130831476958650472"
-    },
-    {
-      "id": "2130829965700612339",
-      "created_at": "2026-12-10T01:00:27.000Z",
-      "author": "LePoint",
-      "author_name": "Le Point",
-      "type": "tweet",
-      "text": "En Polynésie, 15 000 personnes pourraient bientôt être reconnues victimes des essais nucléaires. Un chiffre que démentent les données scientifiques, alertent Patrice Baert, médecin spécialiste de radioprotection, et François-Marie Bréon, porte-parole de l’Afis.\n➡️",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/LePoint/status/2130829965700612339"
     }
   ]
 }

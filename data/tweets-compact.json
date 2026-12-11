@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-11 01:51",
-  "period": "du 2026-12-10 01:51 au 2026-12-11 01:51",
-  "new_period": "du 2026-12-10 20:00 au 2026-12-11 01:51",
-  "context_period": "du 2026-12-10 01:51 au 2026-12-10 20:00",
+  "generated_at": "2026-12-11 02:21",
+  "period": "du 2026-12-10 02:21 au 2026-12-11 02:21",
+  "new_period": "du 2026-12-10 20:00 au 2026-12-11 02:21",
+  "context_period": "du 2026-12-10 02:21 au 2026-12-10 20:00",
   "coverage_complete": true,
-  "new_count": 289,
-  "context_count": 1423,
-  "duplicates_merged": 92,
+  "new_count": 293,
+  "context_count": 1421,
+  "duplicates_merged": 93,
   "empty_removed": 11,
   "new": [
     {
@@ -1483,7 +1483,10 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-11 01:43",
-      "text": "« Un acte de terrorisme transcendant les frontières » : l’assaillant de Rushdie écope d’une peine supplémentaire de 10 ans de prison\n➡️ https://l.leparisien.fr/J6yi"
+      "text": "« Un acte de terrorisme transcendant les frontières » : l’assaillant de Rushdie écope d’une peine supplémentaire de 10 ans de prison\n➡️ https://l.leparisien.fr/J6yi",
+      "also_by": [
+        "Le Parisien"
+      ]
     },
     {
       "author_name": "Pierre Sautarel",
@@ -1494,19 +1497,29 @@
       "author_name": "ThinkerView",
       "published_at": "2026-12-11 01:47",
       "text": "[Retweet de @naomibrockwell] Happy Human Rights Day!"
-    }
-  ],
-  "context": [
+    },
     {
-      "author_name": "Le Point",
-      "published_at": "2026-12-10 02:00",
-      "text": "En Polynésie, 15 000 personnes pourraient bientôt être reconnues victimes des essais nucléaires. Un chiffre que démentent les données scientifiques, alertent Patrice Baert, médecin spécialiste de radioprotection, et François-Marie Bréon, porte-parole de l’Afis.\n➡️"
+      "author_name": "ThinkerView",
+      "published_at": "2026-12-11 01:55",
+      "text": "[Retweet de @kirstenrpomales] know the copyright rules"
+    },
+    {
+      "author_name": "ThinkerView",
+      "published_at": "2026-12-11 01:59",
+      "text": "[Retweet de @amritwt] They killed Aaron Swartz for trying to liberate the very knowledge AI labs are now racing to acquire through books."
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-10 02:06",
-      "text": "Le président des États-Unis et les parlementaires interdits de Bourse : les démocrates suspectent une manœuvre des républicains\n➡️ https://l.leparisien.fr/rBqz"
+      "published_at": "2026-12-11 02:18",
+      "text": "Élections professionnelles : un trio FO-Unsa-FSU en tête dans la fonction publique de l’État, la participation sous les 50 %\n➡️ https://l.leparisien.fr/fqxz"
     },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-11 02:20",
+      "text": "Mis en service le 9 novembre entre Paris et Marseille, le TGV Nouvelle Génération dessert aussi Nice. Premier bilan : voyageurs conquis, quelques défauts de jeunesse et réservation à l’aveugle.\n\nPar @TVigoureux\n➡️ https://l.lepoint.fr/4oq"
+    }
+  ],
+  "context": [
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-10 02:30",
