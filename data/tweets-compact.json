@@ -1,13 +1,13 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-11 04:53",
-  "period": "du 2026-12-10 04:53 au 2026-12-11 04:53",
-  "new_period": "du 2026-12-10 20:00 au 2026-12-11 04:53",
-  "context_period": "du 2026-12-10 04:53 au 2026-12-10 20:00",
+  "generated_at": "2026-12-11 05:20",
+  "period": "du 2026-12-10 05:20 au 2026-12-11 05:20",
+  "new_period": "du 2026-12-10 20:00 au 2026-12-11 05:20",
+  "context_period": "du 2026-12-10 05:20 au 2026-12-10 20:00",
   "coverage_complete": true,
-  "new_count": 301,
-  "context_count": 1412,
+  "new_count": 302,
+  "context_count": 1409,
   "duplicates_merged": 93,
   "empty_removed": 11,
   "new": [
@@ -1554,33 +1554,23 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-11 04:34",
-      "text": "Vers la saturation pour l’intelligence artificielle aux États-Unis ? Le réseau électrique texan bloque 18 projets de centres de données\n➡️ https://l.leparisien.fr/2lua"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-11 04:42",
-      "text": "Policiers municipaux de Villeneuve-Saint-Georges jugés pour violences aggravées : un début de procès sous haute tension\n➡️ https://l.leparisien.fr/pMAU"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-10 05:01",
-      "text": "Taylor Swift est-elle enceinte ? Pourquoi les rumeurs prennent de l’ampleur aux États-Unis\n➡️ https://l.leparisien.fr/tQvx",
+      "text": "Vers la saturation pour l’intelligence artificielle aux États-Unis ? Le réseau électrique texan bloque 18 projets de centres de données\n➡️ https://l.leparisien.fr/2lua",
       "also_by": [
         "Le Parisien"
       ]
     },
     {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-10 05:10",
-      "text": "06/2021 En Belgique, dans la région de Verviers, plusieurs centres de vaccination proposaient des animations combinées à une ouverture nocturne avec DJ. À la sortie, plusieurs food trucks proposent à manger, mais aussi à boire. L’organisateur parle d’un beau succès avec 300"
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-11 04:42",
+      "text": "Policiers municipaux de Villeneuve-Saint-Georges jugés pour violences aggravées : un début de procès sous haute tension\n➡️ https://l.leparisien.fr/pMAU"
     },
     {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-10 05:19",
-      "text": "Hausse du salaire net, suppression du bac, fonds souverain… Natacha Polony dévoile ses mesures phares pour la présidentielle 2027\n➡️ https://l.leparisien.fr/bO7K"
-    },
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-12-11 05:10",
+      "text": "03/2021 Aurore Bergé : « S’il y a un risque de rupture de confiance avec le vaccin AstraZeneca, alors oui, je fais partie des députés prêts à se faire vacciner dès demain !\nLe Premier ministre sera lui-même vacciné dès demain après-midi. »"
+    }
+  ],
+  "context": [
     {
       "author_name": "Sud Radio",
       "published_at": "2026-12-10 05:31",
