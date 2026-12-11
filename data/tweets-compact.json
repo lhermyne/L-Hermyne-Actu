@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-11 04:22",
-  "period": "du 2026-12-10 04:22 au 2026-12-11 04:22",
-  "new_period": "du 2026-12-10 20:00 au 2026-12-11 04:22",
-  "context_period": "du 2026-12-10 04:22 au 2026-12-10 20:00",
+  "generated_at": "2026-12-11 04:53",
+  "period": "du 2026-12-10 04:53 au 2026-12-11 04:53",
+  "new_period": "du 2026-12-10 20:00 au 2026-12-11 04:53",
+  "context_period": "du 2026-12-10 04:53 au 2026-12-10 20:00",
   "coverage_complete": true,
-  "new_count": 299,
-  "context_count": 1414,
-  "duplicates_merged": 92,
+  "new_count": 301,
+  "context_count": 1412,
+  "duplicates_merged": 93,
   "empty_removed": 11,
   "new": [
     {
@@ -1550,19 +1550,19 @@
       "author_name": "Le Parisien",
       "published_at": "2026-12-11 04:20",
       "text": "« Il y aura toujours des signalements… » : l’impuissance de la Ville de Paris après un nouveau scandale à l’école Sarrette\n➡️ https://l.leparisien.fr/WdeL"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-10 04:39",
-      "text": "« Vous avez ma confiance » : Emmanuel Macron au soutien des forces de police, critiquées après les manifestations en France\n➡️ https://l.leparisien.fr/xXr3"
     },
     {
       "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-10 04:45",
-      "text": "« Vous avez ma confiance » : Emmanuel Macron au soutien des forces de police, critiquées après les manifestations en France https://l.leparisien.fr/nDEf"
+      "published_at": "2026-12-11 04:34",
+      "text": "Vers la saturation pour l’intelligence artificielle aux États-Unis ? Le réseau électrique texan bloque 18 projets de centres de données\n➡️ https://l.leparisien.fr/2lua"
     },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-11 04:42",
+      "text": "Policiers municipaux de Villeneuve-Saint-Georges jugés pour violences aggravées : un début de procès sous haute tension\n➡️ https://l.leparisien.fr/pMAU"
+    }
+  ],
+  "context": [
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-10 05:01",
