@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-11 23:00",
-  "period": "du 2026-12-10 23:00 au 2026-12-11 23:00",
-  "new_period": "du 2026-12-11 20:00 au 2026-12-11 23:00",
-  "context_period": "du 2026-12-10 23:00 au 2026-12-11 20:00",
+  "generated_at": "2026-12-11 23:30",
+  "period": "du 2026-12-10 23:30 au 2026-12-11 23:30",
+  "new_period": "du 2026-12-11 20:00 au 2026-12-11 23:30",
+  "context_period": "du 2026-12-10 23:30 au 2026-12-11 20:00",
   "coverage_complete": true,
-  "new_count": 161,
-  "context_count": 1504,
-  "duplicates_merged": 116,
+  "new_count": 176,
+  "context_count": 1481,
+  "duplicates_merged": 115,
   "empty_removed": 12,
   "new": [
     {
@@ -808,7 +808,10 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-11 22:53",
-      "text": "L’ambassadeur israélien aux États-Unis démissionne après l’arrivée au pouvoir du nouveau Premier ministre Gadi Eisenkot\n➡️ https://l.leparisien.fr/5v6g"
+      "text": "L’ambassadeur israélien aux États-Unis démissionne après l’arrivée au pouvoir du nouveau Premier ministre Gadi Eisenkot\n➡️ https://l.leparisien.fr/5v6g",
+      "also_by": [
+        "Le Parisien"
+      ]
     },
     {
       "author_name": "CNEWS",
@@ -839,141 +842,87 @@
       "author_name": "Valeurs actuelles",
       "published_at": "2026-12-11 22:59",
       "text": "🗞️ Le nouveau Premier ministre peut rapidement renouer avec les partenaires d’Israël.\nhttps://l.valeursactuelles.com/J3S"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-11 23:00",
+      "text": "L’extrême gauche porte une responsabilité écrasante dans la radicalisation de la contestation, qui pénalise avant tout les étudiants les plus modestes, estime-t-il. →https://l.lefigaro.fr/rbsA"
+    },
+    {
+      "author_name": "Causeur.fr",
+      "published_at": "2026-12-11 23:00",
+      "text": "\"Pour qu’un modérateur tombe sur des contenus issus de comptes complotistes ou d’extrême droite au point de les partager, encore faut-il que ces publications circulent dans l’environnement numérique suivi par les équipes. C’est précisément cette porosité algorithmique"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-11 23:02",
+      "text": "Emmanuel Macron a annoncé un nouveau renforcement des moyens de lutte contre le narcotrafic aux Antilles https://mrf.lu/2JrDT"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-11 23:05",
+      "text": "EuroMillions : le jackpot de 157 millions d'euros remporté en France https://ow.ly/VAsk106L6ue"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-11 23:06",
+      "text": "La Pologne interdit la vente d’alcool la nuit à partir de juin 2027\n➡️ https://l.leparisien.fr/kKNA",
+      "also_by": [
+        "Le Parisien"
+      ]
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-11 23:08",
+      "text": "«Au-delà de sa percée dans les sondages, David Lisnard doit convaincre», a rappelé le journaliste Karim Maloum. #SoirInfo\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Occidentis",
+      "published_at": "2026-12-11 23:08",
+      "text": "🔵 [INFO OCCIDENTIS] \n\nSuite à l’interdiction de la marche en hommage à Valentin dans les rues de Nîmes, les organisateurs vont saisir le tribunal administratif en référé afin d’obtenir l’autorisation de tenir la déambulation prévue dimanche après-midi."
+    },
+    {
+      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
+      "published_at": "2026-12-11 23:09",
+      "text": "M’bé, non esageriamo…\n[Cite @LibrairieRCamus] « Une œuvre essentielle. »\n\n★★★★★ — Commentaire vérifié de lecteur sur Amazon.\n\n🎄 Aulus à la grande époque, Journal 2025 de Renaud Camus.\n\nDisponible sur Amazon."
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-11 23:10",
+      "text": "Forges de Tarbes (65) : l’unique usine française de corps d’obus de 155 mm pourrait être reprise par un groupe turc\n https://www.fdesouche.com/2026/12/11/forges-tarbes-reprise-repkon-industrie-defense/"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-11 23:13",
+      "text": "Des parents portent plainte après l’exposition de leurs enfants à un gaz radioactif dans une école maternelle du Finistère\n➡️ https://l.leparisien.fr/QtjN"
+    },
+    {
+      "author_name": "Eric Ciotti",
+      "published_at": "2026-12-11 23:15",
+      "text": "Un immense champion, une immense fierté niçoise !\n\nNé à Nice, passé par le CEDAC de Cimiez puis formé à l’OGC Nice, Hugo Lloris met un terme à une carrière exceptionnelle, couronnée par un titre de champion du monde en 2018.\n\nMerci pour toutes ces émotions. Nice est fière de"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-11 23:17",
+      "text": "La doyenne de l’humanité, Ethel Caterham, est morte à 117 ans https://mrf.lu/2JrFs"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-11 23:17",
+      "text": "Le chanteur n’a pas pu s’empêcher de réagir au chantage affectif évoqué par Mathilde Panot pour convaincre les aînés de voter Insoumis.\n➡️ https://l.lepoint.fr/mR6"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-11 23:18",
+      "text": "Pour le journaliste Olivier Benkemoun, «David Lisnard doit bâtir un mur sur la droite et qu'il y ancre sa candidature». #SoirInfo\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-11 23:25",
+      "text": "Crêts en Belledonne (38) – 3 500 hab : le maire Youcef Tabet et sa fille Anaïs occupaient « gracieusement » deux logements depuis des mois… le conseil réclame plus de 11 000 euros. L'élu exclut toute démission et plaide « la naïveté par méconnaissance »\n https://www.fdesouche.com/2026/12/11/crets-en-belledonne-38-3-500-hab-le-maire-youcef-tabet-et-sa-fille-anais-occupaient-gracieusement-deux-logements-depuis-des-mois-le-conseil-reclame-plus-de-11-000/"
     }
   ],
   "context": [
-    {
-      "author_name": "Causeur.fr",
-      "published_at": "2026-12-10 23:00",
-      "text": "David Lisnard, otage, continuateur ou éradicateur du macronisme? Le billet politique de Philippe Bilger @causeur https://www.causeur.fr/david-lisnard-otage-continuateur-ou-eradicateur-du-macronisme-338976"
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-10 23:00",
-      "text": "Derrière cette endurance se cachent de gros problèmes de disponibilité des SNLE assurant la dissuasion du Royaume-Uni. →https://l.lefigaro.fr/4ed9"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-10 23:05",
-      "text": "Israël : l’Autorité palestinienne espère trouver en Gadi Eisenkot un « véritable partenaire » pour la paix\n➡️ https://l.leparisien.fr/UpYB",
-      "also_by": [
-        "Le Parisien | politique"
-      ]
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-10 23:07",
-      "text": "INFO LE FIGARO - Avant d’activer une série de 49-3 périlleux qui pourraient causer sa chute à l’Assemblée, le premier ministre abat ses dernières cartes. https://www.lefigaro.fr/elections/presidentielles/budget-dons-familiaux-prets-a-taux-zero-lecornu-prend-de-nouveaux-arbitrages-pour-un-pacte-entre-generations-20261210"
-    },
-    {
-      "author_name": "Jean-Yves Le Gallou",
-      "published_at": "2026-12-10 23:08",
-      "text": "[Retweet de @LopezLiguori] La Fédération des centres sociaux du Languedoc-Roussillon exclut Agde en raison de la couleur politique de notre municipalité, qu’elle qualifie d’« extrême droite ». C’est une honte.\n\nDe quel droit une fédération financée par l’argent public décide-t-elle que les habitants d’une"
-    },
-    {
-      "author_name": "LCP",
-      "published_at": "2026-12-10 23:09",
-      "text": "David Lisnard veut-il privatiser la Sécurité sociale? https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580"
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-10 23:09",
-      "text": "Le chanteur américain est décédé en Californie. → https://l.lefigaro.fr/TVbd"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-10 23:09",
-      "text": "Notre journaliste revient sur l'arrivée de Gadi Eisenkot au pouvoir en Israël. #SoirInfo\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Cercle Aristote",
-      "published_at": "2026-12-10 23:10",
-      "text": "Comment avez-vous trouvé macron ce soir dans #Lheuredevérité ?\n\nTellement neuf ce en même temps, cette radicalité sans être dans l’extrême, c’est rafraîchissant.\n\nPas de Le Pen, pas de zemmour, mais pourquoi pas les macronistes ou la gôche.\n\nNous sommes en 2016.\n\n(J’ai retrouvé"
-    },
-    {
-      "author_name": "L'HERMYNE ⚜️",
-      "published_at": "2026-12-10 23:12",
-      "text": "[Retweet de @TrioganOdin14] Il y a deux types de nationalistes."
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-10 23:13",
-      "text": "«C'est une nouvelle ère», a rappelé la journaliste Karima Brikh après l'arrivée de Gadi Eisenkot au pouvoir en Israël. #SoirInfo\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Tanguy David",
-      "published_at": "2026-12-10 23:14",
-      "text": "[Retweet de @BastionMediaFR] 🔴🇫🇷 𝗙𝗟𝗔𝗦𝗛 𝗜𝗡𝗙𝗢 — Jean-Luc Mélenchon annonce que LFI NE RÉPONDRA PLUS aux convocations de la police :\n\n« Nous n'irons pas quand nous sommes convoqués pour rendre des comptes sur ce que nous disons, car nous disons ce que nous voulons, parce que notre personne est sacrée"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-10 23:15",
-      "text": "«Ce qui va changer fondamentalement, c'est qu'Eisenkot n'est pas un politique, c'est un militaire», a rappelé le spécialiste terrorisme et renseignement Claude Moniquet. #SoirInfo\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-10 23:16",
-      "text": "David Lisnard, candidat à la présidentielle, a fait part de son soutien à une mesure de déchéance de nationalité des binationaux sous certaines conditions https://mrf.lu/2JGsY"
-    },
-    {
-      "author_name": "Jon De Lorraine",
-      "published_at": "2026-12-10 23:18",
-      "text": "Je défends des convictions, pas des carrières politiques.\n\nCe n’est pas à moi d’adapter mes idées aux candidats, c’est aux candidats de convaincre qu’ils défendront nos idées.\n\nJe suis un citoyen engagé, j’ai fait des sacrifices, je ne suis pas une pom-pom girl politique.\nEt j’ai\n[Cite @Sardoche] @jon_delorraine Je crois qu'on a compris.\n\nTu voteras pas Lisnard\nTu voteras pas Marine Le Pen\nTu voteras pas Zemmour\n\nTu détestes la scène politique française et tu iras pas voter.\n\nSuper."
-    },
-    {
-      "author_name": "Bouli ☃️",
-      "published_at": "2026-12-10 23:18",
-      "text": "[Retweet de @marc_vanguard] 🔴 ALERTE INFO : l'INSEE vient de publier une bombe.\n\n👉 84% des SDF en France sont immigrés.\n\nLa France compte au total 340 000 personnes sans domicile, d'après l'INSEE. C'est 2 fois plus qu'en 2012.\n\nL'immigration pauvre génèrerait-elle de la pauvreté ?",
-      "also_by": [
-        "Jean-Yves Le Gallou",
-        "Marc Vanguard"
-      ]
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-10 23:18",
-      "text": "Bac +5 en formation continue : pourquoi un salarié sur cinq retourne étudier après ses premières années de travail\n➡️ https://l.leparisien.fr/v2JJ"
-    },
-    {
-      "author_name": "Bouli ☃️",
-      "published_at": "2026-12-10 23:18",
-      "text": "[Retweet de @EyraudVictor] C’est déjà la tendance.\n\nEn 15 ans, le taux d’engagement bénévole des +65 ans a chuté de 38% à 24%.\n\nCelui des 15-34 ans a progressé de 16% à 23%.\n\nAujourd’hui, les jeunes sont autant bénévoles que les vieux… alors qu’ils travaillent pour payer leurs retraites."
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-10 23:19",
-      "text": "«La liberté n'existe plus» si on interdit le Canon français, selon la journaliste Karima Brikh après la demande de la maire de Grenoble d'annuler l'événement dans sa ville. #SoirInfo\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
-      "published_at": "2026-12-10 23:20",
-      "text": "Solide, le King de Nice. 👑\n[Cite @eciotti] Seule la grande alliance des droites et des patriotes derrière @MLP_officiel peut gagner et redresser la France ! Je soutiens sa candidature avec force.\n\nLa seule voie pour gouverner à droite c’est notre alliance, @davidlisnard doit l’emprunter sans attendre et sortir de"
-    },
-    {
-      "author_name": "Cercle Aristote",
-      "published_at": "2026-12-10 23:20",
-      "text": "Pourquoi une TV française peut-elle interroger Poutine en Russie quand une TV russe ne peut pas interroger macron en France ?\n\nAu contraire, on met sous sanctions son ancienne dirigeante.\n\nCela en dit long sur l’état de notre pays…\n[Cite @franceinfo] Vladimir Poutine se dit prêt à \"rétablir des relations pleines et entières\" avec la France.\nIl répondait aux questions d’Angélique Forget correspondante de France TV à Moscou durant sa traditionnelle conférence annuelle. Pendant des heures, il répond aux questions de journalistes"
-    },
-    {
-      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
-      "published_at": "2026-12-10 23:26",
-      "text": "[Retweet de @JrmCortier] Si je comprends bien lisnard veut bien gouverner avec la gauche mais pas avec Marine Le Pen parce qu'elle est socialo étatiste. \nC'est ça... j'ai tout bon?"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-10 23:26",
-      "text": "Suicide de Sylvana, employée de Burger King : peines de prison requises contre ses harceleurs présumés\n➡️ https://l.leparisien.fr/Pc3y"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-10 23:27",
-      "text": "Claude Moniquet, spécialiste terrorisme et renseignement sur la présidentielle de 2027 : «Je suis très inquiet par la campagne, les élections et ce qui suivra». #SoirInfo\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-10 23:28",
-      "text": "Macron adresse ses «félicitations» au nouveau premier ministre d’Israël. → https://l.lefigaro.fr/A1Du"
-    },
     {
       "author_name": "Le Figaro",
       "published_at": "2026-12-10 23:30",
@@ -1129,6 +1078,14 @@
     },
     {
       "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-11 00:32",
+      "text": "[Retweet de @marc_vanguard] 🔴 ALERTE INFO : l'INSEE vient de publier une bombe.\n\n👉 84% des SDF en France sont immigrés.\n\nLa France compte au total 340 000 personnes sans domicile, d'après l'INSEE. C'est 2 fois plus qu'en 2012.\n\nL'immigration pauvre génèrerait-elle de la pauvreté ?",
+      "also_by": [
+        "Marc Vanguard"
+      ]
+    },
+    {
+      "author_name": "Jean-Yves Le Gallou",
       "published_at": "2026-12-11 00:41",
       "text": "[Retweet de @MatRoyer] « La remigration ne se limite pas à l’expulsion des immigrés clandestins, mais […] constitue un concept qui se concentre sur […] les fraudeurs à l’asile, les étrangers ainsi que les citoyens non assimilés qui représentent un problème majeur dans notre pays » @UlrichSiegmund,"
     },
@@ -1141,6 +1098,11 @@
       "author_name": "Cercle Aristote",
       "published_at": "2026-12-11 00:49",
       "text": "[Retweet de @Cercle_Aristote] Pourquoi une TV française peut-elle interroger Poutine en Russie quand une TV russe ne peut pas interroger macron en France ?\n\nAu contraire, on met sous sanctions son ancienne dirigeante.\n\nCela en dit long sur l’état de notre pays…"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-11 00:49",
+      "text": "[Retweet de @Cercle_Aristote] Comment avez-vous trouvé macron ce soir dans #Lheuredevérité ?\n\nTellement neuf ce en même temps, cette radicalité sans être dans l’extrême, c’est rafraîchissant.\n\nPas de Le Pen, pas de zemmour, mais pourquoi pas les macronistes ou la gôche.\n\nNous sommes en 2016.\n\n(J’ai retrouvé"
     },
     {
       "author_name": "Cercle Aristote",
