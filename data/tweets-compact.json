@@ -1,13 +1,13 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-11 02:51",
-  "period": "du 2026-12-10 02:51 au 2026-12-11 02:51",
-  "new_period": "du 2026-12-10 20:00 au 2026-12-11 02:51",
-  "context_period": "du 2026-12-10 02:51 au 2026-12-10 20:00",
+  "generated_at": "2026-12-11 03:22",
+  "period": "du 2026-12-10 03:22 au 2026-12-11 03:22",
+  "new_period": "du 2026-12-10 20:00 au 2026-12-11 03:22",
+  "context_period": "du 2026-12-10 03:22 au 2026-12-10 20:00",
   "coverage_complete": true,
-  "new_count": 294,
-  "context_count": 1418,
+  "new_count": 295,
+  "context_count": 1417,
   "duplicates_merged": 94,
   "empty_removed": 11,
   "new": [
@@ -1521,18 +1521,18 @@
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-11 02:36",
-      "text": "Violente riposte de l’Arabie saoudite au Yémen, après l’attaque d’une tour emblématique de Riyad la veille\n➡️ https://l.leparisien.fr/z9GR"
+      "text": "Violente riposte de l’Arabie saoudite au Yémen, après l’attaque d’une tour emblématique de Riyad la veille\n➡️ https://l.leparisien.fr/z9GR",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-11 03:14",
+      "text": "Lisnard et Mélenchon dans le top 5, Macron et Hollande au plus bas… Voici les politiques préférés des Français en décembre\n➡️ https://l.leparisien.fr/YiXh"
     }
   ],
   "context": [
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-10 03:03",
-      "text": "Chaque requête équivaut à deux minutes de télé : OpenAI dévoile la consommation d’eau et d’électricité de ChatGPT\n➡️ https://l.leparisien.fr/YiXe",
-      "also_by": [
-        "Le Parisien"
-      ]
-    },
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-10 03:23",
