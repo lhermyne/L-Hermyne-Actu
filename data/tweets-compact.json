@@ -1,15 +1,15 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-11 06:55",
-  "period": "du 2026-12-10 06:55 au 2026-12-11 06:55",
-  "new_period": "du 2026-12-10 20:00 au 2026-12-11 06:55",
-  "context_period": "du 2026-12-10 06:55 au 2026-12-10 20:00",
+  "generated_at": "2026-12-11 07:25",
+  "period": "du 2026-12-10 07:25 au 2026-12-11 07:25",
+  "new_period": "du 2026-12-10 20:00 au 2026-12-11 07:25",
+  "context_period": "du 2026-12-10 07:25 au 2026-12-10 20:00",
   "coverage_complete": true,
-  "new_count": 343,
-  "context_count": 1371,
-  "duplicates_merged": 90,
-  "empty_removed": 11,
+  "new_count": 375,
+  "context_count": 1340,
+  "duplicates_merged": 93,
+  "empty_removed": 13,
   "new": [
     {
       "author_name": "Le Crayon",
@@ -1166,7 +1166,8 @@
       "published_at": "2026-12-10 23:18",
       "text": "[Retweet de @marc_vanguard] 🔴 ALERTE INFO : l'INSEE vient de publier une bombe.\n\n👉 84% des SDF en France sont immigrés.\n\nLa France compte au total 340 000 personnes sans domicile, d'après l'INSEE. C'est 2 fois plus qu'en 2012.\n\nL'immigration pauvre génèrerait-elle de la pauvreté ?",
       "also_by": [
-        "Jean-Yves Le Gallou"
+        "Jean-Yves Le Gallou",
+        "Marc Vanguard"
       ]
     },
     {
@@ -1788,167 +1789,172 @@
       "author_name": "Le Parisien",
       "published_at": "2026-12-11 06:54",
       "text": "Miss France 2027 : qui est Élise Escuriol, Miss Limousin ?\n➡️ https://l.leparisien.fr/cGQA"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-10 06:55",
-      "text": "🔵 [LA QUESTION DU JOUR] : Est-il juste de demander aux retraités de participer à l'effort budgétaire ?  \n\nRépondez ici 👉 https://ow.ly/bCve50Ybq9T"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-10 06:56",
-      "text": "Guerre en Ukraine : des soldats britanniques creusent en Estonie pour contrer une possible attaque russe, 22 km de tranchées déjà construites\n➡️ https://l.leparisien.fr/5v6O"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-10 06:57",
-      "text": "🕊️Ginette Kolinka, survivante d’Auschwitz et passeuse de mémoire, est morte à 101 ans\n\nhttps://www.sudradio.fr/societe/ginette-kolinka-survivante-dauschwitz-birkenau-est-morte-a-101-ans"
-    },
-    {
-      "author_name": "Gendarmerie nationale",
-      "published_at": "2026-12-10 06:58",
-      "text": "#JeudiPhoto 📸 Avec le sourire d'un camarade de la #Vienne 😃"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-10 06:59",
-      "text": "Point final. ➡️ https://mrf.lu/2KVjv"
+      "published_at": "2026-12-11 06:57",
+      "text": "La chronique économique d'Éric de Riedmatten du 11/12/2026 dans #LaMatinale"
+    },
+    {
+      "author_name": "LCP",
+      "published_at": "2026-12-11 06:58",
+      "text": "Proportionnelle pour les élections législatives: comment la proposition de Raphaël Glucksmann pourrait-elle être mise en œuvre? https://lcp.fr/actualites/proportionnelle-pour-les-legislatives-comment-la-proposition-de-raphael-glucksmann"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-11 06:58",
+      "text": "🔵 [LA QUESTION DU JOUR] : Lisnard est-il le troisième homme de la présidentielle ? \n\nRépondez ici 👉 https://ow.ly/bCve50Ybq9T"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-10 07:00",
-      "text": "🎄 Le Grand Sapin de Noël Sud Radio débarque tout le mois de décembre ! 🎁✨\nChaque jour, des surprises vous attendent… et parmi les cadeaux à gagner, il pourrait bien y avoir :\n\n💿 Une paire d’enceintes Sonik 1 de la marque Dali ou un amplificateur home-cinéma Yamaha avec"
+      "published_at": "2026-12-11 06:58",
+      "text": "🔴Après la gifle, Michel Bosio veut porter plainte contre Vincent Bolloré\n\nhttps://www.sudradio.fr/societe/vincent-bollore-a-trompe-tout-le-monde-assure-a-lafp-lhomme-qui-a-gifle-le-milliardaire"
     },
     {
-      "author_name": "Nicolas Dupont-Aignan",
-      "published_at": "2026-12-10 07:00",
-      "text": "Pour régler le problème du million de maisons à l’abandon ou en ruines, du manque de logements et du déclin démographique dans certains territoires, je propose la mise en vente de maisons à 1 euro, en échange d’un engagement à rénover sur 10 ans.\n\nRetrouvez mon programme"
+      "author_name": "L'Express",
+      "published_at": "2026-12-11 06:59",
+      "text": "Officiellement investi chef du gouvernement par le Parlement jeudi soir, le 15e Premier ministre israélien est à la tête d'une fragile alliance.\n\n➡️ https://l.lexpress.fr/XnM"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-11 06:59",
+      "text": "« Quatre ans qu’il nous fait le coup » : un mystérieux « Grinch » dérobe des sapins dans une ferme de l’Oise... qui équipe ses arbres de balises GPS\n➡️ https://l.leparisien.fr/TEsl"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-11 07:00",
+      "text": "🎄 Le Grand Sapin de Noël Sud Radio débarque tout le mois de décembre ! 🎁✨\n\nChaque jour, des surprises vous attendent… et parmi les cadeaux à gagner, il pourrait bien y avoir :\n\n🎢  Un séjour en famille ou des places pour le futuroscope\n\n📻 Pour tenter votre chance, restez à"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-11 07:00",
+      "text": "Un hommage poignant. ➡️ https://mrf.lu/2JZ-j"
     },
     {
       "author_name": "Le Figaro",
-      "published_at": "2026-12-10 07:00",
-      "text": "«Je suis fier de m’associer à Barbie» : Lionel Messi devient le premier footballeur à avoir … sa poupée Ken ➡️ https://l.lefigaro.fr/bWRN"
+      "published_at": "2026-12-11 07:00",
+      "text": "Bruno Retailleau assume «vouloir faire du Maroc le partenaire privilégié de la France au Maghreb». →https://l.lefigaro.fr/Clmi"
     },
     {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-10 07:01",
-      "text": "«Elle nous fait danser» : dans la dernière ligne droite du budget, Marine Le Pen se joue de Sébastien Lecornu https://ow.ly/7RFA106KWxZ"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-10 07:01",
-      "text": "[Retweet de @ericmandonnet] C'est la première fois que Marine Le Pen pousse discrètement ces portes du XVIe arrondissement parisien. Le 24 novembre, elle discourt devant un parterre inhabituel...\nRécit @LEXPRESS @marylou_magal\nhttps://www.lexpress.fr/politique/rn/presidentielle-2027-comment-la-jeunesse-de-droite-se-met-au-pas-pour-le-rn-R6BNRMSGLZEQVCNUFM3WDTSYW4/"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-10 07:01",
-      "text": "[Retweet de @ericmandonnet] Lisnard-Philippe, le choc de deux styles: attitude familière d'un côté, ironie grinçante de l'autre...\nRécit @LEXPRESS @chaulet_paul \nhttps://www.lexpress.fr/politique/presidentielle-2027-david-lisnard-edouard-philippe-le-choc-de-deux-styles-7UABJNGRJZBPJCALFDDT3HLNYY/"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-10 07:02",
-      "text": "[Retweet de @Richard_Duclos_] Béquille du gouvernement ou artisan du chaos ? Face à la censure, l’éternel dilemme du RN ⤵️ \n\nhttps://www.lexpress.fr/politique/bequille-du-gouvernement-ou-artisan-du-chaos-face-a-la-censure-leternel-dilemme-du-rn-RPSQLZCQM5DWZPE5R7PQVMU2QE/"
+      "author_name": "Gendarmerie nationale",
+      "published_at": "2026-12-11 07:02",
+      "text": "#JournéeInternationaleDeLaMontagne 🏔️ L'occasion de valoriser le travail de  nos anges gardiens des montagnes : les #gendarmes du #PGHM et des @Forcesaeriennes, engagés chaque jour pour porter secours ⛑️\n\n📸 SIRPA Gendarmerie"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-10 07:02",
-      "text": "Selon Pierre-Jean Chalençon, entrepreneur et collectionneur, «le vrai sabre de Napoléon à Marengo se trouve dans les collections à Saint-Pétersbourg» dans #LaMatinale\n\nToute l'info est à retrouver sur https://cnews.fr"
+      "published_at": "2026-12-11 07:03",
+      "text": "L'édito de Yoann Usaï : «Jean-Luc Mélenchon : des messages antisémites relayés» dans #LaMatinale"
     },
     {
-      "author_name": "JDNews",
-      "published_at": "2026-12-10 07:03",
-      "text": "Odile Téqui : «Redonnons envie de fonder une famille» https://ow.ly/B7aI106KWzj",
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-11 07:07",
+      "text": "Présidentielle 2027 : en Outre-mer où ils ont le vent en poupe, Marine Le Pen et Jean-Luc Mélenchon veulent « faire le plein d’électeurs »\n➡️ https://l.leparisien.fr/9FPP",
       "also_by": [
-        "Le JDD"
+        "Le Parisien | politique"
       ]
     },
     {
+      "author_name": "Florian Philippot",
+      "published_at": "2026-12-11 07:11",
+      "text": "Ce vendredi 11/12 en direct à 10h sur CNews"
+    },
+    {
+      "author_name": "LCP",
+      "published_at": "2026-12-11 07:11",
+      "text": "Présidentielle 2027: Edouard Philippe veut des \"votations annuelles\" pour consulter les Français https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-11 07:11",
+      "text": "💬 François Braun : « Trier les appels au 15, c’est travailler à la chaîne »\n\nPar @Heloiserambert https://l.lepoint.fr/kdd"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-11 07:12",
+      "text": "[Retweet de @LesPatriotes_59] Demain à 10h, un peu de bon sens dans ce monde d’inepties politique !"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-11 07:12",
+      "text": "[Retweet de @LesPatriotes21] 🔶 📣 Annulation de l'élection présidentielle : le Conseil d'État vient de cracher le morceau ! \nhttps://youtube.com/watch?v=Y-dlWATju88&is=-Eo1kT-KU1WD0CkZ"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-11 07:12",
+      "text": "[Retweet de @Patriotes71] https://www.youtube.com/live/KjuA3CAy53U?is=WERSvotaoHgvq9OE"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-11 07:12",
+      "text": "[Retweet de @cricricook] Ce matin à 10h @f_philippot est l'invité politique sur Cnews ⬇️🇨🇵"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-11 07:12",
+      "text": "[Retweet de @LesPatriotes21] 🔶 📣 LA PAIX !!!  🕊️🔶\n\nPlus 1 euro\nPlus 1 arme\nPlus 1 soldat français en Ukraine !\n\n🔸Sortons de l’UE 🔸Sortons de l’OTAN \n\nLa France libre ! 🇫🇷\n\nCe samedi 12 décembre, 15 heures, Champ-de-Mars (place Jacques Rueff)\n\nOn vous y attend tous ! 🇫🇷🇫🇷🇫🇷"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-11 07:13",
+      "text": "[Retweet de @LesPatriotes_77] 🇫🇷 SORTIR DE L’EURO : POURQUOI ET COMMENT ?\nLa France peut-elle retrouver sa souveraineté monétaire ? Comment organiser le retour au franc ? Quelles conséquences pour notre épargne, nos salaires, notre dette et notre économie ?\n @reslp77 https://www.instagram.com/reel/DgzA4eepRWq/?utm_source=ig_web_button_share_sheet&hvrq=MzJiMzQ5ZWQ2Mw=="
+    },
+    {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-10 07:04",
-      "text": "Miss France 2027 : qui est Mandy Goudal, Miss Poitou-Charentes et doyenne de l’histoire de l’élection ?\n➡️ https://l.leparisien.fr/gyk0"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-10 07:05",
-      "text": "Un premier titre pour Wemby ? ➡️ https://mrf.lu/2KV0W"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-10 07:06",
-      "text": "L'édito de Yoann Usaï : «2027 : Nouvelles consultations sur les dates de vote» dans #LaMatinale"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-10 07:08",
-      "text": "«Ce n'est pas le vrai sabre de Napoléon porté à Marengo qui est mis aux enchères», estime le collectionneur Pierre-Jean Chalençon https://www.cnews.fr/france/2026-12-10/ce-nest-pas-le-vrai-sabre-de-napoleon-porte-marengo-qui-est-mis-aux-encheres"
-    },
-    {
-      "author_name": "Valeurs actuelles",
-      "published_at": "2026-12-10 07:10",
-      "text": "🗞️ Quatre-vingts ans après sa création, la Sécurité sociale fait face à un déficit croissant et à des inégalités d'accès aux soins.\nhttps://l.valeursactuelles.com/Ugo"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-10 07:10",
-      "text": "Comment observer les Géminides ce week-end, l’une des plus belles pluies de météores de l’année\n➡️ https://l.leparisien.fr/YiXY"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-10 07:11",
-      "text": "Présidentielle 2027 : « On fait attention à la moindre dépense », la campagne à l’économie d’Édouard Philippe et Bruno Retailleau https://l.leparisien.fr/WdeR"
+      "published_at": "2026-12-11 07:13",
+      "text": "« Loin d’imaginer une telle plus-value » : 25 ans après l’achat, Joël a vendu son bien immobilier quatre fois plus cher à Bordeaux\n➡️ https://l.leparisien.fr/lhUf"
     },
     {
       "author_name": "L'Express",
-      "published_at": "2026-12-10 07:12",
-      "text": "A l'approche de 2027, Marine Le Pen séduit un nouvel écosystème jeune et militant, traditionnellement acquis à la droite plus traditionnelle.\n\n➡️ https://l.lexpress.fr/cvC"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-10 07:12",
-      "text": "Un montant symbolique. ➡️ https://mrf.lu/2KVHf"
+      "published_at": "2026-12-11 07:14",
+      "text": "D’Emmanuel Macron à Marine Le Pen, chacun a sa définition de cet outil dont l’objectif est d’équilibrer les comptes. Et à travers l’Europe, l'utilisation de la règle d’or n’est pas la même partout.\n\n➡️ https://l.lexpress.fr/v1h par @chabrs @murielbreiman https://l.lexpress.fr/v1h"
     },
     {
       "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-10 07:15",
-      "text": "Milan (Italie) : Riccardo Argint, 16 ans, ancien espoir de l’AC Milan, tué à coups de couteau ; les enquêteurs explorent la piste du trafic de drogue\n https://www.fdesouche.com/2026/12/10/milan-italie-riccardo-argint-16-ans-ancien-espoir-de-lac-milan-tue-a-coups-de-couteau-les-enqueteurs-explorent-la-piste-du-trafic-de-drogue/"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-10 07:17",
-      "text": "📬 Va-t-on vers la fin des boîtes aux lettres individuelles ?\n\n🗣️ @arnaudbontemps (collectif @nosservicespub) : \"La Poste n'est pas qu'une question de courriers... C'est le symbole d'une présence pour éviter le sentiment d'abandon\" #GrandMatin\n\n📻 https://www.sudradio.fr/"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-10 07:19",
-      "text": "Présidentielle 2027 : « On fait attention à la moindre dépense », la campagne à l’économie d’Édouard Philippe et Bruno Retailleau\n➡️ https://l.leparisien.fr/6acc"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-10 07:21",
-      "text": "2027 sera «très probablement» l'année la plus chaude sur la planète, selon la météo britannique https://ow.ly/bwyF106KWBL"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-10 07:21",
-      "text": "Philippe Charlez au sujet des stocks de gaz en France dans #Europe1Matin @dimitripavlenko #Europe1 : \"Ce qui m'inquiète, c'est que, en dehors des prix, on pourrait aussi rencontrer des problèmes d'approvisionnement d'ici la fin de l'hiver\""
+      "published_at": "2026-12-11 07:15",
+      "text": "Canon français : sur France Culture, une journaliste du Monde voit dans la promotion du porc un possible marqueur d’exclusion\n https://www.fdesouche.com/2026/12/11/canon-francais-sur-france-culture-une-journaliste-du-monde-voit-dans-la/"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-10 07:21",
-      "text": "Une bonne nouvelle pour Sébastien Lecornu. ➡️ https://mrf.lu/2KV_Q"
+      "published_at": "2026-12-11 07:15",
+      "text": "Des objectifs historiques et géographiques. ➡️ https://mrf.lu/2J1Tn"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-11 07:16",
+      "text": "🔵 Info Le Parisien | «Absolument aucun portable en coulisses jusqu’à la fin de l’émission» : pour éviter une nouvelle vidéo polémique, Miss France prive les candidates de téléphones pendant l'élection ➡️ https://l.leparisien.fr/6acN"
+    },
+    {
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-12-11 07:19",
+      "text": "[Retweet de @AMK_Mapping_] Ukraine has received a new batch of Patriot PAC-3 interceptor missiles from an unknown European country. \n\nDuring last night's large-scale Russian attack on Kyiv, Ukrainian Patriot PAC-3 interceptors shot down at least three Russian Iskander-M ballistic missiles (4 interceptors"
+    },
+    {
+      "author_name": "Gouvernement",
+      "published_at": "2026-12-11 07:20",
+      "text": "[Retweet de @EmmanuelMacron] J’adresse mes chaleureuses félicitations à @gadi_eisenkot et aux membres du nouveau gouvernement israélien, à la suite de son investiture.\n    \nIsraël et la France sont liés par une histoire, une amitié et des valeurs communes dont l'attachement à la démocratie et au pluralisme."
+    },
+    {
+      "author_name": "Gouvernement",
+      "published_at": "2026-12-11 07:20",
+      "text": "[Retweet de @SebLecornu] Aider ses enfants et ses petits-enfants à son rythme, permettre aux jeunes de devenir propriétaires plus facilement, soutenir les familles qui s'agrandissent : le budget 2027 porte un vrai pacte entre générations.\n\nÀ l'heure des derniers arbitrages, nous avons décidé d'aller plus"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-11 07:20",
+      "text": "David Lisnard : \"Il ne se justifie pas globalement mais il explique que la situation française est compliquée et qu'il faut que tout le monde fasse des efforts : actifs comme retraités\", indique @Ellibec, politologue, dans #Europe1Matin @dimitripavlenko #Europe1"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-11 07:21",
+      "text": "David Lisnard : \"Un tiers de ses électeurs sont d'anciens électeurs macronistes\", assure le politologue @Ellibec dans #Europe1Matin @dimitripavlenko #Europe1"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-10 07:22",
-      "text": "🟢 Les Écologistes (@EELV) votent ce jeudi sur l’accord avec la @FranceInsoumise et le retrait officiel de Tondelier dans la course à l'Élysée\n\nhttps://www.sudradio.fr/societe/les-ecologistes-votent-jusqua-dimanche-sur-laccord-de-coalition-avec-lfi"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-10 07:25",
-      "text": "Vie chère en Outre-mer : les ravages de notre passion réglementaire https://ow.ly/7lfg106KWBP"
-    },
+      "published_at": "2026-12-11 07:24",
+      "text": "🏠💰Baisse du budget de MaPrimeRenov’ : \"ce message négatif n'est pas favorable\"\n\n🗣️Jean-Christophe Repon (@reponcapeb, président @capeb_fr) : \"j'engage le ministre du logement, @VincentJeanbrun, à refaire une séance avec la CAPEB\"  #GrandMatin\n\n📻https://www.sudradio.fr/"
+    }
+  ],
+  "context": [
     {
       "author_name": "Europe 1",
       "published_at": "2026-12-10 07:26",
