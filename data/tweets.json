@@ -1,14 +1,40 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-11T01:21:50.396Z",
+  "updated_at": "2026-12-11T01:51:57.273Z",
   "window_hours": 24,
-  "window_start": "2026-12-10T01:21:50.396Z",
+  "window_start": "2026-12-10T01:51:57.273Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1818,
+  "count": 1817,
   "tweets": [
+    {
+      "id": "2131204278379233425",
+      "created_at": "2026-12-11T01:47:50.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "« Il va peut-être nous faire une Dalida » : menacé de censure, Sébastien Lecornu prépare sa dernière bataille face à Marine Le Pen\n➡️ https://l.leparisien.fr/v2JN",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2131204278379233425"
+    },
+    {
+      "id": "2131201536051085583",
+      "created_at": "2026-12-11T01:36:56.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Violente riposte de l’Arabie saoudite au Yémen, après l’attaque d’une tour emblématique de Riyad la veille\n➡️ https://l.leparisien.fr/z9GR",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2131201536051085583"
+    },
     {
       "id": "2131197298562490829",
       "created_at": "2026-12-11T01:20:06.000Z",
@@ -23603,45 +23629,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/leparisien_pol/status/2130845930400424024"
-    },
-    {
-      "id": "2130841685261193617",
-      "created_at": "2026-12-10T01:47:01.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "« Un emballement des températures » : 2027 sera sans doute l’année la plus chaude jamais enregistrée, prédisent les experts britanniques\n➡️ https://l.leparisien.fr/N0VH",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2130841685261193617"
-    },
-    {
-      "id": "2130839167097766186",
-      "created_at": "2026-12-10T01:37:01.000Z",
-      "author": "dannyconversano",
-      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
-      "type": "retweet",
-      "text": "Trackside phone snatchers in India.",
-      "retweeted_author": "EnVeritasGhost",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "en",
-      "url": "https://x.com/dannyconversano/status/2130839167097766186"
-    },
-    {
-      "id": "2130837458405175589",
-      "created_at": "2026-12-10T01:30:13.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "Présidentielle 2027 : les socialistes sont « à nouveau tenus par La France insoumise », estime Gabriel Attal https://l.leparisien.fr/kKNI",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2130837458405175589"
     }
   ]
 }
