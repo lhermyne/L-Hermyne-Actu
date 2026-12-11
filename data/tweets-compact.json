@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-11 05:23",
-  "period": "du 2026-12-10 05:23 au 2026-12-11 05:23",
-  "new_period": "du 2026-12-10 20:00 au 2026-12-11 05:23",
-  "context_period": "du 2026-12-10 05:23 au 2026-12-10 20:00",
+  "generated_at": "2026-12-11 05:53",
+  "period": "du 2026-12-10 05:53 au 2026-12-11 05:53",
+  "new_period": "du 2026-12-10 20:00 au 2026-12-11 05:53",
+  "context_period": "du 2026-12-10 05:53 au 2026-12-10 20:00",
   "coverage_complete": true,
-  "new_count": 302,
-  "context_count": 1409,
-  "duplicates_merged": 93,
+  "new_count": 308,
+  "context_count": 1405,
+  "duplicates_merged": 92,
   "empty_removed": 11,
   "new": [
     {
@@ -1568,39 +1568,46 @@
       "author_name": "Ni Oubli Ni Pardon",
       "published_at": "2026-12-11 05:10",
       "text": "03/2021 Aurore Bergé : « S’il y a un risque de rupture de confiance avec le vaccin AstraZeneca, alors oui, je fais partie des députés prêts à se faire vacciner dès demain !\nLe Premier ministre sera lui-même vacciné dès demain après-midi. »"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-11 05:30",
+      "text": "« Éviter l’escalade » en Ukraine et « rééquilibrer » les échanges : en Chine, Jean-Noël Barrot délivre ses messages\n➡️ https://l.leparisien.fr/lhUV",
+      "also_by": [
+        "Le Parisien"
+      ]
+    },
+    {
+      "author_name": "ThinkerView",
+      "published_at": "2026-12-11 05:30",
+      "text": "[Retweet de @jcenters] Claude suspected I was removing DRM from my Kindle books (which I own), so it peeked into my Downloads folder (without my permission) and then shut itself down."
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-11 05:33",
+      "text": "🔴David Lisnard a-t-il une chance de battre Marine Le Pen ? #Presidentielle2027\n\n📻Votre avis nous intéresse dans le #GrandMatin ! Réagissez en commentaires."
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-11 05:42",
+      "text": "💰Sébastien Lecornu devrait échapper aux motions de censure avant de relancer le 49.3 #Budget2027\n\nhttps://www.sudradio.fr/societe/budget-lecornu-devrait-franchir-une-premiere-haie-mais-reste-menace-sur-le-budget-de-letat"
+    },
+    {
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-12-11 05:50",
+      "text": "09/2020 Maltraitance des enfants à l'école durant le Covid : directeurs d'établissement scolaire, on ne vous oublie pas…"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-11 05:52",
+      "text": "Pour la première fois en 150 ans, un cyclone a frappé les Maldives, 5000 habitants évacués\n➡️ https://l.leparisien.fr/Pc3Q"
     }
   ],
   "context": [
     {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-10 05:31",
-      "text": "🇬🇧🇫🇷 Marine Le Pen renonce à parler anglais et entend défendre la langue française\n\n👉Le prochain Président doit-il savoir parler anglais ?\n\n📻Votre avis nous intéresse dans le #GrandMatin ! Réagissez en commentaires."
-    },
-    {
-      "author_name": "JDNews",
-      "published_at": "2026-12-10 05:47",
-      "text": "Général Dominique Delort : «On ne meurt jamais pour rien» https://ow.ly/OSXl106KVP6",
-      "also_by": [
-        "Le JDD"
-      ]
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-10 05:49",
-      "text": "🚨📺 TF1 ouvre des négociations exclusives pour racheter M6 d'ici 2028\n\n👇Quel impact cela pourrait avoir sur le petit écran ?\n\nhttps://www.sudradio.fr/societe/medias-quatre-ans-apres-un-rapprochement-avorte-tf1-veut-semparer-de-m6"
-    },
-    {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-10 05:50",
-      "text": "12/2024 L'enquête sur la gestion de la pandémie de Covid-19 en France visant les anciens ministres de la Santé Agnès Buzyn et Olivier Véran, et l'ancien Premier ministre Édouard Philippe, est terminée, sans qu'aucun des trois ministres ne soit mis en examen."
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-10 05:52",
-      "text": "« Il y a beaucoup de choses dont nous devons discuter » : le patron du FBI s’est rendu en Russie, pour la première fois en 13 ans\n➡️ https://l.leparisien.fr/MPRP",
-      "also_by": [
-        "Le Parisien"
-      ]
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-10 05:57",
+      "text": "« Il y a beaucoup de choses dont nous devons discuter » : le patron du FBI s’est rendu en Russie, pour la première fois en 13 ans\n➡️ https://l.leparisien.fr/gyk7"
     },
     {
       "author_name": "Causeur.fr",
