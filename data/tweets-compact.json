@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-12 06:34",
-  "period": "du 2026-12-11 06:34 au 2026-12-12 06:34",
-  "new_period": "du 2026-12-11 20:00 au 2026-12-12 06:34",
-  "context_period": "du 2026-12-11 06:34 au 2026-12-11 20:00",
+  "generated_at": "2026-12-12 07:04",
+  "period": "du 2026-12-11 07:04 au 2026-12-12 07:04",
+  "new_period": "du 2026-12-11 20:00 au 2026-12-12 07:04",
+  "context_period": "du 2026-12-11 07:04 au 2026-12-11 20:00",
   "coverage_complete": true,
-  "new_count": 231,
-  "context_count": 1383,
-  "duplicates_merged": 109,
+  "new_count": 245,
+  "context_count": 1362,
+  "duplicates_merged": 108,
   "empty_removed": 12,
   "new": [
     {
@@ -813,7 +813,10 @@
     {
       "author_name": "Élysée",
       "published_at": "2026-12-11 22:53",
-      "text": "EN DIRECT | Prise de parole du Président @EmmanuelMacron devant les représentants des filières agricoles et économiques de la Martinique. https://x.com/i/broadcasts/2ZBnkOZvOZEzPN"
+      "text": "EN DIRECT | Prise de parole du Président @EmmanuelMacron devant les représentants des filières agricoles et économiques de la Martinique. https://x.com/i/broadcasts/2ZBnkOZvOZEzPN",
+      "also_by": [
+        "Gouvernement"
+      ]
     },
     {
       "author_name": "Le Parisien | politique",
@@ -1211,124 +1214,79 @@
       "author_name": "CNEWS",
       "published_at": "2026-12-12 06:30",
       "text": "La chronique économique de Sandy Prenois du 12/12/2026 dans #LaMatinale"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-11 06:34",
-      "text": "Un Premier ministre soumis au vote des parlementaires. ➡️ https://mrf.lu/2JZbV"
     },
     {
-      "author_name": "Le Point",
-      "published_at": "2026-12-11 06:39",
-      "text": "🔎 ENQUÊTE « Son voyage n’a tout simplement jamais eu lieu » : contre-enquête sur le marathon fantôme d’une journaliste française en Corée du Nord https://l.lepoint.fr/nbr"
+      "author_name": "CNEWS",
+      "published_at": "2026-12-12 06:36",
+      "text": "Une communauté profondément choquée. ➡️ https://mrf.lu/2JbVx"
+    },
+    {
+      "author_name": "Alain Weber",
+      "published_at": "2026-12-12 06:39",
+      "text": "Esclavage : la reconnaissance d’un crime n’autorise pas toutes les revendications financières !\n\nCarlos Martens Bilongo défend à l’Assemblée nationale le principe de réparations liées à l’esclavage. \n\nQue l’on reconnaisse un crime contre l’humanité, que l’on entretienne la\n[Cite @FrenchCarcan] 🔴 Carlos Bilongo veut être indemnisé pour avoir été arraché à sa \"terre natale africaine\"\n\n✅ À la tribune de l' @AssembleeNat, le député @FranceInsoumise, @BilongoCarlos, cite la devise créole haïtienne \"Koupe tèt, boule kay\", qui signifie littéralement \"Coupez les têtes,"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-12 06:43",
+      "text": "Peut-on élargir la déchéance de nationalité comme le propose David Lisnard ? La mise au point de notre journaliste Quentin Gérard, dans #LaMatinaleWE\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Gabrielle Cluzel",
+      "published_at": "2026-12-12 06:45",
+      "text": "[Retweet de @SyndicatFamille] Ludovine de la Rochère avait participé à ce bel évènement en janvier dernier. Aujourd'hui @BVoltaire publie le résumé de cette soirée dans un magazine exclusif. \nN'hésitez pas à commander \"Urgence, Françaises en danger\" : https://mobilisation.boulevard-voltaire.fr/les-grands-debats-de-bv"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-12 06:50",
+      "text": "Un hacker pénètre les systèmes de 6 pays : les précisions de Claude Moniquet, spécialiste terrorisme et renseignements, dans #LaMatinaleWE\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-12 06:51",
+      "text": "Des photos à couper le souffle. ➡️ https://mrf.lu/2JbMd"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-11 06:40",
-      "text": "🎁\"Les gens sont attachés à leur terroir. Ce sont des box de repas avec des producteurs régionaux\"\n\n🧺 Le Groupe \"Aux bons vivants\" fort de plus de 390 000 membres, lance ses coffrets gastronomiques à l'approche de Noël #PetitMatin\n\n📻https://www.sudradio.fr/"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-11 06:40",
-      "text": "Écoles fermées, salariés en télétravail : le G20 de Donald Trump dans ses deux propriétés de Floride va provoquer le chaos sur les routes\n➡️ https://l.leparisien.fr/RbOC"
-    },
-    {
-      "author_name": "Pierre Sautarel",
-      "published_at": "2026-12-11 06:42",
-      "text": "[Retweet de @eurowatch2000] @FrDesouche Promenade pastorale poétique et apaisante, comme la voix du grand-père."
+      "published_at": "2026-12-12 06:54",
+      "text": "💶 #Budget2027 : Marine le Pen a-t-elle eu raison de ne pas voter la censure et de sauver Sébastien Lecornu ?\n\n🗨️ Votre avis nous intéresse dans le #GrandMatinWeekEnd avec @JFAchilli ! Réagissez en commentaires\n\n📻 https://sudradio.fr\n☎️ 0 826 300 300"
     },
     {
       "author_name": "Europe 1",
-      "published_at": "2026-12-11 06:44",
-      "text": "Bois de Vincennes : une élue du RN prise pour cible par un groupe de militants antifas https://ow.ly/VekS106L2BL"
+      "published_at": "2026-12-12 06:58",
+      "text": "Décès à 117 ans de la Britannique Ethel Caterham, doyenne de l'humanité https://ow.ly/Xsjo106L8b0"
     },
     {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-11 06:44",
-      "text": "[Retweet de @AMK_Mapping_] I think it's time for another one of these posts where I outline some of my positions on certain issues with the Ukraine war, formatted in a simple way:\n\nNeither Ukraine nor Russia fully controls Kostyantynivka, however Russia has significantly more control there than Ukraine."
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-11 06:46",
-      "text": "« Ce que vous dites n’est pas cohérent » : ChatGPT repère les signes d’un AVC au beau milieu d’une discussion sur un tout autre sujet\n➡️ https://l.leparisien.fr/sV1j"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-11 06:48",
-      "text": "«Emmanuel Macron a reconnu son échec aux Antilles, peut-être finira-t-il par reconnaître son bilan piteux en métropole», ironise Yoann Usaï https://www.cnews.fr/france/2026-12-11/emmanuel-macron-reconnu-son-echec-aux-antilles-peut-etre-finira-t-il-par"
+      "author_name": "Étienne Chouard",
+      "published_at": "2026-12-12 06:59",
+      "text": "[Retweet de @LaTableDeGaya] Pardonne nous notre arrogance"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-11 06:53",
-      "text": "🚗Voitures autonomes : \"c'est un peu flippant mais 500 000 trajets par semaine ont lieu aux Etats-Unis\"\n\n⁉️Pourquoi explosent-elles outre-Atlantique et ont du mal à s'imposer en France ? Les explications de @nicoheidet #PetitMatin\n\n📻https://www.sudradio.fr/"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-11 06:54",
-      "text": "Affaire Valentin : ce que les suspects ont dit aux enquêteurs https://ow.ly/1hXL106L2Sw"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-11 06:54",
-      "text": "Miss France 2027 : qui est Élise Escuriol, Miss Limousin ?\n➡️ https://l.leparisien.fr/cGQA"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-11 06:57",
-      "text": "La chronique économique d'Éric de Riedmatten du 11/12/2026 dans #LaMatinale"
-    },
-    {
-      "author_name": "LCP",
-      "published_at": "2026-12-11 06:58",
-      "text": "Proportionnelle pour les élections législatives: comment la proposition de Raphaël Glucksmann pourrait-elle être mise en œuvre? https://lcp.fr/actualites/proportionnelle-pour-les-legislatives-comment-la-proposition-de-raphael-glucksmann"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-11 06:58",
-      "text": "🔵 [LA QUESTION DU JOUR] : Lisnard est-il le troisième homme de la présidentielle ? \n\nRépondez ici 👉 https://ow.ly/bCve50Ybq9T"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-11 06:58",
-      "text": "🔴Après la gifle, Michel Bosio veut porter plainte contre Vincent Bolloré\n\nhttps://www.sudradio.fr/societe/vincent-bollore-a-trompe-tout-le-monde-assure-a-lafp-lhomme-qui-a-gifle-le-milliardaire"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-11 06:59",
-      "text": "Officiellement investi chef du gouvernement par le Parlement jeudi soir, le 15e Premier ministre israélien est à la tête d'une fragile alliance.\n\n➡️ https://l.lexpress.fr/XnM"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-11 06:59",
-      "text": "« Quatre ans qu’il nous fait le coup » : un mystérieux « Grinch » dérobe des sapins dans une ferme de l’Oise... qui équipe ses arbres de balises GPS\n➡️ https://l.leparisien.fr/TEsl"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-11 07:00",
-      "text": "🎄 Le Grand Sapin de Noël Sud Radio débarque tout le mois de décembre ! 🎁✨\n\nChaque jour, des surprises vous attendent… et parmi les cadeaux à gagner, il pourrait bien y avoir :\n\n🎢  Un séjour en famille ou des places pour le futuroscope\n\n📻 Pour tenter votre chance, restez à"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-11 07:00",
-      "text": "Un hommage poignant. ➡️ https://mrf.lu/2JZ-j"
+      "published_at": "2026-12-12 07:00",
+      "text": "🎄 Le Grand Sapin de Noël Sud Radio débarque tout le mois de décembre ! 🎁✨\nChaque jour, des surprises vous attendent… et parmi les cadeaux à gagner, il pourrait bien y avoir :\n\n🎢 Une année de sport avec L’Orange Bleue !\n\n📻 Pour tenter votre chance, restez à l’écoute du 1er"
     },
     {
       "author_name": "Le Figaro",
-      "published_at": "2026-12-11 07:00",
-      "text": "Bruno Retailleau assume «vouloir faire du Maroc le partenaire privilégié de la France au Maghreb». →https://l.lefigaro.fr/Clmi"
-    },
-    {
-      "author_name": "Gendarmerie nationale",
-      "published_at": "2026-12-11 07:02",
-      "text": "#JournéeInternationaleDeLaMontagne 🏔️ L'occasion de valoriser le travail de  nos anges gardiens des montagnes : les #gendarmes du #PGHM et des @Forcesaeriennes, engagés chaque jour pour porter secours ⛑️\n\n📸 SIRPA Gendarmerie"
+      "published_at": "2026-12-12 07:00",
+      "text": "«Donner un 10 par défaut : pas de meilleur symptôme de la façon dont un égalitarisme idéologique a paradoxalement détruit toute forme de justice dans notre système éducatif», argumente-t-il. →https://l.lefigaro.fr/jdH1"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-11 07:03",
-      "text": "L'édito de Yoann Usaï : «Jean-Luc Mélenchon : des messages antisémites relayés» dans #LaMatinale"
+      "published_at": "2026-12-12 07:01",
+      "text": "L'édito de Quentin Gérard : «La justice sanctionne l'indécence de Sébastien Delogu»"
     },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-12 07:01",
+      "text": "Un souffle d'une rare intensité. ➡️ https://mrf.lu/2Jbyw"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-12 07:03",
+      "text": "📺  Des associations appellent à manifester pour demander à l’Arcom de retirer CNews de la TNT\nhttps://www.sudradio.fr/societe/appels-a-manifester-dans-plusieurs-villes-de-france-samedi-pour-debrancher-cnews"
+    }
+  ],
+  "context": [
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-11 07:07",
@@ -1476,6 +1434,11 @@
       "author_name": "Le Figaro",
       "published_at": "2026-12-11 07:29",
       "text": "Ce que les suspects ont dit aux enquêteurs. → https://l.lefigaro.fr/iFrP"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-11 07:29",
+      "text": "La chronique économique d'Éric de Riedmatten du 11/12/2026 dans #LaMatinale"
     },
     {
       "author_name": "L'Express",
@@ -3979,6 +3942,11 @@
       "author_name": "Ni Oubli Ni Pardon",
       "published_at": "2026-12-11 12:10",
       "text": "01/2022 Au vaccinodrome du Bouzet à Cestas, créé avec Canéjan et Saint-Jean-d’Illac, les 5-11 ans ont droit à une petite salle plus rassurante pour se faire vacciner contre le Covid. « Ça fait moins mal que les tests », ont dit tous les jeunes vaccinés qui avaient connu le très"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-11 12:10",
+      "text": "« Ce que vous dites n’est pas cohérent » : ChatGPT repère les signes d’un AVC au beau milieu d’une discussion sur un tout autre sujet\n➡️ https://l.leparisien.fr/8md0"
     },
     {
       "author_name": "Ligne Droite • La matinale de RC",
