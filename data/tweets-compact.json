@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-12 10:05",
-  "period": "du 2026-12-11 10:05 au 2026-12-12 10:05",
-  "new_period": "du 2026-12-12 08:00 au 2026-12-12 10:05",
-  "context_period": "du 2026-12-11 10:05 au 2026-12-12 08:00",
+  "generated_at": "2026-12-12 10:35",
+  "period": "du 2026-12-11 10:35 au 2026-12-12 10:35",
+  "new_period": "du 2026-12-12 08:00 au 2026-12-12 10:35",
+  "context_period": "du 2026-12-11 10:35 au 2026-12-12 08:00",
   "coverage_complete": true,
-  "new_count": 177,
-  "context_count": 1369,
-  "duplicates_merged": 110,
+  "new_count": 214,
+  "context_count": 1332,
+  "duplicates_merged": 107,
   "empty_removed": 9,
   "new": [
     {
@@ -79,7 +79,10 @@
     {
       "author_name": "Le Crapaud",
       "published_at": "2026-12-12 08:10",
-      "text": "David Lisnard est une version améliorée de Macron. \nMais mettre de l’huile d’olive sur des excréments n’en fait pas un plat comestible."
+      "text": "David Lisnard est une version améliorée de Macron. \nMais mettre de l’huile d’olive sur des excréments n’en fait pas un plat comestible.",
+      "also_by": [
+        "Une Bonne Droite 👊🏻"
+      ]
     },
     {
       "author_name": "Les Patriotes",
@@ -898,226 +901,194 @@
       "author_name": "Boulevard Voltaire",
       "published_at": "2026-12-12 10:04",
       "text": "🔴 DIRECT | Marine Le Pen est attendue à Mayotte, sous les chants des Mahorais.\n📸 @jean_bexon"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-11 10:06",
-      "text": "« J’ai perdu 370 000 euros après 72 jours de restrictions d’eau » : la sécheresse a mis à l’arrêt l’entreprise de Jérôme\n➡️ https://l.leparisien.fr/C5zf"
     },
     {
-      "author_name": "Dreuz",
-      "published_at": "2026-12-11 10:06",
-      "text": "La victoire de la droite en Espagne et l’esquisse d’une révolution conservatrice en Europe https://buff.ly/OcFZV0U"
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-12 10:05",
+      "text": "Réparations de l’esclavage : à l’Assemblée, Carlos Martens Bilongo (LFI) cite le cri de la révolution haïtienne et défend deux comités d’experts (MàJ)\n https://www.fdesouche.com/2026/12/12/assemblee-nationale-reparations-esclavage-comites-experts-haiti/"
     },
     {
-      "author_name": "Ministère des Armées et des Anciens combattants",
-      "published_at": "2026-12-11 10:07",
-      "text": "[Communiqué] Déplacement du secrétaire général de l’Otan et des ambassadeurs du Conseil de l’Atlantique Nord à l’Île Longue (29)\n\nCatherine Vautrin, ministre des Armées et des Anciens combattants, a invité @SecGenNATO, Mark Rutte, secrétaire général de l’Otan, et les ambassadeurs"
-    },
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-11 10:08",
-      "text": "Ou ai-je excusé les assassinats de journalistes ? Le dernier en date s’appelait d’ailleurs Gonzalo Lira et il est mort le 12 janvier 2024 en détention en Ukraine…\n\nRegarde plutôt l’ensemble de l’interview et tu verras que ton petit ami est parfois à la peine car il manque\n[Cite @cyprien_ronze] 🇫🇷🇷🇺 LOL @LeSommierRgis qui indique dans la même séquence \"ne pas vouloir finir clochard\" et, peu après, qui franchit une ligne rouge en excusant les assassinats des journalistes par Poutine par du whataboutisme à la noix (mettant sur le même plan les assassinats de djihadistes"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-11 10:09",
-      "text": "Algérie : comment les autorités veulent en finir avec le « fléau » du divorce\n\nPar @AdleneMeddi https://l.lepoint.fr/NJD"
-    },
-    {
-      "author_name": "Jean-Yves Le Gallou",
-      "published_at": "2026-12-11 10:09",
-      "text": "« Légitime préférence »\n«  Décolonisation de l’Europe »\nD’excellents concepts à promouvoir effectivement tout en continuant à promouvoir #Remigration et #GrandRemplacement qui s’imposent déjà dans le débat public\n[Cite @TimVorgens] Oui. \n\nDe plus \"grand remplacement\" est défaitiste et nous sape le moral.\n\nRemigration nous oblige à répéter le mot \"migration\" qui nous file déjà la migraine. \n\nMais il est si difficile de faire adopter un concept bien ajusté dans notre milieu. \n\nLégitime Préférence par exemple."
-    },
-    {
-      "author_name": "Bouli ☃️",
-      "published_at": "2026-12-11 10:10",
-      "text": "[Retweet de @socialophage] Sur Facebook, certains boomers trouvent encore le moyen de râler parce que le colis de Noël offert par la mairie n'est pas assez garni à leur goût."
-    },
-    {
-      "author_name": "LCP",
-      "published_at": "2026-12-11 10:11",
-      "text": "\"Ce PLFSS demeure imparfait. Il relève de l'ajustement plus que d'une ambition d'ensemble\", admet @fredvalletoux, tout en estimant que \"notre pays a besoin d'un budget, nos concitoyens l'attendent, comme l'attendent les patients et les professionnels de santé\""
-    },
-    {
-      "author_name": "Comité Trump France",
-      "published_at": "2026-12-11 10:13",
-      "text": "Sur LCI, on s'inquiète... des catholiques."
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-11 10:14",
-      "text": "Audiences TV : David Lisnard offre un nouveau record à « L’heure de vérité »... mais est battu par un téléfilm de France 3\n➡️ https://l.leparisien.fr/AAWy"
+      "author_name": "Institut ILIADE",
+      "published_at": "2026-12-12 10:06",
+      "text": "Cicéron et la naissance de l'humanisme\n\nDécouvrez la nouvelle publication de notre collection Longue Mémoire proposé par Philippe Forget, philosophe et polémologue. Notre nouvel auteur fut chercheur en science politique à l’Institut universitaire européen de Florence. Expert des"
     },
     {
       "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-11 10:15",
-      "text": "« Procès de l’attentat de la basilique de Nice : c’est le moment qu’a choisi l’humoriste Jessé pour cracher sur les catholiques sur France Inter. C’était lourd, vulgaire, nul, et fait avec notre argent. »\n@gabriellecluzel sur Face à l’Info (@CNEWS)"
+      "published_at": "2026-12-12 10:08",
+      "text": "[Retweet de @BVoltaire] [CALENDRIER DE L’AVENT] Case n°13 : Hallali, l'élégance de la chasse s'invite chez vous | Par Boulevard Voltaire\nUne jeune marque qui allie élégamment les objets du quotidien avec l'univers sophistiqué de la chasse. \n \nhttps://www.bvoltaire.fr/calendrier-de-lavent-case-n13-hallali-lelegance-de-la-chasse-sinvite-chez-vous/"
     },
     {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-11 10:15",
-      "text": "12/2020 L'épidémiologiste Martin Blachier a déclaré à propos de la vaccination : « Moi, je pense qu'elle pourrait être obligatoire pour les plus de 65 ans. » Il a ajouté : « On a refusé de confiner les plus de 65 ans. On pourrait peut-être leur demander de se vacciner parce que"
-    },
-    {
-      "author_name": "Agence France-Presse",
-      "published_at": "2026-12-11 10:15",
-      "text": "🇯🇵 Punch, un bébé macaque japonais qui serrait une peluche contre lui après avoir été abandonné par sa mère à la naissance, devenant une célébrité sur les réseaux sociaux du monde entier, est mort, a annoncé vendredi le zoo qui l'accueillait."
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-11 10:15",
-      "text": "\"Je pense que si la droite veut vraiment mettre toutes les chances de son côté, elle doit se mettre le plus vite possible derrière David Lisnard\", s'exprime Georges Fenech, ancien magistrat, dans #HDPros @PascalPraud #Europe1"
-    },
-    {
-      "author_name": "Revue éléments",
-      "published_at": "2026-12-11 10:16",
-      "text": "[Retweet de @Revue_elements] ✈️Que recouvre le terme remigration ? À qui s’adresse-t-elle ? De quels instruments dispose-t-elle ? Quelle conception de l’Europe fait-elle valoir ? \nRéponses de @MartinSellner_  dans « Remigration. Une proposition » (Éd. Hétairie). Par @Bousquet_FR ⤵️\nhttps://www.revue-elements.com/martin-sellner-la-remigration-ou-le-retour-vers-le-futur-2-2/"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-11 10:18",
-      "text": "«Si la droite veut vraiment mettre toute les chances de son côté, elle doit se mettre le plus vite possible derrière David Lisnard », estime Georges Fenech, ancien magistrat, dans #HDProsWE \n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-11 10:20",
-      "text": "Une décision qui devrait secouer le secteur culturel ➡️ https://mrf.lu/2JkdT"
-    },
-    {
-      "author_name": "LCP",
-      "published_at": "2026-12-11 10:21",
-      "text": "\"Chaque 49.3 affaiblit le Parlement et nourrit la défiance de nos concitoyens\", souligne @Castellani_. \"La question cependant est : préférons-nous l'instabilité ou le compromis ? Le groupe Liot a fait son choix. Nous choisissons la stabilité et ne voterons pas la censure\""
-    },
-    {
-      "author_name": "Rassemblement National",
-      "published_at": "2026-12-11 10:22",
-      "text": "« Lorsque vous leur laissez une marge qui leur permet d’oublier que le peuple est le seul souverain, ils s’autorisent à aller contre sa volonté. »\n\nRejoignez la campagne : https://marinelepen.com/"
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-12 10:09",
+      "text": "[Retweet de @jean_bexon] Hervé de Lépinau et Sebastien Chenu demandent à la présidente de l'Assemblée des détails sur les emplois du temps des collaborateurs parlementaires de Raphaël Arnault.\n\nLes salariés de Raphaël Arnault ont été en cavale sur leur temps de travail. \n\nIl pourrait s'agir d'un"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-11 10:22",
-      "text": "🇫🇷 « Dans un pays sans ordre, on est foutu »\n\n🗣️ Gilbert Montagné, au micro de @stephdemuru : « Je suis pour les revendications, mais contre la violence »\n\n📻 https://SudRadio.fr"
+      "published_at": "2026-12-12 10:09",
+      "text": "🇫🇷  #Budget2027 : Marine le Pen a-t-elle eu raison de ne pas voter la censure et de sauver Sébastien Lecornu ? #GrandMatinWeekEnd\n\n🗣️  Gérald, auditeur : \"Ils ont certainement passé un accord avec Lecornu. Les politiques ne sont jamais francs du collier !\"\n\n📻"
     },
     {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-11 10:22",
-      "text": "[Retweet de @AMK_Mapping_] A strong explosion was just heard in the centre of Kyiv. \n\nNo missiles or drones were detected over the city."
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-12 10:09",
+      "text": "[Retweet de @GabrielBendayan] En 2022, le côté naturel et un peu foutraque de Zemmour était sa meilleure arme... Jusqu'à ce que ce soit son pire ennemi.\nLisnard devrait faire attention à ne pas reproduire la même erreur."
     },
     {
-      "author_name": "Tocsin",
-      "published_at": "2026-12-11 10:23",
-      "text": "➡️ « L'OTAN ne devait pas avancer d'un pouce vers l'Est ! » — Éric Branca revient sur les discussions secrètes de 1990\n\n⚒️ « Avec la chute de l’Union Soviétique, vous avez le dernier acte de ce grand jeu, un dernier acte en forme d’entourloupe quand les États-Unis proposent le"
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-12 10:09",
+      "text": "[Retweet de @ixene_dessin] Cette fin de règne, en plus d’être interminable, sombre dans le ridicule."
     },
     {
-      "author_name": "Le Média en 4⃣-4⃣-2⃣",
-      "published_at": "2026-12-11 10:23",
-      "text": "Mucem à Marseille : 51 agents réclament le départ de Pierre-Olivier Costa, ancien chef de cabinet de Brigitte Macron… et ils l'obtiennent ! \n\nhttps://lemediaen442.fr/mucem-a-marseille-51-agents-reclament-le-depart-de-pierre-olivier-costa-ancien-chef-de-cabinet-de-brigitte-macron-et-ils-lobtiennent/"
-    },
-    {
-      "author_name": "Tocsin",
-      "published_at": "2026-12-11 10:24",
-      "text": "👋 « Après six ans d’insensibilité dans la main, il aurait retrouvé ses sensations ! »\n\n✋ « Suite à un AVC, cet homme avait perdu la sensibilité entière de sa main depuis six ans, et j’ai appris par la suite qu’au bout de plus de deux ans, un nerf qui a été touché ne peut pas"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-11 10:25",
-      "text": "\"Le gouvernement met beaucoup d'argent dans une opération militaire pour l'Ukraine alors qu'on débat actuellement du budget en France\", déplore Florian Philippot, président de \"Les Patriotes\", dans #HDPros @PascalPraud #Europe1",
-      "also_by": [
-        "Les Patriotes"
-      ]
-    },
-    {
-      "author_name": "LCP",
-      "published_at": "2026-12-11 10:26",
-      "text": "\"Ce n'est pas un budget pour la sécurité sociale que vous nous proposez et que vous comptez faire passer en force, c'est une feuille de route pour sa mise à mort\", estime @YannickMonnet3."
-    },
-    {
-      "author_name": "Ministère des Armées et des Anciens combattants",
-      "published_at": "2026-12-11 10:26",
-      "text": "🏔️ Journée internationale de la montagne\n\nSur terre, dans les airs ou en mer, nos trois armées partagent un même engagement : servir et protéger, sur tous les terrains. ❄️\n\nHommage à celles et ceux qui relèvent les défis des sommets."
+      "author_name": "MARSAULT",
+      "published_at": "2026-12-12 10:12",
+      "text": "À l’occasion d’un tri des affaires dans la maison de ma grand-mère, j’ai retrouvé la montre de mon arrière-grand-père.\nUne petite révision, et elle reprendra du service à mon poignet."
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-11 10:26",
-      "text": "Mosimann sur scène : après un Accor Arena déjà complet, voici les 11 nouvelles dates de sa tournée en 2027\n➡️ https://l.leparisien.fr/XoFx"
+      "published_at": "2026-12-12 10:12",
+      "text": "Soupçonné d’avoir piraté le RN et l’OM en bernant l’intelligence artificielle, le hacker « 84city » interpellé par la PJ\n➡️ https://l.leparisien.fr/04Dp"
     },
     {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-11 10:26",
-      "text": "«Plus un euro, plus une arme, pas un soldat français en Ukraine», déclare Florian Philippot, président \"Les Patriotes\", dans #HDProsWE\n\nToute l'info est à retrouver sur https://cnews.fr",
-      "also_by": [
-        "Les Patriotes"
-      ]
-    },
-    {
-      "author_name": "Cercle Aristote",
-      "published_at": "2026-12-11 10:26",
-      "text": "On vous voit.\n[Cite @Europe1] David Lisnard : \"L'une des raisons de son succès, c'est qu'il n'est pas dans 'l'extrême-droitisation' du RN\", assure Eugénie Bastié, dans #HDPros @PascalPraud #Europe1"
-    },
-    {
-      "author_name": "François Asselineau 🇫🇷",
-      "published_at": "2026-12-11 10:27",
-      "text": "💻 𝗖𝗢𝗠𝗣𝗧𝗘𝗨𝗥 𝗘𝗡 𝗟𝗜𝗚𝗡𝗘\nAu 11 décembre 2026 à 10h00,\nle total reçu atteint 436.444 €,\nversé par 5.818 contributeurs.\nSoit 29,1 % de notre objectif\nde 1.500.000 € pour 2027.\n⚠️Pour y contribuer,allez sur https://upr.fr\nou sur votre Espace adhérent/donateur\n-"
-    },
-    {
-      "author_name": "Cercle Aristote",
-      "published_at": "2026-12-11 10:27",
-      "text": "[Retweet de @Guigz75116] L’euro et l’UE ne sont pas un détail technique. C’est le cadre qui rend tout le reste secondaire. \n\nC’est la base!"
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-11 10:28",
-      "text": "Mbappé, l’éternel semeur de discorde ! 😡😡😡\n\nPourquoi faut-il systématiquement que ce garçon mette son club dans la difficulté ? \n\nEn septembre, il dissimulait le message de solidarité avec les habitants de Ceuta. En décembre, il pose tout sourire avec le drapeau marocain.\n[Cite @herqles_es] 🇪🇸🇲🇦 | Indignación en redes con Vinicius y Mbappé por unas imágenes posando anoche entre risas con la bandera de Marruecos, mientras se negaron a apoyar a los ceutíes tras la invasión."
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-11 10:30",
-      "text": "Présidentielle 2027 : face à la bureaucratie et à l'immigration, David Lisnard défend un programme de rupture https://ow.ly/XpwE106L3mr"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-11 10:30",
-      "text": "❌ L’absence du handicap dans la Présidentielle\n\n🗣️ Gilbert Montagné, au micro de @stephdemuru : « On n’entend pas les débats de fond car ils sont handicapés eux-mêmes »\n\n📻 https://SudRadio.fr"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-11 10:30",
-      "text": "Les six épisodes de la nouvelle saison seront à découvrir dès le 22 février 2027 sur HBO Max, à raison d’un par semaine ➡️ https://mrf.lu/2Jk6h"
-    },
-    {
-      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
-      "published_at": "2026-12-11 10:31",
-      "text": "[Retweet de @MarionMarechal] La femme qui a présenté le programme immigration de @davidlisnard est une macroniste qui a justement refusé le durcissement de la politique migratoire !"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-11 10:31",
-      "text": "«Je suis pour la sortie de l'UE», déclare Florian Philippot, président \"Les Patriotes\", dans #HDProsWE\n\nToute l'info est à retrouver sur https://cnews.fr",
-      "also_by": [
-        "Les Patriotes"
-      ]
+      "author_name": "Le JDD",
+      "published_at": "2026-12-12 10:13",
+      "text": "«J’ai un mea culpa à faire» : Yann Barthès s’excuse après une série d’erreurs sur la Suisse https://ow.ly/9Ysh106L8pF"
     },
     {
       "author_name": "L'Express",
-      "published_at": "2026-12-11 10:32",
-      "text": "Alors que Vladimir Poutine vient d'annoncer un renfort de la présence militaire russe à Kaliningrad, retour au début des années 90, lorsque l'enclave coincée entre la Lituanie et la Pologne...\n\n➡️ https://l.lexpress.fr/jQK"
+      "published_at": "2026-12-12 10:15",
+      "text": "Le musée de l'Homme propose une exposition transverse et très didactique sur les substances psychoactives. Un travail d'utilité publique.\n\n➡️ https://l.lexpress.fr/TaS"
+    },
+    {
+      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
+      "published_at": "2026-12-12 10:15",
+      "text": "Le Jour ni l’Heure 9964 : Odilon Redon, 1840-1916, Orphée, c. 1900-1905, coll. part., Paris, Fondation Vuitton, exposition “Gustave Fayet collectionneur”, dimanche 1er novembre 2026, 14:57:31"
+    },
+    {
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-12-12 10:15",
+      "text": "11/2023 L'économiste Stefan Homburg a déclaré lors d'un symposium au Bundestag : « Sur le plan clinique, en termes de maladies et de décès réels, il ne s'est rien passé de particulier. Tout était normal. » Il a ajouté : « L'idée d'une “pandémie” est née exclusivement de nouvelles"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-12 10:15",
+      "text": "Mes chers Mahorais, quel bonheur pour moi de vous retrouver ! 🇾🇹🇫🇷"
+    },
+    {
+      "author_name": "Samuel Lafont",
+      "published_at": "2026-12-12 10:16",
+      "text": "Tout n’est que génération spontanée, bien sûr.\n[Cite @Europe1] Mathieu Gallet et Eugénie Bastié échangent au sujet de la notoriété de David Lisnard : \"S'il réussit autant, c'est grâce à ses réponses\", assure la journaliste dans #HDPros @PascalPraud #Europe1"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-12 10:17",
+      "text": "[LE CROC D’IXÈNE] Notre-Dame : nouveaux vitraux controversés | Par  @ixene_dessin\n\nhttps://www.bvoltaire.fr/le-croc-dixene-notre-dame-nouveaux-vitraux-controverses/"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-12 10:18",
+      "text": "Des cris du cœur. ➡️ https://mrf.lu/2JXCm"
+    },
+    {
+      "author_name": "ThinkerView",
+      "published_at": "2026-12-12 10:19",
+      "text": "Non, sérieux, faut pas nous envoyer ce type de X le samedi matin. \n\nC'est décidé, en 2027 on va organiser un épisode Thinkerview \"Crevette borgne VS Chocolatine.\" \n\nhttps://www.youtube.com/watch?v=ZwMVMbmQBug\n[Cite @dr_l_alexandre] Le 21 ème siècle est fascinant \n\nDes gens stupides et ignares en économie y donnent des cours dignes de la maternelle \n\nC’est fascinant de bêtise \n\nLola-Fleur Whittaker est la plus bête des militants insoumis"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-12 10:19",
+      "text": "🚗 Les péages sont-ils trop chers ? #OnParleAuto\n\n🗣️ Maître Christophe Lèguevaques, avocat : «Depuis la privatisation des péages, le surplus ne sert plus à fabriquer des routes mais du dividende»\n\n☎️ 0 826 300 300\n📻 https://sudradio.fr"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-12 10:19",
+      "text": "Anchya Bamana, député RN de Mayotte, explique à @jean_bexon la signification du kishali, châle traditionnel de Mayotte."
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-12 10:20",
+      "text": "Le chef étoilé italien Massimiliano Alajmo cultive la simplicité : « L’irrégularité, c’est la perfection »\n➡️ https://l.leparisien.fr/or8Y"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-12 10:22",
+      "text": "« Quand on mène le combat contre les réclamations inadmissibles des Comores sur Mayotte, le port du kishali est une manière de rappeler que Mayotte a choisi d’être française », explique Marine Le Pen à @jean_bexon."
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-12 10:23",
+      "text": "«La justice devient un instrument d'opposition politique», estime la journaliste Charlotte d'Ornellas, dans #HDProsWE\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-12 10:25",
+      "text": "600 ans de la mort de Jeanne d’Arc : 22 diocèses s’associent pour créer un label et un comité scientifique en vue des commémorations de 2031\n https://www.fdesouche.com/2026/12/12/600-ans-de-la-mort-de-jeanne-darc-22-dioceses-sassocient-pour-creer-un-label-et-un-comite-scientifique-en-vue-des-commemorations-de-2031/"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-12 10:25",
+      "text": "Marine Le Pen (comme d’ailleurs Jean-Luc Mélenchon) propose une politique de défense à l’opposé de celle de Macron.\n\nFace à la menace russe et au désengagement américain, l’une de ses premières décisions est pourtant gravement inadaptée.\n\n➡️ https://l.lepoint.fr/a0K"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-12 10:26",
+      "text": "De nombreux Mahorais sont venus à l’aéroport accueillir Marine Le Pen.\n📸 @jean_bexon"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-12 10:27",
+      "text": "[Retweet de @BVoltaire] L’Assemblée nationale fait disparaître un tableau dénonçant la Terreur | Par Eric de Mascureau\nCette disparition intervient alors que des députés LFI continue de revendiquer leur amour pour Robespierre. \n \nhttps://www.bvoltaire.fr/lassemblee-nationale-fait-disparaitre-un-tableau-denoncant-la-terreur/"
     },
     {
       "author_name": "Agence France-Presse",
-      "published_at": "2026-12-11 10:34",
-      "text": "🇷🇺🇺🇦 La Russie a frappé Kiev et Dnipro avec 16 missiles et touché d'autres villes, faisant quatre morts dans la nuit selon les autorités ukrainiennes, dans la foulée de la conférence de presse annuelle de Vladimir Poutine.\n\n➡️ https://u.afp.com/SCxn"
+      "published_at": "2026-12-12 10:30",
+      "text": "🇷🇸 Serbie: une violente déflagration survenue dans la nuit de vendredi à samedi dans une usine d'explosifs près de Belgrade a fait des morts et environ 700 blessés, causant d'importants dégâts et conduisant les autorités à évacuer la population.\n\n➡️ https://u.afp.com/SCyf"
     },
     {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-11 10:35",
-      "text": "« Pour sauver notre pays » : le Premier ministre déchu Benyamin Netanyahou appelle à manifester samedi contre le nouveau gouvernement israélien\n➡️ https://l.leparisien.fr/5v69",
-      "also_by": [
-        "Le Parisien"
-      ]
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-12 10:30",
+      "text": "Des explosions se sont produites l'une usine située dans la banlieue de Belgrade.→https://l.lefigaro.fr/QUo8"
     },
+    {
+      "author_name": "Revue éléments",
+      "published_at": "2026-12-12 10:30",
+      "text": "🔴Une bonne et une mauvaise nouvelle pour Éléments...\nPour qu'Éléments perdure, nous devons accomplir une mutation profonde. Il reste encore 45.000 euros à réunir. Et c'est urgent. Message de notre directeur de la rédaction, @Bousquet_FR \nhttps://www.revue-elements.com/une-bonne-et-une-mauvaise-nouvelle-pour-elements/"
+    },
+    {
+      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
+      "published_at": "2026-12-12 10:30",
+      "text": "[Retweet de @cg59300] @GoodwinMJ"
+    },
+    {
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-12-12 10:30",
+      "text": "📌 Les artistes contre la soumission du Covid 👊🙏 \n\n🎶 Karine Dubernet – Covid : Passeport svp !\n\nPensez à mettre un 👍 sous la vidéo pour soutenir l’artiste \nhttps://www.youtube.com/watch?v=G_S5hgtNJyU&t=1s"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-12 10:31",
+      "text": "L’accueil de Marine Le Pen à l’aéroport de Mayotte est extrêmement chaleureux !\n📸 @jean_bexon"
+    },
+    {
+      "author_name": "Alain Weber",
+      "published_at": "2026-12-12 10:32",
+      "text": "[Retweet de @Guigz75116] Un Billet aller sans retour.\n\nJe suis parti, avec un billet aller, sans retour prévu.\n\nPas par rejet de la France, pas par snobisme. Pas parce que j’avais « les moyens de me permettre ». Je suis parti parce qu’un matin, en regardant ma femme, j’ai compris que rester, c’était lui"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-12 10:34",
+      "text": "Polytech Lille : enquête ouverte après l'agression du directeur et de deux enseignants en marge de blocages https://ow.ly/AsKH106L8qe"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-12 10:34",
+      "text": "L'hommage national à Ginette Kolinka aura lieu jeudi matin https://ow.ly/iBXS106L8qf"
+    },
+    {
+      "author_name": "Occidentis",
+      "published_at": "2026-12-12 10:34",
+      "text": "🚨 À Paris, les militants de la @CocardeIDF rendent hommage à Valentin, 22 ans, poignardé à mort à Nîmes."
+    }
+  ],
+  "context": [
     {
       "author_name": "LCP",
       "published_at": "2026-12-11 10:35",
@@ -1356,6 +1327,11 @@
       "author_name": "Le Figaro",
       "published_at": "2026-12-11 11:00",
       "text": "Ce qu’il faut retenir des «Oscars du jeu vidéo», les Game Awards, qui ont eu lieu cette nuit à Los Angeles. →https://l.lefigaro.fr/jdHr"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-11 11:00",
+      "text": "« Pour sauver notre pays » : le Premier ministre déchu Benyamin Netanyahou appelle à manifester samedi contre le nouveau gouvernement israélien\n➡️ https://l.leparisien.fr/nDEB"
     },
     {
       "author_name": "Sud Radio",
@@ -1707,6 +1683,11 @@
     {
       "author_name": "Les Patriotes",
       "published_at": "2026-12-11 11:24",
+      "text": "[Retweet de @CNEWS] «Plus un euro, plus une arme, pas un soldat français en Ukraine», déclare Florian Philippot, président \"Les Patriotes\", dans #HDProsWE\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-11 11:24",
       "text": "[Retweet de @cricricook] Français réveillez vous et rejoignez nous ce jour à 15h au champ de Mars pour dire STOP !"
     },
     {
@@ -2016,6 +1997,11 @@
       "text": "[Retweet de @LesPatriotes64] 🔴🇫🇷DEMAIN 12 DÉCEMBRE | GRAND RASSEMBLEMENT POUR LA PAIX ! ⤵️"
     },
     {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-11 11:53",
+      "text": "[Retweet de @CNEWS] «Je suis pour la sortie de l'UE», déclare Florian Philippot, président \"Les Patriotes\", dans #HDProsWE\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
       "author_name": "Alain Weber",
       "published_at": "2026-12-11 11:53",
       "text": "David Lisnard hier soir à L’Heure de vérité : une prestation correcte, mais rien de transcendant.\n\nIl a défendu son projet libéral sans se dégonfler : réduction massive du nombre de fonctionnaires, concurrence sur la Sécurité sociale, fermeté sur l’immigration, modèle danois,"
@@ -2024,6 +2010,11 @@
       "author_name": "Les Patriotes",
       "published_at": "2026-12-11 11:53",
       "text": "[Retweet de @cricricook] Français réveillez vous et rejoignez nous ce samedi à 15h au champ de Mars pour dire STOP !"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-11 11:53",
+      "text": "[Retweet de @Europe1] \"Le gouvernement met beaucoup d'argent dans une opération militaire pour l'Ukraine alors qu'on débat actuellement du budget en France\", déplore Florian Philippot, président de \"Les Patriotes\", dans #HDPros @PascalPraud #Europe1"
     },
     {
       "author_name": "Les Patriotes",
