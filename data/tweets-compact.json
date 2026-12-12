@@ -1,13 +1,13 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-12 02:00",
-  "period": "du 2026-12-11 02:00 au 2026-12-12 02:00",
-  "new_period": "du 2026-12-11 20:00 au 2026-12-12 02:00",
-  "context_period": "du 2026-12-11 02:00 au 2026-12-11 20:00",
+  "generated_at": "2026-12-12 02:31",
+  "period": "du 2026-12-11 02:31 au 2026-12-12 02:31",
+  "new_period": "du 2026-12-11 20:00 au 2026-12-12 02:31",
+  "context_period": "du 2026-12-11 02:31 au 2026-12-11 20:00",
   "coverage_complete": true,
-  "new_count": 217,
-  "context_count": 1423,
+  "new_count": 218,
+  "context_count": 1421,
   "duplicates_merged": 117,
   "empty_removed": 12,
   "new": [
@@ -1141,19 +1141,14 @@
       "author_name": "Gouvernement",
       "published_at": "2026-12-12 02:00",
       "text": "[Retweet de @EmmanuelMacron] Pour lutter contre les trafics qui gangrènent le pays, notre combat commence loin de nos côtes, au large.\n         \nEn Martinique, nos forces sont aux avant-postes de ce combat. Plus de 7 tonnes de cocaïne ont été saisies dans l’Atlantique il y a quelques jours, c’est la dixième"
+    },
+    {
+      "author_name": "Gouvernement",
+      "published_at": "2026-12-12 02:00",
+      "text": "[Retweet de @EmmanuelMacron] Très heureux de retrouver nos agriculteurs et nos éleveurs de Martinique, et de rencontrer chez lui André Prosper, l’éleveur de Biguine la star du Salon de l’agriculture de février dernier.\n\nIci il y a des générations d’éleveurs, des emplois, des savoir-faire qui font la richesse"
     }
   ],
   "context": [
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-11 02:18",
-      "text": "Élections professionnelles : un trio FO-Unsa-FSU en tête dans la fonction publique de l’État, la participation sous les 50 %\n➡️ https://l.leparisien.fr/fqxz"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-11 02:20",
-      "text": "Mis en service le 9 novembre entre Paris et Marseille, le TGV Nouvelle Génération dessert aussi Nice. Premier bilan : voyageurs conquis, quelques défauts de jeunesse et réservation à l’aveugle.\n\nPar @TVigoureux\n➡️ https://l.lepoint.fr/4oq"
-    },
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-11 02:36",

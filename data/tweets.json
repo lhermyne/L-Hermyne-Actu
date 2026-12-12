@@ -1,14 +1,27 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-12T01:00:54.857Z",
+  "updated_at": "2026-12-12T01:31:01.380Z",
   "window_hours": 24,
-  "window_start": "2026-12-11T01:00:54.857Z",
+  "window_start": "2026-12-11T01:31:01.380Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1769,
+  "count": 1768,
   "tweets": [
+    {
+      "id": "2131554836021936496",
+      "created_at": "2026-12-12T01:00:49.000Z",
+      "author": "gouvernementFR",
+      "author_name": "Gouvernement",
+      "type": "retweet",
+      "text": "Très heureux de retrouver nos agriculteurs et nos éleveurs de Martinique, et de rencontrer chez lui André Prosper, l’éleveur de Biguine la star du Salon de l’agriculture de février dernier.\n\nIci il y a des générations d’éleveurs, des emplois, des savoir-faire qui font la richesse",
+      "retweeted_author": "EmmanuelMacron",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/gouvernementFR/status/2131554836021936496"
+    },
     {
       "id": "2131554810394759194",
       "created_at": "2026-12-12T01:00:43.000Z",
@@ -22979,32 +22992,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2131201536051085583"
-    },
-    {
-      "id": "2131197298562490829",
-      "created_at": "2026-12-11T01:20:06.000Z",
-      "author": "LePoint",
-      "author_name": "Le Point",
-      "type": "tweet",
-      "text": "Mis en service le 9 novembre entre Paris et Marseille, le TGV Nouvelle Génération dessert aussi Nice. Premier bilan : voyageurs conquis, quelques défauts de jeunesse et réservation à l’aveugle.\n\nPar @TVigoureux\n➡️ https://l.lepoint.fr/4oq",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/LePoint/status/2131197298562490829"
-    },
-    {
-      "id": "2131196914775499211",
-      "created_at": "2026-12-11T01:18:34.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Élections professionnelles : un trio FO-Unsa-FSU en tête dans la fonction publique de l’État, la participation sous les 50 %\n➡️ https://l.leparisien.fr/fqxz",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2131196914775499211"
     }
   ]
 }
