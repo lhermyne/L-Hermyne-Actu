@@ -1,13 +1,13 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-12 23:40",
-  "period": "du 2026-12-11 23:40 au 2026-12-12 23:40",
-  "new_period": "du 2026-12-12 20:00 au 2026-12-12 23:40",
-  "context_period": "du 2026-12-11 23:40 au 2026-12-12 20:00",
+  "generated_at": "2026-12-13 00:10",
+  "period": "du 2026-12-12 00:10 au 2026-12-13 00:10",
+  "new_period": "du 2026-12-12 20:00 au 2026-12-13 00:10",
+  "context_period": "du 2026-12-12 00:10 au 2026-12-12 20:00",
   "coverage_complete": true,
-  "new_count": 208,
-  "context_count": 1085,
+  "new_count": 223,
+  "context_count": 1073,
   "duplicates_merged": 78,
   "empty_removed": 5,
   "new": [
@@ -724,6 +724,11 @@
       "text": "🎄🎅"
     },
     {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-12 22:03",
+      "text": "[Retweet de @Cercle_Aristote] @CNEWS Il l’est hypocritement."
+    },
+    {
       "author_name": "Le Point",
       "published_at": "2026-12-12 22:07",
       "text": "Gérard Filoche, infatigable défenseur des salariés, est mort à 80 ans https://l.lepoint.fr/CZm"
@@ -1086,72 +1091,82 @@
       "author_name": "CNEWS",
       "published_at": "2026-12-12 23:39",
       "text": "«David Lisnard a pris la place d'une droite où il y avait un vide», assure Miriam Djabali Larak, professeur d'économie et présidente de Regard lycéen, dans #100PolitiqueWE\n\nToute l'info est à retrouver sur https://cnews.fr"
-    }
-  ],
-  "context": [
+    },
     {
-      "author_name": "Jordan Bardella",
-      "published_at": "2026-12-11 23:42",
-      "text": "A l'heure où l'extrême gauche accable les forces de l'ordre et veut désarmer les polices municipales, nous réaffirmons notre soutien total à la police nationale et municipale comme à la gendarmerie. \n\nDans les villes RN comme à #Beaucaire, les policiers sont soutenus"
+      "author_name": "Le JDD",
+      "published_at": "2026-12-12 23:42",
+      "text": "Agression anti-Blancs à Rouen, prolifération des loups, place Maurice-Barrès : les trois infos société de la semaine https://ow.ly/Z4ol106Lbew"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-12 23:44",
+      "text": "Narcotrafic à Grenoble : une cellule de mercenaires colombiens, dont une ex-membre de la guérilla Farc, démantelée\n➡️ https://l.leparisien.fr/Qtj1"
+    },
+    {
+      "author_name": "Rassemblement National",
+      "published_at": "2026-12-12 23:45",
+      "text": "Loyers inaccessibles, jeunes contraints de quitter leur ville, familles qui ne trouvent plus à se loger : la crise du logement frappe durement. Dans « GOUVERNER », Jordan Bardella propose de redonner aux Français l'accès à un toit. \n\n📖 Commandez le livre :"
+    },
+    {
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-12 23:45",
+      "text": "Il ne faut pas oublier que le maître de la diabolisation c’est le diabolisateur pas le diabolisé. En 48 h il serait facile de diaboliser #Lisnard qui le sait et multiplie précisément les déclarations parapluie ☔️ pour éviter ( ou différer) ce risque\n[Cite @nicolasfaure89] Bien sûr, cette mobilisation populaire manque de structuration idéologique…\nBien sûr, David Lisnard apparaît peu crédible dans la lutte qui s’annonce face à la Gauche…\n\nMais le mouvement citoyen autour de cette candidature est très intéressant et c’est clairement quelque chose"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-11 23:42",
-      "text": "Yohann, commerçant pillé pendant les manifestations de cet automne, raconte ses nouvelles conditions de travail depuis les événements. #SoirInfo\n\nToute l'info est à retrouver sur https://cnews.fr"
+      "published_at": "2026-12-12 23:46",
+      "text": "Nelson Monfort, journaliste, revient sur la mort de Ginette Kolinka, survivante de la Shoah, dans #100PolitiqueWE\n\nToute l'info est à retrouver sur https://cnews.fr"
     },
     {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-11 23:44",
-      "text": "Un exemplaire original de « La Grande Vague » d’Hokusai vendu 2,7 millions d’euros aux enchères à Paris\n➡️ https://l.leparisien.fr/9FPo"
+      "author_name": "Le JDD",
+      "published_at": "2026-12-12 23:48",
+      "text": "Meurtre de Valentin Rey à Nîmes : les précisions du parquet et le calvaire d’une famille https://ow.ly/tbSz106LbeZ"
     },
     {
-      "author_name": "Le Point",
-      "published_at": "2026-12-11 23:45",
-      "text": "Touché par l’honnêteté de cet employé municipal en Andalousie, le couple royal espagnol lui a adressé un télégramme pour saluer son geste.\n➡️ https://l.lepoint.fr/565"
+      "author_name": "Le JDD",
+      "published_at": "2026-12-12 23:48",
+      "text": "🗞️ À la Une du Journal du Dimanche du 13 décembre !\n➡️ Marine le Pen : son plan de bataille\n➡️ Retailleau tend la main à Lisnard\n➡️ Christophe Willem : libre comme un air populaire\n➡️ Valentin Rey : le calvaire d'une famille après la mort du jeune homme de 22 ans, poignardé à"
     },
     {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-11 23:52",
-      "text": "Violences lors de OM-Levski au Vélodrome : Medhi B., 16 mentions au casier, l'un des meneurs des ultras marseillais des South Winners, finalement placé en détention provisoire (MàJ)\n\nhttps://www.fdesouche.com/2026/12/11/om-levski-sofia-violences-velodrome-onze-supporters-bulgares-blesses-deux-enquetes/"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-11 23:55",
-      "text": "Ethel Caterham, doyenne de l’humanité, est décédée à 117 ans au Royaume-Uni\n➡️ https://l.leparisien.fr/EJ0m",
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-12 23:51",
+      "text": "Manifestation à Tel-Aviv : Benyamin Netanyahou exhorte les Israéliens à « faire entendre leur voix » contre le nouveau gouvernement\n➡️ https://l.leparisien.fr/UpYf",
       "also_by": [
-        "Le Parisien | politique"
+        "Le Parisien"
       ]
     },
     {
-      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
-      "published_at": "2026-12-11 23:56",
-      "text": "[Retweet de @dannyconversano] Les exemplaires sont arrivés chez nous.\nSi vous voulez le lire avant Noël, commandez sous 7 jours grand max.\n\nLe Danny extravagant et cinglé des débuts est dans ce bouquin.\n\nLien d'achat : https://danielconversano.com/product/gisele-daniel-conversano/\n\nOn a parlé de l'ouvrage dans mon dernier passage chez Melting Pot"
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-12 23:52",
+      "text": "[Retweet de @truckdriverpleb] A HUGE protest against  MASS IMMIGRATION is happening right now in the streets of Toronto\n\nCanadians have officially reached their boiling point"
     },
     {
-      "author_name": "Valeurs actuelles",
-      "published_at": "2026-12-11 23:57",
-      "text": "🗞️ Le secteur technologique a connue une — nouvelle — journée noire en Bourse jeudi, après l'annonce du report d'un chantier de data center aux État-Unis.\nhttps://l.valeursactuelles.com/rDc"
+      "author_name": "Bruno Attal",
+      "published_at": "2026-12-12 23:53",
+      "text": "Comment en est-on arrivé là ?"
     },
     {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-12 00:01",
-      "text": "⚽ Hugo Lloris met un terme à sa carrière après trois saisons au Los Angeles FC\nhttps://www.sudradio.fr/sport-rugby/sport/foot-lancien-capitaine-des-bleus-hugo-lloris-champion-du-monde-en-2018-prend-sa-retraite-los-angeles-fc-2"
+      "author_name": "CNEWS",
+      "published_at": "2026-12-12 23:54",
+      "text": "«Léon Marchand est un garçon qui a su rester d'une grande simplicité», affirme Nelson Monfort, journaliste, dans #100PolitiqueWE\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-12 23:54",
+      "text": "BB, Morticia Adams, Baby Spice ou encore... la robe de Jennifer Lopez qui a conduit à la création de Google Images : les Miss défilent avec des robes iconiques de la mode\n\nSuivez le concours Miss France 2027 avec nous ➡️ https://l.leparisien.fr/6ac2"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-13 00:00",
+      "text": "💬 «Je suis une bien meilleure personne avec la personne que j’ai à côté de moi aujourd’hui»\n\nFrançois Civil se confie sur l’amour qu’il vit aujourd’hui\n➡️ https://l.leparisien.fr/wZKP"
     },
     {
       "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-12 00:04",
-      "text": "David Lisnard : \"La lutte contre le racisme est quelque chose de très profond chez moi. Il y a longtemps que la droite n'a pas parlé à la jeunesse (…) J'ai pas mal de gens qui viennent de la gauche universaliste. Je suis le meilleur antidote aux extrêmes\""
-    },
-    {
-      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
-      "published_at": "2026-12-12 00:06",
-      "text": "[Retweet de @lelapindufutur] 🤣🤣🤣"
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-12 00:10",
-      "text": "[Retweet de @vtremolet] «On me fabrique un monstre, ce n’est pas moi»,   @ZemmourEric se confie dans «Empreintes»\nhttps://www.lefigaro.fr/on-me-fabrique-un-monstre-ce-n-est-pas-moi-eric-zemmour-se-confie-dans-empreintes-20261211?utm_source=app&utm_medium=share&utm_campaign=android_Figaro"
-    },
+      "published_at": "2026-12-13 00:00",
+      "text": "Bruxelles : en tournage dans un quartier sensible (trafic, prostitution, gare du Nord / Molenbeek), le vidéaste Concrete Wolf est pris à partie par des individus refusant d'être filmés. La police intervient et lui fait effacer des images avant de partir."
+    }
+  ],
+  "context": [
     {
       "author_name": "Daniel Conversano ⏩ e/acc 🚀",
       "published_at": "2026-12-12 00:11",
