@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-12 02:31",
-  "period": "du 2026-12-11 02:31 au 2026-12-12 02:31",
-  "new_period": "du 2026-12-11 20:00 au 2026-12-12 02:31",
-  "context_period": "du 2026-12-11 02:31 au 2026-12-11 20:00",
+  "generated_at": "2026-12-12 03:01",
+  "period": "du 2026-12-11 03:01 au 2026-12-12 03:01",
+  "new_period": "du 2026-12-11 20:00 au 2026-12-12 03:01",
+  "context_period": "du 2026-12-11 03:01 au 2026-12-11 20:00",
   "coverage_complete": true,
-  "new_count": 218,
-  "context_count": 1421,
-  "duplicates_merged": 117,
+  "new_count": 219,
+  "context_count": 1420,
+  "duplicates_merged": 116,
   "empty_removed": 12,
   "new": [
     {
@@ -1146,26 +1146,23 @@
       "author_name": "Gouvernement",
       "published_at": "2026-12-12 02:00",
       "text": "[Retweet de @EmmanuelMacron] Très heureux de retrouver nos agriculteurs et nos éleveurs de Martinique, et de rencontrer chez lui André Prosper, l’éleveur de Biguine la star du Salon de l’agriculture de février dernier.\n\nIci il y a des générations d’éleveurs, des emplois, des savoir-faire qui font la richesse"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-12 02:31",
+      "text": "Procès du RN : si le pourvoi de cassation de Marine Le Pen est examiné le 4 mars, quels sont les scénarios pour la candidate à la présidentielle ? https://l.leparisien.fr/Qtjj"
     }
   ],
   "context": [
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-11 02:36",
-      "text": "Violente riposte de l’Arabie saoudite au Yémen, après l’attaque d’une tour emblématique de Riyad la veille\n➡️ https://l.leparisien.fr/z9GR",
-      "also_by": [
-        "Le Parisien | politique"
-      ]
+      "published_at": "2026-12-11 03:14",
+      "text": "Lisnard et Mélenchon dans le top 5, Macron et Hollande au plus bas… Voici les politiques préférés des Français en décembre\n➡️ https://l.leparisien.fr/YiXh"
     },
     {
       "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-11 02:47",
-      "text": "« Il va peut-être nous faire une Dalida » : menacé de censure, Sébastien Lecornu prépare sa dernière bataille face à Marine Le Pen\n➡️ https://l.leparisien.fr/v2JN"
-    },
-    {
-      "author_name": "Le Parisien",
       "published_at": "2026-12-11 03:14",
-      "text": "Lisnard et Mélenchon dans le top 5, Macron et Hollande au plus bas… Voici les politiques préférés des Français en décembre\n➡️ https://l.leparisien.fr/YiXh"
+      "text": "Violente riposte de l’Arabie saoudite au Yémen, après l’attaque d’une tour emblématique de Riyad la veille\n➡️ https://l.leparisien.fr/uU9t"
     },
     {
       "author_name": "Aldo Sterone",
