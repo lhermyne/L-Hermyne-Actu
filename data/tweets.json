@@ -1,14 +1,27 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-13T03:15:48.139Z",
+  "updated_at": "2026-12-13T03:43:03.884Z",
   "window_hours": 24,
-  "window_start": "2026-12-12T03:15:48.139Z",
+  "window_start": "2026-12-12T03:43:03.884Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1395,
+  "count": 1396,
   "tweets": [
+    {
+      "id": "2131951500079366501",
+      "created_at": "2026-12-13T03:17:02.000Z",
+      "author": "LePoint",
+      "author_name": "Le Point",
+      "type": "tweet",
+      "text": "Peggy Sastre : « J'allais passer ma vie à servir des petits-fours » https://l.lepoint.fr/JtB #ARelire",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/LePoint/status/2131951500079366501"
+    },
     {
       "id": "2131941733948854660",
       "created_at": "2026-12-13T02:38:13.000Z",
