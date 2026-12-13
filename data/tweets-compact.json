@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-13 01:41",
-  "period": "du 2026-12-12 01:41 au 2026-12-13 01:41",
-  "new_period": "du 2026-12-12 20:00 au 2026-12-13 01:41",
-  "context_period": "du 2026-12-12 01:41 au 2026-12-12 20:00",
+  "generated_at": "2026-12-13 02:11",
+  "period": "du 2026-12-12 02:11 au 2026-12-13 02:11",
+  "new_period": "du 2026-12-12 20:00 au 2026-12-13 02:11",
+  "context_period": "du 2026-12-12 02:11 au 2026-12-12 20:00",
   "coverage_complete": true,
-  "new_count": 255,
-  "context_count": 1055,
-  "duplicates_merged": 78,
+  "new_count": 259,
+  "context_count": 1046,
+  "duplicates_merged": 79,
   "empty_removed": 5,
   "new": [
     {
@@ -1336,54 +1336,29 @@
       "author_name": "Élysée",
       "published_at": "2026-12-13 01:36",
       "text": "Echanges avec des sportifs au centre de ressources, d’expertise et de performance sportive de Guadeloupe."
+    },
+    {
+      "author_name": "Le JDD",
+      "published_at": "2026-12-13 01:43",
+      "text": "Miss France 2027 : Shana Mendès, Miss Nord-Pas-de-Calais, sacrée à seulement 18 ans https://ow.ly/eQga106LboT"
+    },
+    {
+      "author_name": "Le JDD",
+      "published_at": "2026-12-13 01:43",
+      "text": "Marine Le Pen : son plan de bataille https://ow.ly/zGTM106LboU"
+    },
+    {
+      "author_name": "ThinkerView",
+      "published_at": "2026-12-13 01:57",
+      "text": "[Retweet de @Jackmudr] 苹果恐怕自己都没想到，Mac Studio正在被人当成AI服务器卖。\n\n有人花了1.1万美元，买了两台 M5 Ultra Mac Studio，通过 EXO 组建集群，运行 Qwen 3.8 Flash Next。\n\n总吞吐量888 tokens/s，支持8人同时使用，每个人的生成速度高达111 tokens/s。\n\n这个速度，拿来给一家小公司做内部AI服务都够用了。"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-13 02:06",
+      "text": "FRANÇAIS, SI VOUS SAVIEZ… L’Unesco met régulièrement à jour sa liste des « biens immatériels » à préserver. Un député LFI a proposé la candidature de la Sécurité sociale française. Et pourquoi pas ? s’interroge notre chroniqueur helvète.\n➡️ https://l.lepoint.fr/qAe"
     }
   ],
   "context": [
-    {
-      "author_name": "Gouvernement",
-      "published_at": "2026-12-12 01:59",
-      "text": "[Retweet de @SebLecornu] La perspective d’une crise financière est, à cette heure, écartée.\n\nCe n’est pas le fruit du hasard : c’est le résultat du sérieux avec lequel nous avons géré la crise des carburants, construit ce budget et conduit les discussions parlementaires.\n\nIl appartient aux députés"
-    },
-    {
-      "author_name": "Gouvernement",
-      "published_at": "2026-12-12 02:00",
-      "text": "[Retweet de @EmmanuelMacron] Heureux de retrouver nos compatriotes des Antilles. Trois jours en Martinique, en Guadeloupe et à Saint-Martin, à vos côtés, pour agir sur les défis qui touchent directement au quotidien.\n  \nLa sécurité, les prix dans nos supermarchés, l’accès à l’eau potable, la santé, l’avenir"
-    },
-    {
-      "author_name": "Gouvernement",
-      "published_at": "2026-12-12 02:00",
-      "text": "[Retweet de @Elysee] EN DIRECT | Déclaration du Président @EmmanuelMacron à son arrivée en Martinique. https://x.com/i/broadcasts/2nQXoovOjmdKbv"
-    },
-    {
-      "author_name": "Gabrielle Cluzel",
-      "published_at": "2026-12-12 02:00",
-      "text": "Un grand Monsieur. Paix à son âme.\n[Cite @BVoltaire] [HOMMAGE] Jean-Marie Schmitz, mon ami | Par Colonel Jacques Hogard\nLe 7 décembre disparaissait Jean-Marie Schmitz, président d'honneur du Secours de France. Le colonel Hogard lui rend hommage. \n \nhttps://www.bvoltaire.fr/hommage-jean-marie-schmitz-mon-ami/"
-    },
-    {
-      "author_name": "Gouvernement",
-      "published_at": "2026-12-12 02:00",
-      "text": "[Retweet de @SebLecornu] À la clôture des marchés ce soir, le taux d’emprunt à dix ans de la France s’établit à 4,42 %, contre près de 5 % il y a un mois.\n\nAujourd’hui encore, les taux d’intérêt se sont d’ailleurs détendus depuis le rejet des motions de censure.\n\nÀ cette heure, la perspective d’une crise"
-    },
-    {
-      "author_name": "Gouvernement",
-      "published_at": "2026-12-12 02:00",
-      "text": "[Retweet de @Elysee] EN DIRECT | Discours du Président @EmmanuelMacron devant les forces de sécurité engagées dans la lutte contre le narcotrafic aux Antilles. https://x.com/i/broadcasts/2OdnZJYAQVPZoo"
-    },
-    {
-      "author_name": "Gouvernement",
-      "published_at": "2026-12-12 02:00",
-      "text": "[Retweet de @Elysee] EN DIRECT | Prise de parole du Président @EmmanuelMacron devant les représentants des filières agricoles et économiques de la Martinique. https://x.com/i/broadcasts/2ZBnkOZvOZEzPN"
-    },
-    {
-      "author_name": "Gouvernement",
-      "published_at": "2026-12-12 02:00",
-      "text": "[Retweet de @EmmanuelMacron] Pour lutter contre les trafics qui gangrènent le pays, notre combat commence loin de nos côtes, au large.\n         \nEn Martinique, nos forces sont aux avant-postes de ce combat. Plus de 7 tonnes de cocaïne ont été saisies dans l’Atlantique il y a quelques jours, c’est la dixième"
-    },
-    {
-      "author_name": "Gouvernement",
-      "published_at": "2026-12-12 02:00",
-      "text": "[Retweet de @EmmanuelMacron] Très heureux de retrouver nos agriculteurs et nos éleveurs de Martinique, et de rencontrer chez lui André Prosper, l’éleveur de Biguine la star du Salon de l’agriculture de février dernier.\n\nIci il y a des générations d’éleveurs, des emplois, des savoir-faire qui font la richesse"
-    },
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-12 02:31",
