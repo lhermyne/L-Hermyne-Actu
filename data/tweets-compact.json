@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-13 14:45",
-  "period": "du 2026-12-12 14:45 au 2026-12-13 14:45",
-  "new_period": "du 2026-12-13 08:00 au 2026-12-13 14:45",
-  "context_period": "du 2026-12-12 14:45 au 2026-12-13 08:00",
+  "generated_at": "2026-12-13 15:15",
+  "period": "du 2026-12-12 15:15 au 2026-12-13 15:15",
+  "new_period": "du 2026-12-13 08:00 au 2026-12-13 15:15",
+  "context_period": "du 2026-12-12 15:15 au 2026-12-13 08:00",
   "coverage_complete": true,
-  "new_count": 529,
-  "context_count": 779,
-  "duplicates_merged": 89,
+  "new_count": 567,
+  "context_count": 740,
+  "duplicates_merged": 88,
   "empty_removed": 4,
   "new": [
     {
@@ -2457,6 +2457,11 @@
       "text": "🇾🇹 En visite à Mayotte, Marine Le Pen met l'accent sur la santé et la pêche https://www.sudradio.fr/societe/hopital-pediatrique-port-de-peche-a-mayotte-le-pen-multiplie-les-promesses"
     },
     {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-13 13:38",
+      "text": "[Retweet de @f_philippot] Alors la FNSEA, partant de ce constat, devrait arrêter de soutenir l’UE !…🤦🏻‍♂️\n\nL’UE TUE nos paysans !\nTuons l’UE !"
+    },
+    {
       "author_name": "Le Figaro",
       "published_at": "2026-12-13 13:39",
       "text": "Les cardinaux occupent, après le pape, le rang le plus élevé au sein de l’Église catholique.→https://l.lefigaro.fr/nHOh"
@@ -2733,217 +2738,194 @@
       "author_name": "Sud Radio",
       "published_at": "2026-12-13 14:45",
       "text": "🚩 S'engager contre l'apartheid de genre - La Force de l'engagement avec Muriel Reus\n\n🗣️ Raphaelle Théry, juriste, maîtresse de conférences en droit privé à l'université Paris-Panthéon-Assas et agrégée de philosophie, explique ce qu'est un apartheid : « une discrimination érigée"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-12 14:46",
-      "text": "« Il y a eu de sales histoires » : à Marseille, le départ du président du Mucem conserve sa part de mystères https://l.lepoint.fr/DVU"
-    },
-    {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-12 14:47",
-      "text": "En Algérie comme en Chine, les chrétiens font face aux juges  | Par Quitterie de Prémesnil\nUn protestant écroué en Algérie, trois religieux condamnés en Chine en une semaine.   \n \nhttps://www.bvoltaire.fr/en-algerie-comme-en-chine-les-chretiens-font-face-aux-juges/"
-    },
-    {
-      "author_name": "Frontières",
-      "published_at": "2026-12-12 14:47",
-      "text": "L’arrivée de Jordan Bardella pour sa séance de dédicaces à Beaucaire. Les selfies débutent !"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-12 14:50",
-      "text": "Le jackpot EuroMillions de 157 millions d’euros remporté par un joueur en France \n➡️ https://l.leparisien.fr/cGQ2"
-    },
-    {
-      "author_name": "Florian Philippot",
-      "published_at": "2026-12-12 14:50",
-      "text": "« C’est la panique à Paris et à Berlin ! » : l’UE s’enfonce dans la crise en ne parvenant pas à se trouver un budget pour 2028-2034 ! ⤵️\n\nRésultat : panique aussi du côté de Zelensky qui compte sur ce budget pour toucher le gros lot…\n\nL’UE arrive au bout du bout de ses"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-12 14:50",
-      "text": "[Retweet de @LesPatriotes_77] Aujourd’hui Samedi 12 décembre\nMOBILISATION NATIONALE POUR LA PAIX\nPARIS Champ-de-Mars place Jacques-Rueff 15h00\nNotre projet 2027 :\n👉https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf\n\n @reslp77 https://www.instagram.com/reel/Dg2C60qpdkP/?utm_source=ig_web_button_share_sheet&fqnt=MzJiMzQ5ZWQ2Mw=="
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-12 14:50",
-      "text": "[Retweet de @FrancoisDESCAM7] ↗️ÉLECTIONS 2027 : La présidentielle, les législatives !\n👍Florian PHILIPPOT👍\n👉 https://les-patriotes.fr/soutien2027/"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-12 14:50",
-      "text": "[Retweet de @cricricook] Évidemment ce n'est que bon sens !"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-12 14:50",
-      "text": "[Retweet de @Patriotes71] https://youtu.be/ObCGRn3x4o8?is=jFIAfCq7xDQag-ec"
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-12 14:52",
-      "text": "Fiscalité du tabac : mais qui sont donc ces génies qui nous gouvernent ?\n\nLes 27 ministres des Finances de l’Union européenne viennent de décider une nouvelle importante augmentation de la fiscalité du tabac.\n\nLutter contre le tabagisme est incontestablement une bonne chose. \n\nJe"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-12 14:52",
-      "text": "🇫🇷 La France commande à ArianeGroup une étude sur un missile balistique avec une portée de 2 500 km\nhttps://www.sudradio.fr/societe/le-futur-missile-balistique-francais-arme-politique-autant-que-militaire"
-    },
-    {
-      "author_name": "Frontières",
-      "published_at": "2026-12-12 14:53",
-      "text": "Des centaines de manifestants sont réunis aux Invalides, à Paris, pour manifester contre CNEWS, première chaîne d’info de France."
-    },
-    {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-12 14:53",
-      "text": "Le Jour ni l’Heure 9441 : Poitiers, Vienne, église Sainte-Radegonde, dét. du chœur, XIIe s., vendredi 30 octobre 2026, 12:12:10"
-    },
-    {
-      "author_name": "Kontre Kulture",
-      "published_at": "2026-12-12 14:54",
-      "text": "[Retweet de @officielsoral] Sorti il y a 20 ans et tout était annoncé dedans !"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-12 14:56",
-      "text": "«C'est une bonne nouvelle pour David Lisnard de ne pas être validé par Emmanuel Macron», estime Maxime Legay, journaliste, dans #100Actu\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-12 14:56",
-      "text": "Envie d’un petit week-end au cœur de l’Ardenne belge ? Direction Hotton où se situent deux gîtes de charme : Entre Pierres et Rivière 🏡. Cette ancienne ferme datant de 1740 a été entièrement rénovée afin d’offrir à ses hôtes un cadre élégant qui allie confort moderne et"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-12 14:57",
-      "text": "👸 Quelques heures avant l’ouverture de la cérémonie de Miss France depuis l’Arena Futuroscope près de Poitiers, Sophie Thalmann livre au « Point » les livres et les films qui ont marqué sa vie.\n\n➡️ https://l.lepoint.fr/2h3"
-    },
-    {
-      "author_name": "Kontre Kulture",
-      "published_at": "2026-12-12 14:58",
-      "text": "[Retweet de @librairielogos] 🎁 Retrouvez tous les posters et les marque-pages de @zecomak à la Librairie Logos"
-    },
-    {
-      "author_name": "Le Crayon",
-      "published_at": "2026-12-12 15:00",
-      "text": "Faire des études garantit-il encore une vie meilleure en France ?\n\n@PorcherThomas  (économiste, docteur de l’Université Paris 1 Panthéon-Sorbonne et auteur de « L’État de la France après Macron ») analyse le déclassement ressenti par une partie de la jeunesse diplômée.\n\nSelon"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-12 15:00",
-      "text": "🔴Un homme de 38 ans tué par balles près d’un point de deal à Toulouse\n➡️ https://l.leparisien.fr/xXrd"
-    },
-    {
-      "author_name": "Frontières",
-      "published_at": "2026-12-12 15:00",
-      "text": "« Éteignons Frontières »; « Tends l’autre joue Bolloré »\n\nEntre légitimation de la violence et censure, la manifestation contre CNEWS a débuté."
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-12 15:00",
-      "text": "Et cela ne tient bien entendu pas compte des investigations en cours…\n\nFaut-il être repris de justice, pour se présenter à la députation, sous les couleurs de LFI ?\n[Cite @Gandalfluenza] 🚨🇫🇷 Liste non exhaustive des élus/cadres LFI condamnés\n\nVoici les principaux membres ou proches de La France Insoumise ayant fait l’objet de condamnations judiciaires \n\n• Adrien Quatennens : 4 mois de prison avec sursis pour violences conjugales (gifle + messages malveillants)"
-    },
-    {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-12 15:02",
-      "text": "[Retweet de @ZaraRiffler] So lange die Alt-Politik DAS nicht beendet, hat sie jeden Humanismus verloren, den sie der Opposition per se abspricht. Politiker etablierter Parteien interessieren sich nicht dafür, wenn Deutsche (egal welcher Herkunft!) täglich radikaler ausländischer Gewalt & Ideologien"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-12 15:02",
-      "text": "Il y a 253 ans jour pour jour, naissait Robert Surcouf, le corsaire malouin qui défia le commerce britannique dans l’océan Indien https://www.fdesouche.com/2026/12/12/le-francais-du-jour-robert-surcouf-corsaire-saint-malo/"
-    },
-    {
-      "author_name": "Observatoire du journalisme (Ojim)",
-      "published_at": "2026-12-12 15:03",
-      "text": "[Retweet de @ojim_france] 🔴Après son enquête sur le meurtre de Quentin Deranque, le journaliste @jean_bexon a été menacé de MORT par un antifa fiché S ultra-gauche.\n\nAlerté par un député, le procureur a décidé de classer SANS SUITE ce signalement."
-    },
-    {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-12 15:04",
-      "text": "Le Jour ni l’Heure 9977 : Le Voyage d’hiver — la roche Tuillière, Rochefort-Montagne, Puy-de-Dôme, Auvergne, mercredi 10 février 2016, 18:35:38"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-12 15:05",
-      "text": "[Retweet de @Francoismiguet] « Son voyage n’a jamais eu lieu » : le marathon fantôme d’une journaliste française en Corée du Nord.\n\nÀ lire ce week-end, cette excellente contre-enquête signée @juliemalojourn \n\n👇\n\nhttps://www.lepoint.fr/monde/son-voyage-na-tout-simplement-jamais-eu-lieu-contre-enquete-sur-le-marathon-fantome-dune-journaliste-H6JY25CYDBCEBBO2KIR7FE5EDA/ #International via @LePoint"
-    },
-    {
-      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
-      "published_at": "2026-12-12 15:05",
-      "text": "On aura vraiment eu droit à tout, dans ce pays.\n[Cite @onmangequoifr] DU FOIE GRAS HALAL ET DU BŒUF DE KOBE HALAL À PARIS ! 🔥 📍14 rue du Dragon, 75006 Paris / 📍26 rue Saint-Benoît, 75006 Paris"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-12 15:05",
-      "text": "Phénomène sur le Web, Sylvain Durif, qui s’est autoproclamé « Christ cosmique » et « Grand Monarque », a annoncé sa candidature à la présidentielle de 2027. \n\nDerrière ses monologues loufoques se cachent des discours homophobes et antisémites.\n➡️ https://l.lepoint.fr/iE2"
-    },
-    {
-      "author_name": "TVL",
-      "published_at": "2026-12-12 15:06",
-      "text": "🎙️ « en 2022, je disais qu'on allait vers la guerre comme des somnambules, aujourd'hui j'ai l'impression qu'on y va les yeux ouverts et bien réveillés » - @HenriGuainoReel\n\nLSP sur TVL🔻\nhttps://youtu.be/UabePh8-atw"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-12 15:07",
-      "text": "Miss France 2027, le producteur Frédéric Gilbert répond aux critiques : « On ne coupe plus les discours »\n➡️ https://l.leparisien.fr/UpYh"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-12 15:08",
-      "text": "Marine Le Pen : «Nous devons faire respecter la souveraineté française sur l'île de Mayotte»\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-12 15:08",
-      "text": "[Retweet de @LePointPop] 🍿 Séductrice et vengeresse, Isabelle Adjani est formidable en femme fatale dans ce classique du cinéma populaire, disponible pour la première fois en qualité 4K UHD.\n\n➡️ https://l.lepoint.fr/YSl"
-    },
-    {
-      "author_name": "Pierre Sautarel",
-      "published_at": "2026-12-12 15:08",
-      "text": "Pour que vous compreniez un peu ce que nous cherchons à faire.  On souhaite multiplier les façons d’accéder à l’actualité et de la trier (carte interactive, filtres géographiques, replay de la journée…) mais aussi faire revivre nos 20 ans d’archives (quiz, redécouverte de vidéos"
-    },
-    {
-      "author_name": "Une Bonne Droite 👊🏻",
-      "published_at": "2026-12-12 15:10",
-      "text": "Noël 2025 : @knafo_sarah  avait reçu le meilleur cadeau de Noël 🤗"
     },
     {
       "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-12 15:10",
-      "text": "12/2021 Benjamin Davido, infectiologue : « Si on veut pouvoir embrayer sur la vaccination des enfants, très clairement, il faut finir celle des adultes. Malheureusement, ça ne va pas assez vite. »\n\nhttps://www.franceinfo.fr/sante/maladie/coronavirus/variant-omicron/covid-19-si-on-veut-embrayer-sur-la-vaccination-des-enfants-il-faut-finir-celle-des-adultes-estime-un-medecin_4870253.html"
+      "published_at": "2026-12-13 14:45",
+      "text": "01/2025 Didier Bourdon, revenant sur ses propos contre les « pauvres connards » d'antivax tenus en mai 2021 : « Moi j'étais contre le vaccin pour moi et pour mes enfants, d'ailleurs je n'ai pas voulu. […] Je pensais — et j'ai eu raison — que pour les personnes fragiles,"
     },
     {
       "author_name": "Le Point",
-      "published_at": "2026-12-12 15:12",
-      "text": "« L’Été meurtrier » : en 1983, le triomphe brûlant d’Isabelle Adjani https://l.lepoint.fr/bFa"
+      "published_at": "2026-12-13 14:47",
+      "text": "Mort de l’acteur américain Lee Majors, héros de « L’Homme qui valait trois milliards » et « L’Homme qui tombe à pic » https://l.lepoint.fr/Egw"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-13 14:47",
+      "text": "[LE GÉNIE FRANÇAIS] Léon Marchand sur l'eau… Le nouveau phénomène de la natation | Par Antoine de Quelen\n« Marchant sur l’eau », pas une simple formule : notre champion nage à la vitesse d'une marche rapide, de 6 à 8 km/h. \n \nhttps://www.bvoltaire.fr/le-genie-francais-leon-marchand-sur-leau-le-nouveau-phenomene-de-la-natation/"
+    },
+    {
+      "author_name": "Actu & Politique",
+      "published_at": "2026-12-13 14:47",
+      "text": "🚨‼️🇫🇷 URGENT - David Lisnard devrait annoncer aujourd’hui sa mise en retrait de la présidence de l’association des maires de France pour se consacrer à sa campagne présidentielle. (TF1/LCI)"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-13 14:48",
+      "text": "L’État va accorder un prêt de quatre millions d’euros à l’entreprise française Duralex\n➡️ https://l.leparisien.fr/Zkon"
+    },
+    {
+      "author_name": "Nicolas Dupont-Aignan",
+      "published_at": "2026-12-13 14:49",
+      "text": "Toutes mes félicitations à Shana Mendès, notre nouvelle Miss France 2027 !\nQuel bonheur pour les habitants du Nord de voir une nouvelle fois leur belle région à l’honneur !\nJe lui souhaite une merveilleuse année pour faire rayonner la France et nos régions ! 🇫🇷"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-13 14:50",
+      "text": "[Retweet de @LouisHausalter] «De là où je serai…» : aux Antilles, Emmanuel Macron à la recherche d’un adieu\n\nReportage @Le_Figaro 👇\nhttps://www.lefigaro.fr/elections/presidentielles/de-la-ou-je-serai-aux-antilles-emmanuel-macron-a-la-recherche-d-un-adieu-20261213"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-13 14:50",
+      "text": "[Retweet de @vletrionnaire] Premier grand meeting de campagne pour David Lisnard à Lyon. Autour de \n14 000 personnes attendues ce dimanche après-midi. @vletrionnaire @Le_Figaro"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-13 14:51",
+      "text": "[Retweet de @Paul_Laubacher] @Le_Figaro Une salle pas totalement pleine pour Marine Le Pen"
+    },
+    {
+      "author_name": "Pierre Sautarel",
+      "published_at": "2026-12-13 14:53",
+      "text": "Nous avons créé un dossier pour recenser l’ensemble des actes de vandalisme, profanations et violences liés aux fêtes de Noël. Si certains faits nous ont échappé, n’hésitez pas à nous les signaler en commentaire. https://www.fdesouche.com/dossiers/noel-2026-incidents/"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-13 14:54",
+      "text": "« C’est l’héroïne de notre village » : en Serbie, hommage à Milica, morte dans l’explosion en protégeant ses enfants\n➡️ https://l.leparisien.fr/uUCK"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-13 14:55",
+      "text": "Rennes (35) : troisième soirée de violences près de la fête foraine ; deux jeunes de 14 et 20 ans blessés lors d’une rixe (MàJ)\n https://www.fdesouche.com/2026/12/13/rennes-35-un-adolescent-de-moins-de-15-ans-blesse-au-couteau-sur-la-dalle-du-colombier-au-lendemain-dune-autre-agression/"
+    },
+    {
+      "author_name": "Bouli ☃️",
+      "published_at": "2026-12-13 14:57",
+      "text": "Faire semblant de ne pas savoir, c'est déjà savoir.\n[Cite @LesEchos] Explosion du nombre de sans domicile en France : l'étude alarmante de l'Insee sur la grande pauvreté ➡️ https://ebx.sh/FKgAOE"
+    },
+    {
+      "author_name": "Aldo Sterone",
+      "published_at": "2026-12-13 14:57",
+      "text": "Cette vidéo fait scandale au Royaume-Uni : on ramène un Ukrainien qui a perdu ses jambes et ses bras pour le présenter comme l'idéal du combat contre les Russes. Aucune souffrance ne les fait bouger et réfléchir à comment faire la paix."
+    },
+    {
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-12-13 14:58",
+      "text": "[Retweet de @MarioNawfal] 🇷🇺 Putin’s blunt reply when told Western leaders have lost all fear of Russia’s military power:\n\n\"We don't care.\"\n\nThe chilling part is he genuinely means it. Russia’s new Sarmat nuclear missiles are on combat duty and he is completely ready for war.  \n\nAfraid... he thinks they"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-13 14:59",
+      "text": "[Retweet de @BVoltaire] [ENTRETIEN] \"La politique sociale a supplanté la politique familiale\" | Par  @IrisBridier\n« Une politique familiale ne doit pas être considérée comme une dépense mais comme un investissement dans l'avenir... » \n@SyndicatFamille \nhttps://www.bvoltaire.fr/entretien-la-politique-sociale-a-supplante-la-politique-familiale/"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-13 15:00",
+      "text": "🙌🏻 Rendez-vous de 20h à 20h30 pour Graine de Boss avec Thomas Binet qui reçoit Anthony Pinet, Dirigeant de Wise Building\n\n📻 Graine de Boss avec Thomas Binet\n🗓️ Tous les dimanches à 20h sur Sud Radio\n📩 Pour candidater, écrivez-nous par mail : gdb@sudradio.fr"
+    },
+    {
+      "author_name": "Agence France-Presse",
+      "published_at": "2026-12-13 15:00",
+      "text": "🇮🇱 Le nouveau chef de la diplomatie israélienne a promis de remédier à la gestion \"catastrophique\" des relations internationales sous Benjamin Netanyahu, affirmant que la souffrance des Palestiniens ne devait pas servir d'\"arme\".\n\n➡️ https://u.afp.com/SyxC"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-13 15:00",
+      "text": "Les retraites sont financées par des prélèvements qui pèsent sur le travail, comme 80 % de la Sécurité sociale.→https://l.lefigaro.fr/YEPH"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-13 15:01",
+      "text": "C’est une légende des séries télévisées des années 1970 et 1980 qui disparaît, à 87 ans. L’acteur américain Lee Majors, inoubliable interprète de Steve Austin et du cascadeur Colt Seavers, est mort entouré de ses proches samedi 12 décembre.\n➡️ https://l.lepoint.fr/iEz"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-13 15:02",
+      "text": "À Chantilly, la ville ferme la porte à Francis Lalanne en raison de la présence de Dieudonné\n➡️ https://l.leparisien.fr/6a26"
+    },
+    {
+      "author_name": "TVL",
+      "published_at": "2026-12-13 15:03",
+      "text": "🎙️[Contre-enquêtes] Affaire Grégory : quand trois francs-maçons font dérailler la Justice\n\nUn focus sur la célèbre affaire Grégory, celle de ce très jeune garçon retrouvé mort dans la Vologne, une rivière des Vosges, un soir d'octobre 1984. Depuis 42 ans, des relais politiques,"
+    },
+    {
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-12-13 15:03",
+      "text": "[Retweet de @ConquerNicolas] Ça ne manque pas de sel. 🧂\n\nEn Allemagne, Alice Weidel, ouvertement lesbienne, veut en finir avec les études de genre et l’intersectionnalité.\n\nEn France, on se coltine Alice Coffin, qui en a fait son fonds de commerce.\n\nDeux Alice, deux ambiances."
+    },
+    {
+      "author_name": "Revue éléments",
+      "published_at": "2026-12-13 15:04",
+      "text": "Qu’est-ce que le « fascisme » pour les antifas ❓\n\nTout, absolument tout. Pas seulement la droite, le pouvoir, la hiérarchie, le patriarcat, la génétique, la technoscience, la police ou l’armée. Désormais, le « fascisme » est une nébuleuse dont le centre est partout et la"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-13 15:04",
+      "text": "L'État va accorder un prêt de quatre millions d'euros à Duralex https://ow.ly/X835106LcV5"
+    },
+    {
+      "author_name": "Causeur.fr",
+      "published_at": "2026-12-13 15:04",
+      "text": "\"Chaque semaine, Philippe Lacoche nous donne des nouvelles de Picardie…\"\n\nhttps://www.causeur.fr/des-artistes-si-proches-de-la-nature-339060"
+    },
+    {
+      "author_name": "ThinkerView",
+      "published_at": "2026-12-13 15:05",
+      "text": "[Retweet de @Kalshi] BREAKING: An autonomous AI agent breached a \"major financial firm\" for nearly 3 days and accessed 15.6 million records"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-13 15:07",
+      "text": "❤️🇫🇷"
     },
     {
       "author_name": "Jordan Bardella",
-      "published_at": "2026-12-12 15:13",
-      "text": "Avec ce livre, « Gouverner », les Français pourront juger de toutes les propositions que nous formulons, avec Marine Le Pen, pour engager la renaissance de la France.\n\nSécurité, prospérité, préservation de nos libertés, consultation par référendum, paix fiscale : nous rendrons à",
-      "also_by": [
-        "Rassemblement National"
-      ]
+      "published_at": "2026-12-13 15:07",
+      "text": "Il a suffi de 3 hurluberlus d'extrême gauche, arrivés la veille de métropole (qui paye leurs billets ?), congédiés par les Mahorais eux-mêmes dans un territoire où Marine Le Pen a réalisé son meilleur score national en 2022, pour que le Parisien titre \"accueil chahuté à Mayotte\".\n[Cite @le_Parisien] « Rends l’argent », « il est où ton bracelet »… La candidate à la présidentielle Marine Le Pen chahutée à son arrivée à Mayotte\n➡️ https://l.leparisien.fr/1Rbo"
     },
     {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-12 15:14",
-      "text": "[Retweet de @LibrairieRCamus] La citation est authentique."
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-12-13 15:08",
+      "text": "[Retweet de @french_report78] 🇫🇷💸 INSOLITE | Pour 19,50 €, franceinfo et Conspiracy Watch vous proposent désormais 164 pages de lutte contre le complotisme, sous la direction de Rudy Reichstadt.\n\nLeur nouveau magazine papier, « Complorama », sera disponible en kiosque dès le 17 décembre, avec notamment les"
     },
     {
-      "author_name": "Le Média en 4⃣-4⃣-2⃣",
-      "published_at": "2026-12-12 15:14",
-      "text": "Plus d’un million de personnes touchées par les vols de données du fisc : la CNIL met Bercy en demeure\n https://lemediaen442.fr/plus-dun-million-de-personnes-touchees-par-les-vols-de-donnees-du-fisc-la-cnil-met-bercy-en-demeure/"
+      "author_name": "Valeurs actuelles",
+      "published_at": "2026-12-13 15:09",
+      "text": "🗞️ Soixante ans après Les Demoiselles de Rochefort, la ville de Jacques Demy se visite toujours en chantant.\nhttps://l.valeursactuelles.com/Sa6"
     },
     {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-12 15:14",
-      "text": "EuroMillions : «Acheter une île», «Voyager»... Les invités du plateau de #100Actu révèlent ce qu'ils feraient avec 157 millions d'euros de gains \n\nToute l'info est à retrouver sur https://cnews.fr"
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-13 15:09",
+      "text": "Avec cinq titres de Miss France en douze ans, Lille savoure le sacre de Shana Mendes\n➡️ https://l.leparisien.fr/IHGh"
     },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-13 15:10",
+      "text": "🚨Vous avez manqué #LaTeteDansLeTaf avec @dmeillerand ?\n\n🍽️Transmission, insertion et bien-être au travail, les enjeux de demain avec Thierry Marx\n\n📻Le replay : https://sudradio.fr/programme/la-tete-dans-le-taf"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-13 15:10",
+      "text": "Nîmes (30) : mort de Valentin Rey ; le parquet ne retient pas à ce stade de mobile raciste et ouvre une enquête sur les fuites (MàJ)\n https://www.fdesouche.com/2026/12/13/nimes-jeune-homme-tue-couteau-deux-suspects-videoprotection/"
+    },
+    {
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-12-13 15:10",
+      "text": "10/2021 Bernard Jomier, sénateur et médecin : « À côté d'une petite minorité bruyante d'antivax, j'entends surtout cette majorité de français qui s'est acquittée de cet acte citoyen qu'est la vaccination. J'entends les deux français sur trois qui soutiennent l'obligation"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-13 15:12",
+      "text": "Le racisme \"est un délit\" : Montreuil, la multiculturelle, l'affiche au fronton de sa mairie\nhttps://www.sudradio.fr/societe/le-racisme-est-un-delit-montreuil-la-multiculturelle-laffiche-au-fronton-de-sa-mairie"
+    },
+    {
+      "author_name": "Clément Macchi",
+      "published_at": "2026-12-13 15:15",
+      "text": "Une pensée pour les Insoumis se retrouvant avec des écolos qui vont repasser derrière chaque intervention de Mélenchon et dont le temps de parole sera affilié à LFI sur les plateaux télé. Je ne parle même pas de l’impopularité de Tondelier, parfois la plus rejetée dans certains\n[Cite @AlertesInfos] 🇫🇷 ALERTE - C’EST OFFICIEL ! Marine Tondelier RENONCE à l’élection présidentielle de 2027 et se RALLIE à Jean-Luc Mélenchon. (vote des adhérents Écologistes)"
+    }
+  ],
+  "context": [
     {
       "author_name": "Agence France-Presse",
       "published_at": "2026-12-12 15:16",
@@ -3056,6 +3038,11 @@
       "author_name": "Le Parisien",
       "published_at": "2026-12-12 15:30",
       "text": "Crise budgétaire en Belgique : le roi Philippe a accepté la démission du gouvernement De Wever\n➡️ https://l.leparisien.fr/Zkl3"
+    },
+    {
+      "author_name": "Rassemblement National",
+      "published_at": "2026-12-12 15:31",
+      "text": "[Retweet de @J_Bardella] Avec ce livre, « Gouverner », les Français pourront juger de toutes les propositions que nous formulons, avec Marine Le Pen, pour engager la renaissance de la France.\n\nSécurité, prospérité, préservation de nos libertés, consultation par référendum, paix fiscale : nous rendrons à"
     },
     {
       "author_name": "Rassemblement National",
@@ -4643,6 +4630,11 @@
       "author_name": "Les Patriotes",
       "published_at": "2026-12-12 19:05",
       "text": "[Retweet de @cricricook] Avoir conscience de la réalité est un pas vers la liberté !"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-12 19:06",
+      "text": "[Retweet de @62PATRIOTES] ↗️ÉLECTIONS 2027 : La présidentielle, les législatives !\n👍Florian PHILIPPOT👍\n👉 https://les-patriotes.fr/soutien2027/"
     },
     {
       "author_name": "Le Figaro",
