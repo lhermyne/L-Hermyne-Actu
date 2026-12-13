@@ -1,14 +1,40 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-13T01:11:27.124Z",
+  "updated_at": "2026-12-13T01:42:17.457Z",
   "window_hours": 24,
-  "window_start": "2026-12-12T01:11:27.124Z",
+  "window_start": "2026-12-12T01:42:17.457Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1389,
+  "count": 1390,
   "tweets": [
+    {
+      "id": "2131924107101082010",
+      "created_at": "2026-12-13T01:28:11.000Z",
+      "author": "dannyconversano",
+      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
+      "type": "retweet",
+      "text": "J’ai rencontré ce matin les parents de Valentin, 22 ans, tué le week-end dernier en plein centre-ville de Nîmes, dans le Gard.\n\nDans la nuit du 5 au 6 décembre, Valentin a été tué à coups de couteau, en pleine rue, alors qu’il rentrait de soirée. Agent municipal au service de ses",
+      "retweeted_author": "J_Bardella",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/dannyconversano/status/2131924107101082010"
+    },
+    {
+      "id": "2131920574058267045",
+      "created_at": "2026-12-13T01:14:08.000Z",
+      "author": "jon_delorraine",
+      "author_name": "Jon De Lorraine",
+      "type": "tweet",
+      "text": "Tenez la ligne, patriotes.",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "es",
+      "url": "https://x.com/jon_delorraine/status/2131920574058267045"
+    },
     {
       "id": "2131918662814531753",
       "created_at": "2026-12-13T01:06:33.000Z",
@@ -18052,19 +18078,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/NiONiPardon/status/2131602583676424281"
-    },
-    {
-      "id": "2131562577553506717",
-      "created_at": "2026-12-12T01:31:35.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "Procès du RN : si le pourvoi de cassation de Marine Le Pen est examiné le 4 mars, quels sont les scénarios pour la candidate à la présidentielle ? https://l.leparisien.fr/Qtjj",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2131562577553506717"
     }
   ]
 }
