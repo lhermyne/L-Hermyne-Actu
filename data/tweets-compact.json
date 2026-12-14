@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-14 01:48",
-  "period": "du 2026-12-13 01:48 au 2026-12-14 01:48",
-  "new_period": "du 2026-12-13 20:00 au 2026-12-14 01:48",
-  "context_period": "du 2026-12-13 01:48 au 2026-12-13 20:00",
+  "generated_at": "2026-12-14 02:18",
+  "period": "du 2026-12-13 02:18 au 2026-12-14 02:18",
+  "new_period": "du 2026-12-13 20:00 au 2026-12-14 02:18",
+  "context_period": "du 2026-12-13 02:18 au 2026-12-13 20:00",
   "coverage_complete": true,
-  "new_count": 232,
-  "context_count": 1088,
-  "duplicates_merged": 111,
+  "new_count": 233,
+  "context_count": 1085,
+  "duplicates_merged": 114,
   "empty_removed": 3,
   "new": [
     {
@@ -1195,24 +1195,17 @@
       "also_by": [
         "Le Parisien"
       ]
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-14 02:06",
+      "text": "Israël : Donald Trump acte la rupture avec Netanyahou en accueillant Eisenkot aux États-Unis fin décembre\n➡️ https://l.leparisien.fr/tQMI",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
     }
   ],
   "context": [
-    {
-      "author_name": "ThinkerView",
-      "published_at": "2026-12-13 01:57",
-      "text": "[Retweet de @Jackmudr] 苹果恐怕自己都没想到，Mac Studio正在被人当成AI服务器卖。\n\n有人花了1.1万美元，买了两台 M5 Ultra Mac Studio，通过 EXO 组建集群，运行 Qwen 3.8 Flash Next。\n\n总吞吐量888 tokens/s，支持8人同时使用，每个人的生成速度高达111 tokens/s。\n\n这个速度，拿来给一家小公司做内部AI服务都够用了。"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-13 02:06",
-      "text": "FRANÇAIS, SI VOUS SAVIEZ… L’Unesco met régulièrement à jour sa liste des « biens immatériels » à préserver. Un député LFI a proposé la candidature de la Sécurité sociale française. Et pourquoi pas ? s’interroge notre chroniqueur helvète.\n➡️ https://l.lepoint.fr/qAe"
-    },
-    {
-      "author_name": "Jon De Lorraine",
-      "published_at": "2026-12-13 02:14",
-      "text": "Tenez la ligne, patriotes."
-    },
     {
       "author_name": "Daniel Conversano ⏩ e/acc 🚀",
       "published_at": "2026-12-13 02:28",

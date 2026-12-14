@@ -1,14 +1,66 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-14T00:48:03.516Z",
+  "updated_at": "2026-12-14T01:18:10.312Z",
   "window_hours": 24,
-  "window_start": "2026-12-13T00:48:03.516Z",
+  "window_start": "2026-12-13T01:18:10.312Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1434,
+  "count": 1435,
   "tweets": [
+    {
+      "id": "2132282161558688149",
+      "created_at": "2026-12-14T01:10:57.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "Israël : Donald Trump acte la rupture avec Netanyahou en accueillant Eisenkot aux États-Unis fin décembre\n➡️ https://l.leparisien.fr/gyYw",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2132282161558688149"
+    },
+    {
+      "id": "2132280981553865172",
+      "created_at": "2026-12-14T01:06:16.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Israël : Donald Trump acte la rupture avec Netanyahou en accueillant Eisenkot aux États-Unis fin décembre\n➡️ https://l.leparisien.fr/tQMI",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2132280981553865172"
+    },
+    {
+      "id": "2132279797653066089",
+      "created_at": "2026-12-14T01:01:34.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "Présidentielle 2027 : à Lyon, la démonstration de force brouillonne de David Lisnard https://l.leparisien.fr/04ha",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2132279797653066089"
+    },
+    {
+      "id": "2132278552540438648",
+      "created_at": "2026-12-14T00:56:37.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Présidentielle 2027 : à Lyon, la démonstration de force brouillonne de David Lisnard\n➡️ https://l.leparisien.fr/7WxK",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2132278552540438648"
+    },
     {
       "id": "2132273802188935191",
       "created_at": "2026-12-14T00:37:44.000Z",
@@ -18611,45 +18663,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/dannyconversano/status/2131924107101082010"
-    },
-    {
-      "id": "2131920574058267045",
-      "created_at": "2026-12-13T01:14:08.000Z",
-      "author": "jon_delorraine",
-      "author_name": "Jon De Lorraine",
-      "type": "tweet",
-      "text": "Tenez la ligne, patriotes.",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "es",
-      "url": "https://x.com/jon_delorraine/status/2131920574058267045"
-    },
-    {
-      "id": "2131918662814531753",
-      "created_at": "2026-12-13T01:06:33.000Z",
-      "author": "LePoint",
-      "author_name": "Le Point",
-      "type": "tweet",
-      "text": "FRANÇAIS, SI VOUS SAVIEZ… L’Unesco met régulièrement à jour sa liste des « biens immatériels » à préserver. Un député LFI a proposé la candidature de la Sécurité sociale française. Et pourquoi pas ? s’interroge notre chroniqueur helvète.\n➡️ https://l.lepoint.fr/qAe",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/LePoint/status/2131918662814531753"
-    },
-    {
-      "id": "2131916469776859353",
-      "created_at": "2026-12-13T00:57:50.000Z",
-      "author": "Thinker_View",
-      "author_name": "ThinkerView",
-      "type": "retweet",
-      "text": "苹果恐怕自己都没想到，Mac Studio正在被人当成AI服务器卖。\n\n有人花了1.1万美元，买了两台 M5 Ultra Mac Studio，通过 EXO 组建集群，运行 Qwen 3.8 Flash Next。\n\n总吞吐量888 tokens/s，支持8人同时使用，每个人的生成速度高达111 tokens/s。\n\n这个速度，拿来给一家小公司做内部AI服务都够用了。",
-      "retweeted_author": "Jackmudr",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "zh",
-      "url": "https://x.com/Thinker_View/status/2131916469776859353"
     }
   ]
 }
