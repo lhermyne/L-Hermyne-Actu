@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-14 03:48",
-  "period": "du 2026-12-13 03:48 au 2026-12-14 03:48",
-  "new_period": "du 2026-12-13 20:00 au 2026-12-14 03:48",
-  "context_period": "du 2026-12-13 03:48 au 2026-12-13 20:00",
+  "generated_at": "2026-12-14 04:18",
+  "period": "du 2026-12-13 04:18 au 2026-12-14 04:18",
+  "new_period": "du 2026-12-13 20:00 au 2026-12-14 04:18",
+  "context_period": "du 2026-12-13 04:18 au 2026-12-13 20:00",
   "coverage_complete": true,
   "new_count": 236,
-  "context_count": 1079,
-  "duplicates_merged": 117,
+  "context_count": 1078,
+  "duplicates_merged": 118,
   "empty_removed": 3,
   "new": [
     {
@@ -1223,15 +1223,13 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-14 03:38",
-      "text": "Un puissant tremblement de terre provoque la mort de 14 personnes dans le nord-ouest de la Chine\n➡️ https://l.leparisien.fr/WdcW"
+      "text": "Un puissant tremblement de terre provoque la mort de 14 personnes dans le nord-ouest de la Chine\n➡️ https://l.leparisien.fr/WdcW",
+      "also_by": [
+        "Le Parisien"
+      ]
     }
   ],
   "context": [
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-13 04:17",
-      "text": "Peggy Sastre : « J'allais passer ma vie à servir des petits-fours » https://l.lepoint.fr/JtB #ARelire"
-    },
     {
       "author_name": "Le JDD",
       "published_at": "2026-12-13 05:02",
