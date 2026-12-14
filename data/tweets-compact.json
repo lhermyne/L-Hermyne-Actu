@@ -1,13 +1,13 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-14 03:18",
-  "period": "du 2026-12-13 03:18 au 2026-12-14 03:18",
-  "new_period": "du 2026-12-13 20:00 au 2026-12-14 03:18",
-  "context_period": "du 2026-12-13 03:18 au 2026-12-13 20:00",
+  "generated_at": "2026-12-14 03:48",
+  "period": "du 2026-12-13 03:48 au 2026-12-14 03:48",
+  "new_period": "du 2026-12-13 20:00 au 2026-12-14 03:48",
+  "context_period": "du 2026-12-13 03:48 au 2026-12-13 20:00",
   "coverage_complete": true,
-  "new_count": 235,
-  "context_count": 1081,
+  "new_count": 236,
+  "context_count": 1079,
   "duplicates_merged": 117,
   "empty_removed": 3,
   "new": [
@@ -1219,19 +1219,14 @@
       "also_by": [
         "Le Parisien"
       ]
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-14 03:38",
+      "text": "Un puissant tremblement de terre provoque la mort de 14 personnes dans le nord-ouest de la Chine\n➡️ https://l.leparisien.fr/WdcW"
     }
   ],
   "context": [
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-13 03:31",
-      "text": "Présidentielle 2027 : « Je veux rebâtir ce qui a été démoli », Natacha Polony, un meeting à Paris pour tenter de faire mentir les sondages https://l.leparisien.fr/gykf"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-13 03:38",
-      "text": "Glucksmann-Mélenchon : des reports de voix en panne https://l.lepoint.fr/FOH #ARelire"
-    },
     {
       "author_name": "Le Point",
       "published_at": "2026-12-13 04:17",
