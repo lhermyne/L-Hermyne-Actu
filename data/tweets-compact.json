@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-14 06:19",
-  "period": "du 2026-12-13 06:19 au 2026-12-14 06:19",
-  "new_period": "du 2026-12-13 20:00 au 2026-12-14 06:19",
-  "context_period": "du 2026-12-13 06:19 au 2026-12-13 20:00",
+  "generated_at": "2026-12-14 06:49",
+  "period": "du 2026-12-13 06:49 au 2026-12-14 06:49",
+  "new_period": "du 2026-12-13 20:00 au 2026-12-14 06:49",
+  "context_period": "du 2026-12-13 06:49 au 2026-12-13 20:00",
   "coverage_complete": true,
-  "new_count": 252,
-  "context_count": 1067,
-  "duplicates_merged": 102,
+  "new_count": 266,
+  "context_count": 1053,
+  "duplicates_merged": 101,
   "empty_removed": 3,
   "new": [
     {
@@ -1279,7 +1279,10 @@
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-14 06:04",
-      "text": "« Nous ne savons pas ce qui se passe à l’intérieur » : le patron d’Anthropic relance les craintes sur les modèles d’IA\n➡️ https://l.leparisien.fr/IHG3"
+      "text": "« Nous ne savons pas ce qui se passe à l’intérieur » : le patron d’Anthropic relance les craintes sur les modèles d’IA\n➡️ https://l.leparisien.fr/IHG3",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
     },
     {
       "author_name": "Causeur.fr",
@@ -1310,89 +1313,79 @@
       "author_name": "CNEWS",
       "published_at": "2026-12-14 06:16",
       "text": "Votez ici  ➡️ https://mrf.lu/2lD5L"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-13 06:20",
-      "text": "Absence de Zelensky, guerre commerciale… Quels invités et quel programme pour le G20 en Floride ? https://ow.ly/xnuF106LbXs"
     },
     {
-      "author_name": "Le Point",
-      "published_at": "2026-12-13 06:21",
-      "text": "« Il y a eu de sales histoires »\n\nÉcarté ce vendredi du Mucem après un long feuilleton, Pierre-Olivier Costa, proche du couple Macron, se défend d’accusations de harcèlement moral et sexuel présumé.\n\n➡️ https://l.lepoint.fr/tuj"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-13 06:29",
-      "text": "L'Iran recrute des espions au sein du Tsahal, les précisions de Claude Moniquet, spécialiste terrorisme et renseignements, dans #LaMatinaleWE\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Causeur.fr",
-      "published_at": "2026-12-13 06:30",
-      "text": "Niveau primaire ! \n\nhttps://www.causeur.fr/niveau-primaire-339136"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-13 06:30",
-      "text": "Construire plus, encadrer les loyers, simplifier les normes administratives… ➡️ https://mrf.lu/2JK7P"
-    },
-    {
-      "author_name": "ThinkerView",
-      "published_at": "2026-12-13 06:31",
-      "text": "[Retweet de @pu3he] 鸡皮疙瘩起来了，兄弟们，这 60 秒后半段直接把我听沉默了。\n\n白宫 AI 沙皇 David Sacks 刚在 All-In 播客里交了底，5 小时冲近 10 万看、飙出 3.5% 的赞率。他原推只写了两句开源好处，后面 35 秒句句扎肺管子，一个字没写进正文。\n\n0:00"
-    },
-    {
-      "author_name": "Médias-Presse-Info",
-      "published_at": "2026-12-13 06:35",
-      "text": "👑 Pourquoi faire pénitence pour la France ? Revivez en vidéo le pèlerinage mémorable à Reims pour le 800e anniversaire du sacre de saint Louis et de la naissance au ciel de saint François d'Assise. \n\n#saintlouis #reims #catholique https://www.medias-presse.info/video-du-pelerinage-des-penitents-pour-la-france-a-reims-a-loccasion-du-800eme-anniversaire-du-sacre-du-roi-saint-louis/255195/"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-13 06:35",
-      "text": "David Lisnard, le trouble-fête https://l.leparisien.fr/z9Gl"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-13 06:38",
-      "text": "Présidentielle 2027 : malgré des sondages en berne, Gabriel Attal cultive son statut d’outsider https://ow.ly/VB6e106Lc7F"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-13 06:38",
-      "text": "Polémiques sur l’antisémitisme, affaires judiciaires : la semaine noire de Jean-Luc Mélenchon et de LFI https://ow.ly/1zCe106Lc7J"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-13 06:40",
-      "text": "Certains signes du Zodiaque sont plus enclins que d’autres à faire flamber leur carte bancaire. ➡️ https://mrf.lu/2JKP8"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-13 06:40",
-      "text": "Affaires du RN : le procureur Christian de Rocquigny s’apprête à porter plainte contre X, selon le JDD (MàJ)\nhttps://www.fdesouche.com/2026/12/13/christian-de-rocquigny-siege-rn-perquisition-darmanin-igj/"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-13 06:42",
-      "text": "🇫🇷 #Présidentielle2027 : @davidlisnard est-il le seul\ncandidat à pouvoir battre @MLP_officiel  au second tour ?\n\n📊  Un nouveau sondage publié ce matin dans la @TribuneDimanche donne le maire de Cannes vainqueur face à la candidate RN \n\n🗨️ Votre avis nous intéresse dans le"
+      "author_name": "Aldo Sterone",
+      "published_at": "2026-12-14 06:19",
+      "text": "WhatsApp est down… les messages ne passent plus"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-13 06:42",
-      "text": "David Lisnard, le trouble-fête\n➡️ https://l.leparisien.fr/bO7a"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-13 06:48",
-      "text": "Pierre Lellouche : Israël après Netanyahou, le plus dur commence https://ow.ly/UoYJ106Lcj5"
+      "published_at": "2026-12-14 06:24",
+      "text": "« On est à un virage » : à Paris, les tirs de mortiers dans les lycées font tache d’huile\n➡️ https://l.leparisien.fr/nDr7"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-13 06:48",
-      "text": "La chronique internationale d'Harold Hyman du 13/12/2026 dans #LaMatinale"
+      "published_at": "2026-12-14 06:25",
+      "text": "L'Ukraine sera au cœur des discussions https://mrf.lu/2lDxK"
     },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-14 06:28",
+      "text": "Quentin Gérard développe l'idée du «référendum sur l'immigration» voulu par David Lisnard dans #LaMatinale\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-14 06:32",
+      "text": "⚖️Le procès de six religieux de Riaumont s’ouvre pour violences aggravées\n\nhttps://www.sudradio.fr/societe/le-proces-de-six-religieux-de-la-communaute-de-riaumont-accuses-de-violences-sur-mineurs-souvre-lundi"
+    },
+    {
+      "author_name": "Parti National Breton | Strollad Broadel Breizh",
+      "published_at": "2026-12-14 06:35",
+      "text": "[Retweet de @KevrennLeonSBB] Bevet Breizh !"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-14 06:37",
+      "text": "Impactés par des saisons rendues «catastrophiques» par la canicule, les agriculteurs traînent leur «mal-être» https://ow.ly/FEKB106LiQl"
+    },
+    {
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-12-14 06:37",
+      "text": "[Retweet de @MarioNawfal] 🎄 🇱🇧 SPECTACULAR SIGHT: Lebanese Christians light up Christmas in a show of RESILIENCE\n\n“And just like that, we rise again.”\n\nThe lighting of a Christmas tree in Batroun is a POWERFUL demonstration of hope for a community that has endured years of economic collapse, political"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-14 06:38",
+      "text": "Marine Le Pen poursuit ses déplacements dans les outre-mer  https://mrf.lu/2lDLq"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-14 06:39",
+      "text": "🎂Les Petits Frères des Pauvres fêtent leurs 80 ans !\n\n🗣️Yann Lasnier (délégué général) : \"On lutte contre l'isolement social des personnes âgées. En 2025, 750 000 étaient en situation de mort sociale\" #PetitMatin \n\n📻 https://www.sudradio.fr/"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-14 06:39",
+      "text": "Vers un 17 octobre bis ? Lycéens, syndicats, Gilets jaunes… À quoi s’attendre le 19 décembre, nouvelle journée de manifestations\n➡️ https://l.leparisien.fr/wZqq"
+    },
+    {
+      "author_name": "Marine Le Pen",
+      "published_at": "2026-12-14 06:43",
+      "text": "Hommage à Zéna M'Déré, qui a porté le combat des Mahoraises et des Mahorais pour que Mayotte reste française.\n\nNous ne l’oublions pas."
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-14 06:48",
+      "text": "Notre journaliste rapporte les voitures de police stationnées devant les lycées où les rassemblements sont interdits.\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Alain Weber",
+      "published_at": "2026-12-14 06:48",
+      "text": "Affaire Quentin Deranque : quand on cherche à salir la victime\n\nSelon les informations publiées par le journaliste Jean Bexon, l’instruction judiciaire portant sur le meurtre de Quentin Deranque ne ferait à aucun moment état d’un prétendu néonazisme.\n\nEt pourtant Antoine"
+    }
+  ],
+  "context": [
     {
       "author_name": "Fdesouche.com est une revue de presse",
       "published_at": "2026-12-13 06:59",
@@ -1412,6 +1405,11 @@
       "author_name": "Fdesouche.com est une revue de presse",
       "published_at": "2026-12-13 07:00",
       "text": "Il y a 473 ans jour pour jour, Henri IV naissait à Pau : du petit prince béarnais au roi qui rendit la paix à la France\n https://www.fdesouche.com/2026/12/13/13-decembre-1553-naissance-henri-iv-pau-bearn-berceau/"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-13 07:00",
+      "text": "🇫🇷 #Présidentielle2027 : @davidlisnard est-il le seul candidat à pouvoir battre @MLP_officiel au second tour ?\n\n📊  Un nouveau sondage publié ce matin dans la @TribuneDimanche donne le maire de Cannes vainqueur face à la candidate RN \n\n🗨️ Votre avis nous intéresse dans le"
     },
     {
       "author_name": "Sud Radio",
@@ -1575,6 +1573,11 @@
       "author_name": "Le JDD",
       "published_at": "2026-12-13 07:47",
       "text": "Marine Le Pen et Giorgia Meloni : les dessous de l’alliance européenne dont rêve le RN https://ow.ly/tgLX106Lcqg"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-13 07:47",
+      "text": "La chronique internationale d'Harold Hyman du 13/12/2026 dans #LaMatinale"
     },
     {
       "author_name": "Le Point",
