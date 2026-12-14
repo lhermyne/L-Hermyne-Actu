@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-14 01:17",
-  "period": "du 2026-12-13 01:17 au 2026-12-14 01:17",
-  "new_period": "du 2026-12-13 20:00 au 2026-12-14 01:17",
-  "context_period": "du 2026-12-13 01:17 au 2026-12-13 20:00",
+  "generated_at": "2026-12-14 01:48",
+  "period": "du 2026-12-13 01:48 au 2026-12-14 01:48",
+  "new_period": "du 2026-12-13 20:00 au 2026-12-14 01:48",
+  "context_period": "du 2026-12-13 01:48 au 2026-12-13 20:00",
   "coverage_complete": true,
-  "new_count": 229,
-  "context_count": 1096,
-  "duplicates_merged": 110,
+  "new_count": 232,
+  "context_count": 1088,
+  "duplicates_merged": 111,
   "empty_removed": 3,
   "new": [
     {
@@ -1133,7 +1133,10 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-14 01:03",
-      "text": "Six militaires tués par des drones des rebelles, fermeture de bureaux de l’État dans le nord du pays : la situation dérape en Colombie\n➡️ https://l.leparisien.fr/uUCO"
+      "text": "Six militaires tués par des drones des rebelles, fermeture de bureaux de l’État dans le nord du pays : la situation dérape en Colombie\n➡️ https://l.leparisien.fr/uUCO",
+      "also_by": [
+        "Le Parisien"
+      ]
     },
     {
       "author_name": "Jon De Lorraine",
@@ -1174,57 +1177,27 @@
       "author_name": "Reprenons le contrôle !",
       "published_at": "2026-12-14 01:15",
       "text": "[Retweet de @AlexandreLoubet] Remake de Pécresse. \nQu’elle est belle, l’énergie des macronistes qui ont trouvé un nouveau leader, semblable au précédent, qui les recyclera pour poursuivre la même politique ! 😅"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
-      "published_at": "2026-12-13 01:25",
-      "text": "Beau moment de télévision, inattendu. A conserver.\n[Cite @JimBo_Lebowski] Pour avoir connu la mort de près c'est vrai.."
     },
     {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-13 01:27",
-      "text": "Biathlon : au Grand-Bornand, Océane Michelon libère les Bleus devant un public en folie https://ow.ly/ibx7106LbnC"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-13 01:27",
-      "text": "SONDAGE. Entre interdictions et injonctions du quotidien, les Français revendiquent leur liberté de prendre des risques https://ow.ly/AqnG106LbnE"
+      "author_name": "Valeurs actuelles",
+      "published_at": "2026-12-14 01:27",
+      "text": "🗞️ De la folie doctrinaire au fantasme de domination, certaines philosophies politiques deviennent les alibis du nihilisme et de la violence.\nhttps://l.valeursactuelles.com/5T7"
     },
     {
       "author_name": "Médias-Presse-Info",
-      "published_at": "2026-12-13 01:35",
-      "text": "🕯️ C'est le dimanche de la joie ! Plongez dans la ferveur du 3e dimanche de l'Avent \"Gaudete\" et découvrez les vies inspirantes de Sainte Lucie et Sainte Odile. \n\n#avent #eglisedecatholique #sainteodile https://www.medias-presse.info/dimanche-13-decembre-troisieme-dimanche-de-lavent-gaudete-saint-nicaise-archeveque-de-reims-et-sainte-eutropie-martyrs-bienheureux-bartolo-buonpedoni-pretre-tiers-ordre-franciscain/254265/"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-13 01:35",
-      "text": "Miss France : du ballon ovale au concours, le drôle de parcours de Miss Midi-Pyrénées https://l.lepoint.fr/yXr"
-    },
-    {
-      "author_name": "Élysée",
-      "published_at": "2026-12-13 01:36",
-      "text": "Echanges avec des sportifs au centre de ressources, d’expertise et de performance sportive de Guadeloupe.",
-      "also_by": [
-        "Gouvernement"
-      ]
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-13 01:43",
-      "text": "Miss France 2027 : Shana Mendès, Miss Nord-Pas-de-Calais, sacrée à seulement 18 ans https://ow.ly/eQga106LboT"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-13 01:43",
-      "text": "Marine Le Pen : son plan de bataille https://ow.ly/zGTM106LboU"
+      "published_at": "2026-12-14 01:35",
+      "text": "⛪ Plongez au cœur de la liturgie de l'Avent et découvrez la vie inspirante de saint Nicaise de Reims et des saints du jour dans notre ordo et martyrologe complet. \n\n#eglisecatholique #avent #hagiographie https://www.medias-presse.info/lundi-14-decembre-de-la-ferie-saint-nicaise-archeveque-de-reims-et-sainte-eutropie-martyrs-bienheureux-bartolo-buonpedoni-pretre-tiers-ordre-franciscain/254270/"
     },
     {
       "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-13 01:44",
-      "text": "Disparition de Gérard Filoche, ancienne figure du Parti socialiste, à l’âge de 80 ans\n➡️ https://l.leparisien.fr/aCaE"
-    },
+      "published_at": "2026-12-14 01:35",
+      "text": "« J’y ai mûrement réfléchi » : le Premier ministre britannique veut troubler l’intervention de Poutine en visio au G20\n➡️ https://l.leparisien.fr/xX67",
+      "also_by": [
+        "Le Parisien"
+      ]
+    }
+  ],
+  "context": [
     {
       "author_name": "ThinkerView",
       "published_at": "2026-12-13 01:57",
@@ -3647,6 +3620,11 @@
       "author_name": "Gouvernement",
       "published_at": "2026-12-13 12:21",
       "text": "[Retweet de @EmmanuelMacron] Oui, Marie-Galante est belle !"
+    },
+    {
+      "author_name": "Gouvernement",
+      "published_at": "2026-12-13 12:21",
+      "text": "[Retweet de @Elysee] Echanges avec des sportifs au centre de ressources, d’expertise et de performance sportive de Guadeloupe."
     },
     {
       "author_name": "Gouvernement",
