@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-15 23:30",
-  "period": "du 2026-12-14 23:30 au 2026-12-15 23:30",
-  "new_period": "du 2026-12-15 20:00 au 2026-12-15 23:30",
-  "context_period": "du 2026-12-14 23:30 au 2026-12-15 20:00",
+  "generated_at": "2026-12-16 00:00",
+  "period": "du 2026-12-15 00:00 au 2026-12-16 00:00",
+  "new_period": "du 2026-12-15 20:00 au 2026-12-16 00:00",
+  "context_period": "du 2026-12-15 00:00 au 2026-12-15 20:00",
   "coverage_complete": false,
-  "new_count": 305,
-  "context_count": 1601,
-  "duplicates_merged": 149,
+  "new_count": 328,
+  "context_count": 1589,
+  "duplicates_merged": 151,
   "empty_removed": 11,
   "new": [
     {
@@ -1363,7 +1363,10 @@
     {
       "author_name": "Rassemblement National",
       "published_at": "2026-12-15 22:30",
-      "text": "La sécurité est la première des libertés. Face à la violence qui gagne nos villes comme nos villages, Jordan Bardella veut rétablir l’autorité de l’État, partout et pour tous.\n\n📖 Commandez le livre : https://www.amazon.fr/dp/2213736499"
+      "text": "La sécurité est la première des libertés. Face à la violence qui gagne nos villes comme nos villages, Jordan Bardella veut rétablir l’autorité de l’État, partout et pour tous.\n\n📖 Commandez le livre : https://www.amazon.fr/dp/2213736499",
+      "also_by": [
+        "Jordan Bardella"
+      ]
     },
     {
       "author_name": "Le Figaro",
@@ -1373,7 +1376,10 @@
     {
       "author_name": "Élysée",
       "published_at": "2026-12-15 22:31",
-      "text": "EN DIRECT | Conférence de presse du Président @EmmanuelMacron à l’issue du sommet du G20 à Miami. https://x.com/i/broadcasts/2XyqbqKgkRQKnJ"
+      "text": "EN DIRECT | Conférence de presse du Président @EmmanuelMacron à l’issue du sommet du G20 à Miami. https://x.com/i/broadcasts/2XyqbqKgkRQKnJ",
+      "also_by": [
+        "Gouvernement"
+      ]
     },
     {
       "author_name": "Jordan Bardella",
@@ -1670,69 +1676,124 @@
       "author_name": "Le Parisien",
       "published_at": "2026-12-15 23:30",
       "text": "💬 «Face au risque d’une victoire de l’extrême droite, on ne transige pas, on n’hésite pas !»\n\nLa patronne des Écologistes Marine Tondelier a participé ce mardi soir à une première réunion publique aux côtés d’Insoumis, après la validation de l’accord avec LFI\n➡️"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-14 23:33",
-      "text": "Qui est Bamady Diaby, le Français soupçonné de trafic de stupéfiants et arrêté à Medellín ?\n\n➡️ https://l.leparisien.fr/m7KC"
     },
     {
-      "author_name": "Gouvernement",
-      "published_at": "2026-12-14 23:38",
-      "text": "[Retweet de @EmmanuelMacron] Il y a une façon très simple de lever les sanctions contre la Russie, c’est de transformer le cessez-le-feu à venir en armistice et ainsi mettre fin à la guerre que le Président Poutine a déclarée."
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-14 23:39",
-      "text": "« Des gens de toutes les couleurs dans mon équipe » : Yanns, le rappeur de « Clic clic pan pan », répond à ceux qui critiquent sa proximité avec avec Jordan Bardella\n➡️ https://l.leparisien.fr/UpRF"
-    },
-    {
-      "author_name": "Jean-Yves Le Gallou",
-      "published_at": "2026-12-14 23:40",
-      "text": "[Retweet de @RomainEvenement] Quel rapport avec l'Europe et la civilisation européenne ?\n\nIl faut rapidement en finir avec la coquille vide qu'est l'UE et mettre l'Europe et les Européens au centre du jeu."
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-14 23:40",
-      "text": "Une fusillade vient d'avoir lieu dans le 10e arrondissement de Paris. Un homme a menacé de tirer sur sa femme avant d'ouvrir le feu sur des policiers. Le point sur place avec Célia Baroth\n\nToute l'info est à retrouver sur https://cnews.fr"
+      "author_name": "Sénat",
+      "published_at": "2026-12-15 23:31",
+      "text": "🔴 Le Sénat a adopté à l'unanimité le projet de loi de cohésion républicaine par la lutte contre le racisme et l’antisémitisme\n\n327 voix pour ✅\n0 voix contre ❌\n\n🔗 En savoir plus : https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-cohesion-republicaine-par-la-lutte-contre-le-racisme-et-lantisemitisme.html\n\n@JourdaMuriel @jbblanc84"
     },
     {
       "author_name": "Le Point",
-      "published_at": "2026-12-14 23:40",
-      "text": "Chassé du pouvoir par Gadi Eisenkot, l’ancien Premier ministre israélien reste, notamment, embourbé dans son procès pour corruption.\n➡️ https://l.lepoint.fr/Bay"
+      "published_at": "2026-12-15 23:33",
+      "text": "L’acteur s’est confié sur sa vie privée avec la comédienne, sa compagne depuis trois ans. Et reconnaît que sa vie amoureuse lui donne des ailes.\n➡️ https://l.lepoint.fr/4o4"
     },
     {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-14 23:45",
-      "text": "Strasbourg : un jeune fêtard porté disparu après une soirée en discothèque en Allemagne, un appel à témoins lancé\n➡️ https://l.leparisien.fr/dYOe"
+      "author_name": "Jon De Lorraine",
+      "published_at": "2026-12-15 23:35",
+      "text": "🔴🇫🇷 ALERTE INFO - Nicolas Dupont Aignan met un coup de pied dans la fourmilière en disant que \"la drogue est présente au sommet de l’État et dans les médias\"."
     },
     {
       "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-14 23:50",
-      "text": "Espagne : Alberto Núñez Feijóo évoque la « remigration », l’expulsion des étrangers délinquants et les droits liés à l’immigration irrégulière (MàJ)\n https://www.fdesouche.com/2026/12/14/espagne-sanchez-demission-psoe-vox-priorite-nationale-mise-a-jour-30-novembre/"
+      "published_at": "2026-12-15 23:40",
+      "text": "Allemagne – L’AfD à 29 %, dix points devant la CDU-CSU, un écart record pour Forsa. 88 % des sondés mécontents de Friedrich Merz (MàJ)\n https://www.fdesouche.com/2026/12/15/allemagne-sondages-afd-29-cdu-csu-19-friedrich-merz/"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-14 23:54",
-      "text": "Le département de l'Eure risque 90 000 euros d’amende parce qu’il emploie trop de femmes à sa direction\n\n➡️ https://l.leparisien.fr/SSDy"
+      "published_at": "2026-12-15 23:41",
+      "text": "Le vidéaste TheGreatReview raconte avoir été appelé à la rescousse par le Parlement européen pour former des parlementaires aux codes des réseaux sociaux\n\nL'institution s'inquiète de la propagation d’idées jugées extrémistes et autoritaristes en ligne\n➡️ https://l.leparisien.fr/1Rd6"
     },
     {
-      "author_name": "Sarah Knafo",
-      "published_at": "2026-12-14 23:58",
-      "text": "[Retweet de @brivael] Le LEGEND de Sarah va être.\n\nLEGEND…\n\nWAIT FOR IT.\n\nLENGENDARY !!!!"
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-15 23:44",
+      "text": "[Retweet de @TimVorgens] Excellent billet de Jean-Yves Le Gallou.\n\nLisez plutôt"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-15 23:47",
+      "text": "Présence du RN à l’hommage à Ginette Kolinka : Emmanuel Macron en appelle à « l’esprit de décence » et à la « dignité » https://l.leparisien.fr/nDrk"
     },
     {
       "author_name": "Alain Weber",
-      "published_at": "2026-12-14 23:59",
-      "text": "Dans le JDD, Thibault de Montbrial lance un sérieux avertissement sur les dérives de LFI. \n\nEntre sa proximité revendiquée avec la Jeune Garde, dont des membres sont accusés de meurtre, et les déclarations de Bally Bagayoko sur la désobéissance civique, les inquiétudes se\n[Cite @MontbrialAvocat] Mon itw dans @leJDD de ce dimanche: ⤵️"
+      "published_at": "2026-12-15 23:48",
+      "text": "Vous voulez sans doute dire d’extrême gauche, ou d’un parti passionnément antisémite ?\n\nIl y a 9 ans, finissait le mandat d’un livreur de pains au chocolat- président, qui était du Parti socialiste.\n\nMais il est vrai qu’avec votre subtile sens des nuances, le fascisme démarre au\n[Cite @marinetondelier] Premier meeting en soutien à Jean-Luc Mélenchon ce soir à Lille 🐢🌻\n\nPour la première fois depuis 15 ans, on peut avoir un candidat de gauche au deuxième tour de la présidentielle !\n\nEt ce candidat, c'est Jean-Luc Mélenchon. Personne d'autre.\n\nAlors évidemment qu'il faut le"
     },
     {
-      "author_name": "Revue éléments",
-      "published_at": "2026-12-15 00:00",
-      "text": "[Retweet de @fdevoyer] Merci à @Valeurs d’accueillir ma tribune sur le remplacement d’un tableau historique offert par un mécène par un divertissement éphémère payé par les Français. \n\n« J’ignorais, jusqu’à ces derniers jours, que j’eusse à défendre mon aïeul contre la présidente de l’Assemblée"
+      "author_name": "Jon De Lorraine",
+      "published_at": "2026-12-15 23:50",
+      "text": "Il se prend pour qui ce débile ?\n[Cite @Sardoche] @jon_delorraine Mais Jon, tu as été définitivement dégoûté de la politique.\n\nTu ne rejoindras plus personne, et tu ne soutiendras plus personne parce que tu ne crois plus en la politique.\n\nEt malgré tout tu en parles tous les jours, et tu craches ton venin sur le candidat qui monte le plus vite."
     },
+    {
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-15 23:51",
+      "text": "En Allemagne comme en France la nouvelle ligne totalitaire est la suivante : sortir de la doxa diversitaire c'est porter atteinte à la \"dignité humaine\". Nous n'avons plus affaire à des juges mais à des ayatollahs.\n@mbockcote\n[Cite @MartinSellner_] Wir hatten in der ersten Instanz gegen die Sparkasse Magdeburg gewonnen. Das Verwaltungsgericht Magdeburg folgte unserer Argumentation, dass das Institut für Remigration das Recht auf ein Konto hat – wie jedes andere in Magdeburg ansässige Unternehmen.\n\nDer Beschluss des"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-15 23:51",
+      "text": "« Je l’ai découvert sur les images » : Fabien Roussel réagit à la présence de son fils au comité anti-RN à Mayotte\n➡️ https://l.leparisien.fr/BNge"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-15 23:52",
+      "text": "Avengers : Doomsday – Quelles montres portent les super-héros de Marvel ? https://l.lepoint.fr/nby"
+    },
+    {
+      "author_name": "Le Jarl",
+      "published_at": "2026-12-15 23:53",
+      "text": "Il a raison…. Une grande partie est là dedans."
+    },
+    {
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-15 23:55",
+      "text": "[Retweet de @PGannat] @jylgallou Je me méfie toujours des ''infos'' et ''bruits'' rapportés par des tiers. Mais tout se recoupe chez des observateurs directs du groupe RN, journalistes ou proches, très proches du Groupe RN : tous disent qu'une minorité de députés est autorisée à s'exprimer. Tous membres ou"
+    },
+    {
+      "author_name": "Reprenons le contrôle !",
+      "published_at": "2026-12-15 23:55",
+      "text": "[Retweet de @CH_Gallois] Ce 11 décembre, les gouvernements européens, dont le gouvernement macroniste, ont validé la création d'une taxe sur le vapotage. Aujourd'hui, les e-liquides n'en ont aucune en France.\n\nLe prix d'un flacon pourrait augmenter jusqu'à 40 % dès 2028, puis presque doubler d'ici 2032."
+    },
+    {
+      "author_name": "Reprenons le contrôle !",
+      "published_at": "2026-12-15 23:56",
+      "text": "[Retweet de @MLP_officiel] Un hommage national est celui de l'ensemble de la nation : il ne peut pas se faire en excluant une partie de la nation. Ses représentants, ce sont les députés.\n\nQuelle que soit la personne honorée, nous avons décidé que le Rassemblement national sera présent : sinon, le terme"
+    },
+    {
+      "author_name": "Reprenons le contrôle !",
+      "published_at": "2026-12-15 23:56",
+      "text": "[Retweet de @CH_Gallois] David Lisnard est contre la priorité nationale et ses soutiens sont favorables à une régularisation des clandestins mais à ce qu’il paraît il est très ferme sur immigration. 🤣🤣"
+    },
+    {
+      "author_name": "Reprenons le contrôle !",
+      "published_at": "2026-12-15 23:56",
+      "text": "[Retweet de @CH_Gallois] Un projet collectiviste et liberticide : Jean-Luc Mélenchon.\n\nUn projet flou et destructeur : David Lisnard.\n\nUn projet du bon sens pour la France : Marine Le Pen. 🇫🇷🫶🏻🇫🇷"
+    },
+    {
+      "author_name": "Reprenons le contrôle !",
+      "published_at": "2026-12-15 23:58",
+      "text": "[Retweet de @GeoTales_] France 🇨🇵 - Fusion nucléaire \n\n🔸La France vient de battre un record mondial de fusion nucléaire\n\nLe 14 décembre, à Cadarache, le réacteur expérimental WEST a maintenu un plasma pendant 2 322 secondes, soit près de 39 minutes, avec une température centrale de 40 millions de"
+    },
+    {
+      "author_name": "France-Soir",
+      "published_at": "2026-12-15 23:59",
+      "text": "⚠️ Vinci appliquera sans broncher la hausse des péages de 2,38 % au 1er février 2027, mais menace de traîner l'État devant les tribunaux si la taxe sur les concessionnaires passe de 4,6 % à 12,2 %.\n#Vinci #Péages #Concessions\nL'article en 1er commentaire 👇"
+    },
+    {
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-16 00:00",
+      "text": "Pour info la seconde guerre mondiale est terminée depuis 81 ans ... et le problèmes -pardon actuels - de la France se nomment : endettement , déséducation , submersion migratoire , perte des libertés , insécurité croissante\n#Kolinka\n[Cite @jsferjou] Venir à l’hommage national à Ginette Kolinka est républicainement défendable - même si Marine Le Pen a manqué l’occasion de condamner à nouveau l’antisémitisme ainsi que l’héritage de son père et de son parti\n\nMais sous cet extrait, les trolls ont refusent « curieusement »"
+    },
+    {
+      "author_name": "Rassemblement National",
+      "published_at": "2026-12-16 00:00",
+      "text": "Merci Sarrebourg ! 🇫🇷\n\nVous étiez plus de 1 000 patriotes ce soir à la rencontre de Jordan Bardella, venu dédicacer « GOUVERNER ». La Moselle veut tourner la page : en 2027, elle en aura l’occasion. Rejoignez-nous dès maintenant pour porter la Renaissance de la France !\n\n📖"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-16 00:00",
+      "text": "Face au risque accru de cyberattaques, les forces armées britanniques s’interrogent sur le retour des pigeons voyageurs → https://l.lefigaro.fr/iF6w"
+    }
+  ],
+  "context": [
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-15 00:03",
