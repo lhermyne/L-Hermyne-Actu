@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-16 00:00",
-  "period": "du 2026-12-15 00:00 au 2026-12-16 00:00",
-  "new_period": "du 2026-12-15 20:00 au 2026-12-16 00:00",
-  "context_period": "du 2026-12-15 00:00 au 2026-12-15 20:00",
+  "generated_at": "2026-12-16 00:30",
+  "period": "du 2026-12-15 00:30 au 2026-12-16 00:30",
+  "new_period": "du 2026-12-15 20:00 au 2026-12-16 00:30",
+  "context_period": "du 2026-12-15 00:30 au 2026-12-15 20:00",
   "coverage_complete": false,
-  "new_count": 328,
-  "context_count": 1589,
-  "duplicates_merged": 151,
+  "new_count": 350,
+  "context_count": 1585,
+  "duplicates_merged": 153,
   "empty_removed": 11,
   "new": [
     {
@@ -578,7 +578,10 @@
     {
       "author_name": "La Cocarde Lycée",
       "published_at": "2026-12-15 20:56",
-      "text": "[Retweet de @vianneyvdr] Bon écoute Andréas, avec tout le respect hein, on parle d’un sujet sérieux là. \n\nTu arrives dans l’arène politique, aucun souci, toutes les bonnes volontés sont la bienvenue du moment qu’elles veulent aider au redressement de la France et à la survie de notre civilisation. \n\nMais"
+      "text": "[Retweet de @vianneyvdr] Bon écoute Andréas, avec tout le respect hein, on parle d’un sujet sérieux là. \n\nTu arrives dans l’arène politique, aucun souci, toutes les bonnes volontés sont la bienvenue du moment qu’elles veulent aider au redressement de la France et à la survie de notre civilisation. \n\nMais",
+      "also_by": [
+        "Damien Rieu"
+      ]
     },
     {
       "author_name": "Le Parisien",
@@ -1791,29 +1794,119 @@
       "author_name": "Le Figaro",
       "published_at": "2026-12-16 00:00",
       "text": "Face au risque accru de cyberattaques, les forces armées britanniques s’interrogent sur le retour des pigeons voyageurs → https://l.lefigaro.fr/iF6w"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-15 00:03",
-      "text": "🔵 INFO LE PARISIEN\n➡️ https://l.leparisien.fr/EJm7"
     },
     {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-15 00:04",
-      "text": "« Le RN vote contre les femmes » : avant de devenir Miss France, Shana Mendes avait partagé une publication critique à l’égard du Rassemblement national\n➡️ https://l.leparisien.fr/sVB8"
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-16 00:02",
+      "text": "Nvidia : l’action a perdu 50 % de sa valeur depuis son record, près de 2 900 milliards de dollars envolés\n➡️ https://l.leparisien.fr/04hH"
+    },
+    {
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-16 00:03",
+      "text": "[Retweet de @RomainEvenement] Condoléances au Peuple Kayapo, à son neveu et successeur Megaron Txucarramãe et à ses proches.\n\nEt nous, quand aurons nous un défenseur des indigènes d'Europe ?"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-16 00:03",
+      "text": "Sketch de Radio Nova sur Sarah Knafo : «On est pas du tout dans l'humour», juge le général Bertrand Cavallier dans #SoirInfo\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Jon De Lorraine",
+      "published_at": "2026-12-16 00:03",
+      "text": "🔴🇫🇷 ALERTE INFO – En 2017, Nicolas Dupont-Aignan brisait le cordon sanitaire en ralliant Marine Le Pen pour faire barrage à Emmanuel Macron. Près de dix ans plus tard, il ne regrette absolument rien.\n\n« Qu’est-ce que j’ai été critiqué ! Oh là là ! Et j’avais bien raison, parce"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-16 00:06",
+      "text": "« Avengers : Doomsday » : des retrouvailles artificielles aux effets spéciaux hideux, le nouveau blockbuster des frères Russo pousse tous les travers du MCU à son paroxysme. On a mal à notre Marvel.\n➡️ https://l.lepoint.fr/dP0"
+    },
+    {
+      "author_name": "Jon De Lorraine",
+      "published_at": "2026-12-16 00:08",
+      "text": "Vous avez appelé à voter Emmanuel Macron et dans vos ralliements, il y a des macronistes. \nVous avez mis le destructeur de la France à la tête de notre pays en 2017 et en 2022. \nN’essayez pas de réécrire l’histoire.\n[Cite @davidlisnard] Vive la France de plein air"
+    },
+    {
+      "author_name": "Tribune Populaire🌐",
+      "published_at": "2026-12-16 00:10",
+      "text": "🎙️🇫🇷FLASH INFO - Emmanuel Macron affirme que le ministre russe Sergueï Lavrov a tenu \"un discours de propagande\" lors du sommet du G20 !\n\nRésumons : La propagande des autres, c’est de la manipulation. \nLa nôtre, c’est de la vérité officielle !"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-16 00:11",
+      "text": "Karima Brikh, journaliste, concernant les propos de Mathieu Kassovitz sur sa consommation de cannabis : «Il y a quelque chose d'irresponsable dans sa communication», dans #SoirInfo\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-16 00:12",
+      "text": "[Retweet de @Haintz_MediaLaw] Die Sparkasse Magdeburg wurde in erster Instanz dazu verpflichtet, der Gesellschaft unseres Mandanten @MartinSellner_ ein Konto zu eröffnen. \n\nDas Oberverwaltungsgericht Sachsen-Anhalt hat diese Entscheidung nun gekippt und quasi ein Verbot für staatliche Banken eingeführt, unter"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-16 00:13",
+      "text": "Lourdes: Vierge Marie décapitée et des dizaines de pneus crevés, le centre d'accueil religieux victime de vandalisme\n https://www.fdesouche.com/2026/12/16/lourdes-vierge-marie-decapitee-et-des-dizaines-de-pneus-creves-le-centre-daccueil-religieux-victime-de-vandalisme/"
     },
     {
       "author_name": "Samuel Lafont",
-      "published_at": "2026-12-15 00:17",
-      "text": "[Retweet de @Ellibec] Signe de l'intérêt toujours fort pour Eric Zemmour au sein de sa base, son interview dans le format d'entretien du Figaro \"Empreintes\" dépasse les 180k vues en quelques jours, soit 10 fois plus que ses prédécesseurs comme Philippe, Attal ou Retailleau.\n\nIl dépasse même Lisnard et"
+      "published_at": "2026-12-16 00:14",
+      "text": "Sont-ce les jeux du cirque ?\n\nLes Français pauvres n’ont pas à sacrifier leurs enfants pour amuser les bobos qui vantent les bienfaits de la carte scolaire… tout en l’esquivant pour protéger leurs gosses dans le privé.\n\nLa vie de nos enfants n’est pas un jeu pour hypocrites.\n[Cite @isabellesaporta] Quand votre maison a déjà à moitié brûlé ? Vous essayez de la sauver ? Ou vous l'achevez à coups de hache ? La carte scolaire dysfonctionne. \nMais c'est un outil de mixité sociale."
     },
     {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-15 00:19",
-      "text": "« C’est très long » mais « pas très cher », bienvenue à bord du premier train GoVolta entre Amsterdam et Paris, via Amiens et Arras\n\nNotre reportage ➡️ https://l.leparisien.fr/dYOp"
+      "author_name": "CNEWS",
+      "published_at": "2026-12-16 00:17",
+      "text": "Général Bertrand Cavallier, expert en sécurité, sur les possibles émeutes du 19 décembre : «Le 17 octobre a constitué un point de bascule sécuritaire», dans #SoirInfo\n\nToute l'info est à retrouver sur https://cnews.fr"
     },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-16 00:17",
+      "text": "[Retweet de @Cercle_Aristote] C’était sûr 😂\n\nMais @CNEWS vous forcez un peu :\n\n1/c’est un peu tôt, il faut garder des munitions.\n2/une fois de plus, il est donné vainqueur lors d’un second tour auquel il n’accède pas, selon le même sondage."
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-16 00:23",
+      "text": "[Retweet de @Cercle_Aristote] Oui."
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-16 00:23",
+      "text": "[Retweet de @Cercle_Aristote] RDV samedi ! On vous attend nombreux 😁"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-16 00:23",
+      "text": "[Retweet de @Cercle_Aristote] On le répète : mi Sarkozy, mi Macron.\n\nTous cocus."
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-16 00:23",
+      "text": "[Retweet de @Cercle_Aristote] 😍"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-16 00:23",
+      "text": "[Retweet de @Cercle_Aristote] DE QUOI LISNARD EST-IL LE NOM ?\n\n2/ La fraude au libéralisme.\n\nLe libéralisme du bon David est pour le moins sélectif. \nOù était cette défense des libertés lorsqu’il réclamait de « frapper plus fort, jour et nuit » pendant le Covid, mobilisant sa police pour racketter la"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-16 00:23",
+      "text": "[Retweet de @Cercle_Aristote] \"Candidat hors système\""
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-16 00:23",
+      "text": "[Retweet de @Cercle_Aristote] « Prends ça, Poutine ! »"
+    },
+    {
+      "author_name": "Tribune Populaire🌐",
+      "published_at": "2026-12-16 00:25",
+      "text": "📺🇫🇷 FLASH INFO – Séquence énorme où Nicolas Dupont-Aignan déclare sur CNEWS que la drogue circule au sommet, en politique, dans le monde des affaires et jusque dans les médias.\n\nLa réaction des journalistes est éloquente et en dit long sur l’omerta qui entoure le sujet."
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-16 00:30",
+      "text": "Faire goûter de l'alcool à son enfant, bonne ou mauvaise idée ? →https://l.lefigaro.fr/QUKG"
+    }
+  ],
+  "context": [
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-15 00:34",
