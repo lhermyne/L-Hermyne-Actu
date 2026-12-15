@@ -1,25 +1,35 @@
 {
-  "updated_at": "2026-12-15 00:53",
+  "updated_at": "2026-12-15 01:23",
   "last_run": {
-    "run_at": "2026-12-15 00:53",
-    "run_at_utc": "2026-12-14T23:53:24.277Z",
-    "fetched": 91,
-    "new_tweets": 4,
-    "saturation": 0.04,
+    "run_at": "2026-12-15 01:23",
+    "run_at_utc": "2026-12-15T00:23:31.148Z",
+    "fetched": 92,
+    "new_tweets": 8,
+    "saturation": 0.09,
     "gap_detected": false,
     "gap_minutes": 0,
-    "message": "Aucun trou détecté : 4 nouveaux tweets sur 91 récupérés."
+    "message": "Aucun trou détecté : 8 nouveaux tweets sur 92 récupérés."
   },
   "last_24h": {
     "runs": 49,
     "runs_with_gap": 0,
     "total_gap": "0 min",
-    "new_tweets": 1863,
+    "new_tweets": 1859,
     "max_new_tweets_per_run": 83,
     "max_saturation": 0.9
   },
   "advice": "Pas de trou, mais un lancement a vu plus de 80 % de nouveaux tweets : la fréquence est juste, envisager de l'augmenter.",
   "runs": [
+    {
+      "run_at": "2026-12-15 01:23",
+      "run_at_utc": "2026-12-15T00:23:31.148Z",
+      "fetched": 92,
+      "new_tweets": 8,
+      "saturation": 0.09,
+      "gap_detected": false,
+      "gap_minutes": 0,
+      "message": "Aucun trou détecté : 8 nouveaux tweets sur 92 récupérés."
+    },
     {
       "run_at": "2026-12-15 00:53",
       "run_at_utc": "2026-12-14T23:53:24.277Z",
@@ -3459,26 +3469,6 @@
       "gap_detected": false,
       "gap_minutes": 0,
       "message": "Aucun trou détecté : 7 nouveaux tweets sur 83 récupérés."
-    },
-    {
-      "run_at": "2026-12-08 01:16",
-      "run_at_utc": "2026-12-08T00:16:38.369Z",
-      "fetched": 83,
-      "new_tweets": 9,
-      "saturation": 0.11,
-      "gap_detected": false,
-      "gap_minutes": 0,
-      "message": "Aucun trou détecté : 9 nouveaux tweets sur 83 récupérés."
-    },
-    {
-      "run_at": "2026-12-08 01:00",
-      "run_at_utc": "2026-12-08T00:00:15.702Z",
-      "fetched": 84,
-      "new_tweets": 1,
-      "saturation": 0.01,
-      "gap_detected": false,
-      "gap_minutes": 0,
-      "message": "Aucun trou détecté : 1 nouveaux tweets sur 84 récupérés."
     }
   ]
 }
