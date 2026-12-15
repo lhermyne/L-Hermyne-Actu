@@ -1,25 +1,35 @@
 {
-  "updated_at": "2026-12-15 23:00",
+  "updated_at": "2026-12-15 23:30",
   "last_run": {
-    "run_at": "2026-12-15 23:00",
-    "run_at_utc": "2026-12-15T22:00:36.222Z",
-    "fetched": 90,
-    "new_tweets": 33,
-    "saturation": 0.37,
+    "run_at": "2026-12-15 23:30",
+    "run_at_utc": "2026-12-15T22:30:42.669Z",
+    "fetched": 86,
+    "new_tweets": 39,
+    "saturation": 0.45,
     "gap_detected": false,
     "gap_minutes": 0,
-    "message": "Aucun trou détecté : 33 nouveaux tweets sur 90 récupérés."
+    "message": "Aucun trou détecté : 39 nouveaux tweets sur 86 récupérés."
   },
   "last_24h": {
     "runs": 49,
     "runs_with_gap": 1,
     "total_gap": "4 min",
-    "new_tweets": 2068,
+    "new_tweets": 2075,
     "max_new_tweets_per_run": 93,
     "max_saturation": 1
   },
   "advice": "Trous détectés sur les dernières 24 h : augmenter la fréquence des lancements.",
   "runs": [
+    {
+      "run_at": "2026-12-15 23:30",
+      "run_at_utc": "2026-12-15T22:30:42.669Z",
+      "fetched": 86,
+      "new_tweets": 39,
+      "saturation": 0.45,
+      "gap_detected": false,
+      "gap_minutes": 0,
+      "message": "Aucun trou détecté : 39 nouveaux tweets sur 86 récupérés."
+    },
     {
       "run_at": "2026-12-15 23:00",
       "run_at_utc": "2026-12-15T22:00:36.222Z",
@@ -3449,26 +3459,6 @@
       "gap_detected": false,
       "gap_minutes": 0,
       "message": "Aucun trou détecté : 25 nouveaux tweets sur 88 récupérés."
-    },
-    {
-      "run_at": "2026-12-08 23:24",
-      "run_at_utc": "2026-12-08T22:24:30.218Z",
-      "fetched": 91,
-      "new_tweets": 5,
-      "saturation": 0.05,
-      "gap_detected": false,
-      "gap_minutes": 0,
-      "message": "Aucun trou détecté : 5 nouveaux tweets sur 91 récupérés."
-    },
-    {
-      "run_at": "2026-12-08 23:20",
-      "run_at_utc": "2026-12-08T22:20:00.889Z",
-      "fetched": 90,
-      "new_tweets": 20,
-      "saturation": 0.22,
-      "gap_detected": false,
-      "gap_minutes": 0,
-      "message": "Aucun trou détecté : 20 nouveaux tweets sur 90 récupérés."
     }
   ]
 }
