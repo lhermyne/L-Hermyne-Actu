@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-15 06:37",
-  "period": "du 2026-12-14 06:37 au 2026-12-15 06:37",
-  "new_period": "du 2026-12-14 20:00 au 2026-12-15 06:37",
-  "context_period": "du 2026-12-14 06:37 au 2026-12-14 20:00",
+  "generated_at": "2026-12-15 06:54",
+  "period": "du 2026-12-14 06:54 au 2026-12-15 06:54",
+  "new_period": "du 2026-12-14 20:00 au 2026-12-15 06:54",
+  "context_period": "du 2026-12-14 06:54 au 2026-12-14 20:00",
   "coverage_complete": true,
-  "new_count": 299,
-  "context_count": 1465,
-  "duplicates_merged": 107,
+  "new_count": 315,
+  "context_count": 1456,
+  "duplicates_merged": 105,
   "empty_removed": 6,
   "new": [
     {
@@ -1550,7 +1550,10 @@
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-15 06:34",
-      "text": "« Il y en a quelques-uns que je n’aime pas… » : lors du dîner du G20, Donald Trump se lâche devant les dirigeants étrangers\n➡️ https://l.leparisien.fr/VzNe"
+      "text": "« Il y en a quelques-uns que je n’aime pas… » : lors du dîner du G20, Donald Trump se lâche devant les dirigeants étrangers\n➡️ https://l.leparisien.fr/VzNe",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
     },
     {
       "author_name": "Europe 1",
@@ -1571,72 +1574,89 @@
       "author_name": "CNEWS",
       "published_at": "2026-12-15 06:38",
       "text": "Dès ce mardi, des milliers de téléalarmes d’ascenseurs pourraient ne plus fonctionner avec la fin de la 2G https://mrf.lu/2l-1m"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-14 06:37",
-      "text": "Impactés par des saisons rendues «catastrophiques» par la canicule, les agriculteurs traînent leur «mal-être» https://ow.ly/FEKB106LiQl"
-    },
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-14 06:37",
-      "text": "[Retweet de @MarioNawfal] 🎄 🇱🇧 SPECTACULAR SIGHT: Lebanese Christians light up Christmas in a show of RESILIENCE\n\n“And just like that, we rise again.”\n\nThe lighting of a Christmas tree in Batroun is a POWERFUL demonstration of hope for a community that has endured years of economic collapse, political"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-14 06:38",
-      "text": "Marine Le Pen poursuit ses déplacements dans les outre-mer  https://mrf.lu/2lDLq"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-14 06:39",
-      "text": "🎂Les Petits Frères des Pauvres fêtent leurs 80 ans !\n\n🗣️Yann Lasnier (délégué général) : \"On lutte contre l'isolement social des personnes âgées. En 2025, 750 000 étaient en situation de mort sociale\" #PetitMatin \n\n📻 https://www.sudradio.fr/"
+      "published_at": "2026-12-15 06:39",
+      "text": "🍽️ Un menu complet à 10€ : \"il faut s'adapter aux circonstances de la vie\" \n\n🗣️ À Vitré, le restaurant La Taverne lance un \"menu anti-crise\" qui \"suscite la curiosité et apporte une dynamique supplémentaire\" #PetitMatin\n\n📻 https://sudradio.fr"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-15 06:39",
+      "text": "En 1958, le général de Gaulle met en œuvre le plan Pinay-Rueff pour redresser les finances françaises et stabiliser le franc https://mrf.lu/2l-xG"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-15 06:40",
+      "text": "Présidentielle 2027 : « Ce qu’il faut éviter, c’est de ne pas s’écouter », l’appel d’un sociologue à un réveillon apaisé https://l.leparisien.fr/h1Th"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-14 06:39",
-      "text": "Vers un 17 octobre bis ? Lycéens, syndicats, Gilets jaunes… À quoi s’attendre le 19 décembre, nouvelle journée de manifestations\n➡️ https://l.leparisien.fr/wZqq"
-    },
-    {
-      "author_name": "Marine Le Pen",
-      "published_at": "2026-12-14 06:43",
-      "text": "Hommage à Zéna M'Déré, qui a porté le combat des Mahoraises et des Mahorais pour que Mayotte reste française.\n\nNous ne l’oublions pas.",
-      "also_by": [
-        "Rassemblement National"
-      ]
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-14 06:48",
-      "text": "Notre journaliste rapporte les voitures de police stationnées devant les lycées où les rassemblements sont interdits.\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-14 06:48",
-      "text": "Affaire Quentin Deranque : quand on cherche à salir la victime\n\nSelon les informations publiées par le journaliste Jean Bexon, l’instruction judiciaire portant sur le meurtre de Quentin Deranque ne ferait à aucun moment état d’un prétendu néonazisme.\n\nEt pourtant Antoine"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-14 06:50",
-      "text": "La chronique économique d'Éric de Riedmatten du 14/12/2026 dans #LaMatinale"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-14 06:51",
-      "text": "[Retweet de @ericmandonnet] Le 10 mai 2026, Edouard Philippe disait à Reims : \"Chaque candidat construit son propre espace. Un espace qui lui ressemble et qui rassemble.\" C'est ce qu'est en train de faire... David Lisnard.\nRécit @LEXPRESS @chaulet_paul \nhttps://www.lexpress.fr/politique/presidentielle-2027-comment-david-lisnard-impose-sa-droite-liberale-PZAHE2UUYNFWNND3HJQ2OAFIZM/"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-14 06:51",
-      "text": "[Retweet de @ericmandonnet] \"Tondelier est la personne la plus détestée de la politique et dès qu'elle parle c'est détestable. Il faut faire attention si on l'a à nos côtés\" : comment Mélenchon tord le bras de ses alliés (qui le remercient néanmoins)\nRécit @LEXPRESS @CorrascoMattias\nhttps://www.lexpress.fr/politique/jean-luc-melenchon-lhistoire-secrete-dune-domination-comment-linsoumis-a-tordu-le-bras-a-ses-allies-XVVX2RF3SJG3NL6XIFAVAF3ELQ/"
+      "published_at": "2026-12-15 06:40",
+      "text": "Paquet de tensions à Noël : l’édito de Laurence Voyer\n➡️ https://l.leparisien.fr/wZqk"
     },
     {
       "author_name": "Europe 1",
-      "published_at": "2026-12-14 06:52",
-      "text": "«Il faut faire le ménage» : à Avignon, même les électeurs de Raphaël Arnault appellent à sa démission https://ow.ly/JXHy106LiRt"
+      "published_at": "2026-12-15 06:41",
+      "text": "INFO EUROPE 1 - L’avocate Hager Mansouri, qui a tenté de prêter serment avec un bandeau couvrant ses cheveux, est proche de la mouvance frériste https://ow.ly/s8mG106Loj7"
     },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-15 06:41",
+      "text": "«Ils sont mineurs et sont déjà excusés. (...) On aimerait que cette excuse de minorité soit rabaissée à 16 ans» : la mère d'un étudiant lynché à Lyon témoigne dans #LaMatinale\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Observatoire du journalisme (Ojim)",
+      "published_at": "2026-12-15 06:43",
+      "text": "[Retweet de @ojim_france] 🔴BFMTV, une chaîne pro-Lisnard ? Ces 14 derniers jours, BFMTV a consacré 13h28 de temps d'antenne à David Lisnard, contre 4h23 pour Marine Le Pen.\n\nDavid Lisnard cumule à LUI SEUL plus de couverture médiatique que Marine Le Pen, Jean-Luc Mélenchon et Raphaël Glucksmann réunis."
+    },
+    {
+      "author_name": "L'Express",
+      "published_at": "2026-12-15 06:45",
+      "text": "Le groupe de cyberpirates russes associé au renseignement militaire (GRU) est accusé de cyberattaques d'ampleur en Ukraine, aux Etats-Unis... et en France.\n\n➡️ https://l.lexpress.fr/yVV"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-15 06:45",
+      "text": "Vitry-sur-Seine (94) – Mis en cause pour complicité de tirs de mortiers, Hamet, fils d’une élue LFI, exclu définitivement de son lycée\n https://www.fdesouche.com/2026/12/15/vitry-sur-seine-94-hamet-fils-elue-lfi-exclu-lycee-jean-mace-mortiers-artifice/"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-15 06:46",
+      "text": "Le réseau 2G s'éteint définitivement mardi https://ow.ly/JHEx106LokN"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-15 06:47",
+      "text": "Bientôt plus de clavier mais seulement de la dictée, sur le plateau, on craint une augmentation des fautes d'orthographe dans #LaMatinale\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-15 06:48",
+      "text": "🔴 Mort de Valentin : injures et menaces de mort en ligne contre la procureure et le maire de Nîmes\n\nhttps://www.sudradio.fr/societe/mort-de-valentin-injures-et-menaces-de-mort-en-ligne-contre-la-procureure-de-nimes"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-15 06:49",
+      "text": "[Retweet de @CNEWS_Sport] Le PSG, invaincu depuis 17 matchs, vise un nouveau titre contre les Mamelodi Sundowns https://mrf.lu/2l-Q2"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-15 06:51",
+      "text": "« Ni les élus, ni les policiers ne nous prennent au sérieux » : face au scandale du périscolaire, ces parents qui enquêtent eux-mêmes\n➡️ https://l.leparisien.fr/8m5O"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-15 06:53",
+      "text": "🍫 Un chocolat à Noël pour votre chien est-il vraiment dangereux ?\n\n🗣️ Anne-Laure Brami (vétérinaire) : \"Les chocolats au lait ou blanc sont moins graves ou pas du tout. Mais le risque à terme c'est l'arrêt cardiaque\" #PetitMatin\n\n☎️ Vous voulez poser une question à notre"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-15 06:54",
+      "text": "La chronique économique de Bérénice Deville Fleuriot du 15/12/2026 dans #LaMatinale"
+    }
+  ],
+  "context": [
     {
       "author_name": "Gendarmerie nationale",
       "published_at": "2026-12-14 06:58",
@@ -1701,6 +1721,11 @@
       "author_name": "Europe 1",
       "published_at": "2026-12-14 07:07",
       "text": "Un séisme fait 61 morts dans le nord-ouest de la Chine https://ow.ly/aCvJ106LiSo"
+    },
+    {
+      "author_name": "Alain Weber",
+      "published_at": "2026-12-14 07:08",
+      "text": "Affaire Quentin Deranque : quand on cherche à salir la victime\n\nSelon les informations publiées par le journaliste Jean Bexon, l’instruction judiciaire portant sur le meurtre de Quentin Deranque ne ferait à aucun moment état d’un prétendu néonazisme.\n\nEt pourtant Antoine"
     },
     {
       "author_name": "Le Point",
@@ -1773,6 +1798,11 @@
       "text": "🚨 La prison de Gradignan (Gironde), \"vétuste\" finalement réhabilitée : \"on prend en otage une ville de 27 000 habitants.\"\n\n🗣️Michel Labardin : \"C'est l'échec d'une politique. C'est incongru, les riverains sont des victimes collatérales\" #GrandMatin\n\n📻 https://www.sudradio.fr/"
     },
     {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-14 07:31",
+      "text": "La chronique économique d'Éric de Riedmatten du 14/12/2026 dans #LaMatinale"
+    },
+    {
       "author_name": "Sud Radio",
       "published_at": "2026-12-14 07:33",
       "text": "🚨 Jugement attendu pour le navigateur Kevin Escoffier poursuivi pour agressions sexuelles\n\nhttps://www.sudradio.fr/societe/jugement-attendu-pour-le-navigateur-kevin-escoffier-poursuivi-pour-agressions-sexuelles"
@@ -1811,6 +1841,11 @@
       "author_name": "Rassemblement National",
       "published_at": "2026-12-14 07:38",
       "text": "[Retweet de @MLP_officiel] Main dans la main, pour faire renaître Mayotte.\n\nMain dans la main, nous rendrons aux jeunes Mahorais la possibilité de retrouver foi en l’avenir ! 🇫🇷🇾🇹"
+    },
+    {
+      "author_name": "Rassemblement National",
+      "published_at": "2026-12-14 07:39",
+      "text": "[Retweet de @MLP_officiel] Hommage à Zéna M'Déré, qui a porté le combat des Mahoraises et des Mahorais pour que Mayotte reste française.\n\nNous ne l’oublions pas."
     },
     {
       "author_name": "Europe 1",
