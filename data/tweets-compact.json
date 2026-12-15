@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-15 02:53",
-  "period": "du 2026-12-14 02:53 au 2026-12-15 02:53",
-  "new_period": "du 2026-12-14 20:00 au 2026-12-15 02:53",
-  "context_period": "du 2026-12-14 02:53 au 2026-12-14 20:00",
+  "generated_at": "2026-12-15 03:23",
+  "period": "du 2026-12-14 03:23 au 2026-12-15 03:23",
+  "new_period": "du 2026-12-14 20:00 au 2026-12-15 03:23",
+  "context_period": "du 2026-12-14 03:23 au 2026-12-14 20:00",
   "coverage_complete": true,
   "new_count": 258,
-  "context_count": 1488,
-  "duplicates_merged": 106,
+  "context_count": 1487,
+  "duplicates_merged": 107,
   "empty_removed": 6,
   "new": [
     {
@@ -1339,23 +1339,21 @@
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-15 02:31",
-      "text": "« Il est temps pour moi de vous dire merci » : à 86 ans, la légende de la soul américaine Dionne Warwick tire sa révérence\n➡️ https://l.leparisien.fr/MPpD"
+      "text": "« Il est temps pour moi de vous dire merci » : à 86 ans, la légende de la soul américaine Dionne Warwick tire sa révérence\n➡️ https://l.leparisien.fr/MPpD",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
     },
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-15 02:36",
-      "text": "Accusant le Hezbollah d’y cacher des armes, Israël frappe des sites souterrains au Liban, dont un « dans une zone civile »\n➡️ https://l.leparisien.fr/FnlC"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-14 02:56",
-      "text": "« La Russie ne veut pas de guerre avec l’Otan » : le renseignement britannique parie sur des attaques hybrides « intensifiées » mais mesurées\n➡️ https://l.leparisien.fr/ZkoR",
+      "text": "Accusant le Hezbollah d’y cacher des armes, Israël frappe des sites souterrains au Liban, dont un « dans une zone civile »\n➡️ https://l.leparisien.fr/FnlC",
       "also_by": [
         "Le Parisien"
       ]
-    },
+    }
+  ],
+  "context": [
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-14 03:38",
