@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-15 03:23",
-  "period": "du 2026-12-14 03:23 au 2026-12-15 03:23",
-  "new_period": "du 2026-12-14 20:00 au 2026-12-15 03:23",
-  "context_period": "du 2026-12-14 03:23 au 2026-12-14 20:00",
+  "generated_at": "2026-12-15 03:54",
+  "period": "du 2026-12-14 03:54 au 2026-12-15 03:54",
+  "new_period": "du 2026-12-14 20:00 au 2026-12-15 03:54",
+  "context_period": "du 2026-12-14 03:54 au 2026-12-14 20:00",
   "coverage_complete": true,
   "new_count": 258,
-  "context_count": 1487,
-  "duplicates_merged": 107,
+  "context_count": 1486,
+  "duplicates_merged": 106,
   "empty_removed": 6,
   "new": [
     {
@@ -1354,14 +1354,6 @@
     }
   ],
   "context": [
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-14 03:38",
-      "text": "Un puissant tremblement de terre provoque la mort de 14 personnes dans le nord-ouest de la Chine\n➡️ https://l.leparisien.fr/WdcW",
-      "also_by": [
-        "Le Parisien"
-      ]
-    },
     {
       "author_name": "Le JDD",
       "published_at": "2026-12-14 05:03",
