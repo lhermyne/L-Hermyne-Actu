@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-15 04:54",
-  "period": "du 2026-12-14 04:54 au 2026-12-15 04:54",
-  "new_period": "du 2026-12-14 20:00 au 2026-12-15 04:54",
-  "context_period": "du 2026-12-14 04:54 au 2026-12-14 20:00",
+  "generated_at": "2026-12-15 05:24",
+  "period": "du 2026-12-14 05:24 au 2026-12-15 05:24",
+  "new_period": "du 2026-12-14 20:00 au 2026-12-15 05:24",
+  "context_period": "du 2026-12-14 05:24 au 2026-12-14 20:00",
   "coverage_complete": true,
-  "new_count": 261,
-  "context_count": 1486,
-  "duplicates_merged": 107,
+  "new_count": 264,
+  "context_count": 1483,
+  "duplicates_merged": 108,
   "empty_removed": 6,
   "new": [
     {
@@ -1368,30 +1368,31 @@
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-15 04:42",
-      "text": "100 000 dollars à chaque salarié, 28 millions pour aider certaines personnalités : les étonnantes dispositions du testament de Warren Buffett\n➡️ https://l.leparisien.fr/cGVd"
-    }
-  ],
-  "context": [
+      "text": "100 000 dollars à chaque salarié, 28 millions pour aider certaines personnalités : les étonnantes dispositions du testament de Warren Buffett\n➡️ https://l.leparisien.fr/cGVd",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
+    },
     {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-14 05:03",
-      "text": "Euthanasie et suicide assisté : un observatoire créé pour prévenir les dérives de l’aide à mourir https://ow.ly/McXJ106LiJg"
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-15 05:02",
+      "text": "⁉️Face à la justice, face à Lisnard... Marine Le Pen peut-elle encore perdre ?\n\n📻Votre avis nous intéresse dans #LeGrandMatin ! Réagissez en commentaires."
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-14 05:03",
-      "text": "« La famille attend que cet homme soit mis hors d’état de nuire » : récidiviste, le bourreau de Vanesa, 14 ans, aux assises\n➡️ https://l.leparisien.fr/AAUU"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-14 05:09",
-      "text": "Présidentielle 2027 : « Après ce meeting, une décrue brutale de David Lisnard semble impossible », l’analyse de Roland Cayrol https://l.leparisien.fr/38AG"
+      "published_at": "2026-12-15 05:05",
+      "text": "En raison de « violations des droits humains », la Colombie rompt ses relations diplomatiques avec Cuba et le Nicaragua\n➡️ https://l.leparisien.fr/quXh",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
     },
     {
       "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-14 05:10",
-      "text": "02/2021 Le guitariste de BLACK SABBATH, Tony Iommi, a reçu le vaccin contre la COVID-19. #SpécialUS🇺🇸\n\nhttps://blabbermouth.net/news/black-sabbaths-tony-iommi-gets-covid-19-vaccine"
-    },
+      "published_at": "2026-12-15 05:10",
+      "text": "09/2021 Bruce Dickinson, chanteur d'Iron Maiden : « Je vais parfaitement bien… Je crois – et j'insiste sur le fait que c'est une croyance – que cela prouve que j'aurais été plus malade si je n'avais pas été vacciné… Enfin, j'ai reçu les deux doses. Dickinson a également exprimé"
+    }
+  ],
+  "context": [
     {
       "author_name": "Sud Radio",
       "published_at": "2026-12-14 05:26",
@@ -6076,6 +6077,11 @@
       "author_name": "CNEWS",
       "published_at": "2026-12-14 15:20",
       "text": "🚨 𝑬́𝑽𝑬́𝑵𝑬𝑴𝑬𝑵𝑻 𝑺𝑼𝑹 sur @CNEWS \n\n📍𝐎𝐁𝐉𝐄𝐂𝐓𝐈𝐅 𝐄́𝐋𝐘𝐒𝐄́𝐄 𝟐𝟎𝟐𝟕\n\n⏰ 𝗠𝗔𝗥𝗗𝗜 𝗔̀ 𝟮𝟭𝗛\n\n🎙️ Présenté par Laurence Ferrari\n\n🗣️ Invité : 𝐍𝐢𝐜𝐨𝐥𝐚𝐬 𝐃𝐔𝐏𝐎𝐍𝐓-𝐀𝐈𝐆𝐍𝐀𝐍, candidat Debout la France à la présidentielle, auteur de «2027 : La liberté ou"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-14 15:20",
+      "text": "« La famille attend que cet homme soit mis hors d’état de nuire » : récidiviste, le bourreau de Vanesa, 14 ans, aux assises\n➡️ https://l.leparisien.fr/QtvS"
     },
     {
       "author_name": "Occidentis",
