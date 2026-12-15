@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-15 01:23",
-  "period": "du 2026-12-14 01:23 au 2026-12-15 01:23",
-  "new_period": "du 2026-12-14 20:00 au 2026-12-15 01:23",
-  "context_period": "du 2026-12-14 01:23 au 2026-12-14 20:00",
+  "generated_at": "2026-12-15 01:53",
+  "period": "du 2026-12-14 01:53 au 2026-12-15 01:53",
+  "new_period": "du 2026-12-14 20:00 au 2026-12-15 01:53",
+  "context_period": "du 2026-12-14 01:53 au 2026-12-14 20:00",
   "coverage_complete": true,
-  "new_count": 251,
-  "context_count": 1496,
-  "duplicates_merged": 105,
+  "new_count": 253,
+  "context_count": 1493,
+  "duplicates_merged": 106,
   "empty_removed": 6,
   "new": [
     {
@@ -874,7 +874,10 @@
     {
       "author_name": "Frontières",
       "published_at": "2026-12-14 22:20",
-      "text": "À l’INALCO, des militants antifascistes tentent d’arracher une banderole de La Cocarde étudiante dénonçant le racisme anti-blanc.\n\nRacisme anti-blanc à l'Université, la Cocarde riposte : https://youtu.be/3l4KsMk4ntw"
+      "text": "À l’INALCO, des militants antifascistes tentent d’arracher une banderole de La Cocarde étudiante dénonçant le racisme anti-blanc.\n\nRacisme anti-blanc à l'Université, la Cocarde riposte : https://youtu.be/3l4KsMk4ntw",
+      "also_by": [
+        "La Cocarde Étudiante"
+      ]
     },
     {
       "author_name": "Jon De Lorraine",
@@ -1304,27 +1307,22 @@
       "author_name": "Cercle Aristote",
       "published_at": "2026-12-15 01:19",
       "text": "[Retweet de @Cercle_Aristote] @Ellibec Lisnard est la poursuite du macronisme en ce sens que le macronisme n’est qu’un européisme. Lisnard poursuivra donc la même politique.\n\nEt les européistes ne vivent que de la mort lente du pays.\n\nCroire que Lisnard est une rupture ou un réformateur est un non sens. Il va"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Valeurs actuelles",
-      "published_at": "2026-12-14 01:27",
-      "text": "🗞️ De la folie doctrinaire au fantasme de domination, certaines philosophies politiques deviennent les alibis du nihilisme et de la violence.\nhttps://l.valeursactuelles.com/5T7"
     },
     {
       "author_name": "Médias-Presse-Info",
-      "published_at": "2026-12-14 01:35",
-      "text": "⛪ Plongez au cœur de la liturgie de l'Avent et découvrez la vie inspirante de saint Nicaise de Reims et des saints du jour dans notre ordo et martyrologe complet. \n\n#eglisecatholique #avent #hagiographie https://www.medias-presse.info/lundi-14-decembre-de-la-ferie-saint-nicaise-archeveque-de-reims-et-sainte-eutropie-martyrs-bienheureux-bartolo-buonpedoni-pretre-tiers-ordre-franciscain/254270/"
+      "published_at": "2026-12-15 01:35",
+      "text": "⛪ En ce mardi 15 décembre, plongez dans l'Ordo et le martyrologe du jour : découvrez Notre-Dame, Reine de l'Ordre Séraphique, Sainte Chrétienne et le Bienheureux Jean Le Déchaussé. \n\n#eglisecatholique #avent #tradition https://www.medias-presse.info/mardi-15-decembre-de-la-ferie-notre-dame-reine-de-lordre-seraphique-sainte-chretienne-vierge-bienheureux-jean-le-dechausse-religieux-franciscain/254285/"
     },
     {
       "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-14 01:35",
-      "text": "« J’y ai mûrement réfléchi » : le Premier ministre britannique veut troubler l’intervention de Poutine en visio au G20\n➡️ https://l.leparisien.fr/xX67",
+      "published_at": "2026-12-15 01:38",
+      "text": "Charge des Européens, dénégations de Poutine : récit d’une première journée tendue au G20 sur la question de l’Ukraine\n➡️ https://l.leparisien.fr/Xobf",
       "also_by": [
         "Le Parisien"
       ]
-    },
+    }
+  ],
+  "context": [
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-14 01:56",
