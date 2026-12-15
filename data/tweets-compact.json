@@ -1,13 +1,13 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-15 06:24",
-  "period": "du 2026-12-14 06:24 au 2026-12-15 06:24",
-  "new_period": "du 2026-12-14 20:00 au 2026-12-15 06:24",
-  "context_period": "du 2026-12-14 06:24 au 2026-12-14 20:00",
+  "generated_at": "2026-12-15 06:37",
+  "period": "du 2026-12-14 06:37 au 2026-12-15 06:37",
+  "new_period": "du 2026-12-14 20:00 au 2026-12-15 06:37",
+  "context_period": "du 2026-12-14 06:37 au 2026-12-14 20:00",
   "coverage_complete": true,
-  "new_count": 288,
-  "context_count": 1470,
+  "new_count": 299,
+  "context_count": 1465,
   "duplicates_merged": 107,
   "empty_removed": 6,
   "new": [
@@ -1516,34 +1516,64 @@
       "author_name": "Le Point",
       "published_at": "2026-12-15 06:23",
       "text": "Réformer l’Europe sans rêver\n\n🖋️ L'ÉDITO de @Eberretta https://l.lepoint.fr/8m7"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-14 06:25",
-      "text": "L'Ukraine sera au cœur des discussions https://mrf.lu/2lDxK"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-14 06:28",
-      "text": "Quentin Gérard développe l'idée du «référendum sur l'immigration» voulu par David Lisnard dans #LaMatinale\n\nToute l'info est à retrouver sur https://cnews.fr"
+      "published_at": "2026-12-15 06:26",
+      "text": "Christophe Rocancourt, Marcel Ceccaldi et Joaquim Masanet sont fixés sur leur sort ce mardi dans l’affaire des «fuites du 36» quai des Orfèvres https://mrf.lu/2l-G6"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-15 06:27",
+      "text": "« Après la messe, avant la bûche, ça va péter » : avec la présidentielle, gare au repas de famille à Noël\n➡️ https://l.leparisien.fr/6a2g"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-15 06:30",
+      "text": "Ces dernières semaines, David Lisnard a connu une ascension remarquable dans les sondages pour la présidentielle. →https://l.lefigaro.fr/ClDr"
     },
     {
       "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-14 06:32",
-      "text": "« Nous ne savons pas ce qui se passe à l’intérieur » : le patron d’Anthropic relance les craintes sur les modèles d’IA\n➡️ https://l.leparisien.fr/bO9O"
+      "published_at": "2026-12-15 06:30",
+      "text": "Paquet de tensions à Noël : l’édito de Laurence Voyer https://l.leparisien.fr/jT1X"
     },
     {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-14 06:32",
-      "text": "⚖️Le procès de six religieux de Riaumont s’ouvre pour violences aggravées\n\nhttps://www.sudradio.fr/societe/le-proces-de-six-religieux-de-la-communaute-de-riaumont-accuses-de-violences-sur-mineurs-souvre-lundi"
+      "author_name": "CNEWS",
+      "published_at": "2026-12-15 06:31",
+      "text": "L'explication de Quentin Gérard sur la candidature de Gabriel Attal dans #LaMatinale\n\nToute l'info est à retrouver sur https://cnews.fr"
     },
     {
-      "author_name": "Parti National Breton | Strollad Broadel Breizh",
-      "published_at": "2026-12-14 06:35",
-      "text": "[Retweet de @KevrennLeonSBB] Bevet Breizh !"
+      "author_name": "Le JDD",
+      "published_at": "2026-12-15 06:32",
+      "text": "Louis XIV, Mazarin, Fouquet : Camille Pascal raconte les impitoyables coulisses du pouvoir https://ow.ly/XGfY106Lofc"
     },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-15 06:34",
+      "text": "« Il y en a quelques-uns que je n’aime pas… » : lors du dîner du G20, Donald Trump se lâche devant les dirigeants étrangers\n➡️ https://l.leparisien.fr/VzNe"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-15 06:36",
+      "text": "Un policier blessé par balle en plein Paris, le tireur s'est suicidé https://ow.ly/Lq1s106Lohm"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-15 06:37",
+      "text": "Soutiens historiques, ralliés, amis : qui sont les fidèles de la « lisnardie » ?\n\nPar @NathalieSchuck https://l.lepoint.fr/2hP"
+    },
+    {
+      "author_name": "Le JDD",
+      "published_at": "2026-12-15 06:38",
+      "text": "Que faire à Paris pendant les vacances de Noël ? Cinq spectacles musicaux à voir en famille https://ow.ly/LnPT106LohR"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-15 06:38",
+      "text": "Dès ce mardi, des milliers de téléalarmes d’ascenseurs pourraient ne plus fonctionner avec la fin de la 2G https://mrf.lu/2l-1m"
+    }
+  ],
+  "context": [
     {
       "author_name": "Europe 1",
       "published_at": "2026-12-14 06:37",
