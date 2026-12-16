@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-16 06:37",
-  "period": "du 2026-12-15 06:37 au 2026-12-16 06:37",
-  "new_period": "du 2026-12-15 20:00 au 2026-12-16 06:37",
-  "context_period": "du 2026-12-15 06:37 au 2026-12-15 20:00",
+  "generated_at": "2026-12-16 07:08",
+  "period": "du 2026-12-15 07:08 au 2026-12-16 07:08",
+  "new_period": "du 2026-12-15 20:00 au 2026-12-16 07:08",
+  "context_period": "du 2026-12-15 07:08 au 2026-12-15 20:00",
   "coverage_complete": false,
-  "new_count": 434,
-  "context_count": 1528,
-  "duplicates_merged": 146,
+  "new_count": 456,
+  "context_count": 1496,
+  "duplicates_merged": 142,
   "empty_removed": 11,
   "new": [
     {
@@ -2314,7 +2314,10 @@
     {
       "author_name": "JDNews",
       "published_at": "2026-12-16 06:33",
-      "text": "PMA, IVG, euthanasie : comment Emmanuel Macron a bouleversé la bioéthique française https://ow.ly/H6GX106Lv5W"
+      "text": "PMA, IVG, euthanasie : comment Emmanuel Macron a bouleversé la bioéthique française https://ow.ly/H6GX106Lv5W",
+      "also_by": [
+        "Le JDD"
+      ]
     },
     {
       "author_name": "CNEWS",
@@ -2330,199 +2333,119 @@
       "author_name": "CNEWS",
       "published_at": "2026-12-16 06:37",
       "text": "Onze membres du canal Telegram masculiniste «Femmeblancherie» jugés ce mercredi à Paris https://mrf.lu/GNR7W"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-15 06:38",
-      "text": "Que faire à Paris pendant les vacances de Noël ? Cinq spectacles musicaux à voir en famille https://ow.ly/LnPT106LohR"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-15 06:38",
-      "text": "Dès ce mardi, des milliers de téléalarmes d’ascenseurs pourraient ne plus fonctionner avec la fin de la 2G https://mrf.lu/2l-1m"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-15 06:39",
-      "text": "🍽️ Un menu complet à 10€ : \"il faut s'adapter aux circonstances de la vie\" \n\n🗣️ À Vitré, le restaurant La Taverne lance un \"menu anti-crise\" qui \"suscite la curiosité et apporte une dynamique supplémentaire\" #PetitMatin\n\n📻 https://sudradio.fr"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-15 06:39",
-      "text": "En 1958, le général de Gaulle met en œuvre le plan Pinay-Rueff pour redresser les finances françaises et stabiliser le franc https://mrf.lu/2l-xG"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-15 06:40",
-      "text": "Présidentielle 2027 : « Ce qu’il faut éviter, c’est de ne pas s’écouter », l’appel d’un sociologue à un réveillon apaisé https://l.leparisien.fr/h1Th"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-15 06:40",
-      "text": "Paquet de tensions à Noël : l’édito de Laurence Voyer\n➡️ https://l.leparisien.fr/wZqk"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-15 06:41",
-      "text": "INFO EUROPE 1 - L’avocate Hager Mansouri, qui a tenté de prêter serment avec un bandeau couvrant ses cheveux, est proche de la mouvance frériste https://ow.ly/s8mG106Loj7",
-      "also_by": [
-        "Damien Rieu",
-        "Tanguy David"
-      ]
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-15 06:41",
-      "text": "«Ils sont mineurs et sont déjà excusés. (...) On aimerait que cette excuse de minorité soit rabaissée à 16 ans» : la mère d'un étudiant lynché à Lyon témoigne dans #LaMatinale\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Observatoire du journalisme (Ojim)",
-      "published_at": "2026-12-15 06:43",
-      "text": "[Retweet de @ojim_france] 🔴BFMTV, une chaîne pro-Lisnard ? Ces 14 derniers jours, BFMTV a consacré 13h28 de temps d'antenne à David Lisnard, contre 4h23 pour Marine Le Pen.\n\nDavid Lisnard cumule à LUI SEUL plus de couverture médiatique que Marine Le Pen, Jean-Luc Mélenchon et Raphaël Glucksmann réunis."
     },
     {
       "author_name": "L'Express",
-      "published_at": "2026-12-15 06:45",
-      "text": "Le groupe de cyberpirates russes associé au renseignement militaire (GRU) est accusé de cyberattaques d'ampleur en Ukraine, aux Etats-Unis... et en France.\n\n➡️ https://l.lexpress.fr/yVV"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-15 06:45",
-      "text": "Vitry-sur-Seine (94) – Mis en cause pour complicité de tirs de mortiers, Hamet, fils d’une élue LFI, exclu définitivement de son lycée\n https://www.fdesouche.com/2026/12/15/vitry-sur-seine-94-hamet-fils-elue-lfi-exclu-lycee-jean-mace-mortiers-artifice/"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-15 06:46",
-      "text": "Le réseau 2G s'éteint définitivement mardi https://ow.ly/JHEx106LokN"
+      "published_at": "2026-12-16 06:38",
+      "text": "Et si Œdipe, Krishna et le roi Arthur n'étaient qu'une seule et même histoire, née en Méditerranée et colportée de peuple en peuple ? Selon Aaron Adair, cette intuition livre une réponse...\n\n➡️ https://l.lexpress.fr/e06"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-15 06:47",
-      "text": "Bientôt plus de clavier mais seulement de la dictée, sur le plateau, on craint une augmentation des fautes d'orthographe dans #LaMatinale\n\nToute l'info est à retrouver sur https://cnews.fr"
+      "published_at": "2026-12-16 06:42",
+      "text": "Longtemps proche de Volodymyr Zelensky et l'Ukraine, le président américain semble de plus en plus prendre le parti de la Russie https://mrf.lu/GNRM1"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-15 06:48",
-      "text": "🔴 Mort de Valentin : injures et menaces de mort en ligne contre la procureure et le maire de Nîmes\n\nhttps://www.sudradio.fr/societe/mort-de-valentin-injures-et-menaces-de-mort-en-ligne-contre-la-procureure-de-nimes"
+      "published_at": "2026-12-16 06:43",
+      "text": "🚗 Leopol AI, une application qui facilite vos déplacements\n\n🗣️Vincent Parisis (fondateur) : \"C'est comme Waze ou Google Maps mais avec un appareil qui intègre un éthylotest détecteur d'alcool !\" #PetitMatin\n\n📻 https://sudradio.fr"
     },
     {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-15 06:48",
-      "text": "« Il y en a quelques-uns que je n’aime pas… » : lors du dîner du G20, Donald Trump se lâche devant les dirigeants étrangers\n➡️ https://l.leparisien.fr/dYOY",
-      "also_by": [
-        "Le Parisien"
-      ]
+      "author_name": "Le Point",
+      "published_at": "2026-12-16 06:45",
+      "text": "« La France est entrée de manière insidieuse et à bas bruit dans un nouveau choc fiscal »\n\nPar @MarieBordet2 https://l.lepoint.fr/3GR"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-15 06:49",
-      "text": "[Retweet de @CNEWS_Sport] Le PSG, invaincu depuis 17 matchs, vise un nouveau titre contre les Mamelodi Sundowns https://mrf.lu/2l-Q2"
+      "published_at": "2026-12-16 06:45",
+      "text": "Avec un casting étoilé digne d’une galaxie hollywoodienne et une réunion XXL des super-héros, Marvel sort l’artillerie lourde https://mrf.lu/GNRPN"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-16 06:48",
+      "text": "[Retweet de @CNEWS_Sport] Ce mercredi, le PSG affronte les Sud-africains du Mamelodi Sundowns en finale de la Coupe intercontinentale 2026, à Doha (Qatar) https://mrf.lu/GNRy0"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-16 06:49",
+      "text": "🕊️Hommage à Ginette Kolinka : le RN défend sa présence, Macron en appelle à la \"décence\"\n\nhttps://www.sudradio.fr/societe/malgre-lopposition-de-la-famille-le-rn-defend-sa-presence-a-lhommage-a-ginette-kolinka"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-16 06:50",
+      "text": "Quel avenir pour Emmanuel Macron après 2027 ? https://mrf.lu/GNR92"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-16 06:51",
+      "text": "🔵 [LA QUESTION DU JOUR] : Approuvez-vous la proposition de D. Lisnard de réactiver la déchéance de nationalité ?\n\nRépondez ici 👉 https://ow.ly/bCve50Ybq9T"
+    },
+    {
+      "author_name": "Le JDD",
+      "published_at": "2026-12-16 06:52",
+      "text": "Versailles : dans les coulisses de l’hôtel de luxe du Grand Contrôle https://ow.ly/4PcO106Lv9S"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-16 06:52",
+      "text": "ONU : Trump et Poutine vont-ils offrir le secrétariat général aux Émirats ?\n\nPar @jpeyron https://l.lepoint.fr/19t"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-16 06:53",
+      "text": "La chronique économique d'Éric de Riedmatten du 16/12/2026 dans #LaMatinale"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-16 06:57",
+      "text": "Coupe intercontinentale : qui sont les Mamelodi Sundowns, adversaires du PSG en finale ? https://ow.ly/Y6XS106Lvaf"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-15 06:51",
-      "text": "« Ni les élus, ni les policiers ne nous prennent au sérieux » : face au scandale du périscolaire, ces parents qui enquêtent eux-mêmes\n➡️ https://l.leparisien.fr/8m5O"
+      "published_at": "2026-12-16 06:57",
+      "text": "Budget européen 2028-2034 : ce dossier explosif qui lie Emmanuel Macron à son successeur\n➡️ https://l.leparisien.fr/KxF6"
+    },
+    {
+      "author_name": "L'Express",
+      "published_at": "2026-12-16 06:58",
+      "text": "Comment contacter des espions ? Comment faire parler une profession entourée par le secret ? Nos journalistes racontent comment ils ont mené leur enquête.\n\n➡️ https://l.lexpress.fr/6mR"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-15 06:53",
-      "text": "🍫 Un chocolat à Noël pour votre chien est-il vraiment dangereux ?\n\n🗣️ Anne-Laure Brami (vétérinaire) : \"Les chocolats au lait ou blanc sont moins graves ou pas du tout. Mais le risque à terme c'est l'arrêt cardiaque\" #PetitMatin\n\n☎️ Vous voulez poser une question à notre"
+      "published_at": "2026-12-16 06:58",
+      "text": "💻 Est-ce la bonne période pour changer de travail ?\n\n🗣️ \"Envoyer des candidatures en étant toujours en poste\", \"demander du concret\", \"régler les détails du départ... Les conseils de @pymtwit, expert travail #PetitMatin\n\n📻 https://sudradio.fr"
     },
     {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-15 06:54",
-      "text": "La chronique économique de Bérénice Deville Fleuriot du 15/12/2026 dans #LaMatinale"
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-16 07:00",
+      "text": "🎄 Le Grand Sapin de Noël Sud Radio débarque tout le mois de décembre ! 🎁✨\nChaque jour, des surprises vous attendent… et parmi les cadeaux à gagner, il pourrait bien y avoir :\n\n🛜 Des objets design et connectés de la marque Lexon comme la Conic Clock, la radio Mino T ou encore"
     },
     {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-15 06:56",
-      "text": "«Ils sont en train de casser la vie des gens» : à Marseille, les automobilistes dénoncent la hausse annoncée des péages https://ow.ly/gntf106LolC"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-15 06:56",
-      "text": "Dès ce mardi, le Zoladex n’est plus remboursé https://mrf.lu/2l-LS"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-15 06:57",
-      "text": "Aux États-Unis, le mystère des 15 corps humains découverts dans un camion de déménagement abandonné dans la banlieue de Los Angeles\n➡️ https://l.leparisien.fr/43ua",
-      "also_by": [
-        "Le Parisien"
-      ]
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-15 06:59",
-      "text": "[Retweet de @SZYCH1] https://youtu.be/AR8plmj-f2M?is=qmgNKTU78CFsU1ou"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-15 06:59",
-      "text": "[Retweet de @FrancoisDESCAM7] 🗓️2027\n🫵25 MESURES CONCRÈTES de Florian #PHILIPPOT, Candidat à la présidentielle, pour la 🇫🇷FRANCE !✊\nLe projet complet est ici➡️  https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-15 06:59",
-      "text": "[Retweet de @LesPatriotes_06] Des analyses toujours pertinentes de la part de Romain Bessonnet et de Pierre-Yves Rougeyron sur l'actualité Internationale et Nationale. Merci d'écouter et de partager massivement la vidéo de @f_philippot\n#FREXIT\n#Paix\nhttps://youtu.be/AR8plmj-f2M?si=wDIpuZp03RSPe4-u"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-15 06:59",
-      "text": "[Retweet de @LaureAngeOrange] Présidentielle, motions de censure, pass numérique, nouvelles sanctions antirusses, actualité souverainiste...\n➡️RDV vendredi 18 décembre à 19H pour discuter de toute l'actu avec Florian PHILIPPOT, président @_LesPatriotes et candidat du FREXIT à l'élection présidentielle 2027!"
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-16 07:00",
+      "text": "Il y a 105 ans jour pour jour, mourait Camille Saint-Saëns : pourquoi il avait refusé de publier son Carnaval des animaux\n https://www.fdesouche.com/2026/12/16/16-decembre-1921-camille-saint-saens-carnaval-des-animaux/"
     },
     {
       "author_name": "Gendarmerie nationale",
-      "published_at": "2026-12-15 06:59",
-      "text": "#ArméeDeChampions 💪 Deux records d’Europe pour notre sportif haut niveau Hector Denayer !\nAux championnats de France de natation handisport, il signe deux performances remarquables : 🥇 200 m quatre nages : 2’11’’70 🥇 100 m quatre nages : 1’00’’36\n👏 Félicitations à lui !"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-15 06:59",
-      "text": "[Retweet de @LesPatriotes21] 🔶 📢 NON au Pass numérique ! - OUI à la liberté d’expression !\n\nL’UE vient de « valider » la loi macroniste de censure et flicage…\n\nPour y échapper :\n🔸 Refus de cette loi,\n🔸Voter une motion de censure,\n🔸Sortir de l’UE.\n\nLIBERTÉ ! ⛓️‍💥\n\n✍️ Rejoindre/Soutenir Les Patriotes :"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-15 06:59",
-      "text": "[Retweet de @LesPatriotes21] 🔶 📢 ÉVÉNEMENT ! RÉUNION PUBLIQUE 🔶\n\nFlorian Philippot en Dordogne le MERCREDI 13 JANVIER 2027 à 19 heures !\n\nGrande réunion publique 🔸Entrée gratuite🔸 Ouverte à tous, ADHÉRENTS et NON-ADHÉRENTS PATRIOTES.\n\nSalle des fêtes de Hautefort, 1114 avenue de l’Europe - HAUTEFORT"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-15 06:59",
-      "text": "[Retweet de @LesPatriotes21] 🔶 📢 «Macron était terrorisé ! » : Poutine lui envoie un message très spécial ! 😐\n\nhttps://youtube.com/watch?v=AR8plmj-f2M&is=9DeWjOdWxBYGdt1M"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-15 06:59",
-      "text": "Présidentielle 2027 : « Ce qu’il faut éviter, c’est de ne pas s’écouter », l’appel d’un sociologue à un réveillon apaisé\n➡️ https://l.leparisien.fr/cGVA"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-15 07:00",
-      "text": "🎄 Le Grand Sapin de Noël Sud Radio débarque tout le mois de décembre ! 🎁✨\nChaque jour, des surprises vous attendent… et parmi les cadeaux à gagner, il pourrait bien y avoir :\n\n🏉 Un maillot de l’équipe de France avec https://Boutique-rugby.com, le leader mondial du rugby\n\n📻"
-    },
-    {
-      "author_name": "Nicolas Dupont-Aignan",
-      "published_at": "2026-12-15 07:00",
-      "text": "Alors que le continent européen regorge de bâtiments magnifiques et historiques, l’Union européenne a choisi pour ses billets ses propres édifices, froids, laids et à l’image de cette technocratie déconnectée.\n\nIl n’y a décidément pas un seul domaine où cette institution\n[Cite @Europarl_EN] The wait is over.\n\nThe design for the new euro banknotes has been unveiled ⬇️ \n\nLearn more on @ecb's website ➡️ https://link.europa.eu/DDFcNP"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-15 07:00",
-      "text": "Il y a 186 ans jour pour jour, Napoléon revenait aux Invalides : pourquoi Louis-Philippe fit rapatrier sa dépouille de Sainte-Hélène\n https://www.fdesouche.com/2026/12/15/15-decembre-1840-retour-cendres-napoleon-invalides/"
-    },
-    {
-      "author_name": "François Asselineau 🇫🇷",
-      "published_at": "2026-12-15 07:03",
-      "text": "C'est bientôt !\n🎥 𝗗𝗜𝗥𝗘𝗖𝗧 𝗻°𝟭𝟯𝟵\nle\n𝗠𝗘𝗥𝗖𝗥𝗘𝗗𝗜 𝟭𝟲 𝗗𝗘𝗖𝗘𝗠𝗕𝗥𝗘 𝟮𝟬𝟮𝟲\nde 20h30 à 22h30\n-\n🗣 Interrogez François Asselineau \nsur l'actualité\n🇫🇷 nationale\n🇪🇺 européenne\n🌏 mondiale\n-\n⚠️en postant vos questions\ndès maintenant\nà 𝗱𝗶𝗿𝗲𝗰𝘁@𝘂𝗽𝗿.𝗳𝗿\n-"
+      "published_at": "2026-12-16 07:00",
+      "text": "#MercrediQuiz ❓ Connaissez-vous le #PSIC ?\n➡️ Le Peloton de Surveillance et d'Intervention à Cheval, ici en #NouvelleCalédonie, a sillonné les chemins, les vallées et les tribus de Touho pour une mission de proximité à la rencontre des habitants."
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-15 07:05",
-      "text": "L'édito de Quentin Gérard : «Quand la presse se réjouit d'une manif anti-CNews»"
+      "published_at": "2026-12-16 07:03",
+      "text": "À l'approche de l'élection présidentielle de 2027, le champ lexical politique prend une place importante https://mrf.lu/GNs2j"
     },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-16 07:06",
+      "text": "🥊 Boxe : Imane Khelif s'impose par arrêt de l'arbitre pour ses débuts pros à Paris\n\nhttps://www.sudradio.fr/sport-rugby/sport/boxe-deux-ans-apres-imane-khelif-simpose-pour-ses-debuts-professionnels"
+    },
+    {
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-12-16 07:06",
+      "text": "[Retweet de @AMK_Mapping_] Yesterday, Ukrainian authorities issued mandatory evacuation orders for all civilians still residing in 11 settlements of Zaporizhzhia Oblast, including the town of Komyshuvakha. \n\nFour of these 11 settlements (including Komyshuvakha) already had separate mandatory evacuation"
+    }
+  ],
+  "context": [
     {
       "author_name": "CNEWS",
       "published_at": "2026-12-15 07:08",
@@ -2647,6 +2570,14 @@
       "author_name": "Régis Le Sommier",
       "published_at": "2026-12-15 07:42",
       "text": "[Retweet de @AMK_Mapping_] Today and tomorrow, Ukraine and Russia will conduct the largest ever prisoner of war exchange, in the format of 1,702 for 1,702. \n\nThe exchange will take place at the Novaya Guta border crossing between Ukraine and Belarus."
+    },
+    {
+      "author_name": "Damien Rieu",
+      "published_at": "2026-12-15 07:43",
+      "text": "[Retweet de @Europe1] INFO EUROPE 1 - L’avocate Hager Mansouri, qui a tenté de prêter serment avec un bandeau couvrant ses cheveux, est proche de la mouvance frériste https://ow.ly/s8mG106Loj7",
+      "also_by": [
+        "Tanguy David"
+      ]
     },
     {
       "author_name": "Le Parisien",
@@ -3158,6 +3089,11 @@
       "author_name": "Valeurs actuelles",
       "published_at": "2026-12-15 08:42",
       "text": "🗞️ La moitié des français pourrait se passer d'alcool pendant les fêtes de fin d'année, selon l'Ifop.\nhttps://l.valeursactuelles.com/IGe"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-15 08:42",
+      "text": "[Retweet de @62PATRIOTES] 🗓️2027\n🫵25 MESURES CONCRÈTES de Florian #PHILIPPOT, Candidat à la présidentielle, pour la 🇫🇷FRANCE !✊\nLe projet complet est ici➡️  https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf"
     },
     {
       "author_name": "CNEWS",
@@ -4115,6 +4051,11 @@
       "text": "L’avenir de notre jeunesse est la mère des batailles : c’est la condition de la renaissance de la France.\n\nAvec Marine Le Pen, le collège modulaire mettra fin aux parcours uniformes, l’insertion professionnelle de chaque formation sera évaluée, et celles qui ne mènent à aucun"
     },
     {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-15 10:35",
+      "text": "[Retweet de @F_Desouche] Vitry-sur-Seine (94) – Mis en cause pour complicité de tirs de mortiers, Hamet, fils d’une élue LFI, exclu définitivement de son lycée\n https://www.fdesouche.com/2026/12/15/vitry-sur-seine-94-hamet-fils-elue-lfi-exclu-lycee-jean-mace-mortiers-artifice/"
+    },
+    {
       "author_name": "Collectif Némésis",
       "published_at": "2026-12-15 10:35",
       "text": "Une surveillante de la prison de Fleury-Mérogis tuée à coups de couteau dans son logement`"
@@ -4870,6 +4811,14 @@
       "author_name": "Sud Radio",
       "published_at": "2026-12-15 11:45",
       "text": "🇫🇷 Hommage national à Ginette Kolinka : le RN a-t-il sa place à la cérémonie ?\n\n🗣️ @leboeuf_ma43936 au micro de @stephdemuru : « La continuité entre Jean-Marie Le Pen et le RN a été attestée lors de sa mort. »\n\n📺 https://SudRadio.fr"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-15 11:45",
+      "text": "« Il y en a quelques-uns que je n’aime pas… » : lors du dîner du G20, Donald Trump se lâche devant les dirigeants étrangers\n➡️ https://l.leparisien.fr/Leys",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
     },
     {
       "author_name": "Reprenons le contrôle !",
