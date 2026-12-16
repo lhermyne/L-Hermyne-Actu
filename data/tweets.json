@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-16T03:37:30.355Z",
+  "updated_at": "2026-12-16T04:07:37.636Z",
   "window_hours": 24,
-  "window_start": "2026-12-15T03:37:30.355Z",
+  "window_start": "2026-12-15T04:07:37.636Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -13,8 +13,34 @@
       "minutes": 4
     }
   ],
-  "count": 2132,
+  "count": 2130,
   "tweets": [
+    {
+      "id": "2133051097996570640",
+      "created_at": "2026-12-16T04:06:26.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Après un accord avec le Vatican, médiateur des États-Unis, Cuba annonce une grâce présidentielle pour plus de 700 prisonniers\n➡️ https://l.leparisien.fr/SSDH",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2133051097996570640"
+    },
+    {
+      "id": "2133048473058472339",
+      "created_at": "2026-12-16T03:56:00.000Z",
+      "author": "F_Desouche",
+      "author_name": "Fdesouche.com est une revue de presse",
+      "type": "tweet",
+      "text": "Lyon (69) – Agression de Théo : le tribunal reporte le prononcé des peines des six adolescents reconnus coupables en mai. Sa mère : « Franchement, c’est usant » (MàJ)\n https://www.fdesouche.com/2026/12/16/lyon-69-un-etudiant-agresse-pour-la-troisieme-fois-par-le-meme-groupe-dix-jours-ditt-sa-mere-lance-un-appel-a-laide/",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/F_Desouche/status/2133048473058472339"
+    },
     {
       "id": "2133043584941384149",
       "created_at": "2026-12-16T03:36:35.000Z",
@@ -27678,58 +27704,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/NiONiPardon/status/2132689687890297007"
-    },
-    {
-      "id": "2132688543474659665",
-      "created_at": "2026-12-15T04:05:46.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "En raison de « violations des droits humains », la Colombie rompt ses relations diplomatiques avec Cuba et le Nicaragua\n➡️ https://l.leparisien.fr/quXh",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2132688543474659665"
-    },
-    {
-      "id": "2132687776021926210",
-      "created_at": "2026-12-15T04:02:43.000Z",
-      "author": "SudRadio",
-      "author_name": "Sud Radio",
-      "type": "tweet",
-      "text": "⁉️Face à la justice, face à Lisnard... Marine Le Pen peut-elle encore perdre ?\n\n📻Votre avis nous intéresse dans #LeGrandMatin ! Réagissez en commentaires.",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/SudRadio/status/2132687776021926210"
-    },
-    {
-      "id": "2132687373251281235",
-      "created_at": "2026-12-15T04:01:07.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "100 000 dollars à chaque salarié, 28 millions pour aider certaines personnalités : les étonnantes dispositions du testament de Warren Buffett\n➡️ https://l.leparisien.fr/TE4s",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2132687373251281235"
-    },
-    {
-      "id": "2132682707511738713",
-      "created_at": "2026-12-15T03:42:35.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "100 000 dollars à chaque salarié, 28 millions pour aider certaines personnalités : les étonnantes dispositions du testament de Warren Buffett\n➡️ https://l.leparisien.fr/cGVd",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2132682707511738713"
     }
   ]
 }
