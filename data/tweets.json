@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-16T02:12:54.508Z",
+  "updated_at": "2026-12-16T02:37:13.906Z",
   "window_hours": 24,
-  "window_start": "2026-12-15T02:12:54.508Z",
+  "window_start": "2026-12-15T02:37:13.906Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -13,8 +13,34 @@
       "minutes": 4
     }
   ],
-  "count": 2128,
+  "count": 2129,
   "tweets": [
+    {
+      "id": "2133026486479413589",
+      "created_at": "2026-12-16T02:28:38.000Z",
+      "author": "Thinker_View",
+      "author_name": "ThinkerView",
+      "type": "quote",
+      "text": "2017",
+      "retweeted_author": null,
+      "quoted_author": "wef",
+      "quoted_text": "In 2020 Bitcoin will consume more power than the world does today http://wef.ch/2BrhMXU",
+      "lang": "qst",
+      "url": "https://x.com/Thinker_View/status/2133026486479413589"
+    },
+    {
+      "id": "2133025457352081853",
+      "created_at": "2026-12-16T02:24:33.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« Je ne suis pas une personne corrompue, vous l’êtes ! » : mécontent d’une question sur les conflits d’intérêts, Donald Trump s’emporte\n➡️ https://l.leparisien.fr/J6Qx",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2133025457352081853"
+    },
     {
       "id": "2133021998997819533",
       "created_at": "2026-12-16T02:10:48.000Z",
@@ -27665,19 +27691,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/alainpaulweber/status/2132673229844021633"
-    },
-    {
-      "id": "2132660921709531410",
-      "created_at": "2026-12-15T02:16:01.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "« Il est temps pour moi de vous dire merci » : à 86 ans, la légende de la soul américaine Dionne Warwick tire sa révérence\n➡️ https://l.leparisien.fr/wZqL",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2132660921709531410"
     }
   ]
 }
