@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-16T02:07:06.698Z",
+  "updated_at": "2026-12-16T02:12:54.508Z",
   "window_hours": 24,
-  "window_start": "2026-12-15T02:07:06.698Z",
+  "window_start": "2026-12-15T02:12:54.508Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -13,8 +13,34 @@
       "minutes": 4
     }
   ],
-  "count": 2127,
+  "count": 2128,
   "tweets": [
+    {
+      "id": "2133021998997819533",
+      "created_at": "2026-12-16T02:10:48.000Z",
+      "author": "jylgallou",
+      "author_name": "Jean-Yves Le Gallou",
+      "type": "retweet",
+      "text": "Il ne reste plus grand-monde d'intéressant dans le milieu du souverainisme. L'autre jour, par exemple, un souverainiste français m'expliquait qu'on ne peut pas renvoyer les immigrés sans sortir de l'UE en réponse à un post où je critiquais la dernière vidéo de Farage où il se",
+      "retweeted_author": "raphpaillot",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/jylgallou/status/2133021998997819533"
+    },
+    {
+      "id": "2133021328101855585",
+      "created_at": "2026-12-16T02:08:08.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Affaire Nvidia : Jensen Huang a admis avoir eu des relations avec d’autres femmes étrangères, suscitant l’inquiétude du renseignement des États-Unis\n➡️ https://l.leparisien.fr/v2nf",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2133021328101855585"
+    },
     {
       "id": "2133020177193427309",
       "created_at": "2026-12-16T02:03:34.000Z",
@@ -27652,19 +27678,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/leparisien_pol/status/2132660921709531410"
-    },
-    {
-      "id": "2132659076886827458",
-      "created_at": "2026-12-15T02:08:41.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Accusant le Hezbollah d’y cacher des armes, Israël frappe des sites souterrains au Liban, dont un « dans une zone civile »\n➡️ https://l.leparisien.fr/dYOv",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2132659076886827458"
     }
   ]
 }
