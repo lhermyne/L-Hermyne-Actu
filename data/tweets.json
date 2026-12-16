@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-16T04:07:37.636Z",
+  "updated_at": "2026-12-16T04:37:44.663Z",
   "window_hours": 24,
-  "window_start": "2026-12-15T04:07:37.636Z",
+  "window_start": "2026-12-15T04:37:44.663Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -13,8 +13,47 @@
       "minutes": 4
     }
   ],
-  "count": 2130,
+  "count": 2128,
   "tweets": [
+    {
+      "id": "2133056740228735343",
+      "created_at": "2026-12-16T04:28:51.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin\n➡️ https://l.leparisien.fr/IHGC",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2133056740228735343"
+    },
+    {
+      "id": "2133052402840269100",
+      "created_at": "2026-12-16T04:11:37.000Z",
+      "author": "NiONiPardon",
+      "author_name": "Ni Oubli Ni Pardon",
+      "type": "tweet",
+      "text": "🔴 CoronaCircus \n\n03/2020 Une citoyenne obéissante : « Je suis contente d'avoir été contrôlée par un agent. Parce que moi, plus une, plus une autre... Voilà, c’est juste de se protéger, et faisons-le tous ensemble, parce que c'est vachement important ! »",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/NiONiPardon/status/2133052402840269100"
+    },
+    {
+      "id": "2133051828451656032",
+      "created_at": "2026-12-16T04:09:20.000Z",
+      "author": "SudRadio",
+      "author_name": "Sud Radio",
+      "type": "tweet",
+      "text": "🔴Antisémitisme : L'erreur peut-elle \"être humaine\" comme l’assure Mélenchon ?\n\n📻Votre avis nous intéresse dans le #GrandMatin ! Réagissez en commentaires.",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/SudRadio/status/2133051828451656032"
+    },
     {
       "id": "2133051097996570640",
       "created_at": "2026-12-16T04:06:26.000Z",
@@ -27639,71 +27678,6 @@
       "quoted_text": "🔴  \"Complétement défoncé\", Mathieu Kassovitz annonce qu'il votera Villepin au premier tour et Mélenchon au second\n\n🕵️ @SamZirah  En Toute Intimité",
       "lang": "fr",
       "url": "https://x.com/alainpaulweber/status/2132697504059625519"
-    },
-    {
-      "id": "2132696456121462922",
-      "created_at": "2026-12-15T04:37:13.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "« Un système qui confondait pauvreté et délit » : sous pression des États-Unis, le Venezuela gracie 1200 personnes\n➡️ https://l.leparisien.fr/1Rdy",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2132696456121462922"
-    },
-    {
-      "id": "2132696192694006088",
-      "created_at": "2026-12-15T04:36:10.000Z",
-      "author": "SudRadio",
-      "author_name": "Sud Radio",
-      "type": "tweet",
-      "text": "🚨Grippe, Covid et bronchiolite : la crainte d'une triple épidémie dans les hôpitaux pendant les fêtes\n\nhttps://www.sudradio.fr/societe/grippe-plus-covid-et-bronchiolite-la-crainte-dune-triple-epidemie-dans-les-hopitaux-pendant-les-fetes",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/SudRadio/status/2132696192694006088"
-    },
-    {
-      "id": "2132695286271406163",
-      "created_at": "2026-12-15T04:32:34.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "« Un système qui confondait pauvreté et délit » : sous pression des États-Unis, le Venezuela gracie 1200 personnes\n➡️ https://l.leparisien.fr/KxFf",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2132695286271406163"
-    },
-    {
-      "id": "2132691673956397532",
-      "created_at": "2026-12-15T04:18:13.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "En raison de « violations des droits humains », la Colombie rompt ses relations diplomatiques avec Cuba et le Nicaragua\n➡️ https://l.leparisien.fr/Hfzu",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2132691673956397532"
-    },
-    {
-      "id": "2132689687890297007",
-      "created_at": "2026-12-15T04:10:19.000Z",
-      "author": "NiONiPardon",
-      "author_name": "Ni Oubli Ni Pardon",
-      "type": "tweet",
-      "text": "09/2021 Bruce Dickinson, chanteur d'Iron Maiden : « Je vais parfaitement bien… Je crois – et j'insiste sur le fait que c'est une croyance – que cela prouve que j'aurais été plus malade si je n'avais pas été vacciné… Enfin, j'ai reçu les deux doses. Dickinson a également exprimé",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/NiONiPardon/status/2132689687890297007"
     }
   ]
 }
