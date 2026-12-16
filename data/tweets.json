@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-16T03:07:23.366Z",
+  "updated_at": "2026-12-16T03:37:30.355Z",
   "window_hours": 24,
-  "window_start": "2026-12-15T03:07:23.366Z",
+  "window_start": "2026-12-15T03:37:30.355Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -13,8 +13,60 @@
       "minutes": 4
     }
   ],
-  "count": 2130,
+  "count": 2132,
   "tweets": [
+    {
+      "id": "2133043584941384149",
+      "created_at": "2026-12-16T03:36:35.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Sondage présidentielle 2027 : le pouvoir d’achat priorité des Français, la sécurité et l’immigration en recul par rapport à 2022\n➡️ https://l.leparisien.fr/C5Wb",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2133043584941384149"
+    },
+    {
+      "id": "2133040818483232900",
+      "created_at": "2026-12-16T03:25:35.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "Sondage présidentielle 2027 : le pouvoir d’achat priorité des Français, la sécurité et l’immigration en recul par rapport à 2022 https://l.leparisien.fr/Pcaq",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2133040818483232900"
+    },
+    {
+      "id": "2133040214213824518",
+      "created_at": "2026-12-16T03:23:11.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« Rendez-vous au tribunal » : Sarah Knafo attaque Radio Nova en justice après une blague de Pierre-Emmanuel Barré\n➡️ https://l.leparisien.fr/LeyO",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2133040214213824518"
+    },
+    {
+      "id": "2133036726411300895",
+      "created_at": "2026-12-16T03:09:20.000Z",
+      "author": "LeSommierRgis",
+      "author_name": "Régis Le Sommier",
+      "type": "retweet",
+      "text": "🇺🇦🇷🇺 RUSSIA'S BIGGEST PROBLEM MAY NO LONGER BE THE FRONT LINE...\n\nImagine sending ammunition, fuel and reinforcements toward your troops, only for Ukrainian drones to hunt them down long before they reach the front.\n\nBloomberg reports that Ukraine's drones are becoming",
+      "retweeted_author": "MarioNawfal",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "en",
+      "url": "https://x.com/LeSommierRgis/status/2133036726411300895"
+    },
     {
       "id": "2133033003626697031",
       "created_at": "2026-12-16T02:54:32.000Z",
@@ -27678,32 +27730,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2132682707511738713"
-    },
-    {
-      "id": "2132675029343334551",
-      "created_at": "2026-12-15T03:12:04.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "« Les relations entre la Chine et l’Europe se trouvent à un moment crucial » : Xi met la pression sur l’UE lors d’un échange avec Macron\n➡️ https://l.leparisien.fr/pMJN",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2132675029343334551"
-    },
-    {
-      "id": "2132673931169366295",
-      "created_at": "2026-12-15T03:07:43.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "« Les relations entre la Chine et l’Europe se trouvent à un moment crucial » : Xi met la pression sur l’UE lors d’un échange avec Macron\n➡️ https://l.leparisien.fr/jT18",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2132673931169366295"
     }
   ]
 }
