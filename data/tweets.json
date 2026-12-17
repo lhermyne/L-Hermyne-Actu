@@ -1,14 +1,40 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-17T03:15:46.844Z",
+  "updated_at": "2026-12-17T03:46:10.774Z",
   "window_hours": 24,
-  "window_start": "2026-12-16T03:15:46.844Z",
+  "window_start": "2026-12-16T03:46:10.774Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1947,
+  "count": 1946,
   "tweets": [
+    {
+      "id": "2133408113856229433",
+      "created_at": "2026-12-17T03:45:05.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière\n➡️ https://l.leparisien.fr/cGVt",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2133408113856229433"
+    },
+    {
+      "id": "2133402842660753428",
+      "created_at": "2026-12-17T03:24:09.000Z",
+      "author": "alainpaulweber",
+      "author_name": "Alain Weber",
+      "type": "quote",
+      "text": "Décidément, Jean-Luc Mélenchon a de très graves problèmes de mémoire !\n\nIl est impossible de confier les clés de la France à une personne qui devient sénile…",
+      "retweeted_author": null,
+      "quoted_author": "WarriorAngelFr",
+      "quoted_text": "@alainpaulweber Et il a oublié qu'il a écrit ça aussi😅",
+      "lang": "fr",
+      "url": "https://x.com/alainpaulweber/status/2133402842660753428"
+    },
     {
       "id": "2133398818167390476",
       "created_at": "2026-12-17T03:08:09.000Z",
@@ -25280,45 +25306,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/F_Desouche/status/2133048473058472339"
-    },
-    {
-      "id": "2133043584941384149",
-      "created_at": "2026-12-16T03:36:35.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Sondage présidentielle 2027 : le pouvoir d’achat priorité des Français, la sécurité et l’immigration en recul par rapport à 2022\n➡️ https://l.leparisien.fr/C5Wb",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2133043584941384149"
-    },
-    {
-      "id": "2133040818483232900",
-      "created_at": "2026-12-16T03:25:35.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "Sondage présidentielle 2027 : le pouvoir d’achat priorité des Français, la sécurité et l’immigration en recul par rapport à 2022 https://l.leparisien.fr/Pcaq",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2133040818483232900"
-    },
-    {
-      "id": "2133040214213824518",
-      "created_at": "2026-12-16T03:23:11.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "« Rendez-vous au tribunal » : Sarah Knafo attaque Radio Nova en justice après une blague de Pierre-Emmanuel Barré\n➡️ https://l.leparisien.fr/LeyO",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2133040214213824518"
     }
   ]
 }
