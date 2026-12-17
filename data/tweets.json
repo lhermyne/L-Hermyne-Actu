@@ -1,14 +1,40 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-17T01:45:12.517Z",
+  "updated_at": "2026-12-17T02:15:18.725Z",
   "window_hours": 24,
-  "window_start": "2026-12-16T01:45:12.517Z",
+  "window_start": "2026-12-16T02:15:18.725Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1952,
+  "count": 1949,
   "tweets": [
+    {
+      "id": "2133381473566593391",
+      "created_at": "2026-12-17T01:59:14.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Premier rapprochement tangible, Ukraine et Russie échangent des centaines de prisonniers sous l’œil des émissaires des États-Unis\n➡️ https://l.leparisien.fr/MPpy",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2133381473566593391"
+    },
+    {
+      "id": "2133377965182660753",
+      "created_at": "2026-12-17T01:45:17.000Z",
+      "author": "L_hermyne",
+      "author_name": "L'HERMYNE ⚜️",
+      "type": "retweet",
+      "text": "",
+      "retweeted_author": "MarsaultBreum",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "zxx",
+      "url": "https://x.com/L_hermyne/status/2133377965182660753"
+    },
     {
       "id": "2133377644028727707",
       "created_at": "2026-12-17T01:44:01.000Z",
@@ -25319,71 +25345,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2133025457352081853"
-    },
-    {
-      "id": "2133021998997819533",
-      "created_at": "2026-12-16T02:10:48.000Z",
-      "author": "jylgallou",
-      "author_name": "Jean-Yves Le Gallou",
-      "type": "retweet",
-      "text": "Il ne reste plus grand-monde d'intéressant dans le milieu du souverainisme. L'autre jour, par exemple, un souverainiste français m'expliquait qu'on ne peut pas renvoyer les immigrés sans sortir de l'UE en réponse à un post où je critiquais la dernière vidéo de Farage où il se",
-      "retweeted_author": "raphpaillot",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/jylgallou/status/2133021998997819533"
-    },
-    {
-      "id": "2133021328101855585",
-      "created_at": "2026-12-16T02:08:08.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Affaire Nvidia : Jensen Huang a admis avoir eu des relations avec d’autres femmes étrangères, suscitant l’inquiétude du renseignement des États-Unis\n➡️ https://l.leparisien.fr/v2nf",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2133021328101855585"
-    },
-    {
-      "id": "2133020177193427309",
-      "created_at": "2026-12-16T02:03:34.000Z",
-      "author": "Thinker_View",
-      "author_name": "ThinkerView",
-      "type": "retweet",
-      "text": "The owners of a ranch designed to be a refuge from global conflict have purchased one of Argentina's largest estates, acquiring a combined area the size of Mallorca and stirring fierce debate over land use. https://mrf.lu/GN5M_",
-      "retweeted_author": "FT",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "en",
-      "url": "https://x.com/Thinker_View/status/2133020177193427309"
-    },
-    {
-      "id": "2133020085413658879",
-      "created_at": "2026-12-16T02:03:12.000Z",
-      "author": "Thinker_View",
-      "author_name": "ThinkerView",
-      "type": "retweet",
-      "text": ".@POTUS to German Chancellor Friedrich Merz:\n\n\"I used to have debates with Angela Merkel, one of your predecessors, and she was all into ripping everything down and going 100%. I said, 'You're going to destroy Germany' — and as you said, you lost all of your nuclear. You lost a",
-      "retweeted_author": "RapidResponse47",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "en",
-      "url": "https://x.com/Thinker_View/status/2133020085413658879"
-    },
-    {
-      "id": "2133018992218431647",
-      "created_at": "2026-12-16T01:58:51.000Z",
-      "author": "Thinker_View",
-      "author_name": "ThinkerView",
-      "type": "retweet",
-      "text": "🔴 La Belgique passe à la vitesse supérieure contre le piratage : adresses IP des visiteurs de sites pirates, historiques de navigation, pièces d’identité et relevés d’appels sont désormais réclamés aux prestataires concernés, avec interdiction d’en informer leurs clients pendant",
-      "retweeted_author": "Frenchbreaches",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Thinker_View/status/2133018992218431647"
     }
   ]
 }
