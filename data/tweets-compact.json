@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-18 04:22",
-  "period": "du 2026-12-17 04:22 au 2026-12-18 04:22",
-  "new_period": "du 2026-12-17 20:00 au 2026-12-18 04:22",
-  "context_period": "du 2026-12-17 04:22 au 2026-12-17 20:00",
+  "generated_at": "2026-12-18 04:52",
+  "period": "du 2026-12-17 04:52 au 2026-12-18 04:52",
+  "new_period": "du 2026-12-17 20:00 au 2026-12-18 04:52",
+  "context_period": "du 2026-12-17 04:52 au 2026-12-17 20:00",
   "coverage_complete": true,
-  "new_count": 347,
-  "context_count": 1519,
-  "duplicates_merged": 79,
+  "new_count": 351,
+  "context_count": 1517,
+  "duplicates_merged": 80,
   "empty_removed": 9,
   "new": [
     {
@@ -1673,7 +1673,10 @@
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-18 02:15",
-      "text": "Perquisition au siège du parti espagnol d’extrême-droite Vox, suspecté d’avoir détourné de l’argent de l’UE\n➡️ https://l.leparisien.fr/lhFr"
+      "text": "Perquisition au siège du parti espagnol d’extrême-droite Vox, suspecté d’avoir détourné de l’argent de l’UE\n➡️ https://l.leparisien.fr/lhFr",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
     },
     {
       "author_name": "Fdesouche.com est une revue de presse",
@@ -1772,19 +1775,29 @@
       "author_name": "Le Parisien",
       "published_at": "2026-12-18 04:18",
       "text": "« Elle se fichait qu’il y ait des enfants » : la suspecte des tirs sur la maison de Rihanna a demandé conseil à ChatGPT\n➡️ https://l.leparisien.fr/Os8f"
-    }
-  ],
-  "context": [
+    },
     {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-17 04:24",
-      "text": "Décidément, Jean-Luc Mélenchon a de très graves problèmes de mémoire !\n\nIl est impossible de confier les clés de la France à une personne qui devient sénile…\n[Cite @WarriorAngelFr] @alainpaulweber Et il a oublié qu'il a écrit ça aussi😅"
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-18 04:24",
+      "text": "Paris (VIIIe) – Centre pour 344 hommes face au lycée Chaptal, 94,4 % des 1 303 avis recueillis par la mairie s’y opposent (MàJ)\n https://www.fdesouche.com/2026/12/07/paris-8e-emmanuel-gregoire-souhaite-heberger-environ-350-hommes-sans-abri-majoritairement-exiles-rue-de-constantinople/"
+    },
+    {
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-12-18 04:41",
+      "text": "[Retweet de @MarioNawfal] This post represents the nail in the coffin for the Trump legacy"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-18 04:42",
+      "text": "Déchéance de nationalité des binationaux récemment naturalisés condamnés pour des actes graves et répétés – 82 % des Français favorables (MàJ)\n https://www.fdesouche.com/2026/12/16/immigration-interroge-sur-un-programme-plus-radical-que-celui-de-marine-le-pen-david-lisnard-defend-une-green-card-revocable/"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-17 04:45",
-      "text": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière\n➡️ https://l.leparisien.fr/cGVt"
-    },
+      "published_at": "2026-12-18 04:51",
+      "text": "Chaleur, attente interminable : au Panama, série de décès de personnes venues récupérer leur colis alimentaire de Noël\n➡️ https://l.leparisien.fr/7Wfx"
+    }
+  ],
+  "context": [
     {
       "author_name": "Sud Radio",
       "published_at": "2026-12-17 05:00",
