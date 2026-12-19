@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-19T01:12:49.992Z",
+  "updated_at": "2026-12-19T01:32:00.173Z",
   "window_hours": 24,
-  "window_start": "2026-12-18T01:12:49.992Z",
+  "window_start": "2026-12-18T01:32:00.173Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -13,8 +13,21 @@
       "minutes": 9
     }
   ],
-  "count": 1898,
+  "count": 1896,
   "tweets": [
+    {
+      "id": "2134096872583446983",
+      "created_at": "2026-12-19T01:21:58.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Washington préparerait une opération des forces spéciales contre l’île, selon la presse américaine\n➡️ https://l.leparisien.fr/lhF7",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2134096872583446983"
+    },
     {
       "id": "2134087464243613739",
       "created_at": "2026-12-19T00:44:35.000Z",
@@ -24649,45 +24662,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2133737937569268027"
-    },
-    {
-      "id": "2133735296151752861",
-      "created_at": "2026-12-18T01:25:12.000Z",
-      "author": "F_Desouche",
-      "author_name": "Fdesouche.com est une revue de presse",
-      "type": "tweet",
-      "text": "Bruxelles – Mâchoire fracturée pour le sacristain agressé dans une église, la police diffuse les images du suspect (MàJ)\n https://www.fdesouche.com/2026/12/01/bruxelles-belgique-un-sacristain-frappe-et-roue-de-coups-de-pied-dans-une-eglise-apres-avoir-demande-a-un-homme-de-cesser-dy-manger-video/",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/F_Desouche/status/2133735296151752861"
-    },
-    {
-      "id": "2133734350654951857",
-      "created_at": "2026-12-18T01:21:26.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "« Qui pourrait battre ce duo ? » : Donald Trump milite pour un ticket Vance - Rubio à la présidentielle 2028 des États-Unis\n➡️ https://l.leparisien.fr/quHN",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2133734350654951857"
-    },
-    {
-      "id": "2133732905776021803",
-      "created_at": "2026-12-18T01:15:42.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Perquisition au siège du parti espagnol d’extrême-droite Vox, suspecté d’avoir détourné de l’argent de l’UE\n➡️ https://l.leparisien.fr/lhFr",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2133732905776021803"
     }
   ]
 }
