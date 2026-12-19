@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-19 06:33",
-  "period": "du 2026-12-18 06:33 au 2026-12-19 06:33",
-  "new_period": "du 2026-12-18 20:00 au 2026-12-19 06:33",
-  "context_period": "du 2026-12-18 06:33 au 2026-12-18 20:00",
+  "generated_at": "2026-12-19 07:04",
+  "period": "du 2026-12-18 07:04 au 2026-12-19 07:04",
+  "new_period": "du 2026-12-18 20:00 au 2026-12-19 07:04",
+  "context_period": "du 2026-12-18 07:04 au 2026-12-18 20:00",
   "coverage_complete": false,
-  "new_count": 341,
-  "context_count": 1413,
-  "duplicates_merged": 96,
+  "new_count": 349,
+  "context_count": 1389,
+  "duplicates_merged": 94,
   "empty_removed": 7,
   "new": [
     {
@@ -1734,7 +1734,10 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-19 06:02",
-      "text": "Guerre en Ukraine : record battu, la Russie de Vladimir Poutine a encore dépensé beaucoup plus que prévu sur le plan militaire en 2026\n➡️ https://l.leparisien.fr/sVyM"
+      "text": "Guerre en Ukraine : record battu, la Russie de Vladimir Poutine a encore dépensé beaucoup plus que prévu sur le plan militaire en 2026\n➡️ https://l.leparisien.fr/sVyM",
+      "also_by": [
+        "Le Parisien"
+      ]
     },
     {
       "author_name": "Europe 1",
@@ -1760,153 +1763,49 @@
       "author_name": "CNEWS",
       "published_at": "2026-12-19 06:33",
       "text": "Des grands noms. ➡️https://mrf.lu/G2gKk"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-18 06:39",
-      "text": "Une décision de justice qui sera très observée https://mrf.lu/G2Z2c"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-18 06:42",
-      "text": "« Je n’étais qu’un gamin » : Justin Timberlake révèle avoir été victime d’abus sexuels à l’âge de 3 ans, par un pasteur aux États-Unis\n➡️ https://l.leparisien.fr/C5Ui",
-      "also_by": [
-        "Le Parisien | politique"
-      ]
     },
     {
       "author_name": "Europe 1",
-      "published_at": "2026-12-18 06:42",
-      "text": "«J'ai peur qu'il y ait beaucoup de casse» : redoutant des violences samedi, ces Français qui décalent leurs achats de Noël https://ow.ly/7UuJ106LHeB"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-18 06:43",
-      "text": "L'édito de Yoann Usaï : «Hamza \"la douane\" : de voyou à stagiaire de l'Élysée ?» dans #LaMatinale"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-18 06:43",
-      "text": "En Martinique, «Jean-Luc Mélenchon se comporte en colonisateur», relève Hubert Coudurier https://www.cnews.fr/france/2026-12-18/en-martinique-jean-luc-melenchon-se-comporte-en-colonisateur-releve-hubert"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-18 06:43",
-      "text": "Le candidat Nouvelle Energie souhaite que la France et l'Algérie s'inspirent de la réconciliation franco-allemande, sans \"chercher à désigner un coupable ni exiger de repentance\".\n\n➡️ https://l.lexpress.fr/v1u https://l.lexpress.fr/v1u"
+      "published_at": "2026-12-19 06:41",
+      "text": "Pillages du 17 octobre : deux mois après, les commencants du centre-ville de Marseille ne s'en remettent pas https://ow.ly/GfkR106LJrF"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-18 06:43",
-      "text": "🛞Rallye Dakar 2027 : \"on veut déjà finir et on espère quand même faire une bonne position\"\n\n🗣️Jérémy Tricaud, va participer à son premier rallye-raid et vivre \"un rêve d'enfant\" #PetitMatin \n\n📻 https://www.sudradio.fr/"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-18 06:45",
-      "text": "⚖️ La Duchère : les dix accusés attendent le verdict ce vendredi après une guerre de territoire meurtrière sur foond de narcobanditisme\n\nhttps://www.sudradio.fr/societe/verdict-pour-une-guerre-meurtriere-en-2022-inedite-pour-le-narcobanditisme-a-lyon"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-18 06:47",
-      "text": "Inflation : la Banque du Japon relève son taux directeur à 1,5 %, au plus haut depuis 1995 https://ow.ly/PWYF106LHeT"
-    },
-    {
-      "author_name": "JDNews",
-      "published_at": "2026-12-18 06:51",
-      "text": "Au cœur de la Costa Blanca, cette étonnante église orthodoxe russe bâtie sans clou https://ow.ly/Jzw3106LHfc",
-      "also_by": [
-        "Le JDD"
-      ]
+      "published_at": "2026-12-19 06:48",
+      "text": "💥  #19décembre : @NunezLaurent  a-t-il raison d’interdire les centres-villes aux manifestants ?\n\n🗨️ Votre avis nous intéresse dans le #GrandMatinWeekEnd avec @JFAchilli ! Réagissez en commentaires\n\n📻 https://sudradio.fr\n☎️ 0 826 300 300"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-18 06:52",
-      "text": "La chronique économique d'Éric de Riedmatten du 18/12/2026 dans #LaMatinale"
-    },
-    {
-      "author_name": "Aldo Sterone",
-      "published_at": "2026-12-18 06:53",
-      "text": "Finlande : des files d'attente devant des banques alimentaires. Beaucoup de ces gens sont des travailleurs, des étudiants ou des retraités. Le modèle européen glisse doucement vers ses anciennes racines : les besoins humains fondamentaux deviennent des privilèges.\n[Cite @AFP] Finland's breadlines grow as poor struggle to feed themselves.\n\nOn a cold December afternoon, hundreds queued outside a church in central Helsinki, where welfare cuts have increased the number of people relying on food banks\nhttps://u.afp.com/SFFN"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-18 06:54",
-      "text": "Dernière ligne droite avant l’adoption du budget 2027 https://mrf.lu/G2Z1b"
-    },
-    {
-      "author_name": "Gendarmerie nationale",
-      "published_at": "2026-12-18 06:54",
-      "text": "#BellesAffaires ❌ Dans la #Manche, les #gendarmes sont alertés pour un vol de câbles téléphoniques. Arrivés sur place, 2 individus prennent la fuite.\n➡️ 305 mètres de câbles volés saisis 🔌\n➡️ 1 individu interpellé ⚖️\n👏 Bravo à nos camarades !"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-18 06:56",
-      "text": "🎁Quelles idées cadeaux sur le thème de l'auto à Noël ?\n\n🚗 Des miniatures Renault, des casquettes, du sportswear, une enceinte en pot d'échappement... Les trouvailles de @nicoheidet à mettre sous le sapin ! #PetitMatin\n\n📻 https://www.sudradio.fr/"
+      "published_at": "2026-12-19 06:53",
+      "text": "Yaël Barrier, bijoutière dans le XVe arrondissement de Paris, sur les manifestations du 19 décembre : «C'est le plus gros samedi de l'année pour nous. Si on ouvre et qu'on est cassé, on perd tout le fruit de notre travail», dans #LaMatinaleWE"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-18 06:59",
-      "text": "« Un mammifère plutôt mignon avec de longues moustaches » : une nouvelle espèce de musaraigne découverte aux États-Unis\n➡️ https://l.leparisien.fr/yIrw"
+      "published_at": "2026-12-19 06:58",
+      "text": "Avec plus de 37,7 millions de vues sur X, comment ce post sur Jean-Luc Mélenchon est devenu viral \n➡️ https://l.leparisien.fr/tQkv"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-19 07:00",
+      "text": "🎄 Le Grand Sapin de Noël Sud Radio débarque tout le mois de décembre ! 🎁✨\nChaque jour, des surprises vous attendent… et parmi les cadeaux à gagner, il pourrait bien y avoir :\n\n💍 Un bon d’achat de 200€ pour le site Le Vent à la Française\n\n📻 Pour tenter votre chance, restez"
     },
     {
       "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-18 07:00",
-      "text": "Il y a 110 ans jour pour jour, s’achevait la bataille de Verdun : 300 jours où la France tint face au déluge\n https://www.fdesouche.com/2026/12/18/18-decembre-1916-fin-bataille-verdun-300-jours/",
-      "also_by": [
-        "Pierre Sautarel"
-      ]
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-18 07:00",
-      "text": "🎄 Le Grand Sapin de Noël Sud Radio débarque tout le mois de décembre ! 🎁✨\nChaque jour, des surprises vous attendent… et parmi les cadeaux à gagner, il pourrait bien y avoir :\n\n⌚️ Une montre Kelton Homme ou Femme de la marque Kelton\n\n📻 Pour tenter votre chance, restez à"
-    },
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-18 07:00",
-      "text": "[Retweet de @AMK_Mapping_] Situation on the Lyman direction, Donetsk/Luhansk Oblast:\n\nOver the last few weeks, Russian forces resumed their assault operations on both banks of the Zherebets River northeast of Lyman, taking advantage of poor weather conditions to reverse some of the Ukrainian progress and"
-    },
-    {
-      "author_name": "Valeurs actuelles",
-      "published_at": "2026-12-18 07:00",
-      "text": "🔴 [EXCLUSIF] \"Dès 2027, je supprimerai les aides au développement non documentées qui doivent servir d’abord les intérêts de la France et du bénéficiaire.\"\n>> RDV EN KIOSQUE !"
+      "published_at": "2026-12-19 07:00",
+      "text": "Il y a 62 ans jour pour jour, Jean Moulin entrait au Panthéon : « le visage de la France »\n https://www.fdesouche.com/2026/12/19/19-decembre-1964-jean-moulin-pantheon-malraux-resistance/"
     },
     {
       "author_name": "Le Figaro",
-      "published_at": "2026-12-18 07:01",
-      "text": "«Nos enfants vont encore nous pousser à bout avec leurs idées wokistes» : comment LFI s’invite sous le sapin de Noël\n\nPour les fêtes de fin d’année, Mathilde Panot a appelé les jeunes militants à «convaincre leurs parents et leurs grands-parents».\nhttps://www.lefigaro.fr/elections/presidentielles/nos-enfants-vont-encore-nous-pousser-a-bout-avec-leurs-idees-wokistes-comment-lfi-s-invite-sous-le-sapin-de-noel-20261217"
+      "published_at": "2026-12-19 07:00",
+      "text": "«Le souhait» de Vladimir Poutine est que Marine Le Pen soit élue, estime Gabriel Attal, en déplacement en Ukraine → https://l.lefigaro.fr/DDc6"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-18 07:01",
-      "text": "Prudence ce samedi ! https://mrf.lu/G2ZkZ"
-    },
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-18 07:01",
-      "text": "[Retweet de @FernKartheiser] NON, DÉPUTÉE HAYER, LE DIALOGUE N’EST PAS UN DÉLIT\n\nValérie Hayer demande l’ouverture d’une enquête contre les députés européens qui se sont récemment rendus à Moscou pour dialoguer avec des responsables russes.\n\nAyant moi-même participé à ces rencontres, je lui adresse"
-    },
-    {
-      "author_name": "Comité Trump France",
-      "published_at": "2026-12-18 07:01",
-      "text": "Si Elon n’avait pas racheté Twitter, on serait foutus.\n[Cite @brivael] Si Elon n’avait pas racheté Twitter, on serait foutus."
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-18 07:01",
-      "text": "Caroline Castets, épargne des Français : «En 2025, le montant des fraudes dites par manipulation représentait 516 millions d’euros», dans #LaMatinaleWE\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-18 07:02",
-      "text": "L'édito de Yoann Usaï : «TV payante : une taxe qui fait grincer des dents» dans #LaMatinale"
-    },
-    {
-      "author_name": "Aldo Sterone",
-      "published_at": "2026-12-18 07:03",
-      "text": "Voici comment le Royaume-Uni terrorisait la population au sujet de la licence pour regarder la télévision. Cette \"pub\" passait à des heures de grande écoute. \n\nTu nous fais ça en Afrique, tu as une révolution dans les 4 heures."
-    },
+      "published_at": "2026-12-19 07:02",
+      "text": "Une maison de 420m2 pour 2,3 millions d'euros. ➡️ https://mrf.lu/G2bkS"
+    }
+  ],
+  "context": [
     {
       "author_name": "Europe 1",
       "published_at": "2026-12-18 07:07",
@@ -1936,6 +1835,11 @@
       "author_name": "Aldo Sterone",
       "published_at": "2026-12-18 07:12",
       "text": "L'UE condamne Tiktok parce que l'application serait \"addictive\". Donc si je fais une application qui encourage les utilisateurs à rester dessus le plus longtemps possible, c'est illégal ! On peut faire pareil pour les sites web, les films... etc. \n\nSi on regarde une série avec du"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-18 07:15",
+      "text": "« Je n’étais qu’un gamin » : Justin Timberlake révèle avoir été victime d’abus sexuels à l’âge de 3 ans, par un pasteur aux États-Unis\n➡️ https://l.leparisien.fr/5vvS"
     },
     {
       "author_name": "CNEWS",
@@ -2491,6 +2395,11 @@
       "also_by": [
         "Jean-Yves Le Gallou"
       ]
+    },
+    {
+      "author_name": "Le JDD",
+      "published_at": "2026-12-18 08:31",
+      "text": "Au cœur de la Costa Blanca, cette étonnante église orthodoxe russe bâtie sans clou https://ow.ly/Jzw3106LHfc"
     },
     {
       "author_name": "Les Patriotes",
@@ -3549,6 +3458,11 @@
       "author_name": "CNEWS",
       "published_at": "2026-12-18 10:26",
       "text": "Joachim Le Floch-Imad, sur la mobilisation du 19 décembre : «La classe dirigeante, par son impuissance, se fait le marchepied de cette violence», dans #HDPros\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Pierre Sautarel",
+      "published_at": "2026-12-18 10:26",
+      "text": "[Retweet de @F_Desouche] Il y a 110 ans jour pour jour, s’achevait la bataille de Verdun : 300 jours où la France tint face au déluge\n https://www.fdesouche.com/2026/12/18/18-decembre-1916-fin-bataille-verdun-300-jours/"
     },
     {
       "author_name": "Pierre Sautarel",
