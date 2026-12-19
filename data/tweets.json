@@ -1,14 +1,40 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-19T23:41:39.367Z",
+  "updated_at": "2026-12-19T23:59:23.012Z",
   "window_hours": 24,
-  "window_start": "2026-12-18T23:41:39.367Z",
+  "window_start": "2026-12-18T23:59:23.012Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1279,
+  "count": 1277,
   "tweets": [
+    {
+      "id": "2134435589932155298",
+      "created_at": "2026-12-19T23:47:55.000Z",
+      "author": "ZemmourEric",
+      "author_name": "Eric Zemmour",
+      "type": "retweet",
+      "text": "Quel bonheur de recevoir Michel Sardou à ma dédicace à Saint-Tropez ! ❤️🇫🇷",
+      "retweeted_author": "knafo_sarah",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/ZemmourEric/status/2134435589932155298"
+    },
+    {
+      "id": "2134434368596623454",
+      "created_at": "2026-12-19T23:43:04.000Z",
+      "author": "leJDD",
+      "author_name": "Le JDD",
+      "type": "tweet",
+      "text": "Traditions menacées : Noël résiste à tout https://ow.ly/Sswe106LKwQ",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leJDD/status/2134434368596623454"
+    },
     {
       "id": "2134433780144189534",
       "created_at": "2026-12-19T23:40:43.000Z",
@@ -16583,58 +16609,6 @@
       "quoted_text": null,
       "lang": "en",
       "url": "https://x.com/Thinker_View/status/2134079355567608167"
-    },
-    {
-      "id": "2134074770480054353",
-      "created_at": "2026-12-18T23:54:09.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "🔵INFO LE PARISIEN | Soupçonné d’être un black bloc, un policier échappe à son procès grâce à un vice de forme\n➡️ https://l.leparisien.fr/wZe8",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2134074770480054353"
-    },
-    {
-      "id": "2134074598601679053",
-      "created_at": "2026-12-18T23:53:28.000Z",
-      "author": "dannyconversano",
-      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
-      "type": "tweet",
-      "text": "J'ai fait un live à l'inspiration hier, en fin de journée. Gros sur la patate. Ce cirque doit prendre fin : https://www.youtube.com/watch?v=a6YRhJNPGZc",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/dannyconversano/status/2134074598601679053"
-    },
-    {
-      "id": "2134074004478853525",
-      "created_at": "2026-12-18T23:51:06.000Z",
-      "author": "L_hermyne",
-      "author_name": "L'HERMYNE ⚜️",
-      "type": "retweet",
-      "text": "Je suis de droite, libéral, identitaire, et je n’aurai aucune honte à voter Mélenchon au premier tour si ça permet de bloquer David Lisnard.\n\nJe préfère 1000x un duel Mélenchon - Le Pen qui oppose la vision de deux France et qui permettra enfin aux Français de choisir une",
-      "retweeted_author": "AureaLibe",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/L_hermyne/status/2134074004478853525"
-    },
-    {
-      "id": "2134072071449895030",
-      "created_at": "2026-12-18T23:43:25.000Z",
-      "author": "RNational_off",
-      "author_name": "Rassemblement National",
-      "type": "retweet",
-      "text": "Nous sommes le parti de la joie de vivre, de la fête, du partage, et du bonheur d’être ensemble.\n\nNous sommes le Rassemblement national ! 🇫🇷",
-      "retweeted_author": "MLP_officiel",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/RNational_off/status/2134072071449895030"
     }
   ]
 }
