@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-19T03:02:23.110Z",
+  "updated_at": "2026-12-19T03:32:29.375Z",
   "window_hours": 24,
-  "window_start": "2026-12-18T03:02:23.110Z",
+  "window_start": "2026-12-18T03:32:29.375Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -13,8 +13,34 @@
       "minutes": 9
     }
   ],
-  "count": 1881,
+  "count": 1880,
   "tweets": [
+    {
+      "id": "2134128537301139568",
+      "created_at": "2026-12-19T03:27:48.000Z",
+      "author": "alainpaulweber",
+      "author_name": "Alain Weber",
+      "type": "retweet",
+      "text": "Il y a dans l’affaire « #HamzaLaDouane », une incontestable atteinte à la dignité qui devrait être celle de la fonction qu’occupe @EmmanuelMacron. Cela a été amplement souligné par beaucoup.\n\nMais il y a plus, et bien pire : cette anecdote est aussi et surtout une gifle a tous",
+      "retweeted_author": "ClaudeMoniquet",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/alainpaulweber/status/2134128537301139568"
+    },
+    {
+      "id": "2134123496737497521",
+      "created_at": "2026-12-19T03:07:46.000Z",
+      "author": "LeSommierRgis",
+      "author_name": "Régis Le Sommier",
+      "type": "retweet",
+      "text": "🇷🇺🇺🇦 Looks like the Russian command is finally taking a new approach to fighting this war. \n\nOver the past 3 days, in and around the city of Slavyansk Russia has damaged and destroyed 4 different Ukrainian bridges, using the new Geran-5K cruise missile and UMPK glide bombs.",
+      "retweeted_author": "SU_57R",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "en",
+      "url": "https://x.com/LeSommierRgis/status/2134123496737497521"
+    },
     {
       "id": "2134121677604679801",
       "created_at": "2026-12-19T03:00:32.000Z",
@@ -24428,45 +24454,6 @@
       "quoted_text": null,
       "lang": "en",
       "url": "https://x.com/LeSommierRgis/status/2133769592959062236"
-    },
-    {
-      "id": "2133765229762715769",
-      "created_at": "2026-12-18T03:24:08.000Z",
-      "author": "F_Desouche",
-      "author_name": "Fdesouche.com est une revue de presse",
-      "type": "tweet",
-      "text": "Paris (VIIIe) – Centre pour 344 hommes face au lycée Chaptal, 94,4 % des 1 303 avis recueillis par la mairie s’y opposent (MàJ)\n https://www.fdesouche.com/2026/12/07/paris-8e-emmanuel-gregoire-souhaite-heberger-environ-350-hommes-sans-abri-majoritairement-exiles-rue-de-constantinople/",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/F_Desouche/status/2133765229762715769"
-    },
-    {
-      "id": "2133763887996752211",
-      "created_at": "2026-12-18T03:18:48.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "« Elle se fichait qu’il y ait des enfants » : la suspecte des tirs sur la maison de Rihanna a demandé conseil à ChatGPT\n➡️ https://l.leparisien.fr/Os8f",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2133763887996752211"
-    },
-    {
-      "id": "2133760321328214235",
-      "created_at": "2026-12-18T03:04:38.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "⚫ Un choc pour tous les passionnés : championne d’Europe de bodybuilding, la Française Amélie Trisson est morte à l’âge de 30 ans ➡️ https://l.leparisien.fr/EJDu",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2133760321328214235"
     }
   ]
 }
