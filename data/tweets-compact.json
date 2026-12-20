@@ -1,15 +1,15 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-20 17:18",
-  "period": "du 2026-12-19 17:18 au 2026-12-20 17:18",
-  "new_period": "du 2026-12-20 08:00 au 2026-12-20 17:18",
-  "context_period": "du 2026-12-19 17:18 au 2026-12-20 08:00",
+  "generated_at": "2026-12-20 17:49",
+  "period": "du 2026-12-19 17:49 au 2026-12-20 17:49",
+  "new_period": "du 2026-12-20 08:00 au 2026-12-20 17:49",
+  "context_period": "du 2026-12-19 17:49 au 2026-12-20 08:00",
   "coverage_complete": true,
-  "new_count": 696,
-  "context_count": 451,
-  "duplicates_merged": 39,
-  "empty_removed": 3,
+  "new_count": 737,
+  "context_count": 409,
+  "duplicates_merged": 42,
+  "empty_removed": 6,
   "new": [
     {
       "author_name": "CNEWS",
@@ -3506,7 +3506,10 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-20 17:10",
-      "text": "« On est allé un peu loin » dans la « mode » des agences d’État, reconnaît Clément Beaune https://l.leparisien.fr/pMnb"
+      "text": "« On est allé un peu loin » dans la « mode » des agences d’État, reconnaît Clément Beaune https://l.leparisien.fr/pMnb",
+      "also_by": [
+        "Le Parisien"
+      ]
     },
     {
       "author_name": "Le Parisien",
@@ -3547,232 +3550,214 @@
       "author_name": "L'Express",
       "published_at": "2026-12-20 17:18",
       "text": "Le volet économique du programme du candidat libéral va dans le bon sens, estime le directeur général pour l’Europe d’Eurasia Group. Il émet toutefois des réserves quant à sa faisabilité politique....\n\n➡️ https://l.lexpress.fr/RrY"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-19 17:19",
-      "text": "Kevin Bossuet exprime sa colère à propos de la répétition des mobilisations : «L’extrême-gauche coûte beaucoup aux Français.» #PunchlineWE\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Étienne Chouard",
-      "published_at": "2026-12-19 17:20",
-      "text": "Important.\n[Cite @brivael] Cette semaine, une petite startup a passé plus d'un million d'articles scientifiques au scanner, avec du code et de l'IA.\n\nRésultat : une liste de 500 papiers qui présentent comme des « données » ce qui ressemble trait pour trait à des suites de nombres aléatoires.\n\nDans la"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-19 17:20",
-      "text": "Hubert Gimenez, délégué syndical Unité 75 Paris, dans #PunchlineWE : «Dans nos rangs c'est insupportable. Cette fatigue n'est plus acceptable... »\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Nicolas Dupont-Aignan",
-      "published_at": "2026-12-19 17:21",
-      "text": "[Retweet de @VictorSinclair3] *** PÉTITION ***\n\nPour que Hamza la douane soit nommé chef d’état major des armées. \n\nArguments pour :\n\n- il sait se servir d’une arme (contrairement à Macron).\n\n- il fera un très beau duo avec Jean-Noel Barrot aux affaires étrangères lors des rencontres internationales.\n\n- il"
-    },
-    {
-      "author_name": "Frontières",
-      "published_at": "2026-12-19 17:23",
-      "text": "🚨 ALERTE - Des BLACK BLOCS s’en prennent à une BANQUE BNP à Toulouse."
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-19 17:23",
-      "text": "Emmanuel Macron a exprimé sa solidarité avec Bucarest. ➡️ https://mrf.lu/G27Pd"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-19 17:23",
-      "text": "[Retweet de @CNEWS_Sport] Une vie a probablement été sauvée. ➡️ https://mrf.lu/G27-d"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-19 17:24",
-      "text": "Arno Klarsfeld donne son avis sur les mobilisations qui animent les weekends en France depuis mi-octobre : «Tout part d’un manque d’anticipation du 17 octobre.» #PunchlineWE\n\nToute l'info est à retrouver sur https://cnews.fr"
     },
     {
       "author_name": "Le Point",
-      "published_at": "2026-12-19 17:25",
-      "text": "Ce n’est pas tant la colère des détracteurs que le profil des défenseurs du film qui a attiré notre attention. \n\n➡️ https://l.lepoint.fr/0fp"
+      "published_at": "2026-12-20 17:19",
+      "text": "Les personnalités pressenties par Volodymyr Zelensky pour représenter l’Ukraine aux États-Unis déclinent les unes après les autres. \n\nAlors, qui acceptera ce cadeau empoisonné ?\n\n➡️ https://l.lepoint.fr/FtM"
+    },
+    {
+      "author_name": "Damien Rieu",
+      "published_at": "2026-12-20 17:20",
+      "text": "[Retweet de @Polymarket] JUST IN: At least 24 AI safety & ethics specialists have left OpenAI, Anthropic, & Google since June, amid growing alarm over a potential “AI Chernobyl.” — Axios"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-20 17:23",
+      "text": "Alors que l'Ukraine est attaquée par la Russie, Mémona Hintermann s'inquiète que le pays « dispose de moyens militaires colossaux et que ça soit un vrai poids lourd militaire de ce continent» dans #LHeureInter\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Damien Rieu",
+      "published_at": "2026-12-20 17:24",
+      "text": "Un « Tchernobyl » de l’IA est paradoxalement la meilleure chose qui puisse nous arriver. \nC’est le seul moyen que tout le monde prenne conscience du danger. \nTant que c’est théorique…\n[Cite @Polymarket] JUST IN: At least 24 AI safety & ethics specialists have left OpenAI, Anthropic, & Google since June, amid growing alarm over a potential “AI Chernobyl.” — Axios"
     },
     {
       "author_name": "Causeur.fr",
-      "published_at": "2026-12-19 17:25",
-      "text": "Du Liban à l’Irak, les alliés de l’Iran sur la défensive @causeur https://www.causeur.fr/du-liban-a-l-irak-les-allies-de-l-iran-sur-la-defensive-339358"
-    },
-    {
-      "author_name": "Occidentis",
-      "published_at": "2026-12-19 17:25",
-      "text": "🚨⚡️ Des individus tirent au mortier sur les motards de la BRAV-M à Marseille."
-    },
-    {
-      "author_name": "Frontières",
-      "published_at": "2026-12-19 17:29",
-      "text": "🚨 ALERTE - À Marseille, le maire Benoit Payan annonce que des TENTATIVES DE PILLAGES ont eu lieu. Des POLICIERS ont également été pris pour CIBLE par des manifestants."
-    },
-    {
-      "author_name": "Marine Le Pen",
-      "published_at": "2026-12-19 17:29",
-      "text": "Noël est un moment de partage, de famille et de traditions que nous aimons profondément.\n\nLe marché de Noël fait partie de ces traditions que nous voulons préserver. Celui d'Eguisheim, est particulièrement magnifique.\n\nMerci à nos artisans, à nos commerçants qui les font vivre",
-      "also_by": [
-        "Rassemblement National"
-      ]
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-19 17:29",
-      "text": "Prudence sur les routes. ➡️ https://mrf.lu/G27Wh"
-    },
-    {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-19 17:29",
-      "text": "[Retweet de @MPE45729067] “La remigración es el único sistema del mundo que permite a cada uno volver a su país.”"
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-19 17:30",
-      "text": "Accueillie par des applaudissements, une barricade constituée de vélos en libre service a été incendiée au pied de l’arche de Strasbourg-Saint-Denis, à Paris. Les commerçants du quartier ont baissé leurs rideaux."
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-19 17:30",
-      "text": "«Sans le soutien de tous ceux qui nous aident, l’Ukraine ne peut survivre», affirme par ailleurs le maire de Kiev dans un entretien au «Figaro». →https://l.lefigaro.fr/5OKH"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-19 17:30",
-      "text": "Alexandre Bernard, membre du comité de direction chez UMIH Paris-IDF (Paris), s'inquiète de l'image donnée par les mobilisations sociales : «Les manifestations, même statiques, auraient dû être interdites.» #PunchlineWE\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-19 17:30",
-      "text": "Le candidat LR, en berne dans les sondages, pourrait être contraint de se rallier au Cannois. Malgré ses interrogations sur cette candidature.\n\n➡️ https://l.lexpress.fr/EwW par @chaulet_paul https://l.lexpress.fr/EwW"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-19 17:31",
-      "text": "Tibère (22 apr. J.-C.) : « Chaque jour de la vie du peuple romain flotte à la merci des vagues et des tempêtes. »\n https://www.fdesouche.com/2026/12/19/phrase-du-jour-tibere-tacite-rome-dependance-alimentaire-20261219/"
-    },
-    {
-      "author_name": "Ministère de l'Intérieur",
-      "published_at": "2026-12-19 17:31",
-      "text": "🔴 #19Décembre | Des rassemblements sauvages sont en cours dans plusieurs villes comme à Bordeaux, Toulouse et Paris.\n\n➡️ Partout en France, des mesures d’interdiction ont été prises par les préfets pour protéger les centres-villes, et en particulier les commerçants à une semaine"
-    },
-    {
-      "author_name": "Rassemblement National",
-      "published_at": "2026-12-19 17:32",
-      "text": "Avant le banquet de Colmar, @MLP_officiel était à Eguisheim aux côtés des commerçants, des artisans et des nombreux visiteurs qui font vivre le marché de Noël.\n\nVive nos traditions et nos terroirs.\nJoyeux Noël à tous !🎄\n[Cite @MLP_officiel] Noël est un moment de partage, de famille et de traditions que nous aimons profondément.\n\nLe marché de Noël fait partie de ces traditions que nous voulons préserver. Celui d'Eguisheim, est particulièrement magnifique.\n\nMerci à nos artisans, à nos commerçants qui les font vivre"
-    },
-    {
-      "author_name": "Identité Libertés",
-      "published_at": "2026-12-19 17:34",
-      "text": "« Marion Maréchal ne fait que relayer des faits. »\n\nSur CNEWS, @deval_eliot et les chroniqueurs reviennent sur la riposte de @MarionMarechal après la plainte de @ArnaultRaphael dans l’affaire Quentin Deranque."
-    },
-    {
-      "author_name": "Frontières",
-      "published_at": "2026-12-19 17:34",
-      "text": "🚨 FLASH- À Lyon, des manifestants se sont saisis d’une nacelle élévatrice.(@OccidentisMedia)"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-19 17:35",
-      "text": "Une femme de 39 ans. ➡️ https://mrf.lu/G2-2f"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-19 17:37",
-      "text": "🎬 Auteur des chefs-d’œuvre « Le Géant de fer », « Les Indestructibles » et « Ratatouille », Brad Bird revient ce 18 décembre avec un nouveau film sur Netflix : le somptueux « Ray Gunn ». \n\n➡️ https://l.lepoint.fr/19C"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-19 17:37",
-      "text": "Dix-sept lésions sur un corps, deux lectures radicalement opposées\n\nAprès la publication du rapport d’autopsie de Mauricio Kiankalu, mort en garde à vue à Saint-Ouen, le parquet de Bobigny rejette les accusations de «lynchage raciste» de l’avocat de la famille\n➡️"
+      "published_at": "2026-12-20 17:25",
+      "text": "Pourquoi Alexandre Lacroix quitte l’UDR pour David Lisnard @causeur \n\nhttps://www.causeur.fr/alexandre-lacroix-quitte-udr-soutenir-david-lisnard-339511"
     },
     {
       "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-19 17:41",
-      "text": "Budget 2027 : « De nouveaux crédits pourraient être gelés », prévient David Amiel, ministre des Comptes publics https://l.leparisien.fr/bOCE"
+      "published_at": "2026-12-20 17:26",
+      "text": "Présidentielle 2027 : Mélenchon, les vertiges d’une dernière campagne\n➡️ https://l.leparisien.fr/2lTo"
     },
     {
-      "author_name": "Comité Trump France",
-      "published_at": "2026-12-19 17:43",
-      "text": "[Retweet de @ouvalargentfr] En 1980, un Français était 2,5 fois plus riche qu'un Singapourien.\n\nEn 2026, c'est l'inverse : Singapour est 2 fois plus riche que la France.\n\nPIB par habitant :\n🇫🇷 12 624 $ → 51 448 $\n🇸🇬 5 005 $ → 109 117 $\n\nBascule définitive : 2010.\n\nSource : FMI (2026 : prévision)"
-    },
-    {
-      "author_name": "Valeurs actuelles",
-      "published_at": "2026-12-19 17:44",
-      "text": "🗞️ Promises à la casse en début d’année par l’intelligence artificielle, les entreprises de services du numérique rebondissent.\nhttps://l.valeursactuelles.com/iun"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-19 17:45",
-      "text": "Les démocrates prendront le contrôle des commissions du Congrès à compter du 3 janvier. Le futur président de la commission des Affaires étrangères du Sénat, Chris Coons, entend enquêter...\n\n➡️ https://l.lexpress.fr/38o"
-    },
-    {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-19 17:45",
-      "text": "🔴 RAPPEL"
-    },
-    {
-      "author_name": "Agence France-Presse",
-      "published_at": "2026-12-19 17:45",
-      "text": "🍿 L'avant-première officielle en Chine de la superproduction américaine \"Dune : Troisième partie\" a été annulée, a annoncé samedi le compte officiel du film, après une controverse autour d'un costume inspiré du dalaï-lama, selon la presse spécialisée.\n\n➡️ https://u.afp.com/StZK"
-    },
-    {
-      "author_name": "Collectif Eros",
-      "published_at": "2026-12-19 17:45",
-      "text": "[Retweet de @christine_kelly] Toutes mes condoléances à sa famille. \nQuelle tristesse."
-    },
-    {
-      "author_name": "Frontières",
-      "published_at": "2026-12-19 17:46",
-      "text": "🚨 FLASH - À Marseille, la BRAV-M procède à des INTERPELLATIONS."
-    },
-    {
-      "author_name": "Occidentis",
-      "published_at": "2026-12-19 17:46",
-      "text": "🚨⚡️ À Grenoble, des manifestants viennent de mettre au feu une remorque."
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-19 17:46",
-      "text": "[Retweet de @LIreLand1984] Florian Philippot, candidat à l'élection présidentielle et Président du mouvement Les Patriotes, donne les grandes lignes de son programme concernant l'immigration. \nLa vidéo complète se trouve sur la chaîne Youtube Les Patriotes ⤵️ https://youtu.be/wYf79qfD0w4?si=dlg3l9LBRUgcC_XQ\n#Presidentielle2027"
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-19 17:46",
-      "text": "FEU LA DÉMOCRATIE EUROPÉENNE !\n\nEn Roumanie, la Cour constitutionnelle a annulé l’élection présidentielle de 2024.\n\nEn Allemagne, le Bundesrat vient de demander que soient étudiées les possibilités d’interdire l’AfD.\n\nEn Espagne, la police est intervenue jeudi au siège de VOX, à\n[Cite @clarincom] ALLANAN LAS OFICINAS DE VOX POR SOSPECHAS DE CORRUPCIÓN\n\nAgentes de la Fiscalía Europea allanaron este jueves la sede de Vox en Madrid en el marco de una investigación por presunto fraude contra el presupuesto de la Unión Europea, malversación de fondos públicos y falsedad"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-19 17:46",
-      "text": "[Retweet de @vetopatriote] Savez vous qu’aujourd’hui plus de 60% des lois votées à l’Assemblée Nationale sont simplement une transposition de directives ou de règlements européens !"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-19 17:46",
-      "text": "[Retweet de @vetopatriote] 💣💥Le Docteur MESNIER déclare dans C dans l’air (France TV) : \n-« Il y a 30 % de maladies de Charcot en plus depuis 2021. Vous pouvez tous imaginer pourquoi. Je fais allusion aux vaccins ARNm Covid. »\nMerci à lui !\n[Direct Florian PHILIPPOT 18/12/26 : https://youtu.be/1bZ2FBsX5TU]"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-19 17:46",
-      "text": "[Retweet de @LesPatriotes_06] Venez nombreux, ça parle de vraie politique ⤵️ \nhttps://www.youtube.com/live/1bZ2FBsX5TU?si=y34JZ9tBGUXme5dp"
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-19 17:46",
-      "text": "Selon un bilan provisoire communiqué à 17 heures par le ministère de l’Intérieur, 370 personnes ont été interpellées en France. 44 d’entre elles l’ont été à Paris. →https://l.lefigaro.fr/mKsg"
+      "author_name": "Europe 1",
+      "published_at": "2026-12-20 17:28",
+      "text": "«Avengers : Doomsday» : la superproduction Marvel signe le meilleur démarrage de l'histoire du box-office américain https://ow.ly/zoms106LLgS"
     },
     {
       "author_name": "Le Point",
-      "published_at": "2026-12-19 17:47",
-      "text": "Il y a un an, on lui prêtait tous les talents de négociateur. Après sept 49.3 et quatorze motions de censure, le Premier ministre semble avoir perdu de sa superbe. \n\nJusque dans son propre camp.\n➡️ https://l.lepoint.fr/9B3"
+      "published_at": "2026-12-20 17:28",
+      "text": "[Retweet de @NicolasBastuck] Julie Couturier, avocate de l’État de droit : « Défendre n’est pas excuser, mais expliquer » https://www.lepoint.fr/societe/julie-couturier-avocate-de-letat-de-droit-defendre-nest-pas-excuser-mais-expliquer-CP7EHDMO2NF5JJHWKM5MMEYJEU/ #Société via @LePoint @NicolasBastuck"
     },
     {
-      "author_name": "Le Figaro Culture",
-      "published_at": "2026-12-19 17:47",
-      "text": "Éric Neuhoff, de l’Académie française : «Geneviève Dormann, la pirate du 7e arrondissement de Paris» https://l.lefigaro.fr/vBzr"
+      "author_name": "Tanguy David",
+      "published_at": "2026-12-20 17:30",
+      "text": "En niant l’existence d’une clientèle recherchant des produits halal sur les marchés de Noël, l’extrême gauche occulte délibérément les réalités commerciales, les adaptations qu’elles entraînent et l’héritage chrétien de ces événements, au seul profit d’un récit idéologique."
     },
+    {
+      "author_name": "Agence France-Presse",
+      "published_at": "2026-12-20 17:30",
+      "text": "🤖💼 Secrétaire, assistant juridique, traducteur ou développeur web, mais aussi caissier ou agent logistique : à travers le monde, le développement de l'IA bouleverse en profondeur certaines professions, même si peu d'emplois semblent exposés à une automatisation totale ⤵️"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-20 17:30",
+      "text": "🔵 INFO LE PARISIEN | Hugues Moutouh, le préfet soupçonné de fuites vers le RN, s’apprête à sortir «Démocratie radicale», un livre très politique\n\nUn ouvrage publié chez l’éditeur Fayard, passé sous le contrôle de Vincent Bolloré en 2023\n➡️ https://l.leparisien.fr/SShU"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-20 17:30",
+      "text": "Des tireurs circulant en trottinette ont fait deux victimes, âgées de 20 et 24 ans, dans le quartier de Lille-Sud, ce samedi soir. Une enquête criminelle a été ouverte. →https://l.lefigaro.fr/tIeJ"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-20 17:31",
+      "text": "💬 Trois décisions, zéro regret. \n\nLa psychologue clinicienne spécialiste de l’enfance et de l’adolescence Caroline Goldman se raconte dans « Vertiges », le podcast du « Point » sur les décisions qui changent une vie.\n\nPar @CPetreault\n➡️ https://l.lepoint.fr/vu5"
+    },
+    {
+      "author_name": "Le JDD",
+      "published_at": "2026-12-20 17:32",
+      "text": "Pascal Praud : «Le mal de notre époque n’est pas tant la laideur que l’indifférence à la laideur» https://ow.ly/Zy3M106LLh7"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-20 17:32",
+      "text": "Manifestations du 19 décembre : le chiffre d’affaires des commerçants en baisse de 40 % par rapport à l’année dernière\n➡️ https://l.leparisien.fr/GgaY"
+    },
+    {
+      "author_name": "Une Bonne Droite 👊🏻",
+      "published_at": "2026-12-20 17:33",
+      "text": "Pourquoi il est déguisé en curé ?\n[Cite @MPigasse] Nous n’avons aucune leçon à recevoir de @knafo_sarah et ses amis.\nL’obscénité, ce sont les multiples condamnations définitives de @ZemmourEric \n@laRadioNova"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-20 17:34",
+      "text": "L'Allemagne n'oublie pas. ➡️ https://mrf.lu/GG5b7"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-20 17:36",
+      "text": "Eurostar victime d’une cyberattaque, une enquête interne ouverte\n➡️ https://l.leparisien.fr/Os8g"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-20 17:37",
+      "text": "[TRIBUNE ] L’Union européenne, une absente dans la campagne présidentielle ? | Par  @st_buffetaut\nIl faut un gouvernement très fort et déterminé pour engager le bras de fer avec l’Union européenne. \n \nhttps://www.bvoltaire.fr/tribune-lunion-europeenne-une-absente-dans-la-campagne-presidentielle/"
+    },
+    {
+      "author_name": "Thaïs d’Escufon",
+      "published_at": "2026-12-20 17:37",
+      "text": "[Retweet de @Millenniyule] Watch at @millennialwoes.\nGuests: @ThaisEscufon @JamesHarvey2503 @BasicLogicIQ @aimeeterese @RoyalEndeavour"
+    },
+    {
+      "author_name": "Nicolas Dupont-Aignan",
+      "published_at": "2026-12-20 17:37",
+      "text": "\"Présidentielle 2027 : parlons enfin des vrais sujets !\"\n\n📺 Retrouvez mon passage au micro de BFM TV 👇\nhttps://youtu.be/MZd3cBqW1VM"
+    },
+    {
+      "author_name": "L’Infiltré",
+      "published_at": "2026-12-20 17:38",
+      "text": "🔴 INFO L’INFILTRÉ - « Fadwa Sadak, numéro 2 de Louis Boyard lors des élections municipales à Villeneuve-Saint-Georges en 2025 et aujourd’hui élue LFI, republie sur son compte TikTok des contenus incitant à \"bz le Panthéon\" et brûler le drapeau Français » @Lauriane_Bd \n\nDans"
+    },
+    {
+      "author_name": "Ligne Droite • La matinale de RC",
+      "published_at": "2026-12-20 17:38",
+      "text": "🚨 PROGRAMME DU LUNDI 21 DÉCEMBRE 🚨\n\nPour nous écouter en direct :\n👉 https://ecouter.rc.fr\n\nPour nous regarder en direct :\n👉 https://youtube.com/live/d-dBGJzfr48\n\n7h12 – Présidentielle 2027 : une campagne sous menace terroriste. Avec @Xavier_Raufer, criminologue, et @WatrigantArthur,"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-20 17:38",
+      "text": "[Retweet de @Chr63391Chris] https://les-patriotes.fr/dordogne"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-20 17:38",
+      "text": "[Retweet de @Chr63391Chris] L'Appel du Champ-de-Mars https://youtu.be/iUP-hGj8tck?is=bcpzZl4DV8xfRJI6 via @YouTube"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-20 17:38",
+      "text": "[Retweet de @Chr63391Chris] https://les-patriotes.fr/soutien2027"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-20 17:39",
+      "text": "[Retweet de @Chr63391Chris] Patrimoine des Macron : la vérité éclate ! (il y a un gros problème…) https://youtu.be/5vcXDOpG1uo?is=orjRMhGlqEOM3txw via @YouTube"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-20 17:39",
+      "text": "[Retweet de @patriotes_93] Très bien dit, monsieur @bernstephane et sachez que les patriotes de @f_philippot soutiennent largement ces idées.\n\nPour s’en sortir et ne plus subir, il faut l’indépendance grâce au #Frexit et un président souverainiste qui aime la France 🇫🇷, sa culture, sa beauté et son peuple."
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-20 17:39",
+      "text": "[Retweet de @LesPatriotes_77] 🇫🇷 BLACK BLOCS : QUI PROFITE DE LA CASSE ?\nQuand les images de violence prennent toute la place, que deviennent les revendications des manifestants ?\n @reslp77 https://www.instagram.com/reel/DhJGrsMJfTD/?utm_source=ig_web_button_share_sheet&dmpr=MzJiMzQ5ZWQ2Mw=="
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-20 17:39",
+      "text": "[Retweet de @FrancoisDESCAM7] Et c’est çà qu’on finance depuis 5 ans ! 😠"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-20 17:39",
+      "text": "[Retweet de @MailletLucien] Budget 2027 : le taux normal de CSG passe de 6,2 % à 9,2 % sur les allocations chômage et les indemnités journalières de maladie concernées. Il durcit la fiscalité des indemnités de rupture conventionnelle  avec effet rétroactif sur 2026.\nMalade ou chômeur #Macron pense à vous !"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-20 17:39",
+      "text": "[Retweet de @LesPatriotes64] ✨🇫🇷✨🎅"
+    },
+    {
+      "author_name": "Frontières",
+      "published_at": "2026-12-20 17:40",
+      "text": "La dette publique française atteint 119,6 % du PIB à la fin du troisième trimestre, un niveau inédit\n\nhttps://www.frontieresmedia.fr/economie/dette-publique-la-france-atteint-1196-du-pib-a-la-fin-du-troisieme-trimestre-2026---21539"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-20 17:40",
+      "text": "[Retweet de @LesPatriotes64] Nous avons le PATRIMOINE de MACRON et RIEN NE VA !\n\nIl y a plusieurs problèmes : problèmes sur l'origine et problèmes sur l'avenir. Toutes les révélations dans cette vidéo ! ⤵️\n\n« Millions cachés des Macron » : la vérité éclate ! https://youtu.be/5vcXDOpG1uo?si=s0qANq-kewsSqBVs via @YouTube"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-20 17:41",
+      "text": "Dimanche 20 décembre, à Vincennes : Nikita des Charmes s’envole dans le Prix de Vincennes\n➡️ https://l.leparisien.fr/fqgi"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-20 17:45",
+      "text": "Geneviève Bujold : retour sur la carrière internationale d’une actrice pas comme les autres https://l.lepoint.fr/irg"
+    },
+    {
+      "author_name": "Jon De Lorraine",
+      "published_at": "2026-12-20 17:45",
+      "text": "Un Jour. \nUn Sketch."
+    },
+    {
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-12-20 17:45",
+      "text": "🔴 RAPPEL 🥳"
+    },
+    {
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-12-20 17:45",
+      "text": "🔴 RAPPEL 🥳"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-20 17:46",
+      "text": "Hugues Moutouh, le préfet soupçonné de fuites vers le RN, s’apprête à sortir « Démocratie radicale », un livre très politique https://l.leparisien.fr/GgaC"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-20 17:47",
+      "text": "Marine Le Pen face à Marc Levy sur LCP – « Il faut aussi que la justice ne se politise pas »"
+    }
+  ],
+  "context": [
     {
       "author_name": "CNEWS",
       "published_at": "2026-12-19 17:49",
@@ -3875,6 +3860,11 @@
       "author_name": "Comité Trump France",
       "published_at": "2026-12-19 18:03",
       "text": "IMMENSE\n[Cite @F_Desouche] États-Unis : le solde migratoire devient négatif pour la première fois depuis 72 ans\n https://www.fdesouche.com/2026/12/18/etats-unis-le-solde-migratoire-devient-negatif-pour-la-premiere-fois-depuis-72-ans/"
+    },
+    {
+      "author_name": "Ministère de l'Intérieur",
+      "published_at": "2026-12-19 18:04",
+      "text": "🔴 #19Décembre | Des rassemblements sauvages sont en cours dans plusieurs villes comme à Bordeaux, Toulouse et Paris.\n\n➡️ Partout en France, des mesures d’interdiction ont été prises par les préfets pour protéger les centres-villes, et en particulier les commerçants à une semaine"
     },
     {
       "author_name": "Jon De Lorraine",
@@ -5366,6 +5356,11 @@
       "author_name": "Fdesouche.com est une revue de presse",
       "published_at": "2026-12-19 23:27",
       "text": "Grenoble (38) – « Ils nous ont gazés », raconte un vigile du Franprix. Onze policiers blessés et 30 interpellations dans la ville (MàJ)\n https://www.fdesouche.com/2026/12/16/noel-gratuit-appels-pillages-manifestations-19-decembre/"
+    },
+    {
+      "author_name": "Rassemblement National",
+      "published_at": "2026-12-19 23:29",
+      "text": "[Retweet de @MLP_officiel] Noël est un moment de partage, de famille et de traditions que nous aimons profondément.\n\nLe marché de Noël fait partie de ces traditions que nous voulons préserver. Celui d'Eguisheim, est particulièrement magnifique.\n\nMerci à nos artisans, à nos commerçants qui les font vivre"
     },
     {
       "author_name": "Rassemblement National",
