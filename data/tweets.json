@@ -1,14 +1,40 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-20T01:12:36.740Z",
+  "updated_at": "2026-12-20T01:42:43.334Z",
   "window_hours": 24,
-  "window_start": "2026-12-19T01:12:36.740Z",
+  "window_start": "2026-12-19T01:42:43.334Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1274,
+  "count": 1275,
   "tweets": [
+    {
+      "id": "2134460801247314017",
+      "created_at": "2026-12-20T01:28:06.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "« Tu es parfaite » : Michel Sardou sympathise et chante avec Sarah Knafo lors de sa séance de dédicaces https://l.leparisien.fr/lhFt",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2134460801247314017"
+    },
+    {
+      "id": "2134458604434620636",
+      "created_at": "2026-12-20T01:19:22.000Z",
+      "author": "Interieur_Gouv",
+      "author_name": "Ministère de l'Intérieur",
+      "type": "retweet",
+      "text": "Comme nous l’avions anticipé, cette journée de mobilisation a été émaillée de nombreuses violences.\n\nMais les forces de sécurité intérieure ont répondu présentes, comme toujours, dans le cadre de dispositifs robustes et agiles et ce pour empêcher les débordements et les pillages,",
+      "retweeted_author": "NunezLaurent",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Interieur_Gouv/status/2134458604434620636"
+    },
     {
       "id": "2134454610689511524",
       "created_at": "2026-12-20T01:03:30.000Z",
@@ -16557,19 +16583,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2134105289049743496"
-    },
-    {
-      "id": "2134096872583446983",
-      "created_at": "2026-12-19T01:21:58.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Washington préparerait une opération des forces spéciales contre l’île, selon la presse américaine\n➡️ https://l.leparisien.fr/lhF7",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2134096872583446983"
     }
   ]
 }
