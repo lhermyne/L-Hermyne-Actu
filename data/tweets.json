@@ -1,14 +1,27 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-20T10:44:31.299Z",
+  "updated_at": "2026-12-20T10:46:35.011Z",
   "window_hours": 24,
-  "window_start": "2026-12-19T10:44:31.299Z",
+  "window_start": "2026-12-19T10:46:35.011Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1271,
+  "count": 1269,
   "tweets": [
+    {
+      "id": "2134601121914048813",
+      "created_at": "2026-12-20T10:45:41.000Z",
+      "author": "NiONiPardon",
+      "author_name": "Ni Oubli Ni Pardon",
+      "type": "tweet",
+      "text": "07/2021 La journaliste Géraldine Woessner a déclaré à propos d'une étude de l'Institut Pasteur sur l'ivermectine : « Donc, la conclusion, c'est que si vous êtes un hamster femelle, l'ivermectine, c'est un espoir. » Évoquant Florian Philippot, Nicolas Dupont-Aignan et François",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/NiONiPardon/status/2134601121914048813"
+    },
     {
       "id": "2134600653938770113",
       "created_at": "2026-12-20T10:43:49.000Z",
@@ -16492,45 +16505,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/dupontaignan/status/2134239153202299113"
-    },
-    {
-      "id": "2134238803904929880",
-      "created_at": "2026-12-19T10:45:57.000Z",
-      "author": "bouliboulibouli",
-      "author_name": "Bouli ☃️",
-      "type": "quote",
-      "text": "Des Français se font assassiner, certes, mais il ne faut pas oublier que l'immigration du Tiers-Monde a mauvaise réputation.",
-      "retweeted_author": null,
-      "quoted_author": "franceinfo",
-      "quoted_text": "🗣️ Mort de Thomas Perotto à Crépol : \"Le racisme anti-Blancs semble, ici, caractérisé par la justice, mais ça ne doit pas faire oublier que le racisme tout court est très présent en France\", selon Agnès Pannier-Runacher. \"Il existe un racisme systémique\", mais \"on est sur des",
-      "lang": "fr",
-      "url": "https://x.com/bouliboulibouli/status/2134238803904929880"
-    },
-    {
-      "id": "2134238560106455223",
-      "created_at": "2026-12-19T10:44:59.000Z",
-      "author": "LeMediaEn442",
-      "author_name": "Le Média en 4⃣-4⃣-2⃣",
-      "type": "tweet",
-      "text": "Sarah Knafo et Marion Maréchal-Le Pen s’abstiennent sur la résolution qui condamne les violences des colons israéliens contre les chrétiens \nhttps://lemediaen442.fr/knafo-marechal-vote-eglises-cisjordanie/ \n\nÀ huit jours de Noël, le Parlement européen a condamné les attaques contre les chrétiens de Cisjordanie. Sarah",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/LeMediaEn442/status/2134238560106455223"
-    },
-    {
-      "id": "2134238544915001741",
-      "created_at": "2026-12-19T10:44:55.000Z",
-      "author": "Interieur_Gouv",
-      "author_name": "Ministère de l'Intérieur",
-      "type": "retweet",
-      "text": "#Information | Incendie terminé sur le site industriel de Safran à #Molsheim \n\n⚠️ L'incendie est maîtrisé : le foyer principal est éteint. \n\n➡️ Plusieurs mesures ont été réalisées sur site et sur Molsheim par la cellule mobile d’intervention chimique des services d’incendie et de",
-      "retweeted_author": "Prefet67",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Interieur_Gouv/status/2134238544915001741"
     }
   ]
 }
