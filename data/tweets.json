@@ -1,14 +1,27 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-20T00:42:17.212Z",
+  "updated_at": "2026-12-20T01:12:36.740Z",
   "window_hours": 24,
-  "window_start": "2026-12-19T00:42:17.212Z",
+  "window_start": "2026-12-19T01:12:36.740Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1275,
+  "count": 1274,
   "tweets": [
+    {
+      "id": "2134454610689511524",
+      "created_at": "2026-12-20T01:03:30.000Z",
+      "author": "ThaisEscufon",
+      "author_name": "Thaïs d’Escufon",
+      "type": "quote",
+      "text": "Hi @elonmusk,\n\nI’m a French public figure and viral European identitarian activist. My X account has been denied monetization since 2024 without any explanation, despite multiple appeals that have gone unanswered.\n\nAs a defender of free speech, could you please look into this? I",
+      "retweeted_author": null,
+      "quoted_author": "elonmusk",
+      "quoted_text": "Creator monetization is getting better",
+      "lang": "en",
+      "url": "https://x.com/ThaisEscufon/status/2134454610689511524"
+    },
     {
       "id": "2134447456473534541",
       "created_at": "2026-12-20T00:35:04.000Z",
@@ -16557,32 +16570,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2134096872583446983"
-    },
-    {
-      "id": "2134087464243613739",
-      "created_at": "2026-12-19T00:44:35.000Z",
-      "author": "LePoint",
-      "author_name": "Le Point",
-      "type": "tweet",
-      "text": "Le philosophe signe, avec « Nazanine », un roman d’amour où les boules à facettes tournent plus vite que l’Histoire.\n\n➡️ https://l.lepoint.fr/dPc",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/LePoint/status/2134087464243613739"
-    },
-    {
-      "id": "2134087445146948000",
-      "created_at": "2026-12-19T00:44:31.000Z",
-      "author": "Thinker_View",
-      "author_name": "ThinkerView",
-      "type": "retweet",
-      "text": "‼️ [ 🇷🇺 RUSSIE | 🌐 OTAN ]\n\n🔸 Lors de son briefing annuel devant les attachés militaires étrangers à Moscou, le ministre russe de la Défense Belousov, a qualifié l'accroissement des capacités de l'OTAN de menace directe, accusant l'Alliance de préparer des plans de blocus de",
-      "retweeted_author": "L_ThinkTank",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Thinker_View/status/2134087445146948000"
     }
   ]
 }
