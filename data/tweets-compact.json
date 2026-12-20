@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-20 19:49",
-  "period": "du 2026-12-19 19:49 au 2026-12-20 19:49",
-  "new_period": "du 2026-12-20 08:00 au 2026-12-20 19:49",
-  "context_period": "du 2026-12-19 19:49 au 2026-12-20 08:00",
+  "generated_at": "2026-12-20 20:19",
+  "period": "du 2026-12-19 20:19 au 2026-12-20 20:19",
+  "new_period": "du 2026-12-20 08:00 au 2026-12-20 20:19",
+  "context_period": "du 2026-12-19 20:19 au 2026-12-20 08:00",
   "coverage_complete": true,
-  "new_count": 883,
-  "context_count": 223,
-  "duplicates_merged": 48,
+  "new_count": 925,
+  "context_count": 193,
+  "duplicates_merged": 50,
   "empty_removed": 8,
   "new": [
     {
@@ -4509,162 +4509,222 @@
       "author_name": "Tribune Populaire🌐",
       "published_at": "2026-12-20 19:49",
       "text": "[Retweet de @anatolium] J'ai survécu. Nous avons trois mois."
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-19 19:51",
-      "text": "«C'est triste de passer un Noël comme ça» : malgré la présence policière, des commerçants dépités ne sauveront pas leur saison https://ow.ly/gBvv106LK80"
-    },
-    {
-      "author_name": "Causeur.fr",
-      "published_at": "2026-12-19 19:52",
-      "text": "Emmanuel Grégoire a décidé de déloger Maurice Barrès de sa place parisienne (1er arrondissement) au profit d’Alfred et Lucie Dreyfus, ravivant ainsi une querelle centenaire sur l’héritage d’un écrivain que l’on débaptise sans toujours savoir qui il fut... @causeur"
-    },
-    {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-19 19:52",
-      "text": "01/2022 Depuis le début du mois de janvier, la campagne vaccinale pour les 5-11 ans a débuté partout en France. Dans le Vaucluse, des parents ont décidé de vacciner leurs enfants."
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-19 19:54",
-      "text": "Laurent Nuñez, ministre de l'Intérieur, sur les manifestations du 19 octobre : «Des actions violentes ont vraiment eu lieu dans les grandes villes».\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-19 19:55",
-      "text": "«Nous sommes à 662 interpellations» en France, a annoncé Laurent Nuñez, ministre de l'Intérieur.\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Frontières",
-      "published_at": "2026-12-19 19:56",
-      "text": "🚨 ALERTE - À Paris, un POLICIER a été BLESSÉ à L’ŒIL après avoir reçu un PROJECTILE. (Luc Auffret)"
-    },
-    {
-      "author_name": "Aldo Sterone",
-      "published_at": "2026-12-19 19:56",
-      "text": "Royaume-Uni : un voleur utilise un lance-flammes contre les agents de sécurité des magasins !"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-19 19:57",
-      "text": "C'est une tradition : depuis sept ans, chaque première sortie officielle de la nouvelle Miss France se célèbre en Moselle\n\nSana Mendes n'a pas dérogé à la règle et a rencontré le public au centre commercial de Farébersviller, ce samedi\n➡️ https://l.leparisien.fr/yIrJ"
-    },
-    {
-      "author_name": "Marine Le Pen",
-      "published_at": "2026-12-19 19:57",
-      "text": "C’était Colmar ! 🫶🏻🇫🇷"
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-19 19:59",
-      "text": "662 interpellations ont eu lieu dans toute la France, a également annoncé le ministre de l'Intérieur. →https://l.lefigaro.fr/lu8Q"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-19 19:59",
-      "text": "«On déplore un pillage à Rennes», selon Laurent Nuñez, ministre de l'Intérieur. Il faisait référence à la mobilisation de ce samedi 19 décembre.\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Agence France-Presse",
-      "published_at": "2026-12-19 20:00",
-      "text": "🤾 \"Elle coche toutes les cases d'un bon capitaine\" : éblouissante face à la Norvège en demie, Grâce Zaadi a l'occasion d'écrire un peu plus sa légende en équipe de France en finale de l'Euro de handball dimanche contre l'Allemagne, après avoir déjà tout gagné. \n\n➡️"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-19 20:01",
-      "text": "Présidentielle 2027 : Bayrou s’accroche à faire émerger un nouveau candidat et s’en prend à Lisnard https://l.leparisien.fr/TEuI",
-      "also_by": [
-        "Le Parisien"
-      ]
-    },
-    {
-      "author_name": "Tribune Populaire🌐",
-      "published_at": "2026-12-19 20:01",
-      "text": "🎥🇫🇷FLASH INFO - Un énorme dispositif policier avec un hélicoptère de la gendarmerie est déployé sur Paris !\n\nLa fin du macronisme devait forcément se terminer dans une ambiance digne de Gotham City, sauf que nous, on n’a pas Batman pour venir nous sauver."
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-19 20:03",
-      "text": "Laurent Nuñez, sur les manifestations du 19 octobre : «On a eu beaucoup de jeunes appartenant à des mouvances assez radicalisées». Il était interrogé sur les profils des responsables de débordements.\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-19 20:04",
-      "text": "En 2026, le gouvernement annonce 9 milliards d’euros d’économies. ➡️ https://mrf.lu/G2M_F"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-19 20:05",
-      "text": "Seysses (31) – En couple avec un détenu, une surveillante de prison interceptée avec une console de jeux et mise en examen pour corruption\n https://www.fdesouche.com/2026/12/19/seysses-surveillante-prison-detenu-console-alcool-mise-en-examen-corruption/"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-19 20:05",
-      "text": "Présidentielle 2027 : Sarah Knafo, fidèle à Zemmour et courtisée par toute la droite https://ow.ly/rC3y106LK9g"
     },
     {
       "author_name": "Le Point",
-      "published_at": "2026-12-19 20:06",
-      "text": "💬 « On m’attendait au tournant »\n\nCotitulaire des grandes orgues de Notre-Dame de Paris depuis plus de quarante ans, Olivier Latry s’apprête à créer un concerto composé par le bassiste de Led Zeppelin.\n\n➡️ https://l.lepoint.fr/gNr"
+      "published_at": "2026-12-20 19:49",
+      "text": "Une sélection à la pointe\n\n➡️ https://l.lepoint.fr/tLP"
     },
     {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-19 20:07",
-      "text": "Dans le Nord, Édouard Philippe défend l’essentiel et met en garde contre « tout casser »\nhttps://www.sudradio.fr/societe/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table"
+      "author_name": "Tribune Populaire🌐",
+      "published_at": "2026-12-20 19:49",
+      "text": "📂🇺🇸 Thomas Massie affirme ne rien regretter de s'être opposé à Trump, insistant sur le fait qu'il sacrifierait son siège au Congrès pour la loi sur la transparence des dossiers Epstein « à chaque fois ».\n[Cite @TribunePop23] 📂🇺🇸FLASH INFO - Dans un podcast avec Theo Von diffusé vendredi, Thomas Massie a laissé entendre que les dossiers Epstein contiennent « des informations très compromettantes pour Melania, et Trump ne veut pas que cela se sache. »"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-19 20:09",
-      "text": "🔴 «La mission a été remplie», se félicite le ministre de l'Intérieur Laurent Nuñez, qui ne déplore «aucun incident majeur»\n\n662 personnes ont été interpellées dans toute la France\n\nSuivez notre DIRECT ➡️ https://l.leparisien.fr/DjYi"
+      "published_at": "2026-12-20 19:49",
+      "text": "Miss France 2027 : Shana Mendes ne vivra pas dans le mythique appartement du XVIIe arrondissement de Paris\n➡️ https://l.leparisien.fr/MPNO"
+    },
+    {
+      "author_name": "Jordan Bardella",
+      "published_at": "2026-12-20 19:50",
+      "text": "Député et sénateur des Alpes-Maritimes dont il fut une éminente personnalité politique, maire de Nice apprécié de ses administrés, Jacques Peyrat nous a quittés, à l'âge de 95 ans. \n\nNos pensées accompagnent la famille de celui qui fut, toute sa vie durant, un indéfectible avocat"
+    },
+    {
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-12-20 19:50",
+      "text": "11/2022 Anthony Fauci : « Peut-être le dernier message que je vous transmets depuis cette tribune est le suivant : pour votre propre sécurité et celle de votre famille, faites-vous vacciner contre la COVID-19 dès que vous le pouvez, afin de vous protéger, ainsi que votre famille"
+    },
+    {
+      "author_name": "Causeur.fr",
+      "published_at": "2026-12-20 19:52",
+      "text": "De l’exil au silence — Le « Montaigne » inachevé de Stefan Zweig. Les causeries littéraires de Jacques-Émile Miriel... @causeur https://www.causeur.fr/de-lexil-au-silence-le-montaigne-inacheve-de-stefan-zweig-339454"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-20 19:52",
+      "text": "[ÉDITO] La trêve des confusions | Par Georges Michel\nOn a le sentiment que ces gens confondent combat politique et guerre civile. \n \nhttps://www.bvoltaire.fr/edito-la-treve-des-confusions/"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-19 20:11",
-      "text": "Laurent Nuñez, ministre de l'Intérieur, revient sur le dispositif mis en place en cette journée de mobilisation : «Je veux remercier les forces de sécurité intérieure.» #HDPros2WE\n\nToute l'info est à retrouver sur https://cnews.fr"
+      "published_at": "2026-12-20 19:53",
+      "text": "Le mariage n’implique aucune obligation de relations sexuelles. ➡️ https://mrf.lu/GGx2c"
     },
     {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-19 20:12",
-      "text": "Paris : la police continue d'essayer de disperser les manifestants à Châtelet depuis maintenant plus de trois heures"
+      "author_name": "LCP",
+      "published_at": "2026-12-20 19:54",
+      "text": "\"Le pouvoir donné à ce milliardaire technocrate est incroyable et d'une dangerosité énorme\", alerte l'auteur Marc Lévy sur Elon Musk et de son réseau de satellites. \"Il faut rester souverain dans ces domaines\", abonde @MLP_officiel, en citant les puces électroniques et l'IA."
     },
     {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-19 20:12",
-      "text": "Présidentielle 2027 : « Les amitiés qu’on forge quand c’est difficile durent longtemps », la réponse d’Édouard Philippe aux soutiens qui le critiquent https://l.leparisien.fr/quHn"
+      "author_name": "LCP",
+      "published_at": "2026-12-20 19:56",
+      "text": "\"Je souhaite une Europe de coopération entre les nations\", expose @MLP_officiel, qui juge \"verticale\" et \"un peu totalitaire\" le fonctionnement actuel, avec une Commission européenne \"non élue qui décide\""
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-20 19:57",
+      "text": "⚽Sochaux élimine le Paris FC, l’OL s’en sort aux tirs au but\nhttps://www.sudradio.fr/sport-rugby/sport/coupe-de-france-le-pfc-elimine-lol-se-fait-peur-monaco-rennes-et-lom-se-regalent"
+    },
+    {
+      "author_name": "Valeurs actuelles",
+      "published_at": "2026-12-20 19:57",
+      "text": "🗞️ EDITO. https://l.valeursactuelles.com/rDe"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-19 20:14",
-      "text": "🔵 EXCLUSIF | Découvrez le top 100 des meilleures audiences télé de 2026\n\nLe sport plus puissant que jamais, M6 qui explose son record d’apparitions, TF1 en recul...\n\nOn vous dit tout ➡️ https://l.leparisien.fr/04w9"
+      "published_at": "2026-12-20 19:58",
+      "text": "Projet terroriste contre le siège de LFI : les Insoumis surpris de ne pas avoir été « informés », Laurent Nuñez assume https://l.leparisien.fr/HfW9",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
     },
     {
-      "author_name": "Collectif Eros",
-      "published_at": "2026-12-19 20:16",
-      "text": "[Retweet de @YohanPawerF] 🚨 Le compte islamique Tajmaat me met une cible dans le dos à la suite de ma vidéo concernant un chef de bord de la SNCF qui parlait arabe dans un train.\n\nDepuis 24 heures, je reçois des dizaines de menaces pour avoir simplement dit qu’il n’était pas normal de parler arabe dans"
+      "author_name": "Reprenons le contrôle !",
+      "published_at": "2026-12-20 19:59",
+      "text": "[Retweet de @CH_Gallois] La priorité nationale est une question de bon sens. Nous le ferons ⬇️"
     },
     {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-19 20:16",
-      "text": "Budget bouclé, 400 décrets en suspens : la dernière ligne droite de Sébastien Lecornu https://ow.ly/e6q7106LKaG"
+      "author_name": "Reprenons le contrôle !",
+      "published_at": "2026-12-20 19:59",
+      "text": "[Retweet de @CH_Gallois] Cette seule statistique justifie la baisse drastique de la contribution française au budget de l’UE.\n\nNous le ferons."
     },
     {
-      "author_name": "Marc Vanguard",
-      "published_at": "2026-12-19 20:18",
-      "text": "[Retweet de @marc_vanguard] 🔴 THREAD : j'avais l'impression que la France était très touchée par les émeutes, par rapport aux autres pays.\nIdée reçue ou réalité ?\n\n👉 J'ai regardé les statistiques, à l'occasion des manifestations du 19 décembre.\n\nC'est pire que ce que je pensais : lisez ce fil 🧵⬇️"
-    },
-    {
-      "author_name": "Le Crayon",
-      "published_at": "2026-12-19 20:18",
-      "text": "Pourquoi l'humain n'est pas « insignifiant » dans l'univers ?\n\nOn entend souvent que nous ne sommes qu’un grain de poussière perdu dans l’immensité du cosmos. Pour l’astrophysicien et directeur de recherche au CEA David Elbaz, cette idée passe à côté de l’essentiel : la"
+      "author_name": "Nicolas Dupont-Aignan",
+      "published_at": "2026-12-20 20:00",
+      "text": "🏭 Vivre de son travail, relocaliser l’emploi en France !\n\nInstaurer un protectionnisme intelligent et favoriser les entreprises patriotes qui produisent en France.\n\nAidez-nous à défendre vos convictions !\nParticipez à la campagne présidentielle : https://dons.dupontaignan.fr\nJusqu’au"
     },
     {
       "author_name": "Frontières",
-      "published_at": "2026-12-19 20:19",
-      "text": "Une gendarmerie attaquée et la RN24 bloquée par des gens du voyage dans le Morbihan après le placement d’un enfant\n\nhttps://www.frontieresmedia.fr/societe/morbihan-une-gendarmerie-attaquee-et-la-rn24-bloquee-par-des-gens-du-voyage-apres-le-placement-du---21525"
+      "published_at": "2026-12-20 20:00",
+      "text": "« Le procès quant à l’interprétation des chiffres de l’immigration, c’est le dernier recours de ceux qui n’arrivent pas à trouver d’erreur que nous aurions commise dans nos chiffres. » : Nicolas Pouvreau-Monti.\n\n👉🏻 Son entretien : https://youtu.be/f6-q-4445zc"
     },
+    {
+      "author_name": "LCP",
+      "published_at": "2026-12-20 20:01",
+      "text": "Guerre en Ukraine: \"Ce qui se joue, c'est la défense de nos valeurs (...) Si vous abandonnez l'Ukraine, vous abandonnez l'humanité\", lance l'écrivain Marc Lévy à Marine Le Pen"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-20 20:01",
+      "text": "Gilles-William Goldnadel dénonce le «silence coupable des médias» sur le refus du Canada d'extrader un terroriste dans #FaceAFace\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "François Asselineau 🇫🇷",
+      "published_at": "2026-12-20 20:01",
+      "text": "🔥🇺🇦 𝗗𝗘𝗙𝗜𝗟𝗘 𝗔𝗨𝗫 𝗙𝗟𝗔𝗠𝗕𝗘𝗔𝗨𝗫\n𝗗𝗨 𝗥𝗘𝗚𝗜𝗠𝗘 𝗡𝗘𝗢-𝗡𝗔𝗭𝗜 𝗨𝗞𝗥𝗔𝗜𝗡𝗜𝗘𝗡\nTruffée de drapeaux, oriflammes, uniformes militaires et symboles néo-nazis, cette marche nocturne aux flambeaux qui a eu lieu à Lviv (nord-ouest) s'inspire directement des grandes\n[Cite @MaestroAngeles] Marcha fascista en Lvov, Ucrania, plagada de símbolos nazis. Cada vez es más evidente que ésto que financia  la UE, nosotros, a manos llenas, es el destino que nos prepara la burguesía.\nAdivina: quienes son nuestros enemigos?"
+    },
+    {
+      "author_name": "OMERTA",
+      "published_at": "2026-12-20 20:03",
+      "text": "Dans le cadre du huit centième anniversaire du sacre de son aïeul Saint Louis, le prince Louis de Bourbon, prétendant légitimiste aux trônes de France et de Navarre, duc d’Anjou, était présent à la cathédrale de Reims le dimanche 29 novembre 2026.\n\nLe 29 novembre 1226, le roi"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-20 20:03",
+      "text": "Morbihan (56) – Après Pontivy, des gens du voyage ont bloqué la RD 767 aux portes de Vannes. Le collectif appelle à manifester dans toute la France (MàJ)\n https://www.fdesouche.com/2026/12/18/baud-morbihan-gendarmerie-prise-pour-cible-un-gendarme-blesse-rn24/"
+    },
+    {
+      "author_name": "L'HERMYNE ⚜️",
+      "published_at": "2026-12-20 20:03",
+      "text": "[Retweet de @Magelya777] Ça parle de solidarité alors que ça se voit qu’elle ne partage pas sa gamelle !!"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-20 20:05",
+      "text": "🇫🇷 OPTY-O est une colonne de douche brevetée qui récupère l'eau froide perdue, sans travaux, sans technicien et sans compromis.\n\n👉🏻 Dans Graine de Boss, Simon Lillamand, fondateur de OPTY-O explique en 60 secondes les forces de l’entreprise\n\n📻 Graine de Boss avec Thomas Binet\n🗓️"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-20 20:05",
+      "text": "🥗 Stéphane Layani, président du Marché international de Rungis, dans #CestExcellent au micro de @judith_beller\n\n🗣️ « Rungis est une vitrine des terroirs français. On exporte 1,5 milliard de produits par an à l’international »\n\n➡️ https://www.sudradio.fr/programme/cest-excellent"
+    },
+    {
+      "author_name": "Une Bonne Droite 👊🏻",
+      "published_at": "2026-12-20 20:05",
+      "text": "Regardez le lui, toute honte bue. Il a désactivé les commentaires, bien sûr, ce lâche.\n[Cite @ArnaultRaphael] Un candidat à la présidentielle glorifie des militants d’ext droite violents et fascinés par l’idéologie nazie, tout en s’en prenant à LFI\n\nQlqs jours + tard, on apprend que d’autres tout aussi fascinés par le nazisme, ont projeté des attentats sur des députés & le siège insoumis"
+    },
+    {
+      "author_name": "Le Figaro Culture",
+      "published_at": "2026-12-20 20:05",
+      "text": "Au Petit Palais à Paris, plongée inédite dans la vie picturale, littéraire et architecturale du Bruxelles des années 1900 https://l.lefigaro.fr/hGPI"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-20 20:06",
+      "text": "Un terrible accident. ➡️ https://mrf.lu/GGxLk"
+    },
+    {
+      "author_name": "LCP",
+      "published_at": "2026-12-20 20:07",
+      "text": "\"Quand j'ai entendu madame Lavalette donner comme seule excuse aux journaux antisémites qu'elle tenait dans sa jeunesse que c'était une autre époque, j'ai envie de lui dire: 'Mais de quoi vous parlez ?'\", affirme Marc Lévy, petit-fils de déportés morts à Auschwitz"
+    },
+    {
+      "author_name": "L'HERMYNE ⚜️",
+      "published_at": "2026-12-20 20:07",
+      "text": "[Retweet de @americanflagusa] la lobotomisation marche depuis 40 ans !!! 😭😭😭😭"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-20 20:08",
+      "text": "Julien Dray : «M. Lisnard est agacé face à des rappels par rapport à des prises de position qu'il a eues» dans #FaceaFace\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-20 20:08",
+      "text": "➡️ https://mrf.lu/GGxjd"
+    },
+    {
+      "author_name": "Tribune Populaire🌐",
+      "published_at": "2026-12-20 20:08",
+      "text": "🇫🇷🇪🇺FLASH INFO - \"Je souhaite une Europe de coopération entre les nations\" déclare Marine Le Pen, qui juge \"verticale\" et \"un peu totalitaire\" le fonctionnement actuel.\n\nJuste un peu (beaucoup) totalitaire."
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-20 20:09",
+      "text": "Pour la première fois, les voitures électriques dominent les immatriculations en France, avec près d’une sur deux en cette fin d’année\n\nLa conséquence de la flambée des prix à la pompe et de l’arrivée de modèles plus accessibles\n➡️ https://l.leparisien.fr/m7q5"
+    },
+    {
+      "author_name": "Sarah Knafo",
+      "published_at": "2026-12-20 20:09",
+      "text": "Ma tournée de dédicaces du Casse du siècle s'achève à Saint-Tropez !\n\nCes derniers mois, j'ai eu la chance de rencontrer près de 10 000 lecteurs partout en France. Vous m'avez tant appris.\n\nMille mercis à tous ceux qui sont venus à Saint-Tropez, et à tous ceux qui m'ont"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-20 20:10",
+      "text": "🖊️ Jacques Forgeas, écrivain et scénariste, qui plonge dans les coulisses du règne de Louis XIV avec son nouveau roman « La Bataille des polices », dans #CestExcellent au micro de @judith_beller\n\n🗣️ « À Versailles, il y avait une fête permanente qui ne correspondait pas à la"
+    },
+    {
+      "author_name": "LCP",
+      "published_at": "2026-12-20 20:12",
+      "text": "Guerre en Ukraine: \"Je vais livrer des armes, de l'aide humanitaire, former les soldats\" de l'Ukraine, déclare Marine Le Pen, qui précise que son objectif est que la \"guerre cesse\" et qu'elle \"ne se gagnera pas de manière militaire\", mais \"par des négociations de paix\""
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-20 20:13",
+      "text": "« Mon expérience de “mort imminente” ? Ni tunnel, ni chers disparus »\n\n🖋️ LA CHRONIQUE de @JesseBering https://l.lepoint.fr/w23"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-20 20:14",
+      "text": "«Il faut partir maintenant» : accusé de connivence avec l'extrême droite, David Lisnard cible directement François Bayrou https://ow.ly/Z8Ck106LLuJ"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-20 20:15",
+      "text": "🇫🇷 OPTY-O est une colonne de douche brevetée qui récupère l'eau froide perdue\n\n🗣️ Simon Lillamand, fondateur de OPTY-O :\"Quand on vend un produit innovant, il faut le faire connaître. Les ventes directes permettent donc d'aller vite\"\n\n📻 Graine de Boss avec Thomas Binet\n🗓️ Tous"
+    },
+    {
+      "author_name": "LCP",
+      "published_at": "2026-12-20 20:15",
+      "text": "\"Pendant des années, j'ai trouvé ce binôme Zemmour-Neau­leau assez indigne\": l'écrivain Marc Lévy critique la \"violence et la grossièreté\" d'@EricNaulleau face aux invités de l'émission \"On n'est pas couché\", animée par Laurent Ruquier"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-20 20:15",
+      "text": "🥗 Stéphane Layani, président du Marché international de Rungis, dans #CestExcellent au micro de @judith_beller\n\n🗣️ « La passion dans le boulot, c’est ça, l’excellence. Si vous n’êtes pas passionné, vous faites les choses avec ennui et vous les faites mal »\n\n➡️"
+    }
+  ],
+  "context": [
     {
       "author_name": "Europe 1",
       "published_at": "2026-12-19 20:21",
