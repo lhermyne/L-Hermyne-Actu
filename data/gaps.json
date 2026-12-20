@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-20 23:51",
+  "updated_at": "2026-12-21 00:21",
   "last_run": {
-    "run_at": "2026-12-20 23:51",
-    "run_at_utc": "2026-12-20T22:51:23.612Z",
-    "fetched": 88,
-    "new_tweets": 9,
-    "saturation": 0.1,
+    "run_at": "2026-12-21 00:21",
+    "run_at_utc": "2026-12-20T23:21:30.023Z",
+    "fetched": 84,
+    "new_tweets": 19,
+    "saturation": 0.23,
     "gap_detected": false,
     "gap_minutes": 0,
-    "message": "Aucun trou détecté : 9 nouveaux tweets sur 88 récupérés."
+    "message": "Aucun trou détecté : 19 nouveaux tweets sur 84 récupérés."
   },
   "last_24h": {
     "runs": 53,
@@ -20,6 +20,16 @@
   },
   "advice": "Fréquence suffisante : aucun trou sur les dernières 24 h.",
   "runs": [
+    {
+      "run_at": "2026-12-21 00:21",
+      "run_at_utc": "2026-12-20T23:21:30.023Z",
+      "fetched": 84,
+      "new_tweets": 19,
+      "saturation": 0.23,
+      "gap_detected": false,
+      "gap_minutes": 0,
+      "message": "Aucun trou détecté : 19 nouveaux tweets sur 84 récupérés."
+    },
     {
       "run_at": "2026-12-20 23:51",
       "run_at_utc": "2026-12-20T22:51:23.612Z",
@@ -3569,16 +3579,6 @@
       "gap_detected": false,
       "gap_minutes": 0,
       "message": "Aucun trou détecté : 9 nouveaux tweets sur 92 récupérés."
-    },
-    {
-      "run_at": "2026-12-14 00:17",
-      "run_at_utc": "2026-12-13T23:17:42.406Z",
-      "fetched": 92,
-      "new_tweets": 10,
-      "saturation": 0.11,
-      "gap_detected": false,
-      "gap_minutes": 0,
-      "message": "Aucun trou détecté : 10 nouveaux tweets sur 92 récupérés."
     }
   ]
 }
