@@ -1,14 +1,27 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-21T01:22:41.401Z",
+  "updated_at": "2026-12-21T01:52:47.819Z",
   "window_hours": 24,
-  "window_start": "2026-12-20T01:22:41.401Z",
+  "window_start": "2026-12-20T01:52:47.819Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
   "count": 1224,
   "tweets": [
+    {
+      "id": "2134826786990985669",
+      "created_at": "2026-12-21T01:42:23.000Z",
+      "author": "alainpaulweber",
+      "author_name": "Alain Weber",
+      "type": "tweet",
+      "text": "ET SI VOUS FOUTIEZ UN PEU LA PAIX AUX BOOMERS ?\n\nJ’en ai plus qu’assez de cette génération de donneurs de leçons qui rend les baby-boomers responsables de tous les malheurs du monde. Nous aurions trop gagné, trop consommé, trop épargné, trop profité du système. \nÀ les écouter,",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/alainpaulweber/status/2134826786990985669"
+    },
     {
       "id": "2134821279907672445",
       "created_at": "2026-12-21T01:20:30.000Z",
@@ -15907,19 +15920,6 @@
       "quoted_text": null,
       "lang": "en",
       "url": "https://x.com/LeSommierRgis/status/2134484522884354273"
-    },
-    {
-      "id": "2134460801247314017",
-      "created_at": "2026-12-20T01:28:06.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "« Tu es parfaite » : Michel Sardou sympathise et chante avec Sarah Knafo lors de sa séance de dédicaces https://l.leparisien.fr/lhFt",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2134460801247314017"
     }
   ]
 }
