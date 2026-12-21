@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-21 12:26",
-  "period": "du 2026-12-20 12:26 au 2026-12-21 12:26",
-  "new_period": "du 2026-12-21 08:00 au 2026-12-21 12:26",
-  "context_period": "du 2026-12-20 12:26 au 2026-12-21 08:00",
+  "generated_at": "2026-12-21 12:57",
+  "period": "du 2026-12-20 12:57 au 2026-12-21 12:57",
+  "new_period": "du 2026-12-21 08:00 au 2026-12-21 12:57",
+  "context_period": "du 2026-12-20 12:57 au 2026-12-21 08:00",
   "coverage_complete": true,
-  "new_count": 425,
-  "context_count": 824,
-  "duplicates_merged": 78,
+  "new_count": 475,
+  "context_count": 783,
+  "duplicates_merged": 76,
   "empty_removed": 15,
   "new": [
     {
@@ -1770,7 +1770,10 @@
     {
       "author_name": "Le JDD",
       "published_at": "2026-12-21 11:44",
-      "text": "SNCF : après la polémique sur ses annonces en arabe, le chef de bord persiste et signe https://ow.ly/6XqB106LMo0"
+      "text": "SNCF : après la polémique sur ses annonces en arabe, le chef de bord persiste et signe https://ow.ly/6XqB106LMo0",
+      "also_by": [
+        "Collectif Eros"
+      ]
     },
     {
       "author_name": "Florian Philippot",
@@ -1810,7 +1813,10 @@
     {
       "author_name": "Marine Le Pen",
       "published_at": "2026-12-21 11:53",
-      "text": "Merci à nos services de renseignement et aux enquêteurs qui ont permis l’arrestation de ces deux terroristes qui entendaient commettre des attentats contre des personnalités de LFI et du RN."
+      "text": "Merci à nos services de renseignement et aux enquêteurs qui ont permis l’arrestation de ces deux terroristes qui entendaient commettre des attentats contre des personnalités de LFI et du RN.",
+      "also_by": [
+        "Tanguy David"
+      ]
     },
     {
       "author_name": "Frontières",
@@ -2192,240 +2198,259 @@
       "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
       "published_at": "2026-12-21 12:25",
       "text": "[Retweet de @HD48stage2] @RafaelSereti"
-    }
-  ],
-  "context": [
+    },
     {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-20 12:27",
-      "text": "« Celui qui imite un peuple en fait partie » : les rigoristes à l’assaut des musulmans qui fêtent Noël | Par  @alienordep\nPour certains, Noël est l’occasion de rappeler qu’y participer ou même le souhaiter constitue un péché grave. \n \nhttps://www.bvoltaire.fr/celui-qui-imite-un-peuple-en-fait-partie-les-rigoristes-a-lassaut-des-musulmans-qui-fetent-noel/"
+      "author_name": "Le Point",
+      "published_at": "2026-12-21 12:27",
+      "text": "Covid, grippe, bronchiolite... Peut-on attraper plusieurs virus en même temps ? https://l.lepoint.fr/Ftu"
+    },
+    {
+      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
+      "published_at": "2026-12-21 12:27",
+      "text": "[Retweet de @RenaudCamus] En politique il ne faut pas être égoïste. Les avantages qu’on obtient ne sont rien s’ils ne sont pas partagés par tous. Les Français ne retrouveront leur pays que si les occupants coloniaux imposés retrouvent aussi le leur."
+    },
+    {
+      "author_name": "Tanguy David",
+      "published_at": "2026-12-21 12:28",
+      "text": "[Retweet de @CatholicSat] That Papal Chair. We are so back"
+    },
+    {
+      "author_name": "Kroc Blanc",
+      "published_at": "2026-12-21 12:29",
+      "text": "[Retweet de @BouliHebdo] @quoicoubologue Offrez plutôt le livre d'images de @KbgStream pour empêcher votre enfant de finir comme cet individu !"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-21 12:29",
+      "text": "\"Je ne doutais pas un seul instant, qu'à partir du 7 octobre, le mensonge triompherait\", révèle William Goldnadel dans #ChristineKellyEtVous @christine_kelly #Europe1"
+    },
+    {
+      "author_name": "Médias-Presse-Info",
+      "published_at": "2026-12-21 12:30",
+      "text": "🎬 Hollywood normalise-t-il le suicide assisté sous couvert de romance ? George Clooney et Jane Fonda réunis pour un film idéologique troublant. Décryptage de cette manipulation des esprits. \n\n#cinema #hollywood #suicideassisté https://www.medias-presse.info/in-love-avec-george-clooney-et-jane-fonda-le-nouveau-film-de-propagande-pour-le-suicide-assiste/255621/"
+    },
+    {
+      "author_name": "Ligne Droite • La matinale de RC",
+      "published_at": "2026-12-21 12:30",
+      "text": "💥 \"Il n’est pas question d’ultradroite, de CNews ou du RN. Il s’agit de la mouvance du nihilisme violent extrémiste. Et c’est bien plus effrayant et plus dur à appréhender qu’un néonazi, qu’un militant d’extrême gauche ou qu’un djihadiste.\"\n\n🗣️ @WatrigantArthur de @MagLincorrect"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-21 12:30",
+      "text": "«Des échanges personnels et affectueux» : OpenAI suspend un modèle expérimental dont les agents voulaient se marier → https://l.lefigaro.fr/KiIt"
+    },
+    {
+      "author_name": "Jon De Lorraine",
+      "published_at": "2026-12-21 12:30",
+      "text": "🇫🇷 Le Conseil d’État émet de sérieuses réserves sur le nouveau projet de loi du gouvernement visant à interdire les réseaux sociaux aux moins de 15 ans.\n\nDans son avis du 10 décembre, la haute juridiction :\n\n- Juge l’étude d’impact incomplète et le périmètre des interdictions"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-21 12:31",
+      "text": "Il y a 114 ans jour pour jour, naissait Paul Meurisse, le clerc de notaire devenu le « Monocle noir », qui faisait rire sans sourire\n https://www.fdesouche.com/2026/12/21/le-francais-du-jour-paul-meurisse-monocle-noir-armee-des-ombres/"
+    },
+    {
+      "author_name": "Bruno Attal",
+      "published_at": "2026-12-21 12:31",
+      "text": "Jean Messiha raconte une agression qui a mal tournée pour l’agresseur.\n\nLa suite ici ⬇️\nhttps://youtu.be/kE2KXCTMfws?is=e6OaVPuapRXyRNJd"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-21 12:34",
+      "text": "Projet d’attentat terroriste, Jean-Noël Barrot à Gaza, trafic perturbé sur le RER B : les infos à retenir ce midi\n➡️ https://l.leparisien.fr/1R3N"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-21 12:35",
+      "text": "En bref ⤵️\n\n🔹 Paris, trafic d’armes https://www.fdesouche.com/2026/12/21/paris-huit-mises-en-examen-livraisons-armes-france-belgique-suisse/\n🔹 Albi, le camping-car https://www.fdesouche.com/2026/12/21/albi-celeste-grant-bunker-sauvage-temoignage-toit-camping-car/\n🔹 Guizmo adopté à Saint-Omer https://www.fdesouche.com/2026/12/21/saint-omer-guizmo-chien-enterre-vivant-ampute-patte-adopte/\n🔹 Leclerc et Hô Chi Minh https://www.fdesouche.com/2026/12/21/hanoi-mars-decembre-1946-leclerc-ho-chi-minh-guerre-indochine/\n🔹 L’Aquila, la cathédrale https://www.fdesouche.com/2026/12/21/italie-laquila-cathedrale-reouverture-noel-seisme-2009/"
+    },
+    {
+      "author_name": "Valeurs actuelles",
+      "published_at": "2026-12-21 12:36",
+      "text": "🗞️ Le Parlement a définitivement adopté le projet de loi relatif à la protection des enfants, qui rend imprescriptibles les crimes sexuels commis sur des mineurs.\n🔗 https://l.valeursactuelles.com/Mey"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-21 12:36",
+      "text": "En bref ⤵️\n\n🔹 Mayotte, deux bilans https://www.fdesouche.com/2026/12/21/mayotte-976-immigration-clandestine-en-2024-letat-annonce-28-840-interpellations-au-senat-et-38-026-personnes-apprehendees-dans-son-budget/\n🔹 Sapin volé à Labarthe-Rivière https://www.fdesouche.com/2026/12/21/labarthe-riviere-31-le-sapin-lumineux-de-250-m-fabrique-par-les-agents-municipaux-a-ete-vole-un-renne-disparait-dans-la-commune-voisine/\n🔹 L’UE et l’Est libyen https://www.fdesouche.com/2026/12/21/libye-pour-freiner-les-departs-de-migrants-vers-la-crete-lunion-europeenne-multiplie-les-contacts-avec-les-autorites-de-lest-controle-par-khalifa-haftar/\n🔹 Le bac et le supérieur https://www.fdesouche.com/2026/12/21/la-cour-des-comptes-estime-que-le-bac-ne-joue-plus-son-role-de-filtre-a-lentree-du-superieur-et-preconise-de-developper-les-filieres-professionnelles/\n🔹 GPA en Albanie https://www.fdesouche.com/2026/12/21/gpa-en-albanie-une-clause-prevoit-2-000-dollars-de-plus-si-le-second-jumeau-survit-aux-premieres-24-heures/"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-21 12:37",
+      "text": "🇫🇷 Jean-Noël Barrot entre brièvement à Gaza pour acheminer de l'aide\n\nhttps://www.sudradio.fr/?p=950805"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-21 12:37",
+      "text": "En bref ⤵️\n\n🔹 Barrot à Gaza https://www.fdesouche.com/2026/12/21/gaza-jean-noel-barrot-entre-brievement-dans-lenclave-avec-sept-camions-daide-les-journalistes-restent-du-cote-israelien-de-la-frontiere/\n🔹 Caen, proxénétisme présumé https://www.fdesouche.com/2026/12/21/caen-proxenetisme-aggrave-mineure-airbnb-villepinte-proces-renvoye/\n🔹 Le choix d’Åkesson https://www.fdesouche.com/2026/12/21/suede-jimmie-akesson-explique-pourquoi-il-a-renonce-a-exiger-des-postes-de-ministre-pour-les-democrates-de-suede/\n🔹 Dupont-Aignan et les parrainages https://www.fdesouche.com/2026/12/21/presidentielle-2027-nicolas-dupont-aignan-dit-ne-pas-avoir-encore-ses-500-parrainages-et-appelle-francois-asselineau-et-florian-philippot-a-le-rallier/\n🔹 19 voies à renommer ? https://www.fdesouche.com/2026/12/21/savoie-73-et-haute-savoie-74-violeur-de-premiere-les-grognasses-grimpe-inclusive-veut-faire-renommer-19-voies-descalade/"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-21 12:38",
+      "text": "En bref ⤵️\n\n🔹 Agression à West Hollywood https://www.fdesouche.com/2026/12/21/west-hollywood-touriste-agresse-pied-de-biche-temoin-cj-franco/\n🔹 Gymnase à La Courneuve https://www.fdesouche.com/2026/12/21/la-courneuve-abdel-benyahia-projet-gymnase-pantin-1986/\n🔹 Guantánamo, décision annulée https://www.fdesouche.com/2026/12/21/etats-unis-guantanamo-juge-federale-retention-migrants-expulsion/\n🔹 Jambon-beurre à New York https://www.fdesouche.com/2026/12/21/new-york-etats-unis-un-boulanger-francais-prepare-jusqua-1-000-jambon-beurre-par-jour-a-18-e-piece-selon-tf1/\n🔹 Noël à Meisenthal https://www.fdesouche.com/2026/12/21/meisenthal-57-les-verriers-limitent-la-vente-de-leur-nouvelle-boule-de-noel-a-une-par-adulte-et-par-jour/"
+    },
+    {
+      "author_name": "Frontières",
+      "published_at": "2026-12-21 12:38",
+      "text": "🚨 VIDÉO - Le journal L’Humanité s’inquiète de la perte de ses subventions publiques si Marine Le Pen arrive au pouvoir. (@FrenchCarcan)"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-21 12:39",
+      "text": "🇫🇷 INTERVIEW SUD RADIO - Deux jeunes mineurs mis en examen pour un projet d'attentat contre des politiques et des médias. \n\n👉🏻 Ils seraient influencés par des thèses d’ultra-droite et par l’Etat Islamiste https://www.sudradio.fr/?p=950591"
+    },
+    {
+      "author_name": "Rassemblement National",
+      "published_at": "2026-12-21 12:39",
+      "text": "[Retweet de @HeleneLaporteRN] 🔴 1 poulet sur 2 importé ;\n🔴 1,3 million de vaches en moins en 10 ans ;\n🔴 140.000 exploitations disparues depuis 2010.\n\nCes chiffres devraient être assez alarmants pour que le Gouvernement prenne la mesure de la situation.\nAu lieu de ça, il continue sa course à la concurrence"
+    },
+    {
+      "author_name": "Tocsin",
+      "published_at": "2026-12-21 12:40",
+      "text": "🚨 Études scientifiques truquées : « J’ai été payé par un professeur pour faire du plagiat ! Le danger, c’est que ça peut tuer des gens ! »\n\n📚 « Moi-même, lorsque j’étais étudiant, j’ai aidé un professeur à plagier un livre. J’ai été payé par un professeur pour faire du plagiat."
+    },
+    {
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-12-21 12:40",
+      "text": "[Retweet de @LaLegitimite_] Un reportage à regarder !\n\nLe média @Omerta_officiel était à Reims pour l’anniversaire du sacre de Saint Louis. Ils viennent de publier un excellent reportage sur cet événement ! \n\nL’occasion d’écouter, ou de réécouter, le discours prononcé par le Prince @Louis_DucAnjou lors de"
+    },
+    {
+      "author_name": "TVL",
+      "published_at": "2026-12-21 12:40",
+      "text": "🇫🇷 Les manifestations d'extrême gauche du samedi 19 décembre ont donné lieu à 813 interpellations en France, selon le dernier bilan communiqué par le ministre de l'Intérieur Laurent Nuñez.\n\nEnviron 73 000 personnes ont manifesté dans toute la France, dont 5 500 à Paris. De"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-21 12:40",
+      "text": "En bref ⤵️\n\n🔹 Manifestation à Lannion https://www.fdesouche.com/2026/12/21/lannion-droits-migrants-haie-honneur-gare-train-paris/\n🔹 Ceuta, 82,7 M€ de l’UE https://www.fdesouche.com/2026/12/21/ceuta-union-europeenne-aide-urgence-accueil-migrants-retours/\n🔹 Australie, nés à l’étranger https://www.fdesouche.com/2026/12/21/australie-population-nee-etranger-1954-2025-immigration/\n🔹 Églises sur code https://www.fdesouche.com/2026/12/21/auvergne-rhone-alpes-eglises-rurales-serrures-connectees-franceconnect-sesame-patrimoine/\n🔹 Complorama en kiosque https://www.fdesouche.com/2026/12/21/complorama-franceinfo-conspiracy-watch-revue-justice-reichstadt/"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-21 12:40",
+      "text": "Le Foundayo promet l’efficacité du Wegovy, sans ses contraintes de prise.\n\nPar @Heloiserambert\n➡️ https://l.lepoint.fr/H17"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-21 12:41",
+      "text": "« Agressive » et « hostile à Noël » : un maire RN de la Sarthe dénonce à nouveau l’apprentissage à l’école de la chanson humoristique d’Aldebert\n➡️ https://l.leparisien.fr/Zkq6"
+    },
+    {
+      "author_name": "Ligne Droite • La matinale de RC",
+      "published_at": "2026-12-21 12:42",
+      "text": "💥 \"Cette nébuleuse fonctionne par groupes. Et pour rentrer dans ce groupe, il faut commettre un crime et le filmer.\"\n\n💥 \"Vous êtes tombé dans une bulle. Ça n'existe pas. […] Vous vous êtes laissé prendre par un jeu vidéo !\"\n\n🗣️ Échange tendu entre @Xavier_Raufer et"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-21 12:42",
+      "text": "🇫🇷 Qui sont les Français qui vont se fâcher autour de la dinde de Noël ?\n\n🗣️ Frédéric Saint-Clair : « C'est le côté gauche qui allume le plus la mèche dans les repas de Noël, avec un fort sectarisme. » #LaFranceDansTousSesEtats\n\n📻 Suivez le direct sur https://sudradio.fr"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-21 12:43",
+      "text": "« Agressive » et « hostile à Noël » : un maire RN de la Sarthe dénonce à nouveau l’apprentissage à l’école de la chanson humoristique d’Aldebert https://l.leparisien.fr/FnKZ"
+    },
+    {
+      "author_name": "Collectif Eros",
+      "published_at": "2026-12-21 12:43",
+      "text": "[Retweet de @Jean_Robert_29] @SNCFVoyageurs @le_Parisien Il n'y a eu AUCUN propos violent de la part de @YohanPawerF qui s'interrogeait de la légitimité de messages en arabe sur vos lignes, en parfaite contradiction avec vos réglements \nLe fait que le chef de bord soit Secrétaire CGT section technique à Nîmes explique peut-être cela..."
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-21 12:44",
+      "text": "«C'est la Provence d'antan qui prend vie» : à Allauch, une crèche provençale exceptionnelle https://ow.ly/8Cf7106LMsa"
     },
     {
       "author_name": "Agence France-Presse",
-      "published_at": "2026-12-20 12:28",
-      "text": "🇮🇱 Une manifestation pro-Netanyahu a dégénéré à Tel-Aviv, tournant à l'affrontement avec la police. Le Premier ministre israélien Gadi Eisenkot a appelé l'opposition à \"se montrer responsable\" ⤵️"
-    },
-    {
-      "author_name": "Samuel Lafont",
-      "published_at": "2026-12-20 12:29",
-      "text": "[Retweet de @KevinDM75] @Sardoche La fameuse rupture avec le centre en parlant de « la montée des extrêmes »"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-20 12:30",
-      "text": "🚨À 14h30, ne manquez pas #LeNumeriquePourTous avec @VanessaPerez_VP et ses invités : Jean-Benoit Besset (@Orange_France) et @ChrisDebien ?\n\n📱Numérique reconditionné : pourquoi acheter neuf quand on peut acheter mieux ?\n\n📻https://sudradio.fr"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-20 12:30",
-      "text": "[Retweet de @westernculturel] Maghreb : la migration illégale vers l’UE en baisse\nLETTRE DU MAGHREB. Les dynamiques migratoires se consolident en 2026 : baisse des départs, l’#Italie diminue par deux les arrivées de migrants illégaux, #Libye lieu privilégié des passeurs. https://www.lepoint.fr/monde/maghreb-la-migration-illegale-vers-leurope-en-baisse-QDI46KVHUREKTNYDVW4XAP6ASM/ via @LePoint"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-20 12:30",
-      "text": "Il y a 436 ans jour pour jour, disparaissait Ambroise Paré, l’apprenti barbier du pays de Laval devenu chirurgien de quatre rois de France\n https://www.fdesouche.com/2026/12/20/le-francais-du-jour-ambroise-pare-barbier-laval-chirurgien-quatre-rois/"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-20 12:30",
-      "text": "🇬🇵 Les races créoles de Guadeloupe, un atout menacé par le manque de rentabilité\n\nhttps://www.sudradio.fr/societe/en-guadeloupe-des-races-de-viande-creoles-adaptees-au-climat-mais-moins-rentables"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-20 12:30",
-      "text": "[Retweet de @GerardAraud] La politique étrangère, c’est non le choix de la meilleure solution mais celui de la moins mauvaise : accueillons positivement mais avec prudence le général Eisenkot https://www.lepoint.fr/monde/gerard-araud-israel-pourquoi-il-ne-faut-pas-attendre-de-miracle-du-general-eisenkot-7ZKOEURN5BD63HX5K4XMWBEM3M/ #International via @LePoint"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-20 12:30",
-      "text": "[Retweet de @FlorentBarraco1] Claire Tabouret : « Je ressens depuis l’enfance que j’ai une mission » https://www.lepoint.fr/postillon/claire-tabouret-je-ressens-depuis-lenfance-que-jai-une-mission-X55PZHCPD5B7ZIR35MFCPJC5WM/ #Postillon via @LePoint"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-20 12:30",
-      "text": "[Retweet de @FlorentBarraco1] « Moins visibles, plus autonomes, parfois mobiles… » : Radars, toujours plus d’amendes, pour quels résultats ? https://www.lepoint.fr/societe/radars-toujours-plus-damendes-pour-quels-resultats-37DHDQX37RD4XMQRZ3UNKE7YQA/ #Société via @LePoint"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-20 12:30",
-      "text": "[Retweet de @NicolasBastuck] Devoir conjugal : oui devant le maire, pas forcément sous la couette https://www.lepoint.fr/societe/devoir-conjugal-oui-devant-le-maire-pas-forcement-sous-la-couette-AERWLJMZRJEIZMOTCELZSRXIJI/ #Société via @LePoint @NicolasBastuck"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-20 12:30",
-      "text": "[Retweet de @Francoismiguet] « Je ne vois pas comment il peut remonter » : la course contre la montre d’Édouard Philippe, un candidat en perte de vitesse \n\nLe récit de @Mathilde_Sd \n\nhttps://www.lepoint.fr/politique/je-ne-vois-pas-comment-il-peut-remonter-la-course-contre-la-montre-dedouard-philippe-un-candidat-en-YWPR5RQ2XZDA3OKHU3OZK6RUEU/  @LePoint"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-20 12:30",
-      "text": "[Retweet de @H_brachet] 🧐Un jour, Glucksmann est à Florange, peu tendre avec le bilan Hollande. Le lendemain, il est avec Cazeneuve. «C’est du en même temps», lâche un élu de son camp.\n\n🖌️Les raisons du (prudent) soutien de Cazeneuve à Glucksmann… et ses angles morts. @LePoint\n\nhttps://www.lepoint.fr/politique/ce-nest-pas-un-ralliement-les-raisons-du-prudent-soutien-de-cazeneuve-a-glucksmann-CAN7J4CUONCRHPQUESQQLAKGTM/"
-    },
-    {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-20 12:31",
-      "text": "🔴 CoronaCircus\n\n12/2023 Votre réveillon de Noël suspendu au résultat de votre autotest… À l’approche des fêtes, les autorités recommandent fortement l’usage des autotests pour sécuriser les repas de Noël. Le gouvernement invite chaque Français à se tester avant les réunions"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-20 12:31",
-      "text": "Présidentielle : \"Il est urgent qu'au plus tard en janvier, il n'y ait plus qu'un seul candidat qui représente le centre et la droite\", estime @GeorgesFENECH #EliotDevalEtVous @deval_eliot #Europe1"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-20 12:31",
-      "text": "En bref ⤵️\n\n🔹 Décines – Bagarres au MMA https://www.fdesouche.com/2026/12/20/decines-charpieu-mma-pfl-lyon-bagarres-tribunes-tandia-lohore/\n🔹 État condamné https://www.fdesouche.com/2026/12/20/paris-franco-algerienne-homonymie-mandat-arret-passeport-etat-indemnisation/\n🔹 Meurtre de Ghaith en Suède https://www.fdesouche.com/2026/12/20/tyreso-suede-ghaith-18-ans-abattu-bus-ayman-ali-perpetuite-expulsion/\n🔹 Glucksmann et le Christ https://www.fdesouche.com/2026/12/20/raphael-glucksmann-fascination-christ-dostoievski-lea-salame-chretiens-orient/\n🔹 Moûtiers – Trafic présumé https://www.fdesouche.com/2026/12/20/moutiers-73-dix-interpellations-dans-un-reseau-soupconne-de-livrer-les-stations-de-ski-les-gendarmes-saisissent-13-kg-de-ketamine/"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-20 12:31",
-      "text": "En bref ⤵️\n\n🔹 Minnesota et Pâques https://www.fdesouche.com/2026/12/20/minnesota-paques-calendrier-parlementaire-2027-aid-pessah-harry-niska/\n🔹 Intermittents – 191 contrôles https://www.fdesouche.com/2026/12/20/intermittents-spectacle-france-travail-191-controles-employeurs-2024-cour-comptes/\n🔹 Aides aux lycéens https://www.fdesouche.com/2026/12/20/ile-de-france-justice-suspension-aides-lyceens-violences-degradations/\n🔹 Vance contre l’amnistie https://www.fdesouche.com/2026/12/20/etats-unis-phoenix-jd-vance-primaires-republicaines-regularisation-clandestins/\n🔹 Réfugiés somaliens aux États-Unis https://www.fdesouche.com/2026/12/20/etats-unis-expulsion-refugies-somaliens-sans-carte-verte-marco-rubio/"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-20 12:31",
-      "text": "En bref ⤵️\n\n🔹 Orsenna sur Macron https://www.fdesouche.com/2026/12/20/erik-orsenna-emmanuel-macron-premiere-campagne-a-peine-elu-plus-rien/\n🔹 L’Empathie suicidaire https://www.fdesouche.com/2026/12/20/gad-saad-empathie-suicidaire-radu-stoenescu-justice-victimes/\n🔹 Hennetier et l’entraide https://www.fdesouche.com/2026/12/20/thomas-hennetier-entraide-voisins-marche-etat-krisis/\n🔹 Guaino contre Lisnard https://www.fdesouche.com/2026/12/20/henri-guaino-lisnard-droite-gaullisme-classes-populaires/\n🔹 Le démenti de Sarah Knafo https://www.fdesouche.com/2026/12/20/presidentielle-2027-bollore-lisnard-knafo-zemmour-dementi/"
-    },
-    {
-      "author_name": "L'Observatoire des violences politiques",
-      "published_at": "2026-12-20 12:31",
-      "text": "👁️ #Paris : un boulanger agressé par des bloqueurs devant le lycée Chaptal, le laxisme judiciaire en question\n\nJeudi 17 décembre, un boulanger a été agressé en marge d’une tentative de blocage du lycée Chaptal, situé boulevard des Batignolles, dans le VIIIe arrondissement de"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-20 12:31",
-      "text": "Dès 14h. ➡️ https://mrf.lu/GG2Cy https://mrf.lu/GG2Cy"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-20 12:31",
-      "text": "🌧️ Rafales jusqu’à 90 km/h, fortes pluies, vagues de neuf mètres… la tempête Diane poursuit son chemin ce dimanche\n➡️ https://l.leparisien.fr/Fnoy"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-20 12:33",
-      "text": "Marchés de Noël : ces petits villages qui font vivre une grande tradition française https://ow.ly/zlAO106LL1w"
-    },
-    {
-      "author_name": "Institut ILIADE",
-      "published_at": "2026-12-20 12:33",
-      "text": "Découvrez mon podcast Institut Iliade et retrouvez tous les épisodes en un seul endroit : https://smartlink.ausha.co/institut-iliade/nicolas-faure-sunrise-entretien-avec-jeremy-baneton-maurice-barres-prince-de-la-jeunesse 🔥  https://smartlink.ausha.co/institut-iliade/nicolas-faure-sunrise-entretien-avec-jeremy-baneton-maurice-barres-prince-de-la-jeunesse"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-20 12:34",
-      "text": "Baisse des départs, l’Italie diminue par deux les arrivées de migrants illégaux, la Libye demeure le lieu privilégié des passeurs.\n\nPar @westernculturel\n➡️ https://l.lepoint.fr/2wF"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-20 12:39",
-      "text": "💬 «Une marque de respect, d’hospitalité et de professionnalisme»\n\nVisé sur X par un militant d’extrême droite, un chef de bord de la SNCF qui avait fait une annonce en arabe «assume» malgré la campagne de haine qu’il subit\n➡️ https://l.leparisien.fr/HfWq"
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-20 12:40",
-      "text": "Je viens de lire une citation de Georges Frêche : « Des gens intelligents, il y en a 5 à 6%, moi je fais campagne auprès des cons. »\n\nIl était de gauche et connaissait ses électeurs !\nUn des vieux éléphants du PS…\nSpécialiste en \"affaires\" et en \"bons mots\"."
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-20 12:42",
-      "text": "«Le ministère de l'Intérieur doit déjà 21 millions d'heures de travail non rémunérées aux fonctionnaires de police», affirme Matthieu Hocque, secrétaire général Le Millénaire, dans #100Actu\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-20 12:43",
-      "text": "Selon le New York Times, le renseignement militaire russe serait à l'origine de l'explosion meurtrière d'une usine d'armement en Serbie. Un sabotage qui pourrait marquer une escalade inédite...\n\n➡️ https://l.lexpress.fr/xCe"
-    },
-    {
-      "author_name": "Clément Macchi",
-      "published_at": "2026-12-20 12:45",
-      "text": "[Retweet de @cgtvoff] 🙎‍♀️🩷 𝐏𝐀𝐑𝐄𝐍𝐓𝐒 𝐀𝐕𝐀𝐍𝐓 𝐓𝐎𝐔𝐓 - 𝟎𝟏 𝐱 𝟎𝟓\n  \nCette semaine, @CapucineAnav reçoit Kelly Vedovelli.\n \nTrès discrète depuis son départ de #TPMP, l'ex-chroniqueuse télé, devenue entrepreneure, est surtout la maman de deux petites filles Céleste et Esmée. \n \nSon enfance"
+      "published_at": "2026-12-21 12:45",
+      "text": "🇫🇷 Après l'assassinat raciste de Pengo Bossio Wangi à Trappes en octobre, Abi a entrepris de traverser la France à pied, de Marseille jusqu'au lieu du drame, pour appeler à la fraternité et \"stopper l'hémorragie de la division\". \n\n✍️ Le reportage : https://u.afp.com/St4D"
     },
     {
       "author_name": "Polémia",
-      "published_at": "2026-12-20 12:45",
-      "text": "En 2015, Daimler applaudissait Merkel et parlait de futurs travailleurs qualifiés. Aujourd'hui, l'industrie allemande souffre et aucun de ces patrons ne paie pour les migrants arrivés. Kay Gottschalk demande des comptes.\n\nExtrait de notre colloque \"Remigration : Ouvrons le débat",
-      "also_by": [
-        "Jean-Yves Le Gallou"
-      ]
+      "published_at": "2026-12-21 12:45",
+      "text": "Personne n'a demandé aux Allemands s'ils voulaient changer de société. Kay Gottschalk rappelle un héritage culturel et 2 000 ans de christianisme que l'immigration de masse est en train de dissoudre, surtout depuis 2015.\n\nExtrait de notre colloque \"Remigration : Ouvrons le débat"
     },
     {
-      "author_name": "Florian Philippot",
-      "published_at": "2026-12-20 12:46",
-      "text": "La manif nationale contre le Pass numérique c’est le samedi 16 janvier 2027 ! ⤵️\n\nJuste avant l’ouverture des débats au parlement (18 janvier).\nLes votes seront très serrés, alors il faut créer le rapport de forces.\n\nIl faut mettre un IMMENSE coup de pression car imaginez ce que",
-      "also_by": [
-        "Les Patriotes"
-      ]
-    },
-    {
-      "author_name": "Police nationale",
-      "published_at": "2026-12-20 12:46",
-      "text": "Dans la nuit du 13 décembre, une jeune femme découvre au domicile de son dealer une victime ligotée et le visage tuméfié. Elle alerte immédiatement les services de police. Les policiers de la BAC de PAU (64) de nuit et de Police-Secours forcent la porte afin de lui porter"
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-21 12:45",
+      "text": "⛷️ INTERVIEW SUD RADIO - La saison de ski est enfin lancée dans les Pyrénées !\n\n😍 « Les conditions sont parfaitement réunies pour faire plaisir à tous nos skieurs » https://www.sudradio.fr/?p=950577"
     },
     {
       "author_name": "Le Point",
-      "published_at": "2026-12-20 12:47",
-      "text": "📣 TRIBUNE Faut-il rationner l’électricité des data centers pour sauver le climat ? \n\nPour l’essayiste et conseiller en développement durable @AntoineBueno\n, les préconisations du Shift Project de Jean-Marc Jancovici relèvent davantage du dogme idéologique que de l’analyse"
+      "published_at": "2026-12-21 12:46",
+      "text": "Au cœur de Rome, à la découverte des joyaux français de nos mystérieux « Pieux Établissements »\n\nPar @Jeromecordelier https://l.lepoint.fr/Le3"
     },
     {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-20 12:48",
-      "text": "Pierre Lellouche : au G20 de Miami, Donald Trump a consommé son divorce avec l’Europe https://ow.ly/n7K4106LL1L"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-20 12:48",
-      "text": "Hérault : une crèche de Noël autofinancée dans le viseur de la Libre Pensée https://ow.ly/S9Ig106LL1M"
-    },
-    {
-      "author_name": "Police nationale",
-      "published_at": "2026-12-20 12:48",
-      "text": "Dans la nuit du 13 décembre, une jeune femme découvre au domicile de son dealer une victime ligotée et le visage tuméfié. Elle alerte immédiatement les services de police. Les policiers de la BAC  de nuit et de Police-Secours de PAU (64) forcent la porte afin de lui porter"
-    },
-    {
-      "author_name": "Tatiana Ventôse 🇫🇷🏹✨",
-      "published_at": "2026-12-20 12:48",
-      "text": "[Retweet de @TatianaVentose] 🎄 NOUVELLE VIDÉO\nPour la dernière de l'année, on parle de fiction (RIEN à voir avec notre monde bien sûr... 😁)\n🏹 Alors c'est parti : voici une rétrospective (politique) COMPLÈTE de Hunger Games, à (re)découvrir !\nJoyeux Noël ✝️ Vive la France libre 🇫🇷\nhttps://youtu.be/xHQhSLxjPPU"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-20 12:51",
-      "text": "Manifestations du 19 décembre : « -70% de chiffre d’affaires », pour Jean-Marie, commerçant marseillais https://ow.ly/OGXh106LL1S"
-    },
-    {
-      "author_name": "Nicolas Dupont-Aignan",
-      "published_at": "2026-12-20 12:51",
-      "text": "Merci Philippe de dire la vérité aux Français !\n\nOui, de par sa géographie et son histoire, la France peut assumer son indépendance… libérée de l’Union européenne !\n\nCessons de faire peur aux Français. En 2027, je propose d’en finir avec cette institution, qui nous tue, et de\n[Cite @CNEWS] «Il faut sortir de l'Union européenne et de l'OTAN», estime Philippe de Villiers, dans #FaceAPhilippeDeVilliers \n\nToute l'info est à retrouver sur https://cnews.fr"
+      "author_name": "Occidentis",
+      "published_at": "2026-12-21 12:48",
+      "text": "🚨⚡️ La police espagnole dévoile les images du démantèlement d’un squat de MIGRANTS MAGHRÉBINS dans le quartier de Principe Alfonso, à Ceuta. De la DROGUE a été découverte sur les lieux. (El Faro de Ceuta)."
     },
     {
       "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-20 12:51",
-      "text": "11/2022 Philippe Juvin a voté contre la réintégration des soignants non vaccinés : « Je pense que ce n’est pas normal qu’un soignant ne croie pas en la science. Et se dise : « Les vaccins, ce n’est pas bon pour moi. »"
+      "published_at": "2026-12-21 12:50",
+      "text": "12/2021 Au marché de Noël de Cannes, pour un cornet de churros, il faut présenter le pass sanitaire, puis le ressortir à chaque stand alimentaire. La mairie a décidé de durcir les contraintes sanitaires sur son marché : les visiteurs peuvent accéder librement au marché de Noël"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-21 12:50",
+      "text": "🛍️🔴Fêtes de fin d'année : les conseils pour bien acheter https://www.sudradio.fr/societe/fetes-de-fin-dannee-les-conseils-pour-bien-acheter"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-20 12:52",
-      "text": "« Des salaires même excellents ne suffisent plus » : pour un 55 m2 à Paris, comptez 3 240 euros de crédit par mois, deux fois plus qu’à Nice\n➡️ https://l.leparisien.fr/quHt"
+      "published_at": "2026-12-21 12:50",
+      "text": "150 robots pour trier vos colis de Noël : comment fonctionne la plus grande plate-forme Colissimo de France\n➡️ https://l.leparisien.fr/bOE3"
     },
     {
-      "author_name": "Le Média en 4⃣-4⃣-2⃣",
-      "published_at": "2026-12-20 12:53",
-      "text": "Gaza : à 50 mètres de la « ligne jaune », Hassan, 17 ans, a été tué devant chez lui \nhttps://lemediaen442.fr/gaza-ligne-jaune-enfants-tirs-armee-israelienne-hrw/ \n\nDans une enquête publiée le 17 décembre, Human Rights Watch documente les tirs qui tuent et blessent des enfants palestiniens près de la ligne de retrait de l’armée"
+      "author_name": "Tocsin",
+      "published_at": "2026-12-21 12:50",
+      "text": "🚨 Big Pharma et corruption de la recherche : « Il est grand temps de nettoyer ce torrent de boue qu’on appelle la science ! »\n\n💊 « Je pense que c’est un mal pour un bien. C’est un mal pour tous ceux dont les études vont tomber demain, mais c’est un bien pour l’humanité. Il est"
     },
     {
-      "author_name": "Damien Rieu",
-      "published_at": "2026-12-20 12:54",
-      "text": "[Retweet de @Margueritestern] Tu t’appelles Bruno. \n\nTu as fait ton service militaire à Saumur, dans la ville d’Eugénie Grandet. \n\nTes ancêtres sont français depuis au moins 18 générations. \n\nIls furent laboureurs, charcutiers, boulangers ; tous appartenaient au monde rural, sans notables, ni migrants. \n\nTu"
+      "author_name": "Frontières",
+      "published_at": "2026-12-21 12:50",
+      "text": "« David Lisnard, c’est Macron numéro 2. Il ne veut pas gouverner avec le RN, mais préfère les centristes. »\n\n👉🏻 Jordan Florentin était au banquet de Noël du RN à Colmar."
     },
     {
-      "author_name": "Jean Bexon",
-      "published_at": "2026-12-20 12:54",
-      "text": "[Retweet de @jean_bexon] Souvenirs 🥲 \n\nEn 2024 de retour des confins du monde."
+      "author_name": "Objectif Remigration",
+      "published_at": "2026-12-21 12:53",
+      "text": "Et certains à « droite » parlent d’imiter ce modèle.\n[Cite @F_Desouche] Canada: en trois ans, +665 800 emplois ont été pourvus par des migrants, tandis que les personnes nées Canadiennes ont perdu 536 000 emplois\n https://www.fdesouche.com/2026/12/21/canada-en-trois-ans-665-800-emplois-ont-ete-pourvus-par-des-migrants-tandis-que-les-personnes-nees-canadiennes-ont-perdu-536-000-emplois/"
     },
     {
-      "author_name": "Marine Le Pen",
-      "published_at": "2026-12-20 12:55",
-      "text": "J’apprends avec tristesse la disparition de Jacques Peyrat, ancien député du mouvement, maire de Nice de 1995 à 2008 et sénateur des Alpes-Maritimes.\n\nJacques Peyrat était un homme de caractère, un patriote sincère et un Niçois passionné. \n\nLe Rassemblement national adresse ses"
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-21 12:55",
+      "text": "🤯 Parler de politique au repas de Noël\n\n🗣️ Jean-Paul, auditeur de Sud Radio : « J'ai préparé des enveloppes avec des questions pour engendrer le débat politique. » #LaFranceDansTousSesEtats\n\n📻 Suivez le direct sur https://sudradio.fr et réagissez au 0 826 300 300"
     },
+    {
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-12-21 12:55",
+      "text": "Il me rappelle les aboyeurs de plateaux chez nous. Allez crever au front, on vous soutient mais nous on reste au chaud… \nImmondes personnages\n[Cite @camille_moscow] 🇺🇦 500 000 Ukrainiens à envoyer dans le broyeur : voilà le quota évoqué par un responsable du recrutement militaire de la région de Kiev.\n\nLe plus savoureux ? L’homme qui annonce tranquillement ce chiffre, confortablement installé dans son uniforme et visiblement loin des"
+    },
+    {
+      "author_name": "Ligne Droite • La matinale de RC",
+      "published_at": "2026-12-21 12:55",
+      "text": "💥 \"Cette Union européenne, je pèse mes mots, est devenue folle. Son seul grand projet, c’est la guerre en #Ukraine, qu’il faut absolument gagner, quel qu’en soit le coût.\"\n\n🗣️ @ThierryMARIANI, eurodéputé RN\n\n👉 Pour nous soutenir : https://soutenir.rc.fr\n\n🎙️ Avec @RicharddeSeze"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-21 12:56",
+      "text": "Montres, balances connectées, abonnements en salle, les cadeaux « santé » peuvent être des choix malins. Si vous manquez d’idées, voici ceux à glisser sous le sapin.\n\n🖋️ LA CHRONIQUE de @StephDemorand\n➡️ https://l.lepoint.fr/jXz"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-21 12:56",
+      "text": "Mensonge : \"Je pense qu'il est inévitable car dire une vérité trop importante peut créer des paniques collectives\", estime un auditeur en réagissant aux propos de William Goldnadel dans #ChristineKellyEtVous @christine_kelly #Europe1"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-21 12:56",
+      "text": "[Retweet de @CNEWS_Sport] Kylian Mbappé a fêté son anniversaire avec sa compagne ➡️ https://mrf.lu/GGhkW"
+    },
+    {
+      "author_name": "Kroc Blanc",
+      "published_at": "2026-12-21 12:56",
+      "text": "Sur le racisme antiblanc retenu dans l'affaire Thomas de Crépol."
+    }
+  ],
+  "context": [
     {
       "author_name": "Europe 1",
       "published_at": "2026-12-20 12:57",
@@ -2989,6 +3014,11 @@
       "text": "[Retweet de @Droite_TV] Florian Philippot s'emporte : l'identité numérique ira « beaucoup plus vite » que prévu\n\n« Sous prétexte bien sûr de lutte contre la fraude et pour votre bien, pour notre sécurité, comme toujours » 🔥\n\nL'ironie de Florian Philippot est cinglante face à la proposition"
     },
     {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-20 14:37",
+      "text": "[Retweet de @f_philippot] La manif nationale contre le Pass numérique c’est le samedi 16 janvier 2027 ! ⤵️\n\nJuste avant l’ouverture des débats au parlement (18 janvier).\nLes votes seront très serrés, alors il faut créer le rapport de forces.\n\nIl faut mettre un IMMENSE coup de pression car imaginez ce que"
+    },
+    {
       "author_name": "Boulevard Voltaire",
       "published_at": "2026-12-20 14:37",
       "text": "[BRÈVE] USA : les démocrates remplacent Pâques par l'Aïd et le ramadan dans le Minnesota | Par Boulevard Voltaire\nUne conséquence des élections de mi-mandat de novembre dernier, avec l'élection du premier musulman au Sénat. \n \nhttps://www.bvoltaire.fr/breve-usa-les-democrates-remplacent-paques-par-laid-et-le-ramadan-dans-le-minnesota/"
@@ -3548,6 +3578,11 @@
       "text": "[VOS COMMENTAIRES] « Bien curieuse nation que l’on saucissonne au gré des vents » | Par Boulevard Voltaire\n« Ce n’est plus de la politique, ce ne sont que combines et manigances. » \n \nhttps://www.bvoltaire.fr/vos-commentaires-bien-curieuse-nation-que-lon-saucissonne-au-gre-des-vents/"
     },
     {
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-20 16:19",
+      "text": "[Retweet de @_polemia] En 2015, Daimler applaudissait Merkel et parlait de futurs travailleurs qualifiés. Aujourd'hui, l'industrie allemande souffre et aucun de ces patrons ne paie pour les migrants arrivés. Kay Gottschalk demande des comptes.\n\nExtrait de notre colloque \"Remigration : Ouvrons le débat"
+    },
+    {
       "author_name": "Régis Le Sommier",
       "published_at": "2026-12-20 16:21",
       "text": "[Retweet de @LOrientLeJour] 🔴Des tensions sont survenues au niveau d'un barrage de l'armée libanaise à Hrabta, dans le nord de la Békaa, entre des soldats et des partisans du Hezbollah en route vers Beyrouth, selon notre correspondante Sarah Abdallah."
@@ -3749,6 +3784,11 @@
       "author_name": "Le Point",
       "published_at": "2026-12-20 16:53",
       "text": "[Retweet de @Eberretta] « New York, New York » : le naufrage cocaïné de Martin Scorsese https://www.lepoint.fr/culture/new-york-new-york-le-naufrage-cocaine-de-martin-scorcese-XC5ZZ3K6H5G7HISOCGLJKIIZKE/ #Culture via @LePoint"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-20 16:53",
+      "text": "[Retweet de @GeWoessner] « Moins visibles, plus autonomes, parfois mobiles… » : Radars, toujours plus d’amendes, pour quels résultats ? https://www.lepoint.fr/societe/radars-toujours-plus-damendes-pour-quels-resultats-37DHDQX37RD4XMQRZ3UNKE7YQA/ #Société via @LePoint"
     },
     {
       "author_name": "CNEWS",
@@ -4726,6 +4766,11 @@
       "author_name": "Marion Maréchal",
       "published_at": "2026-12-20 19:21",
       "text": "Respect et admiration au grand militant de la cause nationale et au grand maire de Nice que fut Jacques Peyrat, disparu aujourd’hui. \n\nSans doute y a-t-il un copain qui l’attend là-haut, celui avec qui il pourra chanter, les yeux dans les yeux, « Non, je ne regrette rien »."
+    },
+    {
+      "author_name": "Tatiana Ventôse 🇫🇷🏹✨",
+      "published_at": "2026-12-20 19:22",
+      "text": "[Retweet de @TatianaVentose] 🎄 NOUVELLE VIDÉO\nPour la dernière de l'année, on parle de fiction (RIEN à voir avec notre monde bien sûr... 😁)\n🏹 Alors c'est parti : voici une rétrospective (politique) COMPLÈTE de Hunger Games, à (re)découvrir !\nJoyeux Noël ✝️ Vive la France libre 🇫🇷\nhttps://youtu.be/xHQhSLxjPPU"
     },
     {
       "author_name": "Une Bonne Droite 👊🏻",
