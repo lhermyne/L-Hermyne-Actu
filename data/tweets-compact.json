@@ -1,15 +1,15 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-21 21:00",
-  "period": "du 2026-12-20 21:00 au 2026-12-21 21:00",
-  "new_period": "du 2026-12-21 08:00 au 2026-12-21 21:00",
-  "context_period": "du 2026-12-20 21:00 au 2026-12-21 08:00",
+  "generated_at": "2026-12-21 21:30",
+  "period": "du 2026-12-20 21:30 au 2026-12-21 21:30",
+  "new_period": "du 2026-12-21 08:00 au 2026-12-21 21:30",
+  "context_period": "du 2026-12-20 21:30 au 2026-12-21 08:00",
   "coverage_complete": true,
-  "new_count": 1135,
-  "context_count": 233,
-  "duplicates_merged": 96,
-  "empty_removed": 13,
+  "new_count": 1166,
+  "context_count": 212,
+  "duplicates_merged": 99,
+  "empty_removed": 12,
   "new": [
     {
       "author_name": "Frontières",
@@ -4390,7 +4390,10 @@
     {
       "author_name": "Le Figaro",
       "published_at": "2026-12-21 17:30",
-      "text": "Ils se sont rencontrés en 2017. Boulot, sport, voyages à moto, étés en Corse, famille, amis, ils avaient une vie de couple comme tous les autres couples. Jusqu’en janvier 2023 où le diagnostic tombe : maladie de Charcot, espérance de vie trois à cinq ans. Tout s’effondre mais"
+      "text": "Ils se sont rencontrés en 2017. Boulot, sport, voyages à moto, étés en Corse, famille, amis, ils avaient une vie de couple comme tous les autres couples. Jusqu’en janvier 2023 où le diagnostic tombe : maladie de Charcot, espérance de vie trois à cinq ans. Tout s’effondre mais",
+      "also_by": [
+        "Thaïs d’Escufon"
+      ]
     },
     {
       "author_name": "ISSEP",
@@ -5262,7 +5265,10 @@
     {
       "author_name": "Élysée",
       "published_at": "2026-12-21 19:02",
-      "text": "EN DIRECT | Prise de parole du Président @EmmanuelMacron devant les troupes françaises engagées au Liban. https://x.com/i/broadcasts/2vymAaWvRQnYXJ"
+      "text": "EN DIRECT | Prise de parole du Président @EmmanuelMacron devant les troupes françaises engagées au Liban. https://x.com/i/broadcasts/2vymAaWvRQnYXJ",
+      "also_by": [
+        "Gouvernement"
+      ]
     },
     {
       "author_name": "Une Bonne Droite 👊🏻",
@@ -5872,7 +5878,10 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-21 20:54",
-      "text": "« Une leçon du conflit en Ukraine » : l’Australie veut à tout prix fabriquer ses propres missiles longue portée\n➡️ https://l.leparisien.fr/xXv2"
+      "text": "« Une leçon du conflit en Ukraine » : l’Australie veut à tout prix fabriquer ses propres missiles longue portée\n➡️ https://l.leparisien.fr/xXv2",
+      "also_by": [
+        "Le Parisien"
+      ]
     },
     {
       "author_name": "Pierre Sautarel",
@@ -5883,125 +5892,167 @@
       "author_name": "CNEWS",
       "published_at": "2026-12-21 20:59",
       "text": "André Vallini souhaiterait une «grande coalition autour du pacte républicain» lors de la présidentielle 2027, Pascal Praud reste sceptique, dans #HDPros2\n\nToute l'info est à retrouver sur https://cnews.fr"
-    }
-  ],
-  "context": [
+    },
     {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-20 21:00",
-      "text": "La France a envoyé 700 tonnes d'aide humanitaire au Soudan face à la crise provoquée par la guerre entre l'armée et des paramilitaires, a annoncé le chef de l'État. →https://l.lefigaro.fr/hGPP"
+      "author_name": "Le JDD",
+      "published_at": "2026-12-21 21:00",
+      "text": "Bordeaux : trois policiers blessés aux yeux par un laser lors d’une manifestation interdite https://ow.ly/NIFy106LNqo"
     },
     {
       "author_name": "Causeur.fr",
-      "published_at": "2026-12-20 21:00",
-      "text": "La gauche a son Patrick Sébastien @causeur https://www.causeur.fr/affaire-pierre-emmanuel-barre-sarah-knafo-la-gauche-a-son-patrick-sebastien-339343"
+      "published_at": "2026-12-21 21:00",
+      "text": "La France barricadée @causeur https://www.causeur.fr/la-france-barricadee-339575"
     },
     {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-20 21:00",
-      "text": "«C'est de la liberté d'expression pas spécialement sexiste» estime Judith Waintraub sur la \"blague\" de Radio Nova à l'encontre de Sarah Knafo dans #HDPros2WE\n\nToute l'info est à retrouver sur https://cnews.fr"
+      "author_name": "Le JDD",
+      "published_at": "2026-12-21 21:00",
+      "text": "Météo : un Noël sans neige en plaine, un scénario de plus en plus fréquent https://ow.ly/15j7106LNqp"
     },
     {
       "author_name": "Le Figaro",
-      "published_at": "2026-12-20 21:01",
-      "text": "Colis de Noël des seniors : cette nouvelle querelle entre «boomers» et jeunes actifs\n\nDes retraités furieux, des jeunes exaspérés : une boîte de gourmandises suffit à rouvrir la question qui fâche, celle de la répartition de l’effort entre les âges.\nhttps://www.lefigaro.fr/social/colis-de-noel-des-seniors-cette-nouvelle-querelle-entre-boomers-et-jeunes-actifs-qui-embrase-les-reseaux-sociaux-20261220"
+      "published_at": "2026-12-21 21:01",
+      "text": "«Le choc littéraire et politique, quand je suis en seconde, c’est \"La promesse de l’aube\" de Romain Gary. Ce livre représente la culture française, une certaine idée de la France», confie Raphaël Glucksmann dans Empreintes présenté par Vincent Trémolet de Villers."
     },
     {
-      "author_name": "Damien Rieu",
-      "published_at": "2026-12-20 21:01",
-      "text": "[Retweet de @StephaneMallard] Non seulement ça n'a aucun intérêt, mais surtout :\n\nLes entreprises qui forment à l'IA n'y connaissent rien.\n\nC'est toujours le même schéma : des fondateurs qui ont découvert chatgpt comme nous tous en 2022 et se sont improvisés formateurs IA par opportunisme (regardez le nombre"
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-21 21:01",
+      "text": "Le documentaire du soir : Saint-Pierre de Rome, le plus grand chantier de la Renaissance\n https://www.fdesouche.com/2026/12/21/le-documentaire-du-soir-saint-pierre-de-rome-le-plus-grand-chantier-de-la-renaissance/"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-21 21:01",
+      "text": "Depuis cinquante ans, l’horloger finance des projets inachevés. Cinq femmes en profitent cette année, de l’Amazonie au delta du Niger, pour sauver des forêts, des pandas ou devancer un virus. Histoire d’un prix qui ne devait exister qu’une fois.\n\nPar @ArthurFryd\n➡️"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-21 21:03",
+      "text": "Enlever ses chaussures quand on entre chez quelqu'un ? «Je trouve ça insupportable !», répond un expert en bonnes manières https://ow.ly/WPGX106LNqT"
     },
     {
       "author_name": "Frontières",
-      "published_at": "2026-12-20 21:02",
-      "text": "Les commerces de centre-ville en France ont enregistré une baisse d’activité de 40 % par rapport à 2025 ce samedi \n\nhttps://www.frontieresmedia.fr/societe/mobilisations-du-19-decembre-les-commerces-de-centre-ville-enregistrent-une-baisse-dactivite-de-4---21543"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-20 21:03",
-      "text": "«Les centres-villes sont des espaces désertés où la délinquance s'installe », confirme Joseph Macé-Scaron sur le ras-le-bol des commerçants dans #HDPros2WE\n\nToute l'info est à retrouver sur https://cnews.fr"
+      "published_at": "2026-12-21 21:05",
+      "text": "🚨 FLASH - « Macron nique ta mère ! » \n\nDes tensions sont en cours à Paris. Un cortège sauvage s’est formé aux alentours de la Place de la République à l’occasion de l’anniversaire du président de la République."
     },
     {
       "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-20 21:04",
-      "text": "La France envoie 700 tonnes d’aide humanitaire au Soudan, en proie à « la pire crise humanitaire du monde »\n➡️ https://l.leparisien.fr/FnoI",
+      "published_at": "2026-12-21 21:06",
+      "text": "🔵 EXCLUSIF | Dans l’ombre des ateliers chinois où naissent les vêtements Shein \n\nAutour de Canton, des milliers d’ouvriers cousent à la chaîne les vêtements vendus sur la plate-forme, dans de minuscules ateliers que nous avons visités \n\nReportage ➡️ https://l.leparisien.fr/5vMn",
       "also_by": [
         "Le Parisien"
       ]
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-20 21:07",
-      "text": "La politique au repas de Noël ? Le plateau débat dans #HDProsWE2\n\nToute l'info est à retrouver sur https://cnews.fr"
+      "published_at": "2026-12-21 21:10",
+      "text": "Pascal-Pierre Garbarini sur l'attentat déjoué contre des personnalités politiques : «Il peut y avoir un attentat sans que cela soit terroriste», dans #HDPros2\n\nToute l'info est à retrouver sur https://cnews.fr"
     },
     {
-      "author_name": "Pierre Sautarel",
-      "published_at": "2026-12-20 21:07",
-      "text": "À Mister Mali France, on peut se dire \"avant tout héritiers du Mali\". \n\nAu Canon français, hériter d’une recette de grand-mère, c’est déjà du repli identitaire.\n\nhttps://x.com/F_Desouche/status/2134736030368420185\n[Cite @F_Desouche] Garges-lès-Gonesse (93) : À Mister Mali France (avec Assa Traoré et Azzédine Taïbi), le maire LFI de Saint-Denis, Bally Bagayoko lance : « Nous sommes français, mais avant tout héritiers du Mali […] ailleurs, c’est ici. »"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-20 21:08",
-      "text": "« Pourquoi ne ramenez-vous pas vos fesses ici ? » : le vice-président américain JD Vance interrompu et hué lors d’un discours en Arizona\n➡️ https://l.leparisien.fr/uUEh"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-20 21:08",
-      "text": "Jordanie – Dix morts dans l’attentat contre une église orthodoxe. Les trois condamnés exécutés, l’UE réclame un moratoire (MàJ)\n https://www.fdesouche.com/2026/10/23/jordanie-7-morts-et-34-blesses-lors-dune-attaque-contre-une-eglise-orthodoxe/"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-20 21:12",
-      "text": "«Ce drame n'est pas un énième fait divers» : le maire socialiste de Lille en colère après une nouvelle fusillade mortelle https://ow.ly/Bght106LLzs"
+      "author_name": "Occidentis",
+      "published_at": "2026-12-21 21:11",
+      "text": "🚨⚡️ Une émeute spontanée a éclaté au niveau de Châtelet à Paris pour « célébrer » le jour d’anniversaire d’Emmanuel Macron."
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-20 21:14",
-      "text": "Et la vente des jouets ? «Globalement c'est moins bien que l'année dernière» explique Michel-Édouard Leclerc dans #21HFerrari\n\nToute l'info est à retrouver sur https://cnews.fr"
+      "published_at": "2026-12-21 21:12",
+      "text": "André Vallini imagine une «grande coalition autour du pacte républicain» lors de la présidentielle 2027, Pascal Praud reste sceptique, dans #HDPros2\n\nToute l'info est à retrouver sur https://cnews.fr"
     },
     {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-20 21:15",
-      "text": "🔴 RAPPEL 🥳"
+      "author_name": "Observatoire du journalisme (Ojim)",
+      "published_at": "2026-12-21 21:13",
+      "text": "🔴Meurtre de Thomas à Crépol : François Bousquet, seul journaliste à avoir réalisé une enquête de fond sur le racisme anti-blanc en France, n'a JAMAIS été invité sur le service public.\n\nLe journaliste dénonce \"une étrange conception du pluralisme\"."
     },
     {
-      "author_name": "Damien Rieu",
-      "published_at": "2026-12-20 21:15",
-      "text": "[Retweet de @destinationcine] Évolution du nombre d’intermittents en France \n1974 : 20 000\n1984 : 30 000\n1994 : 70 000\n2004 : 120 000 \n2014 : 250 000\n2024 : 300 000\n\n1,8 milliard € d'allocations versées par an \npour 400M€ collectées \nsoit 1,4 milliard € de déficit annuel"
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-21 21:14",
+      "text": "Au Liban, le slogan du « vivre-ensemble » est mis à rude épreuve par le réel | Par Martin Dousse\nFace au désarmement exigé, le chef du Hezbollah a promis de poursuivre la contestation « sans limites ni lignes rouges ». \n \nhttps://www.bvoltaire.fr/au-liban-le-slogan-du-vivre-ensemble-est-mis-a-rude-epreuve-par-le-reel/"
     },
     {
-      "author_name": "Une Bonne Droite 👊🏻",
-      "published_at": "2026-12-20 21:20",
-      "text": "- T'es commerçant ? Les gauchistes viennent te casser  ta vitrine tous les weekends.\n\n- T'es au marché de Noël ? Les gauchistes viennent défiler en chantant « Siamo tutti antifascisti ».\n\n- T'es étudiant ? Les gauchistes viennent te bloquer ta fac.\n\n- T'es en famille aux",
-      "also_by": [
-        "L'HERMYNE ⚜️"
-      ]
+      "author_name": "Agence France-Presse",
+      "published_at": "2026-12-21 21:15",
+      "text": "🇮🇶🇮🇷 Un haut responsable des Kataeb Hezbollah a été tué dans une frappe contre une voiture dans le sud de l'Irak, dans laquelle trois Iraniens ont également péri, ont indiqué des sources au sein du groupe pro-iranien et le consul d'Iran à Bassora."
     },
     {
-      "author_name": "Institut ILIADE",
-      "published_at": "2026-12-20 21:20",
-      "text": "[Retweet de @ArktosJournal] An affordable, compact anthology of some of the finest minds of the French New Right is even more affordable for a few more days.\n\nFor a European Awakening is a must-read. \n\n\"Where danger lies, salvation grows.\"\n\nhttps://arktos.com/product/for-a-european-awakening/"
+      "author_name": "Médias-Presse-Info",
+      "published_at": "2026-12-21 21:15",
+      "text": "📈 Marine Le Pen atteint des sommets ! Que cache cette dynamique dans le paysage politique français actuel ? Analyse à découvrir sans plus attendre. \n\n#politique #france #actualités https://www.medias-presse.info/ignace-marine-le-pen-au-plus-haut/255664/"
     },
     {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-20 21:25",
-      "text": "Orléans (45) – « On fait caca sur Bardella » diffusé sous le préau à la fête de Noël d’une école, des parents indignés, le maire veut enquêter\n https://www.fdesouche.com/2026/12/20/orleans-ecole-charles-pensee-fete-de-noel-preau-chanson-bardella-parents/"
-    },
-    {
-      "author_name": "Jon De Lorraine",
-      "published_at": "2026-12-20 21:26",
-      "text": "Bonjour @BFMTV @BFMTV_Repond\n[Cite @french_report78] 🔴🇫🇷 PRÉSIDENTIELLE 2027 | Voici la durée cumulée estimée des sujets consacrés aux différentes personnalités politiques sur BFMTV du 13 au 19 décembre 2026, hors interventions personnelles identifiées.\n\n🔵 David Lisnard — 11 h 33\n🟣 Marine Le Pen — 3 h 37\n🔴 Jean-Luc Mélenchon —"
+      "author_name": "Aldo Sterone",
+      "published_at": "2026-12-21 21:15",
+      "text": "Le scandale grandit. De plus en plus d'études bidon sont retirées.\n[Cite @chrisbrunet] Breaking: Dr. Anna Du just had 3 papers retracted as a result of my investigation into her citation cartel"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-20 21:26",
-      "text": "Michel-Édouard Leclerc et Marc Touati défendent leur point de vue sur la dette dans #21HFerrari\n\nToute l'info est à retrouver sur https://cnews.fr"
+      "published_at": "2026-12-21 21:17",
+      "text": "«C'est effarant. C'est clairement l'information du jour» : le plateau de #HDPros2 revient sur la recommandation de la BCE de garder du liquide chez soi\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Gouvernement",
+      "published_at": "2026-12-21 21:17",
+      "text": "[Retweet de @SebLecornu] La tentation de faire des économies sur notre défense a toujours existé, c'est même hélas ce qui a été fait dans le passé ! \n\nNous avons fait le choix de poursuivre le réarmement de la France car c’est le prix de notre liberté et de notre souveraineté."
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-21 21:17",
+      "text": "Nouveau rebondissement dans cette affaire particulièrement médiatisée. ➡️ /faits-divers/2026-12-21/morbihan-lenfant-place-de-la-communaute-des-gens-du-voyage-va-etre-confie"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-21 21:18",
+      "text": "Bretagne : l'enfant placé de la communauté des gens du voyage va être confié à des membres de sa famille https://ow.ly/ZkRj106LNsM"
+    },
+    {
+      "author_name": "Gouvernement",
+      "published_at": "2026-12-21 21:18",
+      "text": "[Retweet de @SebLecornu] À ma demande, @SergePapin_rf signera avant Noël un arrêté prolongeant d'une semaine les soldes d'hiver, qui s'ouvrent le 6 janvier.\n\nIl complète deux circulaires prises à l'automne avec Jean-Pierre Farandou et Serge Papin pour favoriser les ouvertures dominicales et mettre en"
+    },
+    {
+      "author_name": "Gouvernement",
+      "published_at": "2026-12-21 21:18",
+      "text": "[Retweet de @EmmanuelMacron] Au Liban, qui occupe une place si singulière dans l'histoire et dans le cœur des Français, aux côtés de nos militaires.\n\nIci, dans des circonstances particulièrement difficiles, nos soldats accomplissent une mission exigeante, dangereuse, mais essentielle à la sécurité de toute"
+    },
+    {
+      "author_name": "Gouvernement",
+      "published_at": "2026-12-21 21:18",
+      "text": "[Retweet de @SebLecornu] Nous cherchons à réduire le déficit de la Sécurité sociale pour la sauver. Cela ne nous empêche pas d’augmenter les moyens consacrés à la santé et de protéger nos hôpitaux."
+    },
+    {
+      "author_name": "Quenel+",
+      "published_at": "2026-12-21 21:18",
+      "text": "[Retweet de @MbalaDieudo] Des millions d’euros provenant des poches des contribuables détournés au profit d’obscures associations, dont celle du tristement célèbre propagandiste Tristan Mendès France .\n\nÀ qui profite le crime ? Et pourquoi arrêter le chantage à l’antisémitisme ou au complotisme quand un"
+    },
+    {
+      "author_name": "Gilbert Collard",
+      "published_at": "2026-12-21 21:19",
+      "text": "La ligue des droits du santon gagne ; on n'en peut plus de ces rabat-joie !"
+    },
+    {
+      "author_name": "Gilbert Collard",
+      "published_at": "2026-12-21 21:20",
+      "text": "Barrot le mytho !"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-21 21:21",
+      "text": "Viande halal par défaut dans une crèche de Bayonne (64) : pour le directeur du réseau, les familles qui ne veulent pas de halal n'ont qu'à « se faire connaître »\n https://www.fdesouche.com/2026/12/21/viande-halal-par-defaut-dans-une-creche-de-bayonne-64-pour-le-directeur-du-reseau-les-familles-qui-ne-veulent-pas-de-halal-nont-qua-se-faire-connaitre/"
     },
     {
       "author_name": "Alain Weber",
-      "published_at": "2026-12-20 21:29",
-      "text": "Dans mon tweet à Nicolas Pagnol, j’écrivais, après qu’il ait décidé d’interdire aux troupes de théâtre qui se produisent en amateur, de jouer les pièces de son grand-père, que le problème n’était peut-être pas les troupes amateurs, mais le trop grand nombre d’intermittents du"
+      "published_at": "2026-12-21 21:24",
+      "text": "Mais qui n’a à nouveau pas fermé la porte ?\n\nGuénolé s’est encore barré !\nIl importune tout le monde, c’est malaisant. \n\nIl faudra peut-être lui mettre une camisole et un boulet au pieds !\n[Cite @Frontieresmedia] Thomas Guénolé offre un cours en accès libre pour « vaincre le tonton raciste » au repas de Noël."
     },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-21 21:27",
+      "text": "Bernard Cazeneuve a officialisé son soutien à Raphaël Glucksmann pour l'élection présidentielle de 2027 : «qui s'en est aperçu ?» tacle André Vallini, dans #HDPros2\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-21 21:30",
+      "text": "Ces lasers seraient utilisés depuis plusieurs week-ends contre les forces de l’ordre.→https://l.lefigaro.fr/hGP6"
+    }
+  ],
+  "context": [
     {
       "author_name": "Pierre Sautarel",
       "published_at": "2026-12-20 21:32",
@@ -6455,6 +6506,11 @@
       "author_name": "Pierre Sautarel",
       "published_at": "2026-12-21 00:03",
       "text": "[Retweet de @BrunoGaia2024] La macronie est au-delà du naufrage, c'est une mutinerie des officiers contre le navire. \nAgnès Pannier-Runacher, nom de sioux \"Genoux De Feu\" (faut avoir la ref') est tellement investie dans la cause de la trahison de l'Occident.\nC'est beau à voir! \nElle devrait adopter une"
+    },
+    {
+      "author_name": "L'HERMYNE ⚜️",
+      "published_at": "2026-12-21 00:07",
+      "text": "[Retweet de @BonneDroite] - T'es commerçant ? Les gauchistes viennent te casser  ta vitrine tous les weekends.\n\n- T'es au marché de Noël ? Les gauchistes viennent défiler en chantant « Siamo tutti antifascisti ».\n\n- T'es étudiant ? Les gauchistes viennent te bloquer ta fac.\n\n- T'es en famille aux"
     },
     {
       "author_name": "Une Bonne Droite 👊🏻",
