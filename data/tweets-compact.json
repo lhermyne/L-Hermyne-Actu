@@ -1,15 +1,15 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-21 22:00",
-  "period": "du 2026-12-20 22:00 au 2026-12-21 22:00",
-  "new_period": "du 2026-12-21 20:00 au 2026-12-21 22:00",
-  "context_period": "du 2026-12-20 22:00 au 2026-12-21 20:00",
+  "generated_at": "2026-12-21 22:30",
+  "period": "du 2026-12-20 22:30 au 2026-12-21 22:30",
+  "new_period": "du 2026-12-21 20:00 au 2026-12-21 22:30",
+  "context_period": "du 2026-12-20 22:30 au 2026-12-21 20:00",
   "coverage_complete": true,
-  "new_count": 129,
-  "context_count": 1262,
-  "duplicates_merged": 96,
-  "empty_removed": 13,
+  "new_count": 150,
+  "context_count": 1237,
+  "duplicates_merged": 97,
+  "empty_removed": 9,
   "new": [
     {
       "author_name": "Sud Radio",
@@ -295,7 +295,10 @@
     {
       "author_name": "Fdesouche.com est une revue de presse",
       "published_at": "2026-12-21 20:45",
-      "text": "N’oublions pas Wilhem Houssin : ce musicien de 49 ans est roué de coups le 21 juillet 2021 près de Rennes (35). De 8 à 17 ans pour ses cinq agresseurs\n https://www.fdesouche.com/2026/12/21/noublions-pas-wilhem-houssin-saint-jacques-de-la-lande-21-juillet-2021/"
+      "text": "N’oublions pas Wilhem Houssin : ce musicien de 49 ans est roué de coups le 21 juillet 2021 près de Rennes (35). De 8 à 17 ans pour ses cinq agresseurs\n https://www.fdesouche.com/2026/12/21/noublions-pas-wilhem-houssin-saint-jacques-de-la-lande-21-juillet-2021/",
+      "also_by": [
+        "Pierre Sautarel"
+      ]
     },
     {
       "author_name": "LCP",
@@ -664,143 +667,123 @@
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-21 21:59",
-      "text": "« Je veux tenir mon cap » : à Paris, le discret déplacement de campagne Teddy Riner https://l.leparisien.fr/gyp6"
+      "text": "« Je veux tenir mon cap » : à Paris, le discret déplacement de campagne Teddy Riner https://l.leparisien.fr/gyp6",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
     },
     {
       "author_name": "Le Figaro",
       "published_at": "2026-12-21 22:00",
       "text": "Cyberattaques bancaires : la BCE conseille aux Européens d’avoir une petite réserve d’argent liquide chez eux → https://l.lefigaro.fr/eSMU"
-    }
-  ],
-  "context": [
+    },
+    {
+      "author_name": "Une Bonne Droite 👊🏻",
+      "published_at": "2026-12-21 22:00",
+      "text": "Oui continue de fermer l'espace commentaire ce serait dommage de savoir ce que le peuple pense de toi\n[Cite @fhollande] « Il ferait mieux de faire son bilan ». Très bien, faisons-le."
+    },
     {
       "author_name": "Causeur.fr",
-      "published_at": "2026-12-20 22:00",
-      "text": "Au secours… La droite revient! @causeur https://www.causeur.fr/au-secours-la-droite-revient-david-lisnard-percee-339502"
-    },
-    {
-      "author_name": "Jean Bexon",
-      "published_at": "2026-12-20 22:02",
-      "text": "[Retweet de @jean_bexon] Parlant de renseignement, Luc Bawa, acolyte lyonnais de Raphaël Arnault était soupçonné par la DGSI d'être soutien de Boko Haram."
-    },
-    {
-      "author_name": "Tribune Populaire🌐",
-      "published_at": "2026-12-20 22:05",
-      "text": "[Retweet de @TribunePop23] 📂🇫🇷 FLASH INFO – Séquence complètement folle dans laquelle Michel Amas, avocat spécialisé dans la lutte contre les crimes pédocriminels, démontre à Bruno Retailleau, ex ministre de l’Intérieur, comment il est facile de trouver des offres à caractère pédocriminel sur internet !"
-    },
-    {
-      "author_name": "Tribune Populaire🌐",
-      "published_at": "2026-12-20 22:05",
-      "text": "[Retweet de @TribunePop23] 📺🇫🇷 FLASH INFO – Alain Minc, l'homme qui a propulsé Macron dans les hautes sphères de la banque Rothschild, se dit séduit par David Lisnard.\n\n« Sur l'Ukraine, il est impeccable, sur l'Alliance atlantique, il est impeccable [..] et il est quand même pro UE »"
-    },
-    {
-      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
-      "published_at": "2026-12-20 22:07",
-      "text": "[Retweet de @AurelienDLandes] @dannyconversano Ils ont eu plus de hit numéro 1 au box office que les Beatles il me semble. En terme de Pop music on n'a pas eu mieux depuis"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-20 22:09",
-      "text": "Une bûche de bois, une botte de foin supplémentaire à l’étable en hommage à la nativité…\n\n➡️ https://l.lepoint.fr/DsI"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-20 22:10",
-      "text": "Toulouse (31) – Hébergé par « Tonton Fred », un agent qui luttait contre le narcotrafic depuis vingt ans mis en examen pour corruption\n https://www.fdesouche.com/2026/12/20/toulouse-trafic-cocaine-tonton-fred-fonctionnaire-mis-en-examen-corruption/"
-    },
-    {
-      "author_name": "Bouli ☃️",
-      "published_at": "2026-12-20 22:10",
-      "text": "[Retweet de @GauloisSagace] À ta place je me ferais discret."
+      "published_at": "2026-12-21 22:00",
+      "text": "Le paradoxe du «Musée du Patriarcat»: défendre l’égalité en validant l’assignation @causeur https://www.causeur.fr/le-paradoxe-du-musee-du-patriarcat-defendre-legalite-en-validant-lassignation-339627"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-20 22:12",
-      "text": "Un geste salué par une partie du stade. ➡️ https://mrf.lu/GGR3H"
-    },
-    {
-      "author_name": "Jean Bexon",
-      "published_at": "2026-12-20 22:13",
-      "text": "[Retweet de @MTower990429] @jean_bexon Eh bien justement c'est notre rôle à nous les patriotes de fragiliser leur sentiment de puissance qui se complaît dans l'abjection et l'apologie du meurtre de Quentin .\nIl faut continuer de cibler Arnault, le maillon faible de LFI 👍"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-20 22:15",
-      "text": "Derbies Brest-Rennes et Nîmes-Montpellier, tirages cléments pour le PSG et l'OM... Retrouvez les affiches des 16es de finale de la Coupe de France https://ow.ly/1ep4106LLGg"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-20 22:15",
-      "text": "[Retweet de @UbahWaberi] C'est fou comme l'idée du #Frexit fait son chemin dans l'esprit des français🇲🇫\nAssurément, nous @_LesPatriotes🇲🇫, avons contribué à le vulgariser avec nos manifestations (plus de 160 en 6 ans), nos opérations coup de poing, nos actions judiciaires, les vidéos quotidiennes et la"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-20 22:16",
-      "text": "[Retweet de @vetopatriote] 🚨Patrimoine des MACRON :  y a comme un léger problème…🧐\n\n[⚠️VIDEO INTRODUCTIVE ➡️REGARDEZ LA VIDÉO COMPLÈTE sur https://youtu.be/5vcXDOpG1uo]\n\nVia @FrancoisDESCAM7"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-20 22:16",
-      "text": "[Retweet de @vetopatriote] Marine Le Pen confirme faire partie du système et du club des européistes. La voilà qui s’incline devant l’Union Européenne et rassure Bruxelles sur l’Ukraine.\n\nElle ne mettra PAS fin à l’aide à l’Ukraine, s’engageant à continuer de fournir des armes, de l’aide humanitaire et à"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-20 22:16",
-      "text": "[Retweet de @62PATRIOTES] 🫵Proportionnelle : les calculs sont faits, si nous faisons le Bloc Souverainiste, nous aurons au minimum DIX DEPUTÉS FREXITEURS !\n\nQue chacun réfléchisse à çà !"
-    },
-    {
-      "author_name": "Gouvernement",
-      "published_at": "2026-12-20 22:18",
-      "text": "[Retweet de @EmmanuelMacron] 700 tonnes d’aide humanitaire française ont quitté Le Havre pour secourir 80 000 personnes au Soudan, en particulier les enfants souffrant de malnutrition. La France ne détourne le regard d’aucun conflit. Partout où des vies sont menacées, elle agit."
-    },
-    {
-      "author_name": "Gouvernement",
-      "published_at": "2026-12-20 22:18",
-      "text": "[Retweet de @EmmanuelMacron] Championnes d'Europe ! Après une demi-finale historique face à la Norvège, nos Bleues prennent leur revanche sur l'Allemagne et remportent l'Euro féminin de handball à Katowice. Votre talent, votre détermination et votre esprit d'équipe font la fierté de la Nation."
-    },
-    {
-      "author_name": "Occidentis",
-      "published_at": "2026-12-20 22:18",
-      "text": "🚨⚡️ À Avignon, un point de deal organise un concours spécial Noël et promet à ses clients des cadeaux, notamment des iPhone 18 et des PlayStation."
-    },
-    {
-      "author_name": "Le Crapaud",
-      "published_at": "2026-12-20 22:19",
-      "text": "[Retweet de @elonmusk] @BillAckman @X You can still see them when you tap in the post. \n\nIf you didn’t like this, you really won’t like when take all engagement metrics out of the main feed. \n\nBut my prediction is that the reduction in pixel noise in the main feed is worth it."
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-20 22:23",
-      "text": "France-Allemagne (28-18) : « Cette équipe est géniale ! », la démonstration des Bleues du handball en finale de l’Euro\n➡️ https://l.leparisien.fr/ewxd"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-20 22:25",
-      "text": "Nice (06) – Jacques Peyrat, ancien maire, député du Front national, légionnaire et avocat d’Albert Spaggiari, est mort à 95 ans\n https://www.fdesouche.com/2026/12/20/nice-jacques-peyrat-ancien-maire-depute-front-national-legionnaire-mort-95-ans/",
-      "also_by": [
-        "Pierre Sautarel"
-      ]
-    },
-    {
-      "author_name": "François Asselineau 🇫🇷",
-      "published_at": "2026-12-20 22:27",
-      "text": "💥💻 𝗡𝗼𝘂𝘃𝗲𝗹𝗹𝗲 𝘃𝗶𝗱𝗲𝗼 𝘀𝘂𝗿\n            𝗖𝗛𝗔𝗥𝗕𝗢𝗙𝗙𝗜𝗖𝗜𝗘𝗟\nhttps://youtu.be/mp_kbvJpk_8?is=_hM15ZpoIQjUBTUQ\nJ'ai donné un long entretien à CharbOfficiel, qui aborde successivement :\n- la naissance de la Ve République\n- la volonté de Charles de Gaulle de court-circuiter les grands"
-    },
-    {
-      "author_name": "Thaïs d’Escufon",
-      "published_at": "2026-12-20 22:27",
-      "text": "[Retweet de @dalepartridge] Everything you’ve been told about race is a lie. The truth is: \n\n- Europeans build the best civilizations. \n- White Christian Colonialism was good. \n- Africanization of White nations is bad. \n- Islamification of Christian lands is bad."
-    },
-    {
-      "author_name": "Le Média en 4⃣-4⃣-2⃣",
-      "published_at": "2026-12-20 22:28",
-      "text": "[Retweet de @BragueDe] Les véritables parcours de Plenel, Fourest, Olivennes et Nunez !"
+      "published_at": "2026-12-21 22:02",
+      "text": "Erik Tegnér : «Emmanuel Macron est un pire président que François Hollande», dans #100Politique\n\nToute l'info est à retrouver sur https://cnews.fr"
     },
     {
       "author_name": "Alain Weber",
-      "published_at": "2026-12-20 22:30",
-      "text": "Le marché de Noël de Strasbourg : blocs en béton, portiques de sécurité, armée de gendarmes, armée de policiers en uniforme et en civil… ce n’est guère rassurant !\n\nJ’entends les musulmans divaguer en prétendant qu’ils ne se sentent plus en sécurité en France, mais si la peur"
+      "published_at": "2026-12-21 22:04",
+      "text": "[Retweet de @le_jarl] Avant, quand on osait dénoncer certains comportements qui pourrissaient le quotidien des Français, la bien-pensance nous tombait dessus en meute, avec pour seul objectif de nous discréditer et de nous mettre une cible dans le dos.\n\nAujourd’hui, les vidéos qui circulent sur les"
     },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-21 22:08",
+      "text": "Jules Torres sur la BCE qui conseille de garder de l'argent liquide chez soi : «Il y a un vrai risque de crise financière», dans #100Politique\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Le Crapaud",
+      "published_at": "2026-12-21 22:14",
+      "text": "[Retweet de @TheGNPE] If Labour had got their way with the assisted dying bill.\n\nThey probably will now they are scrapping the house of lords"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-21 22:17",
+      "text": "« Au-delà des mots » : l’impossible adieu d’Emmanuel Macron aux armées lors de son dernier Noël aux troupes https://l.leparisien.fr/Zkqm"
+    },
+    {
+      "author_name": "ThinkerView",
+      "published_at": "2026-12-21 22:17",
+      "text": "[Retweet de @L_ThinkTank] ❗️ [ 🌐 OTAN | 🇷🇺 RUSSIE | 🇺🇦 UKRAINE ]\n\n🔸 « Nous ne disposons d'aucune information laissant craindre une attaque russe imminente de grande ampleur contre un pays membre de l'OTAN.\n\nCela s'explique en partie par le fait que les Russes sont accaparés par la guerre en Ukraine, où"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-21 22:18",
+      "text": "🗝️ Les Clefs d’une vie avec Jacques Pessis\n🗣️ Rémy Bricka : «J’ai fait la quête après avoir chanté chez Maxim’s»\n➡L'émission : https://youtu.be/p35i4z9Y2B8"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-21 22:19",
+      "text": "SÉLECTION. Comédies musicales, cirque, classiques revisités ou expositions : pour occuper vos enfants pendant les vacances d’hiver, voici douze idées de sorties en famille à faire à Paris et au-delà.\n\nPar @eschapasse @VictoriaGairin\n➡️ https://l.lepoint.fr/l9g"
+    },
+    {
+      "author_name": "Tribune Populaire🌐",
+      "published_at": "2026-12-21 22:19",
+      "text": "🇨🇳🇨🇺FLASH INFO - La Chine réaffirme son « soutien ferme » à Cuba dans la défense de sa souveraineté nationale et rejette les mesures américaines visant les entreprises qui commercent avec l'île !"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-21 22:20",
+      "text": "Un phénomène qui remonte aux années 2010. ➡️ https://mrf.lu/GGH8F"
+    },
+    {
+      "author_name": "Action Française",
+      "published_at": "2026-12-21 22:22",
+      "text": "Oulah Rodrigo, si ton plus grand combat, c’est ça, tu nous donnes encore plus raison, amigo… 😂\nMême les plus grands pourris de la République ont, comme Blum, rendu hommage au très grand Bainville (on me dit qu’il te méprise de là-haut, d’ailleurs 🤡).\n[Cite @arenasrodrigo_] J’ai eu l’honneur de déposer un vœu au conseil de Paris pour débaptiser le square Jacques Bainville, antisémite notoire. Ce lieu de la capitale portera bientôt le nom de Suzanne Citron, née Grumbach rescapée du camp de Drancy et agrégée d’histoire."
+    },
+    {
+      "author_name": "Tribune Populaire🌐",
+      "published_at": "2026-12-21 22:22",
+      "text": "💸🇫🇷FLASH INFO - \"Si on a cette règle d'or [budgétaire], on aura de la discipline\", assure Thierry Breton \n\nIls ont tellement cramé la caisse qu'il faut imposer une règle d'or pour éviter que les prochains la crament encore plus."
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-21 22:23",
+      "text": "🔵 INFO LE PARISIEN | L’étrange agression dénoncée par un supporter ultra niçois\n\nUn membre de la « Brigade Sud de Nice » dit avoir été roué de coups, scarifié et traité de « nazi » par quatre agresseurs, mais plusieurs éléments interrogent\n\n➡️ https://l.leparisien.fr/dYlq"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-21 22:24",
+      "text": "« Au-delà des mots » : l’impossible adieu d’Emmanuel Macron aux armées lors de son dernier Noël aux troupes\n➡️ https://l.leparisien.fr/FnKG"
+    },
+    {
+      "author_name": "Jon De Lorraine",
+      "published_at": "2026-12-21 22:27",
+      "text": "🔴🇫🇷 François Hollande prépare son retour à l’Élysée en 2027.\n\nSelon son ancien ministre André Vallini, l’ex-président envisage une large coalition autour d’un « pacte républicain », allant de Raphaël Glucksmann à Xavier Bertrand, en passant par Jean-François Copé, François"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-21 22:28",
+      "text": "Nucléaire : EDF confirme ses prévisions de production pour 2027-28 et publie celles de 2029 https://ow.ly/KSh6106LNBT"
+    },
+    {
+      "author_name": "Alain Weber",
+      "published_at": "2026-12-21 22:28",
+      "text": "Rétro : ceux qui ont pris un coup de pelle en 2026 !\n\nL’année 2026 n’aura pas souri à tout le monde. Petit inventaire des grandes dégringolades de l’année, établi à partir du bilan de @MarianneleMag.\n\n▪️ Kylian Mbappé : toujours pas de Ballon d’or ni de titre majeur avec le Real"
+    },
+    {
+      "author_name": "L'HERMYNE ⚜️",
+      "published_at": "2026-12-21 22:29",
+      "text": "[Retweet de @BonneDroite] Cartographie de la menace gauchiste en France."
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-21 22:30",
+      "text": "Le protoxyde d’azote a été impliqué dans 69 accidents. → https://l.lefigaro.fr/hGPq"
+    }
+  ],
+  "context": [
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-20 22:36",
