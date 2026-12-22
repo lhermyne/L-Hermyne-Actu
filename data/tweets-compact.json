@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-22 10:05",
-  "period": "du 2026-12-21 10:05 au 2026-12-22 10:05",
-  "new_period": "du 2026-12-22 08:00 au 2026-12-22 10:05",
-  "context_period": "du 2026-12-21 10:05 au 2026-12-22 08:00",
+  "generated_at": "2026-12-22 10:35",
+  "period": "du 2026-12-21 10:35 au 2026-12-22 10:35",
+  "new_period": "du 2026-12-22 08:00 au 2026-12-22 10:35",
+  "context_period": "du 2026-12-21 10:35 au 2026-12-22 08:00",
   "coverage_complete": true,
-  "new_count": 232,
-  "context_count": 1181,
-  "duplicates_merged": 100,
+  "new_count": 266,
+  "context_count": 1131,
+  "duplicates_merged": 97,
   "empty_removed": 8,
   "new": [
     {
@@ -1172,7 +1172,7 @@
     {
       "author_name": "Gouvernement",
       "published_at": "2026-12-22 10:04",
-      "text": "[Retweet de @SebLecornu] Réduire la dépense de l’État, ce n’est pas renoncer à ses missions essentielles : nous renforçons les effectifs de nos forces de sécurité et de notre justice."
+      "text": "RT @SebLecornu: Réduire la dépense de l’État, ce n’est pas renoncer à ses missions essentielles : nous renforçons les effectifs de nos forc…"
     },
     {
       "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
@@ -1188,285 +1188,179 @@
       "author_name": "Europe 1",
       "published_at": "2026-12-22 10:05",
       "text": "Anniversaire d'Emmanuel Macron : \"Leur plaisir, leur loisir, leur passe-temps, c'est d'aller 'taper du flic'\", indique Yoann Usaï au sujet des casseurs dans les manifestations sauvages dans #HDPros @PascalPraud #Europe1"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-21 10:05",
-      "text": "« Il découvrait ses slides en même temps que nous, c’était lunaire » : comment l’IA chamboule nos réunions https://l.lepoint.fr/YFq"
     },
     {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-21 10:05",
-      "text": "Jean-Noël Barrot entre brièvement dans Gaza, une première pour un ministre des Affaires étrangères ➡️ https://l.leparisien.fr/43TD"
+      "author_name": "Philippe de Villiers",
+      "published_at": "2026-12-22 10:05",
+      "text": "J'ai redessiné les nouveaux billets européens avec une touche d’humour. J’ai retenu l’idée des oiseaux et je l’ai déclinée à ma manière : l’euro du pigeon, du dindon, du vautour, du corbeau, de la pie voleuse et de l’autruche...\n\n#FaceAPhilippeDeVilliers #FADV #CNews"
     },
     {
       "author_name": "Valeurs actuelles",
-      "published_at": "2026-12-21 10:06",
-      "text": "🗞️ Le collégien du canal Saint-Martin affirme avoir obtenu un stage à l'Élysée auprès du couple Macron, ce que le Palais dément.\nhttps://l.valeursactuelles.com/KYl"
-    },
-    {
-      "author_name": "Radio Courtoisie",
-      "published_at": "2026-12-21 10:07",
-      "text": "🎙️ Ce lundi 21 décembre sur Radio Courtoisie\n\n📻 À 17 h 30, ne manquez pas Restons courtois. Pierre-Alexandre Bouclay reçoit Marsault, auteur de La France de gauche à droite, et Laurent Obertone, auteur de La France Demolition man.\n\n👉 Faites défiler les images pour découvrir le"
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-21 10:09",
-      "text": "Décidément, l’islam conquérant veut définitivement pourrir nos traditions.\n\nIci le marché de Noël d’Essen en Allemagne !\n\nNos démocraties ne sont pas prévues pour ces cas de figure. Nous devons nous armer d’un système répressif adapté !"
-    },
-    {
-      "author_name": "Jon De Lorraine",
-      "published_at": "2026-12-21 10:09",
-      "text": "\"Bruno Retailleau et David Lisnard, c'est la droite la plus intelligente du monde\"\nFrançois-Xavier Bellamy nous vend déjà le ralliement de cette droite nécrosée par le macronisme comme \"alternative\".\nLa plus grosse escroquerie de ces 10 dernières années."
-    },
-    {
-      "author_name": "Le Média en 4⃣-4⃣-2⃣",
-      "published_at": "2026-12-21 10:10",
-      "text": "Présidentielle 2027 : Matthieu Pigasse renonce à se présenter et mise sur Jean-Luc Mélenchon \nhttps://lemediaen442.fr/presidentielle-2027-matthieu-pigasse-coalition-jean-luc-melenchon/ \n\nPour savoir qui doit conduire la rupture avec la finance, la gauche peut désormais consulter son banquier."
-    },
-    {
-      "author_name": "Frontières",
-      "published_at": "2026-12-21 10:11",
-      "text": "🚨 FLASH - Lors des manifestations du 19 décembre, les commerçants ont enregistré un chiffre d’affaires de -40% par rapport au dernier samedi avant Noël de 2025. (TF1)"
-    },
-    {
-      "author_name": "Florian Philippot",
-      "published_at": "2026-12-21 10:11",
-      "text": "Donc en fait rien ne changerait !\nÉcoutez cette vidéo de MLP ⤵️\n\n- maintien de l’envoi d’armes\n- maintien de la formation des soldats\n- maintien des sommes déjà engagées\n- et 80% du reste est directement piloté par l’UE via son budget et notre quote-part. \nDonc impossible d’y\n[Cite @vetopatriote] Marine Le Pen confirme faire partie du système et du club des européistes. La voilà qui s’incline devant l’Union Européenne et rassure Bruxelles sur l’Ukraine.\n\nElle ne mettra PAS fin à l’aide à l’Ukraine, s’engageant à continuer de fournir des armes, de l’aide humanitaire et à"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-21 10:11",
-      "text": "François Bayrou : \"il aura pris les critiques qu'il faisait à l'égard d'Emmanuel Macron pour les transposer aujourd'hui à l'égard de David Lisnard\", déclare Joseph Macé-Scaron dans #HDPros @PascalPraud #Europe1"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-21 10:12",
-      "text": "[Retweet de @FrancoisDESCAM7] ➡️ Liberté ! C’est un sujet absolument majeur, central ! \nRdv 14h Place du Palais Royal, face au Conseil d’État et au Conseil constitutionnel.\nLe samedi 16 janvier 2027.\n➡️ Rejoindre/Soutenir Les Patriotes : https://soutien.les-patriotes.fr 🇫🇷"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-21 10:12",
-      "text": "[Retweet de @FrancoisDESCAM7] 🚨SAMEDI 16 JANVIER: 2 jours avant le début des débats au parlement, la France entière doit se mobiliser contre le PASS NUMÉRIQUE et pour la liberté !\n⚠️D’ores et déjà MOBILISEZ AUTOUR DE VOUS !\n🇨🇵L’enjeu est fondamental. 🇫🇷\n➡️Refusons qu’ils mettent l’étouffoir sur les Réseaux !"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-21 10:12",
-      "text": "[Retweet de @vetopatriote] - « Moi je voudrais un vrai débat avec un RN qui m’explique qu’on peut réformer par la Constitution l’UE en mettant des choses sur l’immigration dans la Constitution. \nJ’aimerais un débat comme çà ! \n[…] C’est quand ils veulent, avec grand plaisir ! » 😌😊\n\nVia @FrancoisDESCAM7"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-21 10:12",
-      "text": "[Retweet de @gerard0327] https://youtube.com/shorts/2uDO4O7cH9A?is=Aw368rDf0hjcqgLT"
-    },
-    {
-      "author_name": "Marc Vanguard",
-      "published_at": "2026-12-21 10:12",
-      "text": "[Retweet de @gerault_verny] Ce soir, je vous livre une première révélation issue de mes premières auditions.\n\nL’Assurance maladie refuserait de transmettre les données qui permettrait d’évaluer le coût des soins dispensés aux près de 19 000 titulaires d’un titre de séjour pour soins !\n\nCe dispositif"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-21 10:13",
-      "text": "«Il y a des liens évidents entre le nazisme» et Daesh, estime Joseph Macé-Scaron https://www.cnews.fr/france/2026-12-21/il-y-des-liens-evidents-entre-le-nazisme-et-daesh-estime-joseph-mace-scaron"
-    },
-    {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-21 10:13",
-      "text": "[Retweet de @BenjaminRandow] \"Hier première journée d'auditions [pour\"Sud\"] sur la scène, non pas à l'Athénée, mais à la Renaissance. Il s'est passé une chose singulière dont je conserverai longtemps le souvenir. Nous avions entendu six ou huit acteurs quand a paru sur la scène un garçon maigre et chétif,"
-    },
-    {
-      "author_name": "Ministère de l'Intérieur",
-      "published_at": "2026-12-21 10:13",
-      "text": "#SécuritéRoutière | Depuis le 1er novembre, les équipements hivernaux sont obligatoires dans certains départements montagneux.❄️\n\nChaînes, pneus hiver : vérifiez si vous êtes concerné ! 🚘 ⤵️\n\nhttps://www.securite-routiere.gouv.fr/chacun-son-mode-de-deplacement/dangers-de-la-route-en-voiture/equipement-de-la-voiture/nouveaux",
-      "also_by": [
-        "Gouvernement"
-      ]
-    },
-    {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-21 10:13",
-      "text": "[Retweet de @jacqmusik] Brahms on a walk."
-    },
-    {
-      "author_name": "Tocsin",
-      "published_at": "2026-12-21 10:14",
-      "text": "🗳️ « Les élections, c'est accepter de ne jamais rien voter ! »\n\n🤔 « Le référendum, c’est une procédure par laquelle la population décide, sans quoi d’habitude on ne décide jamais. D’habitude on a des élections, et les élections sont un moment où l’on décide qu’on ne va jamais"
-    },
-    {
-      "author_name": "Occidentis",
-      "published_at": "2026-12-21 10:14",
-      "text": "🚨⚡️ 56 % des artisans et commerçants estiment que Marine Le Pen ferait une bonne présidente pour défendre leurs intérêts, loin devant David Lisnard (34 %). (Le JDD)"
-    },
-    {
-      "author_name": "Psyhodelik",
-      "published_at": "2026-12-21 10:14",
-      "text": "Sarah Knafo vs Pigasse"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-21 10:14",
-      "text": "Moyen-Orient : Jean-Noël Barrot entre brièvement dans Gaza, une première pour un ministre des Affaires étrangères\n➡️ https://l.leparisien.fr/h1He"
-    },
-    {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-21 10:14",
-      "text": "[Retweet de @RadioGenoa] This is Saint-Denis. This is what tourists saw yesterday. They chose France for Christmas. They got fire, smoke and chaos. Multicultural France is total collapse."
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-21 10:15",
-      "text": "📺 Comment attirer les jeunes devant la télévision ?\n\n🗣️ @olivierminne au micro de @stephdemuru : « Tous les directs à la télévision, il n’y a pas de filtre, pas d’IA. Ce sentiment de vouloir de l’authenticité va s’accentuer, donc ils vont venir. »\n\n🎙️https://SudRadio.fr"
-    },
-    {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-21 10:16",
-      "text": "Le conditionnement au port du masque avec un complice en caméra cachée. La servitude du mougeon en marche."
-    },
-    {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-21 10:16",
-      "text": "[Retweet de @Outofnone1] Non seulement ils ne se sentent pas français et ne le seront jamais, mais ils utilisent l'antiracisme pour tenter de conquérir le territoire français et imposer leur propre culture.\n\"Français, mais nous sommes avant tout héritiers du Mali\"\n\"Viscéralement attachés à ce que nous"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-21 10:16",
-      "text": "Qu'est-il arrivé à Swann ? En quatre jours, cet adolescent de 15 ans sportif et sans antécédent est décédé aux urgences de Mont-de-Marsan des suites d’une mononucléose initialement diagnostiquée en angine.\n\n💬 «On ne peut pas arriver avec une angine et mourir quatre jours plus"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-21 10:16",
-      "text": "LE TACLE DU LUNDI. Sanctionné d’un huis clos pour toute la saison européenne, l’OM dénonce une injustice et un manque de responsabilités face au racisme en tribunes.\n\nPar @Mth_Adrien\n➡️ https://l.lepoint.fr/irN"
-    },
-    {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-21 10:17",
-      "text": "La Seconde Carrière d’Adolf Hitler\n[Cite @RenaudCamus] L’Europe meurt d’un blocage verbal, né du traumatisme hitlérien : elle ne peut pas nommer ce qui lui arrive, la conquête raciale."
-    },
-    {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-21 10:18",
-      "text": "[Retweet de @cg59300] @DoDeportations"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-21 10:18",
-      "text": "Michel Sardou s'est affiché aux côtés de Sarah Knafo : «Il s'attache aux personnalités des gens, la plupart des Français sont comme ça aussi», réagit son fils, Romain Sardou, écrivain, dans #HDPros\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-21 10:19",
-      "text": "[Retweet de @RadioGenoa] A Christian festival. Christmas markets in Brussels. Non-European flags. Arabic words. Shouts for Intifada. These are the same people who cry and complain if you eat bacon outside a mosque, but they dare to disturb our sacred holidays with megaphone and inappropriate shouts. We"
-    },
-    {
-      "author_name": "Frontières",
-      "published_at": "2026-12-21 10:19",
-      "text": "🚨 SONDAGE - 56 % des artisans et commerçants estiment que Marine Le Pen ferait une bonne présidente pour défendre leurs intérêts, loin devant David Lisnard (34 %). (Odoxa pour la Cnams)"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-21 10:20",
-      "text": "Violences urbaines : \"Jusqu'à quand les policiers vont-ils pouvoir résister ?\", se questionne Joseph Macé-Scaron dans #HDPros @PascalPraud #Europe1"
-    },
-    {
-      "author_name": "Le Jarl",
-      "published_at": "2026-12-21 10:21",
-      "text": "Voilà, tout est clair dans son message. Les votants pour @MLP_officiel  n’ont jamais été aussi haut dans les sondages, et lui il constate qu’ils régressent. Dites-vous qu’il a été Ministre de la justice quand même !! Dans un monde normal, personne ne lui donnerait du crédit.\n[Cite @E_DupondM] Pour la première fois depuis longtemps la courbe des français qui pensent que le RN est un danger pour la démocratie est en augmentation. Les condamnations, les mensonges, les amis cachés ont ouvert bien des yeux !!! Le RN est sur le déclin ."
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-21 10:21",
-      "text": "📺 Olivier Minne quitte France 2 pour M6 \n\n🗣️ @olivierminne au micro de @stephdemuru : « Cette maison, j’ai le sentiment qu’elle est la mienne depuis toujours ‼️» \n\n🎙️https://SudRadio.fr"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-21 10:21",
-      "text": "La France insoumise n’a pas été «ciblée en tant que telle» par les deux jeunes écroués pour un projet terroriste en novembre, assure le procureur national antiterroriste.\n\n«On aurait dû être prévenus», s'indigne de son côté Éric Coquerel qui dénonce un «manque» dans cette affaire"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-21 10:22",
-      "text": "Dans « Le choc d’un monde imprévisible » (Plon), Maurice Gourdault-Montagne  raconte comment le concept de « mondialisation heureuse » est mort. \n\nEt « un monde transactionnel où tout s’achète et tout se vaut, un monde du ‘deal’où tout est négociable ».\n\nPar @RomainGubert\n➡️"
-    },
-    {
-      "author_name": "Cercle Aristote",
-      "published_at": "2026-12-21 10:22",
-      "text": "[Retweet de @Cercle_Aristote] 🔴 UNE SEMAINE EN ABSURDISTAN 🔴\n\nChronique du Royaume, à l’approche de la succession de Jupiterus Ier.\n\n- Le surintendant Lecorniaud a fini par faire passer ses parchemins budgétaires à coups de 49.3. Les seigneurs de l’opposition ont protesté, mais n’ont pas voulu faire tomber"
-    },
-    {
-      "author_name": "Dreuz",
-      "published_at": "2026-12-21 10:22",
-      "text": "Rue Copernic, la perpétuité des victimes https://buff.ly/Lj0hos7"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-21 10:23",
-      "text": "La circulation du RER B toujours fortement perturbée lundi https://ow.ly/TjVO106LMkJ"
-    },
-    {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-21 10:23",
-      "text": "Ami consens-tu au vol noir des niqabs sur nos places ? \nAmi entends-tu le cri sourd du pays qu’on remplace ?"
+      "published_at": "2026-12-22 10:06",
+      "text": "🔴 « Jamais je ne pourrai militer pour LFI. »"
     },
     {
       "author_name": "L'Express",
-      "published_at": "2026-12-21 10:26",
-      "text": "Les donations permettent d’anticiper la transmission de votre patrimoine, avec une fiscalité allégée. Mais des règles précises doivent être respectées.\n\n➡️ https://l.lexpress.fr/JYU"
+      "published_at": "2026-12-22 10:06",
+      "text": "IA et mathématiques, programme de LFI, domination de la Chine... Vous avez été nombreux à nous écrire ces dernières semaines. Extraits.\n\n➡️ https://l.lexpress.fr/Oca https://l.lexpress.fr/Oca"
     },
     {
       "author_name": "Frontières",
-      "published_at": "2026-12-21 10:27",
-      "text": "🚨 FLASH - La France insoumise n’a pas été « ciblée en tant que telle » a déclaré le procureur à propos du projet d’attentat terroriste déjoué. (Franceinfo)"
+      "published_at": "2026-12-22 10:06",
+      "text": "Bruno Le Maire explique ce mardi qu’il est « plutôt du même bord politique » que David Lisnard et que sa candidature est « une bonne chose. (LCI)"
     },
     {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-21 10:27",
-      "text": "Violences urbaines : \"Je n'ai pas à financer les activités sportives des délinquants qui vont casser les lycées\", martèle Yoann Usaï dans #HDPros @PascalPraud #Europe1"
+      "author_name": "L'Incorrect",
+      "published_at": "2026-12-22 10:07",
+      "text": "Depuis vingt ans, Alexandre Pesey forme la relève de la droite ; dans Le Réveil français, il revient sur quarante ans de défaites et dit pourquoi il croit la victoire proche. 🔗 https://f.mtr.cool/d4fhgkciyv"
     },
     {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-21 10:27",
-      "text": "[Retweet de @AgretDenis] Plus vous vaccinez et plus vous testez, plus vous aurez de rougeoles vaccinales, de diphtérie ou de polio vaccinale, vous aurez même des tétanos vaccinaux...\n\nEn vidéo pour les rougeoles vaccinales de 2018, 2019 en France ! 😁👇\nhttps://youtu.be/LKXM523kDWQ?feature=shared"
+      "author_name": "Le Point",
+      "published_at": "2026-12-22 10:08",
+      "text": "La psychologue clinicienne Caroline Goldman revient sur les cinq années durant lesquelles elle a reçu des adultes en consultation. \n\nBouleversée par ses observations, elle décrit un schéma où « les hommes sont des prédateurs » et « les femmes des victimes soumises ». \n\n➡️"
     },
     {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-21 10:28",
-      "text": "Le journaliste Yoann Usaï estime que «la gauche se bat pour qu'on continue à aider les délinquants» et assure qu'ils veulent «détruire notre pays», dans #HDPros\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Ministère des Armées et des Anciens combattants",
-      "published_at": "2026-12-21 10:29",
-      "text": "[VU] En ce premier jour de l’hiver, direction les sommets avec les chasseurs alpins ! 🏔️\n\nLà où le terrain se complique, leur mission commence. Qui sont-ils et quelles sont leurs missions ? On vous explique ! 👇",
-      "also_by": [
-        "Gouvernement"
-      ]
+      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
+      "published_at": "2026-12-22 10:09",
+      "text": "Magnificent.\n[Cite @DurhamWASP] A people without history\nIs not redeemed from time, for history is a pattern \nOf timeless moments. So, while the light fails \nOn a winter's afternoon, in a secluded chapel\nHistory is now and England.\n\nT.S. Eliot\n\nRalph Fiennes, born 22nd December 1962"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-21 10:30",
-      "text": "🎄 Allez-vous regarder la télé pendant les fêtes ?\n\n🗣️ @olivierminne au micro de @stephdemuru : « La télé reste un compagnon. Toutes ces années passées à présenter des programmes ont permis de nouer un lien très particulier avec les téléspectateurs. »\n\n🎙️ https://SudRadio.fr"
+      "published_at": "2026-12-22 10:10",
+      "text": "🇮🇷 RETRO 2026 - Guerre en Iran : un conflit pour rien ?\n\n👉🏻 Retour sur l'attaque américano-israélienne contre l'Iran qui a fini par embraser toute la région  https://www.sudradio.fr/?p=949844"
     },
     {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-21 10:30",
-      "text": "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre → https://l.lefigaro.fr/SgE9"
+      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
+      "published_at": "2026-12-22 10:11",
+      "text": "Le Jour ni l’Heure 9479 : chœur de l’église Sainte-Radegonde, 1099, Poitiers, Vienne, vendredi 30 octobre 2026, 12:24:444"
     },
     {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-21 10:33",
-      "text": "Montauban (82) – Un commerçant refuse de lui vendre de l’alcool, il fonce en Mercedes sur le marché de Noël et les militaires de Sentinelle l’interpellent\n https://www.fdesouche.com/2026/12/21/montauban-place-lalaque-mercedes-marche-noel-sentinelle/"
+      "author_name": "Jon De Lorraine",
+      "published_at": "2026-12-22 10:12",
+      "text": "La propagande de fou furieux 😂😂😂\n[Cite @BrandonWaret] 🎬 @davidlisnard, cousin éloigné de Sean Connery ? 😱\n\nC’est l’étonnante découverte généalogique de Geneanet : le maire de Cannes partagerait des ancêtres avec le mythique interprète de James Bond.\n\nDe 007 à 2027, il n’y aurait qu’un pas ?"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-21 10:33",
-      "text": "Étudier dans un lycée américain : visa, durée, niveau d’anglais... les conseils pratiques pour partir dans une High School aux USA\n➡️ https://l.leparisien.fr/tQYQ"
+      "published_at": "2026-12-22 10:14",
+      "text": "«Je quitte Les Écologistes», annonce Amine Kessaci, qui va rencontrer Raphaël Glucksmann à Marseille ce mardi\n\nSuivez notre direct ➡️ https://l.leparisien.fr/OsII"
+    },
+    {
+      "author_name": "Une Bonne Droite 👊🏻",
+      "published_at": "2026-12-22 10:14",
+      "text": "[Retweet de @FrDesouche] Chaque soir, Fdesouche consacre \"N’oublions pas\"  à une victime française du vivre-ensemble.\n\nQuand le racisme va dans l’autre sens, les médias nous rappellent chaque année les mêmes noms.\n\nNous avons, hélas, un nom différent à vous rappeler chaque soir.\n\nhttps://x.com/F_Desouche/status/2135099431607271535"
+    },
+    {
+      "author_name": "ThinkerView",
+      "published_at": "2026-12-22 10:15",
+      "text": "« L'ennemi est bête : il croit que c'est nous l'ennemi, alors que c'est lui ! »\n\nDossier d’archives (2013–2022) : https://x.com/Thinker_View/status/2110171078735569132 \n\nNous sommes en guerre, la stratégie française ? Général Didier Castres [EN DIRECT] 1 429 334 vues Diffusée en direct le 8 sept. 2022\n[Cite @L_ThinkTank] [ 🇫🇷 FRANCE | 🇷🇺 RUSSIE ]\n\n🔸 « La Russie a décidé qu'elle était en guerre contre nous, de fait elle est devenue notre ennemie. » – Général Vincent Desportes, ancien directeur de l'École de guerre."
+    },
+    {
+      "author_name": "Le Figaro Culture",
+      "published_at": "2026-12-22 10:15",
+      "text": "« Il est prêt à prendre des risques » : Denis Villeneuve explique son choix de Robert Pattinson pour interpréter James Bond https://l.lefigaro.fr/PxGL"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-22 10:16",
+      "text": "«Je me souviens du bilan de François Hollande : il était dramatique», lance Yoann Usaï, journaliste politique, dans #HDPros après la vidéo de l'ancien président de la République sur son bilan\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-22 10:17",
+      "text": "Un chant d'anniversaire pour le moins hostile. ➡️ https://mrf.lu/GGwLb"
+    },
+    {
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-22 10:17",
+      "text": "[Retweet de @Alice_Weidel] „Die Ausweisung von Ausländern nach Herkunft und Hautfarbe ist doch nichts anderes als eine ethnische Säuberung“: Friedrich Merz hört sich inzwischen an wie der Vorsitzende der Linkspartei, während er krude Thesen über die AfD verbreitet. Daneben wäre die Ausweisung von"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-22 10:20",
+      "text": "Une nouvelle offensive iranienne. ➡️ https://mrf.lu/GGwj8"
+    },
+    {
+      "author_name": "Dreuz",
+      "published_at": "2026-12-22 10:20",
+      "text": "Contre l’Iran, la désunion stratégique https://buff.ly/s8aeCUU"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-22 10:22",
+      "text": "💶Rachat de crédit conso : comment payer moins chaque mois https://www.sudradio.fr/economie/rachat-de-credit-conso-comment-payer-moins-chaque-mois"
+    },
+    {
+      "author_name": "Alain Weber",
+      "published_at": "2026-12-22 10:22",
+      "text": "Projet d’attentat terroriste : Frontières également menacé.\n\nErik Tegner vient de découvrir, par les déclarations du parquet national antiterroriste, que son média avait également fait l’objet de menaces de mort dans l’affaire des deux jeunes soupçonnés de préparer des actions\n[Cite @tegnererik] Je viens de découvrir avec effarement par le Parquet national antiterroriste que le média ciblé par les deux jeunes terroristes n’est autre que Frontières. \n\nLors de l’annonce de ces arrestations dimanche, le député d’extrême gauche Aurélien Taché a cru bon de faire un visuel"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-22 10:23",
+      "text": "🧸 Le marché du jouet bat des records cette année‼️\n\n🗣️ Élisa Ouvrard, directrice marketing de La Grande Récré, au micro de @stephdemuru : « Le panier moyen consacré aux cadeaux de Noël est autour des 250 € »\n\n📺 https://SudRadio.fr"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-22 10:24",
+      "text": "Dans les coulisses du « Roi Lion » et de son impressionnante mécanique\n➡️ https://l.leparisien.fr/pM1k"
+    },
+    {
+      "author_name": "L'Express",
+      "published_at": "2026-12-22 10:24",
+      "text": "Donation, donation-partage transgénérationnelle, assurance-vie… Plusieurs dispositifs permettent de transmettre directement aux petits-enfants.\n\n➡️ https://l.lexpress.fr/U2M"
     },
     {
       "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-21 10:35",
-      "text": "🎅 La magie de Noël 2020 - 2022 🎄💫"
+      "published_at": "2026-12-22 10:25",
+      "text": "🎅 La magie de Noël 🎄💫"
     },
+    {
+      "author_name": "Valeurs actuelles",
+      "published_at": "2026-12-22 10:28",
+      "text": "🗞️ Le Conseil de Paris a adopté un vœu visant à faire du 1er janvier une journée de reconnaissance des travailleurs immigrés arrivés en France après la Seconde Guerre mondiale.\n🔗 https://l.valeursactuelles.com/MeO"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-22 10:29",
+      "text": "[Retweet de @NFarmine] EXCLUSIF : de TikTok à Signal, comment le crime organisé profite des réseaux sociaux et des messageries chiffrées pour sévir en ligne ?\n\nDécryptage de ces nouveaux écosystèmes criminels et virtuels, via une note confidentielle du Sirasco, pour @Le_Figaro.\n\nhttps://www.lefigaro.fr/marseille/de-tiktok-a-signal-comment-le-crime-organise-profite-des-reseaux-sociaux-et-des-messageries-chiffrees-pour-sevir-en-ligne-20261222"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-22 10:29",
+      "text": "Jean-Noël Barrot à Gaza : « Il était sur un territoire gazaoui », affirme l’ambassadeur d’Israël en France, réfutant l’existence d’un « blocus »\n➡️ https://l.leparisien.fr/1R3V"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-22 10:30",
+      "text": "Le Conseil est divisé sur la succession d’Antonio Guterres. → https://l.lefigaro.fr/KiIv"
+    },
+    {
+      "author_name": "ThinkerView",
+      "published_at": "2026-12-22 10:31",
+      "text": "Aujourd'hui on va aller dire bonjour dans une ambassade. \nOn vous aime !"
+    },
+    {
+      "author_name": "Dreuz",
+      "published_at": "2026-12-22 10:31",
+      "text": "Trump indéfendable sur l’Ukraine https://buff.ly/WMypJs3"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-22 10:34",
+      "text": "🎁 Seconde main : une alternative pour les cadeaux de Noël !\n\n🗣️ Frédéric, auditeur de Sud Radio, au micro de @stephdemuru : « Ma fille est très branchée seconde main. C’est une vraie bobo parisienne ! »\n\n📺 https://SudRadio.fr"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-22 10:35",
+      "text": "Conflit russo-ukrainien : \"On a l'impression que, d'avoir mis un ongle côté russe, vous transforme en agent de Poutine\", reproche Régis le Sommier, journaliste-reporter, dans #HDPros @PascalPraud #Europe1"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-22 10:35",
+      "text": "« Ça diminue les impacts négatifs sur la santé et l’environnement » : un premier Noël prometteur pour la chocolaterie végétale du Loiret\n➡️ https://l.leparisien.fr/jTyg"
+    }
+  ],
+  "context": [
     {
       "author_name": "ThinkerView",
       "published_at": "2026-12-21 10:35",
@@ -3146,6 +3040,11 @@
     {
       "author_name": "Les Patriotes",
       "published_at": "2026-12-21 13:57",
+      "text": "[Retweet de @62PATRIOTES] 🚨SAMEDI 16 JANVIER: 2 jours avant le début des débats au parlement, la France entière doit se mobiliser contre le PASS NUMÉRIQUE et pour la liberté !\n⚠️D’ores et déjà MOBILISEZ AUTOUR DE VOUS !\n🇨🇵L’enjeu est fondamental. 🇫🇷\n➡️Refusons qu’ils mettent l’étouffoir sur les Réseaux !"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-21 13:57",
       "text": "[Retweet de @FrancoisDESCAM7] 🇫🇷 PATRIMOINE-PATRIE–PATRIOTE✊\nChâteau de Vaux-le-Vicomte, Maincy (77), XVIIe\nOnt participé à sa construction:\n- Charles Le Brun, fondateur de l'Académie de peinture\n- André Le Nôtre, paysagiste et contrôleur général des bâtiments du roi\n- Louis Le Vau, premier architecte du roi"
     },
     {
@@ -4384,6 +4283,16 @@
       "author_name": "Gouvernement",
       "published_at": "2026-12-21 17:03",
       "text": "[Retweet de @SebLecornu] Réunion ce matin avec les ministres consacrée aux prix de l’énergie.\nLes carburants sont sous les 2 €/L grâce à la libération de nos stocks stratégiques. Loin des 3 € annoncés par certains. \n\nCet après-midi, les ministres réunissent les distributeurs à Bercy pour prolonger la"
+    },
+    {
+      "author_name": "Gouvernement",
+      "published_at": "2026-12-21 17:04",
+      "text": "[Retweet de @Armees_Gouv] [VU] En ce premier jour de l’hiver, direction les sommets avec les chasseurs alpins ! 🏔️\n\nLà où le terrain se complique, leur mission commence. Qui sont-ils et quelles sont leurs missions ? On vous explique ! 👇"
+    },
+    {
+      "author_name": "Gouvernement",
+      "published_at": "2026-12-21 17:04",
+      "text": "[Retweet de @Interieur_Gouv] #SécuritéRoutière | Depuis le 1er novembre, les équipements hivernaux sont obligatoires dans certains départements montagneux.❄️\n\nChaînes, pneus hiver : vérifiez si vous êtes concerné ! 🚘 ⤵️\n\nhttps://www.securite-routiere.gouv.fr/chacun-son-mode-de-deplacement/dangers-de-la-route-en-voiture/equipement-de-la-voiture/nouveaux"
     },
     {
       "author_name": "Le Point",
@@ -6325,6 +6234,11 @@
       "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
       "published_at": "2026-12-21 21:40",
       "text": "[Retweet de @DekernSophie] @TseTseLeFacho Le grand remplacement est une théorie complotiste d’extrême droite qui prétend qu’une élite organiserait volontairement le remplacement d’un peuple par un autre.\nAlors qu’en réalité, ceux qui pleurnichent d’être grand remplacés ne font tout simplement pas d’enfants."
+    },
+    {
+      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
+      "published_at": "2026-12-21 21:41",
+      "text": "[Retweet de @RenaudCamus] Ami consens-tu au vol noir des niqabs sur nos places ? \nAmi entends-tu le cri sourd du pays qu’on remplace ?"
     },
     {
       "author_name": "Occidentis",
