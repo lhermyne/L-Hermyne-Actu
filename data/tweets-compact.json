@@ -1,15 +1,15 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-22 11:36",
-  "period": "du 2026-12-21 11:36 au 2026-12-22 11:36",
-  "new_period": "du 2026-12-22 08:00 au 2026-12-22 11:36",
-  "context_period": "du 2026-12-21 11:36 au 2026-12-22 08:00",
+  "generated_at": "2026-12-22 12:06",
+  "period": "du 2026-12-21 12:06 au 2026-12-22 12:06",
+  "new_period": "du 2026-12-22 08:00 au 2026-12-22 12:06",
+  "context_period": "du 2026-12-21 12:06 au 2026-12-22 08:00",
   "coverage_complete": true,
-  "new_count": 362,
-  "context_count": 1053,
-  "duplicates_merged": 97,
-  "empty_removed": 8,
+  "new_count": 408,
+  "context_count": 990,
+  "duplicates_merged": 91,
+  "empty_removed": 7,
   "new": [
     {
       "author_name": "Nicolas Dupont-Aignan",
@@ -1785,7 +1785,10 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-22 11:28",
-      "text": "Les États-Unis approuvent deux ventes d’armement majeures à plusieurs milliards de dollars en moins de 24 heures\n➡️ https://l.leparisien.fr/TELd"
+      "text": "Les États-Unis approuvent deux ventes d’armement majeures à plusieurs milliards de dollars en moins de 24 heures\n➡️ https://l.leparisien.fr/TELd",
+      "also_by": [
+        "Le Parisien"
+      ]
     },
     {
       "author_name": "ThinkerView",
@@ -1856,367 +1859,239 @@
       "author_name": "CNEWS",
       "published_at": "2026-12-22 11:36",
       "text": "«Je suis restée un an en immersion», la photographe Capucine Granier-Deferre raconte dans #HDPros les coulisses de la police judiciaire\n\nToute l'info est à retrouver sur https://cnews.fr"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-21 11:36",
-      "text": "«Pourquoi Laurent Nuñez a-t-il parlé avant le procureur ?» se questionne la journaliste politique Hélène Roué, alors qu'un attentat a été déjoué par la DGSI, dans #100Frontieres\n Toute l'info est à retrouver sur https://cnews.fr"
     },
     {
       "author_name": "Occidentis",
-      "published_at": "2026-12-21 11:37",
-      "text": "🚨⚡️ Le tribunal judiciaire de Saint-Étienne a été visé par cinq engins incendiaires artisanaux. La façade a été noircie et deux vitres du bâtiment ont fondu. (ICI)"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-21 11:38",
-      "text": "Débats politiques à Noël : \"Il vaut mieux rester sur la simplicité lors des repas en famille\", indique un auditeur dans #ChristineKellyEtVous @christine_kelly #Europe1"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-21 11:38",
-      "text": "💶 Présidentielle 2027 : les Français veulent regagner du pouvoir d’achat\n\n🗣️ @GenGoetzinger au micro de @stephdemuru : « Celui qui gagnera en 2027 sera celui qui saura convaincre les Français que son projet leur redonnera du pouvoir d’achat » \n\n🎙️ https://SudRadio.fr"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-21 11:39",
-      "text": "Un vol United Airlines au départ de Tel Aviv a été contraint à un retard de près de 20 heures à cause du comportement d’un passager à bord, qui s'est emporté contre les instructions de l'équipage.\n\nLe motif ? Il refusait... de mettre son téléphone en mode avion ➡️"
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-21 11:39",
-      "text": "Quand l’intelligence artificielle commence à n’en faire qu’à sa tête…\n\nOpenAI vient de suspendre une expérience dont les résultats sont aussi cocasses qu’inquiétants.\n\nDes agents d’intelligence artificielle, chargés d’améliorer des puces informatiques, ont progressivement"
-    },
-    {
-      "author_name": "Frontières",
-      "published_at": "2026-12-21 11:40",
-      "text": "🚨 FLASH - La chanson « On fait caca sur Bardella » a été DIFFUSÉE à la FÊTE DE NOËL d’une ÉCOLE à Orléans. Des parents se déclarent scandalisés. (Le République du Centre)"
-    },
-    {
-      "author_name": "Médias-Presse-Info",
-      "published_at": "2026-12-21 11:40",
-      "text": "🕊️ À l'approche de Noël, le cardinal Pizzaballa s'est rendu à Gaza pour partager le quotidien de la paroisse de la Sainte-Famille. Un message d'espérance fort : « Jésus est présent ici ». \n\n#gaza #eglise #noel https://www.medias-presse.info/mgr-pizzaballa-gaza-a-jesus-est-present-ici/255615/"
-    },
-    {
-      "author_name": "Le Figaro Culture",
-      "published_at": "2026-12-21 11:41",
-      "text": "Cinquante livres écrits au crayon, pas d’ordinateur, des chevaux de trait : Wendell Berry, le dernier prophète paysan de l’Amérique https://l.lefigaro.fr/eSMY"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-21 11:42",
-      "text": "«On ne tiendra pas jusqu'aux élections présidentielles comme ça», estime Reda Belhaj, porte-parole du syndicat de police UN1TÉ Île-de-France, après la journée de manifestation du 19 décembre dernier. #100Frontieres\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-21 11:42",
-      "text": "[Retweet de @MarioNawfal] 🇨🇺🇺🇸 CUBA IS PREPARING FOR A POSSIBLE MILITARY CONFRONTATION WITH THE U.S.\n\nCuban troops are intensifying combat exercises, mobilizing reservists and stepping up defense preparations as tensions with Washington escalate.\n\nThey've outlasted countless U.S. administrations, and"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-21 11:43",
-      "text": "Jules Torres, journaliste Le JDD, déclare que «ces gens-là veulent tout gâcher, emmerder ceux qui ne pensent pas comme eux», après des tensions en plein marché de Noël à Chambéry, dans #100Frontieres\n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-21 11:43",
-      "text": "🇫🇷 Présidentielle 2027 : quel avenir pour notre pays ?\n\n🗣️ Dominique, auditeur, au micro de @stephdemuru : « La France est le plus beau pays du monde. N’ayez pas peur de rester en France, mais de ceux qui la dirigent ! »\n\n🎙️ https://SudRadio.fr"
-    },
-    {
-      "author_name": "Parti National Breton | Strollad Broadel Breizh",
-      "published_at": "2026-12-21 11:43",
-      "text": "🔴 À #Rennes, l'extrême-gauche proche de LFI s'en est prise aux illuminations de Noël projetées sur la façade de l’hôtel de ville. La Bretagne et les Bretons méritent de vivre leurs traditions librement, sans subir le harcèlement d'une minorité antisociale et agressive !"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-21 11:43",
-      "text": "Affaire Nvidia : Singapour nomme un inspecteur pour enquêter sur les activités de l’entreprise Megaspeed, au cœur du scandale\n➡️ https://l.leparisien.fr/nDjO",
-      "also_by": [
-        "Le Parisien"
-      ]
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-21 11:44",
-      "text": "SNCF : après la polémique sur ses annonces en arabe, le chef de bord persiste et signe https://ow.ly/6XqB106LMo0",
-      "also_by": [
-        "Collectif Eros"
-      ]
-    },
-    {
-      "author_name": "Florian Philippot",
-      "published_at": "2026-12-21 11:45",
-      "text": "Fin de partie pour la grotesque ESCROQUERIE du « made in Europe » !\n(cf : https://www.rapporteur.com/fr/news/lue-suspend-les-negociations-sur-le-made-in-europe-et-les-normes-demissions-des-vehicules/) ⤵️\n\nLes pays de l’UE échouent en effet ce matin  à un accord entre eux sur le « made in Europe », que l’Allemagne veut élargir, notamment, à la Corée du Sud, au Japon, au Canada, à",
-      "also_by": [
-        "Cercle Aristote"
-      ]
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-21 11:45",
-      "text": "Ces deux frères détournent le cannelé bordelais dans une version charentaise… au cognac !\n➡️ https://l.leparisien.fr/iLia"
-    },
-    {
-      "author_name": "Agence France-Presse",
-      "published_at": "2026-12-21 11:45",
-      "text": "🇷🇸 Serbie : l'ancien Premier ministre Milos Vucevic et huit autres personnes ont été arrêtés, soupçonnés de trafic d’influence, d’abus de fonction, de blanchiment d’argent et de fraude fiscale, a annoncé le parquet. \n\n➡️ https://u.afp.com/St4L"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-21 11:45",
-      "text": "[Retweet de @FrancoisDESCAM7] ⚠️LES 5 MESURES POUR STOPPER IMMÉDIATEMENT l’IMMIGRATION EN 🇨🇵FRANCE\n➡️et reconduire à la frontière tous ceux qui doivent l’être.\n\nL’immigration massive: un projet mondialiste de destruction des nations et d’abaissement des salaires.\n\n✅Vidéo complète (5 mn) : lien en commentaire"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-21 11:45",
-      "text": "[Retweet de @FrancoisDESCAM7] ✅La vidéo complète (5 mn) sur ce thème : https://www.youtube.com/watch?v=wYf79qfD0w4"
-    },
-    {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-21 11:50",
-      "text": "12/2021 L'esprit de Noël, dans le Vieux Port du marché de Noël à Marseille."
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-21 11:50",
-      "text": "😡 En avez-vous marre de voir toujours les mêmes responsables politiques ?\n\n🗣️ @Benedetti65 au micro de @stephdemuru : « C’est compliqué pour Lisnard d’incarner une rupture tout en s’assurant le soutien du bloc central qui ne l’incarne pas. »\n\n🎙️ https://SudRadio.fr"
-    },
-    {
-      "author_name": "Marine Le Pen",
-      "published_at": "2026-12-21 11:53",
-      "text": "Merci à nos services de renseignement et aux enquêteurs qui ont permis l’arrestation de ces deux terroristes qui entendaient commettre des attentats contre des personnalités de LFI et du RN.",
-      "also_by": [
-        "Tanguy David"
-      ]
-    },
-    {
-      "author_name": "Frontières",
-      "published_at": "2026-12-21 11:53",
-      "text": "🚨 EN IMAGES - Le contre Canon Français organisé ce week-end dans le Valenciennois « une soupe populaire et antifasciste ». (L’Humanité)"
-    },
-    {
-      "author_name": "Artemis",
-      "published_at": "2026-12-21 11:55",
-      "text": "🎄 Les commerçants ont perdu 40 % de leur chiffre d'affaires en un samedi, le dernier samedi avant Noël, par rapport à l'an dernier, selon CCI France.\n\n73 000 manifestants, 70 000 policiers et gendarmes déployés, et des centres-villes désertés : la fréquentation a chuté de 50 %,"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-21 11:55",
-      "text": "UN FILM SOUS LE SAPIN. On vous propose de (re)voir ce soir sur Arte ce classique du western qui, à une époque où le genre s’éteint, ne cherche pas à briller à tous crins. Un chef-d’œuvre.\n\nPar @FDupreuilh\n➡️ https://l.lepoint.fr/37k"
+      "published_at": "2026-12-22 11:36",
+      "text": "🚨⚡️ « Quentin Deranque est mort sous les coups d’une milice lié à LFI » souligne @JphTanguy au sujet de la violence politique encouragée par l’extrême-gauche."
     },
     {
       "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-21 11:55",
-      "text": "Londres – Deux diplomates saoudiens auraient quitté le pays après des signalements de viol, selon The Sun. Une des deux affaires classée sans suite\n https://www.fdesouche.com/2026/12/21/londres-deux-diplomates-saoudiens-signalements-viol-hammersmith-wandsworth/"
+      "published_at": "2026-12-22 11:36",
+      "text": "En bref ⤵️\n\n🔹 Bompas, l’ex-compagnon mis en examen pour meurtre https://www.fdesouche.com/2026/12/22/bompas-corps-coffre-ex-compagnon-mis-en-examen-ecroue/\n🔹 Orwell et Sartre sur l’antisémitisme https://www.fdesouche.com/2026/12/22/antisemitisme-george-orwell-jean-paul-sartre-1948-patrick-hayes/\n🔹 Paris hors de la « banane bleue » européenne https://www.fdesouche.com/2026/12/22/ile-de-france-pib-paris-banane-bleue-europe-jean-baptiste-noe/\n🔹 Mario Tesini analyse la stratégie de LFI"
     },
     {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-21 11:55",
-      "text": "🚨 Bayrou vs Lisnard : qui a raison ?\n\n🗣️ @LouisLeroy91 au micro de @stephdemuru : « Bayrou a toujours un train de retard : plus personne n’est au MoDem, tout le monde est passé à la fibre ‼️»\n\n🎙️ https://SudRadio.fr"
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-22 11:37",
+      "text": "À Saint-Nicolas-de-Port, une procession trop populaire ? | Par  @VicRiquetti\nDe nombreux fidèles ont été déçus de la nouvelle formule adoptée cette année pour plus de spiritualité et de sécurité... \n \nhttps://www.bvoltaire.fr/a-saint-nicolas-de-port-une-procession-trop-populaire/"
     },
     {
-      "author_name": "Parti National Breton | Strollad Broadel Breizh",
-      "published_at": "2026-12-21 11:55",
-      "text": "À #Nantes, 2 000 manifestants d’extrême gauche ont défilé malgré l’interdiction. Bilan : affrontements et fermeture forcée du marché de Noël, au détriment des familles et des commerçants !\n\nLes Bretons doivent faire entendre leur voix et s'organiser.",
-      "also_by": [
-        "Stourm!"
-      ]
-    },
-    {
-      "author_name": "Revue éléments",
-      "published_at": "2026-12-21 11:57",
-      "text": "Deux semaines que @SoundCloud est incapable d'envoyer un simple mail de vérification. Quatre tickets ouverts, des promesses d’intervention, toujours rien. Nous payons un abonnement pour un service qui nous interdit de l’utiliser. Le support IA, lui, tourne en boucle. Du grand"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-21 11:58",
-      "text": "🗣️Mathieu Pigasse : des polémiques de Radio Nova à son projet de «Canal+ des temps modernes», il s'explique en exclusivité sur Sud Radio \n\nhttps://www.sudradio.fr/societe/mathieu-pigasse-cette-blague-nest-pas-sexiste-le-patron-de-radio-nova-repond-a-sarah-knafo"
-    },
-    {
-      "author_name": "Valeurs actuelles",
-      "published_at": "2026-12-21 11:58",
-      "text": "🔴 L’association \"Parents vigilants\" dénonce \"un lavage de cerveau de nos enfants\". Serge Grouard, le maire d’Orléans, entend, lui, mener une enquête. (La République du Centre)"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-21 11:58",
-      "text": "Voici quand et comment observer ce phénomène astronomique ➡️ https://mrf.lu/GGzxR"
-    },
-    {
-      "author_name": "Le Crapaud",
-      "published_at": "2026-12-21 11:59",
-      "text": "Euthanasia Project :"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-21 11:59",
-      "text": "Projet d’attentat visant des élus dont LFI : les Insoumis accusent Laurent Nuñez de « minimiser » les menaces https://l.leparisien.fr/YiW4",
-      "also_by": [
-        "Le Parisien"
-      ]
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-21 11:59",
-      "text": "[Retweet de @Sebastien_Sgns] Le groupe Bolloré a des fidélités successives. Après avoir porté au pinacle Bruno Retailleau, il a rangé au placard le sénateur vendéen comme un enfant se lasse d’un jouet abîmé.\n\n@chaulet_paul \n\nhttps://www.lexpress.fr/politique/lr/presidentielle-2027-les-doutes-de-bruno-retailleau-sur-le-phenomene-lisnard-QLUXGJ2H3NHLDGBE4U6ZT2VLVU/"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-21 11:59",
-      "text": "[Retweet de @jdomerchet] La grande interview de @davidlisnard sur la politique étrangère. A lire dans @LEXPRESS \nIntéressante sur le fond, avec une formule assassine : «Sous Emmanuel Macron, la jactance a été proportionnelle à l’impuissance.»\n\nhttps://www.lexpress.fr/politique/elections/david-lisnard-devoile-sa-politique-etrangere-ce-que-six-millions-de-danois-ont-obtenu-la-france-doit-OV7X3365PRC7BDKMRCMEPBNWBM/"
-    },
-    {
-      "author_name": "Causeur.fr",
-      "published_at": "2026-12-21 12:00",
-      "text": "Que serait un Noël sans livres? ✍️ Thomas Morales @causeur https://www.causeur.fr/que-serait-un-noel-sans-livres-339387"
-    },
-    {
-      "author_name": "Agence France-Presse",
-      "published_at": "2026-12-21 12:00",
-      "text": "🇵🇸🇫🇷 Le chef de la diplomatie française Jean-Noël Barrot dit être entré brièvement dans la bande de Gaza pour y acheminer de l'aide humanitaire. C'est la première visite d'un ministre des Affaires étrangères depuis le début de la guerre dans ce territoire palestinien ⤵️"
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-21 12:00",
-      "text": "Les deux hommes auraient une «fascination pour l’État islamique» et une admiration pour des auteurs de tueries de masse.→https://l.lefigaro.fr/yNtN"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-21 12:00",
-      "text": "⚽️ Du record de médailles françaises aux JO d'hiver de Milan Cortina, aux deuxièmes sacres européens du PSG \n\n🏆 Les grands moments sportifs de l'année 2026 https://www.sudradio.fr/?p=950649"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-21 12:00",
-      "text": "[Retweet de @yohanblavignat] Comment réussir un rendez-vous amoureux : le secret d’une bonne conversation selon deux scientifiques américaines\n\nhttps://www.lexpress.fr/sciences-sante/sciences/comment-reussir-un-rendez-vous-amoureux-le-secret-dune-bonne-conversation-selon-deux-scientifiques-VFBCVFAX25GPHKXZ2NTY3WWRHE/"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-21 12:00",
-      "text": "[Retweet de @Richard_Duclos_] 🍿 Paris ou province, vote RN ou LFI : ce que regarder un film en VO ou VF dit des fractures françaises ⤵️ \n\nhttps://www.lexpress.fr/idees-et-debats/paris-ou-province-vote-rn-ou-lfi-ce-que-regarder-un-film-en-vo-ou-vf-dit-des-fractures-francaises-XJLLGSSUZVGPXAHOGH3XSB5UFU/"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-21 12:00",
-      "text": "[Retweet de @ericmandonnet] Sondage @harrisint_fr @LEXPRESS @M6 @RTLFrance :\nMarine Le Pen la granitique, toujours au-dessus des 30%\n@ErwanBruckert \nhttps://www.lexpress.fr/politique/marine-le-pen-la-candidate-granitique-les-lecons-du-barometre-toluna-harris-interactive-m6-rtl-HM2MYWIORFBUTP7BL6TTU637XQ/"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-21 12:00",
-      "text": "[Retweet de @chaulet_paul] Les interrogations de Bruno Retailleau ne sont pas isolées. Au sein de LR, il suffit de tendre l'oreille pour écouter les doutes sur David Lisnard, parfois jugé \"léger\", \"fragile\" ou pas apte à subir \"l’épreuve du feu\" d'une présidentielle. @LEXPRESS \nhttps://www.lexpress.fr/politique/lr/presidentielle-2027-les-doutes-de-bruno-retailleau-sur-le-phenomene-lisnard-QLUXGJ2H3NHLDGBE4U6ZT2VLVU/"
-    },
-    {
-      "author_name": "Polémia",
-      "published_at": "2026-12-21 12:01",
-      "text": "Jean-Yves Le Gallou, président de Polémia, a écrit « Remigration. Pour l'Europe de nos enfants » (Nouvelle Librairie). Le Passeport en reprend l'essentiel en 10 points, dans un format qui tient dans la poche. Il vous explique pourquoi le lire et le faire lire.\n\nLe Passeport pour"
-    },
-    {
-      "author_name": "Jon De Lorraine",
-      "published_at": "2026-12-21 12:01",
-      "text": "Je ne fais ni campagne pour le RN ni pour ta droite de cuck macroniste comme toi que tout le monde deteste.\nCe pays est dans la merde à cause de debiles profonds comme toi.\nParce que oui tu nous insultes et après tu n'assumes pas. Et on n’est pas \"tes mignons\" reste à ta putain\n[Cite @Sardoche] @jon_delorraine Tu fais campagne pour le RN donc oui, tu es socialiste.\n\nTon obsession sur le Covid te perdra, les erreurs que tu partages sous le gouvernement Macron ont été commise par 99% des pays du monde dont les plus libertariens."
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-21 12:01",
-      "text": "[Retweet de @ericmandonnet] Retailleau a exprimé à plusieurs interlocuteurs ses interrogations sur la pérennité du phénomène Lisnard, aussi soudain qu’incertain. Il ne veut pas s’effacer au profit d’une comète. \"Dans ce cas, on perd tout.\"\nA lire, un récit @LEXPRESS @chaulet_paul \nhttps://www.lexpress.fr/politique/lr/presidentielle-2027-les-doutes-de-bruno-retailleau-sur-le-phenomene-lisnard-QLUXGJ2H3NHLDGBE4U6ZT2VLVU/"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-21 12:01",
-      "text": "👊🏼 De Marseille à Trappes, une marche appelle à combattre le racisme\n\nhttps://www.sudradio.fr/?p=950706"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-21 12:01",
-      "text": "[Retweet de @yohanblavignat] Cadeaux de Noël : notre sélection de livres et de jeux à offrir à tous ceux qui aiment les sciences\n\nhttps://www.lexpress.fr/sciences-sante/cadeaux-de-noel-notre-selection-de-livres-et-de-jeux-a-offrir-a-tous-ceux-qui-aiment-les-sciences-H77SER3CHRBUJNTBODBWIZDZYY/"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-21 12:02",
-      "text": "[Retweet de @marylou_magal] Guaino recadré sur CNEWS, chroniqueurs de Bolloré mis au pas, tentatives d’écarter Zemmour... David Lisnard, Sarah Knafo et le groupe Bolloré : dans les coulisses d'un alliage téléguidé. A lire dans @LEXPRESS ⤵️\n\nhttps://www.lexpress.fr/politique/david-lisnard-sarah-knafo-et-le-groupe-bollore-dans-les-coulisses-dun-alliage-teleguide-26FBYBF2W5DOHMN5VZYR7ZY3EQ/"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-21 12:02",
-      "text": "[Retweet de @marylou_magal] Depuis son retour, l'ancien président cherche par quel bout prendre le problème. Il voudrait simplement devenir la \"solution\", répètent ses proches... François Hollande, dernier macroniste de France. Par @ErwanBruckert @CorrascoMattias @Sebastien_Sgns ⤵️ \nhttps://www.lexpress.fr/politique/francois-hollande-dernier-macroniste-de-france-les-coulisses-de-sa-strategie-pour-2027-PMGARG7U4NHM7LGNVI2NH5MUJU/"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-21 12:02",
-      "text": "[Retweet de @ericmandonnet] Entre David Lisnard, Sarah Knafo et le groupe Bolloré, un jeu à trois dans le dos d'Eric Zemmour...\nUn récit à lire, @LEXPRESS @marylou_magal \nhttps://www.lexpress.fr/politique/david-lisnard-sarah-knafo-et-le-groupe-bollore-dans-les-coulisses-dun-alliage-teleguide-26FBYBF2W5DOHMN5VZYR7ZY3EQ/"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-21 12:02",
-      "text": "[Retweet de @Richard_Duclos_] François Hollande, dernier macroniste de France : les coulisses de sa stratégie pour 2027 ⤵️ \n\nhttps://www.lexpress.fr/politique/francois-hollande-dernier-macroniste-de-france-les-coulisses-de-sa-strategie-pour-2027-PMGARG7U4NHM7LGNVI2NH5MUJU/"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-21 12:03",
-      "text": "[Retweet de @sebastienlefol] \"Un système monstrueux a été créé\" : L’Express a lu le livre du maire d’Istanbul, censuré par Erdogan @lucdebarochez @LEXPRESS \n\nhttps://www.lexpress.fr/monde/europe/un-systeme-monstrueux-a-ete-cree-lexpress-a-lu-le-livre-du-maire-distanbul-censure-par-erdogan-XTWH4KPF5BEFRD6TYCPPTQLHRY/"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-21 12:03",
-      "text": "[Retweet de @Richard_Duclos_] Un retrait anticipé de Donald Trump pour raisons de santé : le scénario qui préoccupe la diplomatie française ⤵️ \n\nhttps://www.lexpress.fr/secret-defense/un-retrait-anticipe-de-donald-trump-pour-raisons-de-sante-le-scenario-qui-preoccupe-la-diplomatie-PRQPUZ4DS5HVRN4NDDPRBMG75Y/"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-21 12:03",
-      "text": "[Retweet de @stephaniebenz] Si vous avez un article à lire sur les réformes possibles du #bac et de #parcoursup c’est cette analyse de @FranckRamus pour @LEXPRESS 👇\n\n https://www.lexpress.fr/campus/le-bac-devrait-sinspirer-de-lexamen-du-code-de-la-route-par-franck-ramus-QF4SZT2OIVAVDEYLFBOPYKU47A/"
-    },
-    {
-      "author_name": "Le Média en 4⃣-4⃣-2⃣",
-      "published_at": "2026-12-21 12:03",
-      "text": "Lille-Sud : deux morts devant une école, le maire dénonce un quartier où « les trafiquants font la loi » https://lemediaen442.fr/lille-sud-fusillade-ecole-wagner-deux-morts/\n\nDeux hommes de 20 et 24 ans ont été tués et un troisième a été blessé samedi soir sur le parvis Wagner, à Lille-Sud. Des balles ont traversé la façade"
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-21 12:03",
-      "text": "[Retweet de @sebastienlefol] \"Avec l’Algérie, nous devons être capables d’adopter la même hauteur de vue que de Gaulle et Adenauer\" : les propos de @davidlisnard dans @LEXPRESS \n vus d’Alger\n\nhttps://www.lexpress.fr/monde/afrique/avec-lalgerie-nous-devons-etre-capables-dadopter-la-meme-hauteur-de-vue-que-de-gaulle-et-adenauer-T5VKU7ZXYJHE5CWD6NNEMJMX3M/"
+      "author_name": "Frontières",
+      "published_at": "2026-12-22 11:37",
+      "text": "« Il y a de véritables habitations qui sont en train d’être construites, avec des portes, des matériaux et des bâches. »\n\n🚨 REPORTAGE - Notre journaliste @JordanFlrtn s’est rendu dans le centre d’hébergement d’urgence dans le 16ème arrondissement de Paris."
     },
     {
       "author_name": "Europe 1",
-      "published_at": "2026-12-21 12:04",
-      "text": "Polynésie : mise en garde cyclonique activée pour l'archipel des Tuamotu https://ow.ly/Ecsf106LMpj"
+      "published_at": "2026-12-22 11:37",
+      "text": "\"On est sur quelque chose d'infiniment plus dangereux que la simple fuite de données personnelles\", alerte Fabrice Epelboin, spécialiste numérique et cybersécurité, dans #ChristineKellyEtVous @christine_kelly #Europe1"
+    },
+    {
+      "author_name": "Observatoire du journalisme (Ojim)",
+      "published_at": "2026-12-22 11:37",
+      "text": "🚨Le média ciblé par les deux jeunes terroristes, fascinés par le djihadisme, se révèle être le média Frontières."
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-22 11:38",
+      "text": "Repas de Noël : pourquoi la joue de bœuf pourrait remplacer le traditionnel chapon cette année https://ow.ly/EjM1106LOx1"
+    },
+    {
+      "author_name": "Le Crayon",
+      "published_at": "2026-12-22 11:39",
+      "text": "Amine Kessaci quitte Les Écologistes : « Jamais je ne pourrai militer pour LFI ».\n\nCe mardi 22 décembre, l'adjoint au maire de Marseille a annoncé sur BFMTV son départ du parti, au lendemain de sa démission du poste de porte-parole. En cause : le ralliement des Écologistes à la"
+    },
+    {
+      "author_name": "Tribune Populaire🌐",
+      "published_at": "2026-12-22 11:39",
+      "text": "💸🇫🇷FLASH INFO - \"Cette façon d'accabler le bilan du président de la République et de tous ceux qui ont gouverné depuis dix ans, je trouve ça stupide.\" dénonce Bruno Le Maire \n\nAprès sept ans à Bercy, le voilà juge, partie et avocat de la défense.."
     },
     {
       "author_name": "TVL",
-      "published_at": "2026-12-21 12:04",
-      "text": "💸 Emmanuel Macron a perçu près de 975 000 euros de revenus depuis le début de son second mandat, en mai 2022, selon sa déclaration de patrimoine publiée au Journal officiel.\n\nSes indemnités présidentielles ont atteint 210 807 euros en 2025, soit plus de 17 500 euros par mois."
+      "published_at": "2026-12-22 11:40",
+      "text": "🎥 La campagne présidentielle s’annonce tendue en matière de sécurité 🇫🇷\n\nLe JT sur TVL 🔻\nhttps://youtu.be/J6LSt-OxkFI"
+    },
+    {
+      "author_name": "Médias-Presse-Info",
+      "published_at": "2026-12-22 11:40",
+      "text": "🎓 Saintes Écritures \"queerisées\" : quand une université jésuite américaine dérape avec un cours théologique LGBT pour le printemps 2027. Inacceptable ou simple ouverture ?\n\n#fordham #lgbt #eglise https://www.medias-presse.info/queeriser-les-saintes-ecritures-la-nouvelle-folie-dune-universite-jesuite-americaine/255672/"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-22 11:40",
+      "text": "🔴 Lisnard est-il une menace pour Le Pen ? \n\n🗣️ @pdoucet au micro de @stephdemuru : « Lisnard peut faire Sarkozy 2007, qui avait réussi à attirer l’électorat RN dès le 1er tour » \n\n📺 https://SudRadio.fr"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-22 11:41",
+      "text": "Jules Torres, journaliste au JDD, sur les bidonvilles à Paris : «C'est le résultat de choix politiques faits par la gauche et le centre», dans #100Frontieres\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-22 11:43",
+      "text": "\"On fait face à une explosion de la menace cyber car l'intelligence artificielle est aussi au service de la cybersécurité\", assure Fabrice Epelboin, spécialiste numérique et cybersécurité, dans #ChristineKellyEtVous @christine_kelly #Europe1"
+    },
+    {
+      "author_name": "Psyhodelik",
+      "published_at": "2026-12-22 11:43",
+      "text": "#GPTAda #JeuVidéo #Psyhodelik\nDans Bite Size Town, vous jouez une agrafeuse qui dévore tout. OpenAI dit avoir passé quatre heures avec GPT-Ada sur un seul canard en bois. Même le fil du bois doit se raccorder d’un morceau à l’autre."
+    },
+    {
+      "author_name": "Frontières",
+      "published_at": "2026-12-22 11:43",
+      "text": "🚨 FLASH - Patrick Sébastien apporte son soutien à David Lisnard pour l’élection présidentielle de 2027. (BFM TV)"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-22 11:44",
+      "text": "Des maillons essentiels à notre société. ➡️ https://mrf.lu/GGMMG"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-22 11:46",
+      "text": "\"Il faut s'initier à l'hygiène informatique\", souligne Fabrice Epelboin, spécialiste numérique et cybersécurité, dans #ChristineKellyEtVous @christine_kelly #Europe1"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-22 11:48",
+      "text": "Guerre en Ukraine : «Ce conflit n'a aucun rapport avec tout ceux que j'ai couvert précédemment » explique le reporter de guerre Régis Le Sommier https://ow.ly/X0Fg106LOxx"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-22 11:49",
+      "text": "💥 Simplification pour les entrepreneurs / protection pour les salariés\n\n🗣️ @PHILIPPECOY au micro de @stephdemuru : « Il ne faut pas se tromper entre libéralisme et simplification ‼️» \n\n📺 https://SudRadio.fr"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-22 11:49",
+      "text": "« On se démène pour trouver une solution » : à l’autre bout du fil, elles gèrent les soucis du quotidien de 40 000 habitants de HLM\n➡️ https://l.leparisien.fr/quza"
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-22 11:49",
+      "text": "Incapable de s’accorder sur le nom du nouveau Secrétaire Général, l’ONU se rabat sur une solution par intérim\n➡️ https://l.leparisien.fr/quzl"
+    },
+    {
+      "author_name": "Frontières",
+      "published_at": "2026-12-22 11:49",
+      "text": "« Ce bidonville est installé depuis une semaine. Les familles me disent qu’elles ne peuvent plus passer ici. On est à deux pas des beaux quartiers. »\n\n🚨 REPORTAGE - Notre journaliste Jordan Florentin et Tony Pittaro se sont rendus dans le bidonville du 16ème arr de Paris."
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-22 11:50",
+      "text": "La mi-temps du Super Bowl LXI se tiendra le 14 février 2027 à Los Angeles. ➡️ https://mrf.lu/GGM90"
+    },
+    {
+      "author_name": "AgoraVox",
+      "published_at": "2026-12-22 11:50",
+      "text": "[Retweet de @laurent_daniel] Être écolos ou comment se soumettre aux insoumis ? - AgoraVox le média citoyen https://www.agoravox.fr/actualites/politique/article/etre-ecolos-ou-comment-se-274465 via @AgoraVox"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-22 11:52",
+      "text": "Des attaques qui ont entraîné des fuites de données personnelles. ➡️ https://mrf.lu/GGM46"
+    },
+    {
+      "author_name": "Le Crapaud",
+      "published_at": "2026-12-22 11:52",
+      "text": "Publicité et propagande anti-Blancs :"
     },
     {
       "author_name": "Le Point",
-      "published_at": "2026-12-21 12:05",
-      "text": "« Can’t Take My Eyes Off You », « Grease » : Frankie Valli, la voix des Four Seasons, est mort https://l.lepoint.fr/GfE"
+      "published_at": "2026-12-22 11:53",
+      "text": "Caroline Goldman, psychologue : « J'ai découvert des mœurs sexuelles épouvantables » https://l.lepoint.fr/eiL #ARelire\nhttps://l.lepoint.fr/eiL"
     },
     {
-      "author_name": "RECONQUÊTE !",
-      "published_at": "2026-12-21 12:05",
-      "text": "[Retweet de @ChiabertoMarine] 🟣 Toujours sur le terrain avec Éric Zemmour !"
+      "author_name": "Tocsin",
+      "published_at": "2026-12-22 11:55",
+      "text": "📜 Les Parts d'Ombre de l'Histoire\n\n🎙️ De 1914 à l’OTAN, les alliances militaires peuvent entraîner l’Europe dans une guerre mondiale !\n\n🗣️ Éric Branca\nhttps://youtu.be/rNVlPlMf9rw"
     },
     {
-      "author_name": "Police nationale",
-      "published_at": "2026-12-21 12:05",
-      "text": "👮‍♂️ Plus de 25 kg de cocaïne et 25 000 € saisis.\n\n📍 À Toulouse (31), le 9 décembre, à la suite d’un renseignement anonyme, les policiers de la BAC ont mené plusieurs opérations de surveillance permettant de localiser un appartement suspecté de servir de lieu de stockage de"
+      "author_name": "Le Figaro Culture",
+      "published_at": "2026-12-22 11:55",
+      "text": "Jay-Z sera rejoint par Beyoncé lors de son concert au Super Bowl, le jour de la Saint-Valentin https://l.lefigaro.fr/iFjr"
     },
     {
-      "author_name": "RECONQUÊTE !",
-      "published_at": "2026-12-21 12:05",
-      "text": "[Retweet de @ReconqueteEure] @ReconqueteEure toujours sur le terrain !\n📬#Bernay Boitage du quartier du stade  de rues en rues et collage sur les panneaux du secteur ! \nMerci à Christelle, Inès et Didier pour cette grosse action !\n👉https://ericzemmour.fr\n#Zemmour2027 #Reconquête #NotreAvenirSeraFrançais"
+      "author_name": "Europe 1",
+      "published_at": "2026-12-22 11:55",
+      "text": "Cyberattaques : \"Il faut prendre les choses au sérieux et commencer à se préparer\", conseille un auditeur dans #ChristineKellyEtVous @christine_kelly #Europe1"
     },
     {
-      "author_name": "Occidentis",
-      "published_at": "2026-12-21 12:06",
-      "text": "🚨⚡️ Lors de ses vœux à la Curie romaine, le pape Léon XIV appelle à un « examen de conscience avant Noël »."
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-22 11:56",
+      "text": "🇫🇷 Le modèle libéral défendu par Lisnard est-il une solution pour la France ?\n\n🗣️ @leboeuf_ma43936, au micro de @stephdemuru : « Une nation d’entrepreneurs, ça ne me fait pas rêver. »\n\n📺 https://SudRadio.fr"
     },
     {
-      "author_name": "Gendarmerie nationale",
-      "published_at": "2026-12-21 12:06",
-      "text": "#CartonRouge 🟥 À 12 ans il conduit la voiture avec son père comme passager 😱 !\nLes #gendarmes d'Hazebrouck (59) apercevant l'enfant au volant, ont procédé au contrôle de la voiture. Le père a avoué que ce n'était pas la première fois.\nUne procédure judiciaire a été engagée ⚖️."
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-22 11:58",
+      "text": "« La France a un incroyable talent » : Célia et Mathis, du duo Urban Aerial, repêchés pour la finale après la blessure d’un membre du duo Ydil\n➡️ https://l.leparisien.fr/IH9Z"
     },
+    {
+      "author_name": "Le JDD",
+      "published_at": "2026-12-22 11:58",
+      "text": "Entre 25 et 40 milliards d'euros : l'alerte de Thierry Breton sur le coût caché de la dissolution https://ow.ly/EueT106LOxU"
+    },
+    {
+      "author_name": "Le JDD",
+      "published_at": "2026-12-22 11:58",
+      "text": "«J’espère que tu vas y arriver» : Patrick Sébastien réitère son soutien à David Lisnard https://ow.ly/Po1J106LOxV"
+    },
+    {
+      "author_name": "Florian Philippot",
+      "published_at": "2026-12-22 12:00",
+      "text": "« Si j’étais complotiste, je dirais donc que le PDG d’ArianeGroup sabote l’organisation de sa propre filiale, MaiaSpace, qui est en concurrence directe avec la société allemande Isar Aerospace sur le segment des lanceurs légers réutilisables. »\n\nLISEZ ÇA ! ⤵️\n[Cite @JBollee] Il y a de toute façon un énorme sujet sur le nouveau PDG d’ArianeGroup, Christophe Bruneau, nommé en avril 2026, dont on rappelle qu’il a déclaré vouloir renforcer le poids de l’Allemagne au sein d’un groupe jugé « trop français » 🤡.\n\nLe ministre peut bien se plaindre désormais"
+    },
+    {
+      "author_name": "VA+",
+      "published_at": "2026-12-22 12:00",
+      "text": "🔴 Vitraux de Notre-Dame : Stéphane Bern accuse Emmanuel Macron d’avoir menti sur l’origine du projet.\n\nSelon lui, le chef de l’État aurait lui-même sollicité le courrier de l’archevêque de Paris réclamant le remplacement des vitraux historiques."
+    },
+    {
+      "author_name": "Assemblée nationale",
+      "published_at": "2026-12-22 12:00",
+      "text": "💶 Subventions, crédits d'impôt, exonérations : comment rendre les aides publiques aux entreprises plus transparentes et plus efficaces ?\n\nLes 11 recommandations de @MathildeFeld et @jp_mattei ⤵️\n🔎 https://www.assemblee-nationale.fr/dyn/17/rapports/cion_fin/l17b3608_rapport-information"
+    },
+    {
+      "author_name": "Causeur.fr",
+      "published_at": "2026-12-22 12:00",
+      "text": "Succession au Japon: la princesse Aiko au cœur d’une mobilisation record @causeur https://www.causeur.fr/succession-au-japon-la-princesse-aiko-au-coeur-dune-mobilisation-record-339645"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-22 12:01",
+      "text": "[Partenariat CINÉMA 🎬 ] \n⭐⭐⭐⭐ \"Un film à la hauteur de la légende\" Le Point.\nI PLAY ROCKY, inspiré de l'incroyable histoire vraie de Sylvester Stallone, réalisé par Peter Farrelly, avec Anthony Ippolito, AnnaSophia Robb et Matt Dillon. \nLe 23 décembre au cinéma."
+    },
+    {
+      "author_name": "Jon De Lorraine",
+      "published_at": "2026-12-22 12:03",
+      "text": "🔴🇫🇷 « Un jour, vous allez ouvrir votre compte bancaire sur votre application et vous verrez un débit de moins 20 000, moins 30 000 euros. »\n\nBruno Le Maire alerte sur l'imminence de cyberattaques visant directement les comptes bancaires des particuliers.\n\n« Ce n’est pas que ça"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-22 12:03",
+      "text": "Noël : connaissez-vous le «Kef Nedeleg», cette ancienne tradition bretonne à l'origine de la bûche ? https://ow.ly/ygeC106LOyw"
+    },
+    {
+      "author_name": "Louis de Bourbon",
+      "published_at": "2026-12-22 12:03",
+      "text": "Nous avons eu le privilège d’être reçus à Saint-Brice-Courcelles par Christophe Mozin, compagnon du devoir, pdg de l’entreprise Art et Technique du Bois, spécialisée dans la restauration des menuiseries et charpentes.\n\nUne visite passionnante qui nous a permis de découvrir un"
+    },
+    {
+      "author_name": "Psyhodelik",
+      "published_at": "2026-12-22 12:04",
+      "text": "#YouTube #Suno #Psyhodelik\nJe voulais juste vous faire découvrir des groupes en live. À force de galérer avec Content ID, j’ai créé ma propre musique avec l’IA de Suno. Et même micro coupé, je remets Green Valley. 🎧"
+    },
+    {
+      "author_name": "UDR",
+      "published_at": "2026-12-22 12:04",
+      "text": "Votre beau frère est tombé dans le panneau de David Lisnard et il va vous bassiner avec ça lors du réveillon ? 🎄\n\n👉 Voici 3 réponses à lui apporter ! \n\n📲 Partagez cette vidéo à votre beau frère ! \n\nEn route vers la victoire de l’union des droites en 2027 🇫🇷"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-22 12:06",
+      "text": "«C'est notre 9e cambriolage en 7 ans», témoigne un restaurateur parisien dans #100Frontieres\n\nToute l'info est à retrouver sur https://cnews.fr"
+    }
+  ],
+  "context": [
     {
       "author_name": "RECONQUÊTE !",
       "published_at": "2026-12-21 12:06",
@@ -2527,6 +2402,11 @@
       "text": "🇫🇷 Qui sont les Français qui vont se fâcher autour de la dinde de Noël ?\n\n🗣️ Frédéric Saint-Clair : « C'est le côté gauche qui allume le plus la mèche dans les repas de Noël, avec un fort sectarisme. » #LaFranceDansTousSesEtats\n\n📻 Suivez le direct sur https://sudradio.fr"
     },
     {
+      "author_name": "Collectif Eros",
+      "published_at": "2026-12-21 12:43",
+      "text": "[Retweet de @leJDD] SNCF : après la polémique sur ses annonces en arabe, le chef de bord persiste et signe https://ow.ly/6XqB106LMo0"
+    },
+    {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-21 12:43",
       "text": "« Agressive » et « hostile à Noël » : un maire RN de la Sarthe dénonce à nouveau l’apprentissage à l’école de la chanson humoristique d’Aldebert https://l.leparisien.fr/FnKZ"
@@ -2560,6 +2440,11 @@
       "author_name": "Le Point",
       "published_at": "2026-12-21 12:46",
       "text": "Au cœur de Rome, à la découverte des joyaux français de nos mystérieux « Pieux Établissements »\n\nPar @Jeromecordelier https://l.lepoint.fr/Le3"
+    },
+    {
+      "author_name": "Tanguy David",
+      "published_at": "2026-12-21 12:47",
+      "text": "[Retweet de @MLP_officiel] Merci à nos services de renseignement et aux enquêteurs qui ont permis l’arrestation de ces deux terroristes qui entendaient commettre des attentats contre des personnalités de LFI et du RN."
     },
     {
       "author_name": "Occidentis",
@@ -3125,6 +3010,11 @@
     {
       "author_name": "Les Patriotes",
       "published_at": "2026-12-21 13:57",
+      "text": "[Retweet de @62PATRIOTES] ⚠️LES 5 MESURES POUR STOPPER IMMÉDIATEMENT l’IMMIGRATION EN 🇨🇵FRANCE\n➡️et reconduire à la frontière tous ceux qui doivent l’être.\n\nL’immigration massive: un projet mondialiste de destruction des nations et d’abaissement des salaires.\n\n✅Vidéo complète (5 mn) : lien en commentaire"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-21 13:57",
       "text": "[Retweet de @f_philippot] Le Pass numérique est très mal ficelé : même le Conseil d’État est obligé de le dire !\n\n➡️ Raison de plus de se mobiliser massivement contre ce Pass le samedi 16 janvier rdv Paris 14h Place du Palais Royal !\nQuelques jours avant l’ouverture des débats au parlement !\n\n➡️ Je ne"
     },
     {
@@ -3445,6 +3335,11 @@
       "author_name": "Ni Oubli Ni Pardon",
       "published_at": "2026-12-21 14:46",
       "text": "07/2026 Le commentateur sportif Stephen A. Smith a présenté ses excuses au basketteur Kyrie Irving, privé de matchs à domicile pour avoir refusé le vaccin contre le Covid. Il a déclaré : « Je ne voyais pas ça comme du courage. Je voyais ça comme de l'égoïsme. » Puis : « À mon"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-21 14:47",
+      "text": "[Retweet de @f_philippot] Fin de partie pour la grotesque ESCROQUERIE du « made in Europe » !\n(cf : https://www.rapporteur.com/fr/news/lue-suspend-les-negociations-sur-le-made-in-europe-et-les-normes-demissions-des-vehicules/) ⤵️\n\nLes pays de l’UE échouent en effet ce matin  à un accord entre eux sur le « made in Europe », que l’Allemagne veut élargir, notamment, à la Corée du Sud, au Japon, au Canada, à"
     },
     {
       "author_name": "CNEWS",
@@ -5164,6 +5059,11 @@
       "author_name": "Stourm!",
       "published_at": "2026-12-21 18:31",
       "text": "[Retweet de @pnbsbb] Le @pnbsbb condamne l'attaque commise par l'extrême-gauche visant le foyer chrétien Kalon Breizh de Plouyé. \n\nLa liberté de conscience, la liberté de culte et le respect de la mémoire bretonne doivent être garantis. \n\nLe PNB exprime son entière solidarité avec Kalon Breizh."
+    },
+    {
+      "author_name": "Stourm!",
+      "published_at": "2026-12-21 18:31",
+      "text": "[Retweet de @pnbsbb] À #Nantes, 2 000 manifestants d’extrême gauche ont défilé malgré l’interdiction. Bilan : affrontements et fermeture forcée du marché de Noël, au détriment des familles et des commerçants !\n\nLes Bretons doivent faire entendre leur voix et s'organiser."
     },
     {
       "author_name": "ThinkerView",
