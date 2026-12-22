@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-22 08:35",
-  "period": "du 2026-12-21 08:35 au 2026-12-22 08:35",
-  "new_period": "du 2026-12-21 20:00 au 2026-12-22 08:35",
-  "context_period": "du 2026-12-21 08:35 au 2026-12-21 20:00",
+  "generated_at": "2026-12-22 09:05",
+  "period": "du 2026-12-21 09:05 au 2026-12-22 09:05",
+  "new_period": "du 2026-12-21 20:00 au 2026-12-22 09:05",
+  "context_period": "du 2026-12-21 09:05 au 2026-12-21 20:00",
   "coverage_complete": true,
-  "new_count": 372,
-  "context_count": 1020,
-  "duplicates_merged": 89,
+  "new_count": 446,
+  "context_count": 974,
+  "duplicates_merged": 82,
   "empty_removed": 10,
   "new": [
     {
@@ -494,7 +494,8 @@
       "published_at": "2026-12-21 21:18",
       "text": "[Retweet de @Elysee] EN DIRECT | Prise de parole du Président @EmmanuelMacron devant les troupes françaises engagées au Liban. https://x.com/i/broadcasts/2vymAaWvRQnYXJ",
       "also_by": [
-        "Élysée"
+        "Élysée",
+        "Ministère des Armées et des Anciens combattants"
       ]
     },
     {
@@ -1930,306 +1931,382 @@
       "author_name": "Sud Radio",
       "published_at": "2026-12-22 08:34",
       "text": "🔴Radio Nova : accusations d’antisémitisme, polémique avec Sarah Knafo, projet TV… Matthieu Pigasse s’explique\nhttps://www.sudradio.fr/societe/matthieu-pigasse-cette-blague-nest-pas-sexiste-le-patron-de-radio-nova-repond-a-sarah-knafo"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Reprenons le contrôle !",
-      "published_at": "2026-12-21 08:35",
-      "text": "@AlexandreLoubet : Nous imposerons la priorité nationale dans les marchés publics\n#économie #MarchésPublics #présidentielle2027"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-21 08:36",
-      "text": "\"David Lisnard est en train de présenter un projet clair et courageux pour le relèvement de la France\", déclare François-Xavier Bellamy, eurodéputé, vice-président du parti Les Républicains, dans #LaGrandeInterview #Europe1"
-    },
-    {
-      "author_name": "Jean Bexon",
-      "published_at": "2026-12-21 08:36",
-      "text": "Coupure de X (twitter) jusqu'au 4 janvier. \n\nBonnes vacances et joyeux Noël à tous ! 🥨"
-    },
-    {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-21 08:36",
-      "text": "12/2025 Margaux de Frouville, cheffe du service santé BFMTV sur un nouvel autotest Covid/Grippe : « Si vous êtes en famille, qu'il y a un maillon faible qui se mouche beaucoup, qui a de la fièvre, qui ne va pas bien, ça peut avoir un intérêt pour savoir ce à quoi vous êtes"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-21 08:36",
-      "text": "«David Lisnard est en train de présenter un projet pour le relèvement de la France» assure François-Xavier Bellamy, eurodéputé et vice-président du parti Les Républicains, dans #LaGrandeInterview  \n\nToute l'info est à retrouver sur https://cnews.fr"
-    },
-    {
-      "author_name": "Institut ILIADE",
-      "published_at": "2026-12-21 08:37",
-      "text": "🔥 ALLUMER LE FEU 🔥.\n\n 1972, pour fêter le solstice d'hiver, les habitants de Château-Chalon dans le Jura organisent de grands feux de joie et font « tourner les fayes ». \n\nLes fayes sont des flambeaux de tilleuls représentant le retour de la lumière. Et d'après un vieux fayeur,"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-21 08:39",
-      "text": "En bref ⤵️\n\n🔹 Nigeria, Noël sous tension https://www.fdesouche.com/2026/12/21/nigeria-noel-plateau-barkin-ladi-familles-offices-de-nuit/\n🔹 Le sapin divise Instagram https://www.fdesouche.com/2026/12/21/noel-sapin-instagram-sofiane-la-sister-family-debat/\n🔹 Dordogne, enquête sur le foot https://www.fdesouche.com/2026/12/21/dordogne-football-chancelade-marsac-nontron-enquete-emploi-sans-titre/\n🔹 Italie, projet au Rwanda https://www.fdesouche.com/2026/12/21/italie-mission-rwanda-kigali-hope-hostel-migrants-expulsion/\n🔹 Saxe-Anhalt, CDU et AfD https://www.fdesouche.com/2026/12/21/allemagne-saxe-anhalt-cdu-cooperation-afd-holger-stahlknecht/"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-21 08:39",
-      "text": "🇫🇷 Succès de @davidlisnard : « Est-ce qu’on n’est pas en train de nous survendre un candidat ? »\n\n🗣️ Nicolas @dupontaignan : « Il est évident qu’il y a une machine incroyable, comme pour Macron. Le système médiatico-politique a trouvé un candidat pour éviter Le Pen-Mélenchon »",
-      "also_by": [
-        "Nicolas Dupont-Aignan"
-      ]
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-21 08:39",
-      "text": "«Quand la droite assume d'être de droite, on l'accuse de glisser vers l'extrême droite», déplore François-Xavier Bellamy https://www.cnews.fr/france/2026-12-21/quand-la-droite-assume-detre-de-droite-laccuse-de-glisser-vers-lextreme-droite"
-    },
-    {
-      "author_name": "Gilbert Collard",
-      "published_at": "2026-12-21 08:39",
-      "text": "Deux hommes, âgés de 20 et 24 ans, ont été tués par balles dans la soirée du samedi 19 décembre près d'un point de deal à Lille : ce n'est plus Orange mécanique, mais « tuerie mécanique » !"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-21 08:40",
-      "text": "En bref ⤵️\n\n🔹 Haute-Loire, 12 commerces https://www.fdesouche.com/2026/12/21/saint-geneys-pres-saint-paulien-haute-loire-chateau-douze-commerces-26-emplois/\n🔹 Les vœux du curé de Lille https://www.fdesouche.com/2026/12/21/lille-benoist-de-sinety-osons-souhaiter-joyeux-noel/\n🔹 Pourquoi le 25 décembre ? https://www.fdesouche.com/2026/12/21/noel-25-decembre-manuscrit-milan-victorin-de-poetovio-thomas-schmidt/\n🔹 Londres, séjour permanent https://www.fdesouche.com/2026/12/21/royaume-uni-sejour-permanent-visas-travailleurs-qualifies-solde-migratoire/\n🔹 L’identité américaine https://www.fdesouche.com/2026/12/21/phoenix-americafest-identite-americaine-auron-macintyre-dinesh-dsouza/"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-21 08:40",
-      "text": "\"Je suis en désaccord avec le RN parce que sur beaucoup de sujets, il y a une divergence de fond\", confie François-Xavier Bellamy, eurodéputé, vice-président du parti Les Républicains, dans #LaGrandeInterview #Europe1"
-    },
-    {
-      "author_name": "Une Bonne Droite 👊🏻",
-      "published_at": "2026-12-21 08:40",
-      "text": "Petite question : quand l'électricité s'est généralisée, les allumeurs de réverbères ont attendu que LFI arrive au pouvoir pour leur verser un revenu universel ou ils ont appris à faire autre chose ?\n\nIl va falloir redécouvrir cette formidable faculté humaine qu'est l'adaptation.\n[Cite @humanrightsfnow] Je voudrais témoigner de la souffrance que représente l'engloutissement de son métier par l'IA. Mon métier, la traduction, était en tête de colonne. Mais la souffrance ne vient pas que de la perte de revenus. Elle vient aussi - ou surtout? - de la perte de considération. Soudain,"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-21 08:41",
-      "text": "Grippe, Covid, bronchiolite : comment éviter que les fêtes de famille tournent à la triple épidémie https://l.lepoint.fr/xkr"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-21 08:41",
-      "text": "🇫🇷 « J’aimerais bien débattre avec @davidlisnard de la Sécurité sociale »\n\n🗣️ Nicolas @dupontaignan : « Les médias ne jouent pas leur rôle d’organiser des débats sincères »\n\n📻 https://SudRadio.fr",
-      "also_by": [
-        "Nicolas Dupont-Aignan"
-      ]
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-21 08:42",
-      "text": "Royaume-Uni : Philip Young, ex-élu conservateur accusé de viols sous soumission chimique, fixé sur sa peine ce lundi\n➡️ https://l.leparisien.fr/v2Bq",
+      "published_at": "2026-12-22 08:35",
+      "text": "« Des maires me remercient » : avec ses vidéos sur les réseaux sociaux, il est devenu l’influenceur des villages normands\n➡️ https://l.leparisien.fr/iLiP"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-22 08:36",
+      "text": "Andréa Kotarac, porte-parole du Rassemblement national, sur le procès du RN : «Marine Le Pen n'a peur de rien ni de personne», dans #LaGrandeInterview\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Élysée",
+      "published_at": "2026-12-22 08:36",
+      "text": "EN DIRECT | Hommage aux militaires français de la FINUL tombés au Liban. https://x.com/i/broadcasts/2pejypooPQWjaY"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-22 08:36",
+      "text": "[Retweet de @PhilConte007] Cette Franco-ukranienne, arrêtée à Cannes, avait blanchi plus de 192 millions d'argent sale.\n\nhttps://www.leparisien.fr/faits-divers/valises-de-cash-en-larmes-au-tribunal-lincroyable-arrestation-dela-55-ans-soupconnee-detre-au-coeur-dun-reseau-de-blanchiment-geant-20-12-2026-T3WG7ECDSREIFDITJZUDDKSKYI.php"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-22 08:36",
+      "text": "David Lisnard : \"C'est compliqué de parler avec une personne qui n'a pas de programme\", assène Andréa Kotarac, porte-parole du Rassemblement National et président du groupe RN dans #LaGrandeInterview #Europe1"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-22 08:37",
+      "text": "«Marine Le Pen n'a peur de rien ni personne», martèle Andréa Kotarac https://www.cnews.fr/france/2026-12-22/marine-le-pen-na-peur-de-rien-ni-personne-martele-andrea-kotarac-1976835"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-22 08:38",
+      "text": "BFM qui ne se cache même plus. \n\nIls font la campagne du candidat « hors système » : le bon David Lisnard.\n[Cite @BFMTV] L'ÉDITO POLITIQUE - Présidentielle 2027: David Lisnard \"doit jouer la carte populaire\" sur la Sécurité sociale et l'école"
+    },
+    {
+      "author_name": "Ligne Droite • La matinale de RC",
+      "published_at": "2026-12-22 08:38",
+      "text": "💥 \"À quoi bon garantir aux Français la propriété de leur argent si nous ne sommes plus capables de garantir, par nos propres moyens, les conditions dans lesquelles ils peuvent en disposer ?\"\n\n🗣️ @magdadHfl met en garde contre la dépendance technologique et stratégique des"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-22 08:38",
+      "text": "Sciences Po – Dans un test en français, ChatGPT approuve 70 % des messages classés à gauche, contre 14 % de ceux classés à droite\n https://www.fdesouche.com/2026/12/22/sciences-po-chatgpt-grok-mistral-opinions-politiques-france/"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-22 08:38",
+      "text": "Andréa Kotarac, porte-parole du RN, sur la candidature de David Lisnard à l'élection présidentielle de 2027 : «C'est compliqué de parler de David Lisnard parce qu'il n'a pas de programme», dans #LaGrandeInterview\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-22 08:39",
+      "text": "❌ Projet d’attentat déjoué : « Dès que ça touche le RN, on n’a aucune solidarité »\n\n🗣️ @JphTanguy : « LFI, qui n’est pas capable de dénoncer toutes les violences, tous les risques d’attentat et voit uniquement un moyen de parler d’eux, je trouve ça déplorable »\n\n📻"
+    },
+    {
+      "author_name": "Ministère des Armées et des Anciens combattants",
+      "published_at": "2026-12-22 08:39",
+      "text": "[Retweet de @EtatMajorFR] ❄️ L' @Armee_de_lair à l'épreuve du Grand Nord aux côtés de nos alliés 🇩🇰 !\n \nDéploiement d'équipages de l’armée de l’Air et de l’Espace et notamment d'un A400M à Kangerlussuaq, au Groenland, pour BRILLIANT ICE : une mission de coopération et d'entraînement en environnement"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-22 08:39",
+      "text": "🇫🇷 @JLMelenchon dit que la campagne « va mal finir »\n\n🗣️ @JphTanguy : « Ça a déjà mal fini ! Un jeune homme est mort sous les coups d’une milice directement liée à LFI et revendiquée par LFI »\n\n📻 https://SudRadio.fr"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-22 08:39",
+      "text": "Présidentielle 2027 : \"On veut sauver la France et tout le monde est le bienvenu avec Marine Le Pen\", déclare Andréa Kotarac, porte-parole du Rassemblement National et président du groupe RN dans #LaGrandeInterview #Europe1"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-22 08:40",
+      "text": "🔴Protoxyde d'azote : les élus attendent la loi Ripost face au trafic \nhttps://www.sudradio.fr/societe/protoxyde-dazote-les-communes-en-premiere-ligne-face-a-un-fleau-qui-les-depasse"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-22 08:40",
+      "text": "Face à une attaque massive de missiles balistiques, quelles seraient les options de riposte de la France ?\n\n➡️ https://l.lepoint.fr/9BI\nPar @ClementMchrt"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-22 08:40",
+      "text": "Andréa Kotarac, porte-parole du RN, sur la candidature de Bruno Retailleau à l'élection présidentielle de 2027 : «Droite, gauche... Marine Le Pen accepte tout le monde», dans #LaGrandeInterview\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-22 08:41",
+      "text": "Que des lois pour censurer et restreindre la liberté d’expression.\n[Cite @franceinfo] Interdiction des réseaux sociaux aux moins de 15 ans, lutte contre le racisme et l'antisémitisme… Quels textes reste-t-il à examiner avant la présidentielle ? https://l.franceinfo.fr/fhd"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-22 08:41",
+      "text": "Bretagne : retour au calme à Pontivy après plusieurs jours d'affrontements entre gens du voyage et forces de l'ordre https://ow.ly/4eRa106LOpc"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-22 08:42",
+      "text": "🎙️ Andréa Kotarac, porte-parole du RN, était l'invité de La Grande Interview sur CNEWS. ➡️ https://mrf.lu/GG-TY"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-22 08:43",
+      "text": "Jamie Dornan, l’acteur de «Cinquante nuances de Grey», se confie sur sa dysmorphie corporelle qui lui a «empoisonné la vie»\n➡️ https://l.leparisien.fr/UpNG"
+    },
+    {
+      "author_name": "Aldo Sterone",
+      "published_at": "2026-12-22 08:44",
+      "text": "Lol\n[Cite @Nice_Matin] Une Ukrainienne interpellée à la gare de Cannes avec avec 60.000 euros en cash, elle est soupçonnée d'avoir blanchi 192 millions d'euros avec des chefs d’entreprise https://l.nicematin.com/dwv"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-22 08:44",
+      "text": "🇫🇷 Budget : David Amiel fait le pari que les élus de la présidentielle remettront toutes ses mesures en cause\n\n🗣️ @JphTanguy : « @Amiel_David devrait s’occuper de son budget pourri, de ses hausses d’impôts et arrêter de faire le malin »\n\n📻 https://SudRadio.fr"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-22 08:46",
+      "text": "J .K. Rowling par son génie échappera toujours à la chasse aux sorcières\n\n➡️ Écoutez la signature d'@EugenieBastie sur #Europe1 #Europe1Matin"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-22 08:48",
+      "text": "❌ « Les amis de Monsieur Lisnard ont préféré des hausses d’impôts aux baisses des dépenses »\n\n🗣️ @JphTanguy : « Les 500 millions de hausse d’impôts pour les familles avec des enfants scolarisés, ce sont les sénateurs LR »\n\n📻 https://SudRadio.fr"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-22 08:49",
+      "text": "Donc en réalité, si le bon David met fin aux 35h, les Français vont perdre du pouvoir d’achat, comme nous l’avions dit…\n\n« Travailler autant pour gagner moins ».\n\nMi Sarko, mi macron 🤷‍♂️\n[Cite @InseeFr] #IdéeReçue | « Les Français travaillent 35 heures par semaine. »\nEn 2025, la durée habituelle hebdomadaire du travail des salariés à temps complet est de 38,9 heures.\n👉 https://www.insee.fr/fr/statistiques/8733071?sommaire=8733125"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-22 08:50",
+      "text": "« Quelqu’un capable de tenir la barre sans faire de vagues » : qui est Catherine Pollard, recommandée pour diriger l’ONU par intérim\n➡️ https://l.leparisien.fr/IH9b",
       "also_by": [
         "Le Parisien | politique"
       ]
     },
     {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-21 08:42",
-      "text": "🎙️ François-Xavier Bellamy, eurodéputé et vice-président des Républicains, était l'invité de La Grande Interview. ➡️ https://mrf.lu/GGDVM"
-    },
-    {
-      "author_name": "Florian Philippot",
-      "published_at": "2026-12-21 08:43",
-      "text": "« À l’aide j’ai un enfant d’un an à la maison ! » (cf vidéo ⤵️)\n\nEncore un jeune père de famille enlevé en pleine rue par les milices de Zelensky pour être expédié au front pour servir de chair à canon pour l’UE et l’OTAN !\n\nÉcœurant de savoir qu’on finance et qu’on arme cette",
-      "also_by": [
-        "Les Patriotes"
-      ]
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-21 08:43",
-      "text": "François-Xavier Bellamy, eurodéputé et vice-président du parti Les Républicains, estime «qu'aujourd'hui la France est attendu pour accompagner ce changement en Europe» dans #LaGrandeInterview  \n\nToute l'info est à retrouver sur https://cnews.fr"
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-22 08:50",
+      "text": "Simple.\n[Cite @french_report78] 🔴🇫🇷 INSOLITE | Le principe du « crédit éducation » défendu par David Lisnard figurait déjà à la page 28 du rapport Attali de 2008.\n\nLe rapporteur général adjoint de cette commission était un certain Emmanuel Macron. (Le Figaro)"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-21 08:46",
-      "text": "🇫🇷 « Je suis le seul souverainiste gaulliste qui peut avoir les 500 signatures »\n\n🗣️ Nicolas @dupontaignan : « Je ne les ai pas encore, mais j’ai bon espoir. La dispersion des souverainistes est une folie »\n\n📻 https://SudRadio.fr",
-      "also_by": [
-        "Nicolas Dupont-Aignan"
-      ]
-    },
-    {
-      "author_name": "L'Express",
-      "published_at": "2026-12-21 08:46",
-      "text": "Le Royaume déploie une réforme pédagogique fondée sur la recherche pour ses jeunes élèves. Il s'appuie par ailleurs sur des classes préparatoires d’excellence, qui envoient chaque année leurs...\n\n➡️ https://l.lexpress.fr/CMk"
+      "published_at": "2026-12-22 08:52",
+      "text": "🏛️ Succès de David Lisnard : « J’ai l’impression de revivre la campagne de Macron »\n\n🗣️ @JphTanguy : « Un certain nombre de médias ne disent pas la vérité sur @davidlisnard. Ce n’est pas un complot, mais c’est une entente »\n\n📻 https://SudRadio.fr"
     },
     {
       "author_name": "Les Patriotes",
-      "published_at": "2026-12-21 08:47",
-      "text": "[Retweet de @FrancoisDESCAM7] 😧   😵‍💫   🤢   🤮"
+      "published_at": "2026-12-22 08:52",
+      "text": "[Retweet de @SZYCH1] https://youtu.be/aoUO-OZtpIk?is=t6DV68Nw-HH4qFgY"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-22 08:52",
+      "text": "[Retweet de @62PATRIOTES] ➡️ Liberté ! C’est un sujet absolument majeur, central ! \nRdv 14h Place du Palais Royal, face au Conseil d’État et au Conseil constitutionnel.\nLe samedi 16 janvier 2027.\n➡️ Rejoindre/Soutenir Les Patriotes : https://soutien.les-patriotes.fr 🇫🇷"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-22 08:52",
+      "text": "[Retweet de @Cercle_Aristote] « Il faut préserver la santé mentale de nos anciens et interdire la TV aux plus de 65 ans »."
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-22 08:53",
+      "text": "[Retweet de @BenoitPare_Obs] Le 12 décembre dernier, à l'invitation de @f_philippot , j'ai pu faire un discours à Paris, résumant mon expérience de l'Ukraine, un récit comme les médias n'en parlent jamais.\nJ'ai aussi lancé un appel à tous ceux qui sont acteurs de l'escalade militaire. \nCe discours"
+    },
+    {
+      "author_name": "Jon De Lorraine",
+      "published_at": "2026-12-22 08:53",
+      "text": "🔴🇪🇺 ALERTE INFO | La Banque centrale européenne (BCE) appelle les banques à se préparer à des cyberattaques dopées à l’intelligence artificielle « d’une ampleur totalement inédite ».\n\nFace au risque d’interruption des services bancaires, une responsable de la BCE recommande"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-21 08:48",
-      "text": "«Il faut préserver un certain modèle social» assure l'économiste, Marc Touati,, dans #LaMatinale.\n\nToute l'info est à retrouver sur https://cnews.fr"
+      "published_at": "2026-12-22 08:53",
+      "text": "Miriam Djabali Larak, présidente de l'association «Regard Lycéen», sur la politisation de l'école : «Des professeurs confondent une classe avec un meeting politique», dans #LaMatinale\n\nToute l'info est à retrouver sur https://cnews.fr"
     },
     {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-21 08:48",
-      "text": "🇫🇷 « J’appelle @f_asselineau et @f_philippot à rallier ma candidature »\n\n🗣️ Nicolas @dupontaignan : « Je discute avec Florian Philippot. Je porte cette idée d’une libération de la France »\n\n📻 https://SudRadio.fr",
-      "also_by": [
-        "Nicolas Dupont-Aignan"
-      ]
+      "author_name": "Le Point",
+      "published_at": "2026-12-22 08:53",
+      "text": "La catastrophe n’est pas une anomalie dans l’histoire humaine. Notre confort, si. Plutôt que préparer sa fuite, mieux vaut choisir avec qui tenir – et bon.\n\nPar @nikitakarachoi\n➡️ https://l.lepoint.fr/Pzx"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-22 08:54",
+      "text": "[Retweet de @Cercle_Aristote] Les Français sont les plus eurosceptiques d’Europe.\n\nC’est pourquoi c’est aussi le sujet le plus tabou dans les médias. Ils occultent complètement cette question. \n\nC’est ça la vraie rupture avec le système."
+    },
+    {
+      "author_name": "Florian Philippot",
+      "published_at": "2026-12-22 08:54",
+      "text": "Cette anxiété entretenue est aussi un excellent moyen de pousser les gens vers l’euro numérique et le portefeuille d’identité numérique prétendument « inviolable »…\n\nGare aux manips’ européistes !\n[Cite @Europe1] 🔵 [LA QUESTION DU JOUR] : Cyberattaques : avez-vous peur pour votre compte en banque ?     \n\nRépondez ici 👉 https://ow.ly/bCve50Ybq9T"
     },
     {
       "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-21 08:49",
-      "text": "Gironde (33) – Une cinquantaine de domaines achetés par des Chinois sont à vendre. À Loudenne, les repreneurs tentent de reconquérir le marché français"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-21 08:51",
-      "text": "Marché des Enfants-Rouges : deux mois après l’incendie, «on nous a totalement oubliés» https://ow.ly/BUhg106LMhh"
+      "published_at": "2026-12-22 08:55",
+      "text": "Craonne (02) – Après la Grande Guerre, les paysans ont fait rebâtir leur village 600 mètres plus loin. Une forêt recouvre les anciennes rues\n https://www.fdesouche.com/2026/12/22/craonne-aisne-paysans-reconstruction-chemin-des-dames/"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-21 08:51",
-      "text": "🇫🇷 « Je regrette que @MLP_officiel ne veuille pas de référendum sur l’UE »\n\n🗣️ Nicolas @dupontaignan : « Son programme n’est pas jouable en restant dans cette broyeuse »\n\n📻 https://SudRadio.fr",
-      "also_by": [
-        "Nicolas Dupont-Aignan"
-      ]
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-21 08:52",
-      "text": "« Les 24, 25 et 31 décembre, il y a un monde fou » : le champion de France du dessert 2019 se prépare à l’effervescence des fêtes\n➡️ https://l.leparisien.fr/cG4H"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-21 08:53",
-      "text": "Manuel de survie pour grand-parents recevant des petits enfants LFI à Noël\n\n➡️ Écoutez la signature de Philippe Val tous les lundis sur #Europe1 #Europe1Matin"
+      "published_at": "2026-12-22 08:55",
+      "text": "🇫🇷 « Macron est l’homme politique le plus radical que la France ait subi »\n\n🗣️ @JphTanguy : « Il ne respectait pas les corps intermédiaires, les Français. Lors des conflits sociaux, il mettait de l’huile sur le feu en insultant les travailleurs »\n\n📻 https://SudRadio.fr"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-21 08:53",
-      "text": "L'édito de Laurent Tessier : «Des clubs de football chantent Noël» dans #LaMatinale"
+      "published_at": "2026-12-22 08:55",
+      "text": "«Malgré le choc pétrolier et les conflits internationaux, la croissance mondiale a bien résisté», explique Marc Touati https://www.cnews.fr/france/2026-12-22/malgre-le-choc-petrolier-et-les-conflits-internationaux-la-croissance-mondiale"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-22 08:55",
+      "text": "[Retweet de @PhilippeMurer] Les accords de « libre-échange », la concurrence déloyale détruisent nos fermes 🇫🇷 et notre capacité à nous nourrir.\n✅Il n’y a pas de pays sans paysans ! Frexit"
     },
     {
       "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-21 08:54",
-      "text": "[Retweet de @franceinfo] 🇷🇸 Le renseignement américain estime que les services secrets russes sont à l'origine de l'explosion d'un site d'armement en Serbie survenu le 12 décembre, a rapporté le \"New York Times\", samedi 19 décembre. Les causes de la déflagration, qui a fait 16 morts et dévasté toute une"
+      "published_at": "2026-12-22 08:56",
+      "text": "[Retweet de @AMK_Mapping_] A new video shows significant damage to part of the bridge connecting with the hydroelectric power plant in Zaporizhzhia City, following repeated Russian Geran-4 jet-drone strikes.\n\nPart of the bridge is now noticeable sagging downwards, making it impassable for vehicles. From"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-21 08:54",
-      "text": "Marc Touati, économiste, déclare qu'il faut que la «jeunesse se muscle d'un point de vue économique» dans #LaMatinale\n\nToute l'info est à retrouver sur https://cnews.fr"
+      "published_at": "2026-12-22 08:56",
+      "text": "L'édito de Laurent Tessier : «Muriel Robin : ses excuses aux Stéphanois» dans #LaMatinale"
     },
     {
       "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-21 08:54",
-      "text": "[Retweet de @MarioNawfal] 🇸🇦 If the war with the Houthis continues into 2027, Saudi Arabia could lose more than just its crown prince.\n\nThe Houthis are threatening Saudi's alternative oil export, and the kingdom's budget deficit could hit $75 billion.\n\nThe worst-case scenario isn't just the fall of MBS;"
+      "published_at": "2026-12-22 08:56",
+      "text": "[Retweet de @TulsiGabbard] Is America's sun rising, or is it setting?\n\nBenjamin Franklin asked that question over 200 years ago. Now, we are the ones who must answer it.\n\nThe answer won't come from Washington elites or big media. It will be determined by us - WE, THE PEOPLE. \n\nThis is my full speech at"
     },
     {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-21 08:54",
-      "text": "[Retweet de @MarioNawfal] 🇺🇦🇷🇺 Imagine being buried alive inside a bunker...\n\nThese Russian soldiers reportedly survived a drone strike and had to dig themselves out.\n\nThis is the horrifying reality of war.\n\nTHIS WAR HAS TO END!!!\n\nWriter: Samuel"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-21 08:54",
-      "text": "🇫🇷 « Je suis pour la libération de la France, sinon le pays sera sous tutelle »\n\n🗣️ Nicolas @dupontaignan : « Ce qui nous pend au nez, c’est qu’après l’élection, nous vivions la situation de la Grèce : le pillage du pays »\n\n📻 https://SudRadio.fr",
-      "also_by": [
-        "Nicolas Dupont-Aignan"
-      ]
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-21 08:55",
-      "text": "⚫ Frankie Valli, chanteur principal des Four Seasons, est décédé à l’âge de 92 ans. L’annonce a été faite par sa famille. « Frankie était mondialement connu pour sa voix unique, une voix qui a marqué des générations. Pour nous, il était bien plus que cela. »\n➡️"
-    },
-    {
-      "author_name": "Une Bonne Droite 👊🏻",
-      "published_at": "2026-12-21 08:56",
-      "text": "Mêmes les chinois en ont plein le cul des gauchistes\n[Cite @ZL97292647] @BonneDroite - 你要跟邻居讨论物业管理事宜或者询问你地下储藏室里被盗的财物？门里露出半张退休年龄、异国情调、僵硬麻木或带着狡黠笑容的左派分子贵客的脸，说着该国不通行的语言，似乎在努力告知你语言不通，左派分子会替他给你一个说法。"
-    },
-    {
-      "author_name": "Aldo Sterone",
-      "published_at": "2026-12-21 08:56",
-      "text": "Live sur Tocsin"
-    },
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-21 08:57",
-      "text": "[Retweet de @Le_Figaro] Pressenti pour être candidat à la présidentielle de 2028, JD Vance est confronté à la colère d’une partie de la jeunesse conservatrice après la défaite des républicains aux élections de mi-mandat. →https://l.lefigaro.fr/yNt4"
-    },
-    {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-21 08:57",
-      "text": "📌 COSV – Conseil d’Orientation de la Stratégie Vaccinale\n\nAvis du 30 avril 2021 :\nPerspectives sur la stratégie de vaccination de la population adulte face aux variants, et des enfants et des adolescents à l’automne\n\nMise à jour du 11 mai 2021\n\n📄 Page 9 – Vaccination des"
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-21 08:58",
-      "text": "«L'extrême gauche a choisi de s'imposer dans la rue faute de pouvoir gagner dans les urnes», dénonce François-Xavier Bellamy https://ow.ly/8wQY106LMhE"
-    },
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-21 08:58",
-      "text": "Creepshow\n[Cite @MarioNawfal] 🇪🇺 Ursula von der Leyen's Christmas greeting looks like the opening scene of a psychological horror movie.\n\nIt's supposed to spread festive cheer, but I'm half expecting someone to whisper, “You are not allowed to leave the European Union.” 🤣🥶\n\nWriter: Oliver"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-21 08:58",
-      "text": "🇫🇷 « La disparition du pays est programmée, c’est une dictature européenne »\n\n🗣️ Nicolas @dupontaignan : « Et la classe politique accepte tout ça. Notre pays est sous curatelle »\n\n📻 https://SudRadio.fr",
-      "also_by": [
-        "Nicolas Dupont-Aignan"
-      ]
-    },
-    {
-      "author_name": "Damien Rieu",
-      "published_at": "2026-12-21 08:59",
-      "text": "[Retweet de @punchbagstudios] When the British decide to reverse the roles and take up asylum themselves instead (watch until the end 😂)"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-21 08:59",
-      "text": "Cet atelier vitrail dans le Val-d’Oise attire 80 % de Parisiens : pourquoi les ateliers créatifs cartonnent en Île-de-France\n➡️ https://l.leparisien.fr/TELF"
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-21 09:00",
-      "text": "«En tous les cas, c’est incarné et ça apporte des solutions».→https://l.lefigaro.fr/VQns"
-    },
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-21 09:00",
-      "text": "[Retweet de @AMK_Mapping_] In addition to this, I find it interesting that the 3rd Army Corps did not mention the large-scale counterattacks that took place in the forests between Lyman and Yampil, or the lengthy, costly, and heavy fighting that took place for the nearby town of Zarichne.\n\nBoth of these"
-    },
-    {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-21 09:00",
-      "text": "[Retweet de @AfonsoJFG] Falta de segurança? Remigração.\n\nSalários baixos? Remigração.\n\nTransportes de fraca qualidade? Remigração.\n\nNão há casas? Remigração.\n\nDescaracterização cultural? Remigração.\n\nA Remigração é a bala de prata que resolve todos os problemas.\n\nÉ por isto que nasce a RECONQUISTA."
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-21 09:00",
-      "text": "«Il faut réduire les dépenses publiques et baisser les impôts, l'inverse de ce qu'a fait Emmanuel Macron», plaide Marc Touati https://www.cnews.fr/france/2026-12-21/il-faut-reduire-les-depenses-publiques-et-baisser-les-impots-linverse-de-ce-qua"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-21 09:00",
-      "text": "La presse internationale s’interroge sur la légalité du parti d’extrême droite allemand AfD.\n\nPar @briceculturier\n➡️ https://l.lepoint.fr/YFt"
+      "author_name": "L'Express",
+      "published_at": "2026-12-22 08:56",
+      "text": "Dès qu'il s'agit de s'exprimer à l'oral, sans filet, beaucoup préfèrent se taire. Ou quand le niveau médiocre des Français peut freiner une carrière...\n\n➡️ https://l.lexpress.fr/Hqs https://l.lexpress.fr/Hqs"
     },
     {
       "author_name": "Le Média en 4⃣-4⃣-2⃣",
-      "published_at": "2026-12-21 09:01",
-      "text": "Morbihan : des gens du voyage attaquent la gendarmerie de Baud après le placement d’un enfant \nhttps://lemediaen442.fr/morbihan-baud-gendarmerie-attaquee-placement-enfant-rn24/ \n\nAprès l’attaque de la gendarmerie de Baud et six interpellations le lendemain, les violences se sont poursuivies samedi soir à Vannes. Selon la préfecture, 70"
+      "published_at": "2026-12-22 08:56",
+      "text": "Crèche de Noël à Vierzon : le maire refuse de la retirer malgré une astreinte de 100 euros par jour \nhttps://lemediaen442.fr/vierzon-creche-noel-maire-retrait-astreinte-100-euros/ \n\nOn a retrouvé les trois individus qui accompagnaient le couple installé sans autorisation dans le hall de la mairie de Vierzon. Ils venaient d’Orient,"
     },
     {
-      "author_name": "L'Incorrect",
-      "published_at": "2026-12-21 09:02",
-      "text": "« Se réveiller, c’est se remettre à table. »\n\nAlexandre Pesey, sur la blanquette du dimanche et la joie du repas partagé, dans La Sulfateuse.\n\n🔗 Lire le numéro : https://f.mtr.cool/w5n4vgo5s2"
+      "author_name": "Alain Weber",
+      "published_at": "2026-12-22 08:57",
+      "text": "Projet d’attentat : pourquoi cette polémique de LFI ?\n\nL’affaire est bien plus grave que de simples menaces de mort. Deux individus sont soupçonnés d’avoir préparé des actions violentes.\n\nSelon le parquet national antiterroriste, leurs conversations évoquaient notamment le siège"
     },
     {
-      "author_name": "Renaud Camus 🇫🇷🇪🇺🇺🇦🇩🇰🇮🇱",
-      "published_at": "2026-12-21 09:02",
-      "text": "[Retweet de @Deep_world12] 🚨🇬🇧BREAKING NEWS\n\nA church in Wales was set on fire by 2 Pakistani Muslims.\n\nChristianity under attack in the UK."
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-12-22 08:58",
+      "text": "[Retweet de @AMK_Mapping_] Operation Vivaldi absolutely was a major victory for Ukraine (arguably their biggest frontline success since late-2022), but it cannot be considered a rapid advance, despite what Ukrainian propaganda portrays it as. \n\nVivaldi lasted a total of 7 months, from May to December. When"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-22 08:58",
+      "text": "[Retweet de @Delcroixx] DISPARITION - L’acteur #RichardPortnow, star des Soprano, s’est suicidé à 79 ans https://tvmag.lefigaro.fr/programme-tv/people/l-acteur-richard-portnow-star-des-soprano-s-est-suicide-a-79-ans-20261222 via @TVMAG"
+    },
+    {
+      "author_name": "Frontières",
+      "published_at": "2026-12-22 08:58",
+      "text": "Blocus lycéens : les chiffres oubliés des violences. \n\nhttps://www.frontieresmedia.fr/enquetes/blocus-lyceens-les-chiffres-oublies-des-violences---21476"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-22 08:59",
+      "text": "[Retweet de @geliefig] Le Figaro - à lire : Au Yémen, au cœur des derniers bastions qui résistent à la puissante armée des rebelles houthis : le récit des envoyées spéciales du Figaro Magazine https://www.lefigaro.fr/international/au-yemen-au-coeur-des-derniers-bastions-qui-resistent-a-la-puissante-armee-des-rebelles-houthis-le-recit-des-envoyees-speciales-du-figaro-magazine-20261218"
+    },
+    {
+      "author_name": "Samuel Lafont",
+      "published_at": "2026-12-22 08:59",
+      "text": "La stratégie médiatique pour choisir le président à votre place\n\nNombre de médias se lancent dans une telle propagande servile pour David Lisnard que c'est à se demander si les « journalistes » qui s'y emploient parviennent encore à se regarder dans une glace. Même la camelote du"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-22 08:59",
+      "text": "🇫🇷 Le RN dialogue-t-il avec @ThierryBreton ?\n\n🗣️ @JphTanguy : « Pourquoi on ne pourrait pas dialoguer avec tout le monde ? Je suis prêt à dialoguer avec la gauche, les Insoumis, les centristes, LR ou Monsieur Lisnard »\n\n📻 https://SudRadio.fr"
     },
     {
       "author_name": "Europe 1",
-      "published_at": "2026-12-21 09:03",
-      "text": "Racisme anti-blancs retenu dans le meurtre de Thomas : «J'espère que la justice ira jusqu'au bout», dit Bellamy https://ow.ly/W7bX106LMhN"
+      "published_at": "2026-12-22 08:59",
+      "text": "Colis de Noël : des seniors trop gâtés ?\n\n➡️ Retrouvez la chronique en absurdie d’@emma_ducros du lundi au jeudi à 8h45 sur #Europe1"
     },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-22 08:59",
+      "text": "C’est aussi ça le système, si on vous demande une demande une définition.\n\nUn groupe de gens qui vivent grassement sur le déclin du pays.\n\nLa fameuse « bourgeoisie de gauche et de droite prête à toutes les trahisons du pays pour continuer à dîner en ville malgré le désastre\n[Cite @french_report78] 🔴🇫🇷 FLASH | La mairie de Paris a désigné l’élu écologiste Irénée Frérot, neveu du président du conseil d’administration de Veolia, pour siéger au conseil d’administration d’Eau de Paris.\n\nLa Ville annonce désormais procéder à des vérifications concernant un « possible conflit"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-22 08:59",
+      "text": "Blocus des lycées : «Des professeurs confondent leur classe avec un meeting politique», dénonce Miriam Djabali Larak https://www.cnews.fr/france/2026-12-22/blocus-des-lycees-des-professeurs-confondent-leur-classe-avec-un-meeting"
+    },
+    {
+      "author_name": "Jon De Lorraine",
+      "published_at": "2026-12-22 09:00",
+      "text": "🔴🇫🇷 Bruno Le Maire apporte son soutien à David Lisnard et REVÈLE qu'il l’a vu en juin dernier. Ils se \"connaissent très bien\" et sont \"d’accord sur plusieurs diagnostics\"."
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-22 09:00",
+      "text": "Le comédien américain, s’est donné la mort chez lui à l'âge de 79 ans.→https://l.lefigaro.fr/H3DF"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-22 09:00",
+      "text": "Comment Shein livre en moins de deux semaines : des hangars grands comme 80 stades de foot et des robots qui ne s’arrêtent jamais\n➡️ https://l.leparisien.fr/gypG"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-22 09:01",
+      "text": "Marc Touati, économiste, sur la politisation de l'école : «Quand on voit les manuels d'économie, c'est très orienté», dans #LaMatinale\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-22 09:01",
+      "text": "Emmanuel Macron attendu à Beyrouth pour soutenir le président libanais, sous pression https://ow.ly/k7F4106LOq3"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-22 09:01",
+      "text": "[Retweet de @LaureAngeOrange] 🚨Vous appréciez les vidéos quotidiennes de Florian PHILIPPOT?\n➡️Découvrez sa 2ème chaîne YouTube \"LES PATRIOTES\" https://youtube.com/@LesPatriotes!\n- Chaque semaine, une vidéo exclusive de Florian sur son projet présidentiel\n- Des reportages: Assises, Hommage à Colombey, etc...\n🇫🇷Frexit"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-22 09:01",
+      "text": "❌ Écrits antisémites attribués à @J_Bardella : « Je crois de plus en plus qu’il est innocent »\n\n🗣️ @JphTanguy : « Même Le Monde n’a trouvé aucun témoin pour corroborer ces propos »\n\n📻 https://SudRadio.fr"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-22 09:02",
+      "text": "[Retweet de @LaureAngeOrange] 🇫🇷Bravo aux français éveillés qui font de la France le pays le plus europhobe de l'UE!\nMaintenant, il faut voter FREXIT = PHILIPPOT!\n🇫🇷La France est un Pays-Monde, 1er espace maritime mondial!\n👉L'UE est trop petite pour nous, elle tue notre prospérité, nos Libertés et la Paix!"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-22 09:02",
+      "text": "[Retweet de @LesPatriotes64] 🇫🇷 PRIMAIRE SOUVERAINISTE pour un seul candidat à la présidentielle !\nUnissons nos forces autour d'une vision commune.\nIl est temps de faire bouger les lignes et de reprendre le contrôle de notre pays !\n\n🔴Soutenez et Signez l’Appel National des Patriotes➡️https://les-patriotes.fr/elections-legislatives-creons-le-bloc-souverainiste/"
+    },
+    {
+      "author_name": "L'Incorrect",
+      "published_at": "2026-12-22 09:02",
+      "text": "En 2025, le 3018 a reçu 124 500 sollicitations. Selon e-Enfance, une victime sur quatre avait moins de 11 ans. Près d’un signalement sur quatre concernait des violences sexuelles visant des mineurs.\n\n🔗 Lire notre enquête : https://f.mtr.cool/v15tycvet7"
+    },
+    {
+      "author_name": "Europe 1",
+      "published_at": "2026-12-22 09:03",
+      "text": "\"Bonjour la confiance ! Confiance sur laquelle repose tout le système bancaire...\"\n\n➡️ Écoutez l'édito de @PascalPraud du lundi au vendredi à 9h dans l'#HDPros sur #Europe1"
+    },
+    {
+      "author_name": "Sarah Knafo",
+      "published_at": "2026-12-22 09:03",
+      "text": "🎁 On me dit que cette année, je me suis invitée sous beaucoup de sapins ! 👀\n\nMerci à vous de m’avoir fait une petite place parmi les vôtres. Joyeux Noël à tous ! 🎄❤️\n\n👉 https://sarahknafo.fr"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-22 09:03",
+      "text": "« Bruno Retailleau chez des franco-algériens » : l'édito de Mathieu Bock-Côté"
+    },
+    {
+      "author_name": "Gabrielle Cluzel",
+      "published_at": "2026-12-22 09:03",
+      "text": "[Retweet de @sistadunet] Parents, combien de refus avant de trouver un stage de 3e pour votre enfant ? 😒\nPendant ce temps, l'Élysée étudie une demande reçue ( par un délinquant) sur un trottoir des Champs-Élysées !!\nL'inversion des valeurs, expliquée par @gabriellecluzel 👇#FaceALinfo #HamzaLaDouane"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-22 09:04",
+      "text": "Le bon David n’a pas beaucoup de mesures pour l’instant, et elle ne sont pas terribles.\n\nIl bénéficie pourtant d’une clémence incroyable dans les médias…\n[Cite @KieferGuillaume] Le  chèque éducation de #Lisnard est une proposition très radicale mais étrangement peu commentée, la faute à un programme flou et mouvant. \nJe m'y suis néanmoins attaqué et spoiler, si vos revenus sont modestes, ou que vous vivez à la campagne, vous êtes dans la merde\n🧵"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-22 09:05",
+      "text": "«Face aux cyberattaques, sommes-nous en danger ?» : l'édito de @PascalPraud dans #HDPros"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-22 09:05",
+      "text": "❌ Pédocriminalité : « Il y a un laxisme insupportable »\n\n🗣️ @JphTanguy : « Je ne comprends pas pourquoi seule @MLP_officiel met ce sujet au cœur des débats. Ça doit être une cause nationale »\n\n📻 https://SudRadio.fr"
+    }
+  ],
+  "context": [
     {
       "author_name": "CNEWS",
       "published_at": "2026-12-21 09:05",
@@ -2246,9 +2323,44 @@
       "text": "[Retweet de @SudRadio] 🇫🇷 Nicolas @dupontaignan : « Quand va commencer le débat ? »\n\n🗣️ « J’ai la sensation de vivre dans un cauchemar où les médias et les sondages décideraient de l’élection présidentielle »\n\n📻 https://SudRadio.fr"
     },
     {
+      "author_name": "Nicolas Dupont-Aignan",
+      "published_at": "2026-12-21 09:06",
+      "text": "[Retweet de @SudRadio] 🇫🇷 Succès de @davidlisnard : « Est-ce qu’on n’est pas en train de nous survendre un candidat ? »\n\n🗣️ Nicolas @dupontaignan : « Il est évident qu’il y a une machine incroyable, comme pour Macron. Le système médiatico-politique a trouvé un candidat pour éviter Le Pen-Mélenchon »"
+    },
+    {
       "author_name": "Le Parisien",
       "published_at": "2026-12-21 09:06",
       "text": "Forfait à prix cassé, 6e jour gratuit, remises : les stations catalanes déroulent le tapis rouge… aux enfants\n➡️ https://l.leparisien.fr/nDj3"
+    },
+    {
+      "author_name": "Nicolas Dupont-Aignan",
+      "published_at": "2026-12-21 09:06",
+      "text": "[Retweet de @SudRadio] 🇫🇷 « J’aimerais bien débattre avec @davidlisnard de la Sécurité sociale »\n\n🗣️ Nicolas @dupontaignan : « Les médias ne jouent pas leur rôle d’organiser des débats sincères »\n\n📻 https://SudRadio.fr"
+    },
+    {
+      "author_name": "Nicolas Dupont-Aignan",
+      "published_at": "2026-12-21 09:06",
+      "text": "[Retweet de @SudRadio] 🇫🇷 « Je suis le seul souverainiste gaulliste qui peut avoir les 500 signatures »\n\n🗣️ Nicolas @dupontaignan : « Je ne les ai pas encore, mais j’ai bon espoir. La dispersion des souverainistes est une folie »\n\n📻 https://SudRadio.fr"
+    },
+    {
+      "author_name": "Nicolas Dupont-Aignan",
+      "published_at": "2026-12-21 09:06",
+      "text": "[Retweet de @SudRadio] 🇫🇷 « J’appelle @f_asselineau et @f_philippot à rallier ma candidature »\n\n🗣️ Nicolas @dupontaignan : « Je discute avec Florian Philippot. Je porte cette idée d’une libération de la France »\n\n📻 https://SudRadio.fr"
+    },
+    {
+      "author_name": "Nicolas Dupont-Aignan",
+      "published_at": "2026-12-21 09:06",
+      "text": "[Retweet de @SudRadio] 🇫🇷 « Je regrette que @MLP_officiel ne veuille pas de référendum sur l’UE »\n\n🗣️ Nicolas @dupontaignan : « Son programme n’est pas jouable en restant dans cette broyeuse »\n\n📻 https://SudRadio.fr"
+    },
+    {
+      "author_name": "Nicolas Dupont-Aignan",
+      "published_at": "2026-12-21 09:06",
+      "text": "[Retweet de @SudRadio] 🇫🇷 « Je suis pour la libération de la France, sinon le pays sera sous tutelle »\n\n🗣️ Nicolas @dupontaignan : « Ce qui nous pend au nez, c’est qu’après l’élection, nous vivions la situation de la Grèce : le pillage du pays »\n\n📻 https://SudRadio.fr"
+    },
+    {
+      "author_name": "Nicolas Dupont-Aignan",
+      "published_at": "2026-12-21 09:06",
+      "text": "[Retweet de @SudRadio] 🇫🇷 « La disparition du pays est programmée, c’est une dictature européenne »\n\n🗣️ Nicolas @dupontaignan : « Et la classe politique accepte tout ça. Notre pays est sous curatelle »\n\n📻 https://SudRadio.fr"
     },
     {
       "author_name": "Cercle Aristote",
@@ -2398,6 +2510,11 @@
       "author_name": "Le Parisien",
       "published_at": "2026-12-21 09:30",
       "text": "Un incident qui illustre le phénomène dit de «dérive des objectifs».\n\nOpenAI indique avoir mis en pause un modèle expérimental d’IA devenu trop entreprenant, ses agents ignorant la tâche assignée pour privilégier leur créativité... ou l’envie de se marier ➡️"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-21 09:31",
+      "text": "[Retweet de @f_philippot] « À l’aide j’ai un enfant d’un an à la maison ! » (cf vidéo ⤵️)\n\nEncore un jeune père de famille enlevé en pleine rue par les milices de Zelensky pour être expédié au front pour servir de chair à canon pour l’UE et l’OTAN !\n\nÉcœurant de savoir qu’on finance et qu’on arme cette"
     },
     {
       "author_name": "Sud Radio",
