@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-23 14:47",
-  "period": "du 2026-12-22 14:47 au 2026-12-23 14:47",
-  "new_period": "du 2026-12-23 08:00 au 2026-12-23 14:47",
-  "context_period": "du 2026-12-22 14:47 au 2026-12-23 08:00",
+  "generated_at": "2026-12-23 15:18",
+  "period": "du 2026-12-22 15:18 au 2026-12-23 15:18",
+  "new_period": "du 2026-12-23 08:00 au 2026-12-23 15:18",
+  "context_period": "du 2026-12-22 15:18 au 2026-12-23 08:00",
   "coverage_complete": true,
-  "new_count": 711,
-  "context_count": 862,
-  "duplicates_merged": 114,
+  "new_count": 752,
+  "context_count": 812,
+  "duplicates_merged": 113,
   "empty_removed": 3,
   "new": [
     {
@@ -2902,7 +2902,10 @@
     {
       "author_name": "Fdesouche.com est une revue de presse",
       "published_at": "2026-12-23 12:55",
-      "text": "[Retweet de @F_Desouche] Clint Eastwood est mort à 96 ans. Hommage à un géant du cinéma, patriote et pourfendeur du politiquement correct\nhttps://www.fdesouche.com/2026/12/23/clint-eastwood-mort-96-ans-patriote-droite-politiquement-correct/"
+      "text": "[Retweet de @F_Desouche] Clint Eastwood est mort à 96 ans. Hommage à un géant du cinéma, patriote et pourfendeur du politiquement correct\nhttps://www.fdesouche.com/2026/12/23/clint-eastwood-mort-96-ans-patriote-droite-politiquement-correct/",
+      "also_by": [
+        "Pierre Sautarel"
+      ]
     },
     {
       "author_name": "J'SUIS PAS CONTENT TV",
@@ -3679,267 +3682,217 @@
       "author_name": "Valeurs actuelles",
       "published_at": "2026-12-23 14:47",
       "text": "🗞️ À Bayonne, une crèche privée du réseau Kokoon sert exclusivement de la viande halal aux enfants, sans en avoir informé les parents.\nhttps://l.valeursactuelles.com/KYh"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-22 14:48",
-      "text": "Après son départ des Écologistes, Amine Kessaci officialise son ralliement à Raphaël Glucksmann."
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-22 14:49",
-      "text": "«J'ai de l'argent à la banque, je n'ai pas peur» : un hacker éthique rassure face aux cyberattaques https://ow.ly/QF8h106LOLq"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-22 14:49",
-      "text": "🔴 INFO LE POINT Périscolaire à Paris : un deuxième animateur remis en liberté sous bracelet pour Noël ? https://l.lepoint.fr/Ft3"
-    },
-    {
-      "author_name": "Ligne Droite • La matinale de RC",
-      "published_at": "2026-12-22 14:50",
-      "text": "💥 \"Les hommes de sa trempe manquent terriblement à notre temps. […] Adieu Jacques, merci de nous avoir enseigné jusqu’au bout que l’espoir naît toujours du combat et qu’il n’est jamais trop tard.\"\n\n🗣️ L’émotion de @P_Vardon, qui rend hommage à l’ancien maire de Nice, Jacques"
-    },
-    {
-      "author_name": "Objectif Remigration",
-      "published_at": "2026-12-22 14:51",
-      "text": "L’abattage rituel doit être interdit.\n[Cite @F_Desouche] Viande halal par défaut dans une crèche de Bayonne (64) : pour le directeur du réseau, les familles qui ne veulent pas de halal n'ont qu'à « se faire connaître »\n https://www.fdesouche.com/2026/12/21/viande-halal-par-defaut-dans-une-creche-de-bayonne-64-pour-le-directeur-du-reseau-les-familles-qui-ne-veulent-pas-de-halal-nont-qua-se-faire-connaitre/"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-22 14:51",
-      "text": "Régulation des réseaux sociaux : vers une « mise au pas » à la veille de la présidentielle ? https://ow.ly/thxw106LOLN"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-22 14:52",
-      "text": "« Ce nid a permis notre sauvetage » : une collecte pour acheter la maison qui a servi d’abri à 372 enfants juifs dans le Tarn-et-Garonne\n➡️ https://l.leparisien.fr/MPZe"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-22 14:52",
-      "text": "Un sondage révèle qui des électeurs de gauche ou de droite sont les plus susceptibles de s'écharper. ➡️ https://mrf.lu/GG9_p"
+      "published_at": "2026-12-23 14:48",
+      "text": "François-Xavier Kozan, avocat pénaliste, dans #PoliceJustice24H : «J'ai déjà vu des relevés CAF qui s'établissaient à 5.000-6.000 euros, voire même 7.000 euros»\n\nToute l'info est à retrouver sur https://cnews.fr"
     },
     {
-      "author_name": "Gilbert Collard",
-      "published_at": "2026-12-22 14:52",
-      "text": "[Retweet de @RoiMartinXIV] Mercredi 23 décembre à 17h30, \ncomme chaque semaine et avant Noël  l’actualité avec Gilbert Collard @GilbertCollard   https://x.com/i/spaces/1nQbgqReAvvebJcommee https://x.com/i/spaces/1nQbgqReAvvebJcommee"
+      "author_name": "Le Figaro Culture",
+      "published_at": "2026-12-23 14:48",
+      "text": "« Les cow-boys meurent aussi » : l’hommage d’Éric Neuhoff, de l’Académie française, à Clint Eastwood https://l.lefigaro.fr/A18r"
     },
     {
-      "author_name": "Jean-Yves Le Gallou",
-      "published_at": "2026-12-22 14:53",
-      "text": "[Retweet de @InstitutILIADE] « Un vaisseau européen lancé à la conquête de Mars n’a pas besoin d’imiter une trirème grecque pour exprimer une identité qu’il porte déjà. Il est déjà en lui-même la continuation de millénaires d’exploration et d’aventures menées par le génie européen. »\nAdriano Scianca"
+      "author_name": "Eric Zemmour",
+      "published_at": "2026-12-23 14:51",
+      "text": "Clint Eastwood est mort, et c'est un peu de notre enfance qui s'en va avec lui.\n\nIl fut d'abord l'acteur de ces héros libres et fiers qui nous ont fait rêver du Grand Ouest. Puis il est devenu un réalisateur plus grand encore, qui a su filmer l'Amérique comme on aime sa patrie :"
     },
     {
-      "author_name": "Jean-Yves Le Gallou",
-      "published_at": "2026-12-22 14:53",
-      "text": "[Retweet de @JeReinforme] Dans pratiquement tous les pays européens, les politiciens sont plus à gauche que leurs peuples sur les questions d'immigration.\n\nLa \"démocratie\" est une vaste blague, la volonté des peuples européens en matière d'immigration a systématiquement été piétinée par leurs élus depuis"
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-23 14:51",
+      "text": "Le site Internet AlphaTango, répertoire des drones en France, visé par une cyberattaque\n➡️ https://l.leparisien.fr/38nx"
     },
     {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-22 14:53",
-      "text": "Brésil : Flávio Bolsonaro, aux États-Unis depuis sa défaite face à Lula, visé par une enquête pour blanchiment d’argent\n➡️ https://l.leparisien.fr/J6sA",
+      "author_name": "ThinkerView",
+      "published_at": "2026-12-23 14:52",
+      "text": "Paralyser son adversaire ✅\nDésorienter l'adversaire✅\nSidérer l'adversaire✅\nPerturber la chaine logistique, frigo de l'adversaire✅\nTester les numéros d'urgence de l'adversaire✅\nScanner l'intégralité de la population/ fiscal/fonction/habitudes de l'adversaire ✅\nCartographier\n[Cite @leparisien_92] « Une queue de malade » : une panne nationale a fortement ralenti les contrôles aux aéroports de Roissy et Orly\n➡️ https://l.leparisien.fr/Qtki"
+    },
+    {
+      "author_name": "Une Bonne Droite 👊🏻",
+      "published_at": "2026-12-23 14:54",
+      "text": "On n'arrête pas le progrès en Namibie. Ici l'inauguration en grandes pompes d'un rectangle en tôle.\n\nOn appréciera particulièrement le parti pris architectural consistant à s'affranchir de certaines conventions occidentales particulièrement contraignantes, comme l'angle droit, le"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-23 14:54",
+      "text": "Mort de Clint Eastwood : « Quand il souriait, c’était merveilleux », se souvient Gilles Jacob\n➡️ https://l.leparisien.fr/ewf4"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-23 14:55",
+      "text": "Nord : deux sapins volés en plein jour sans se cacher, le commerçant publie les images de vidéosurveillance \n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Le JDD",
+      "published_at": "2026-12-23 14:56",
+      "text": "Canon français : malgré les appels à leur annulation, deux banquets affichent complet en Haute-Savoie https://ow.ly/Axek106LQT5"
+    },
+    {
+      "author_name": "Occidentis",
+      "published_at": "2026-12-23 14:57",
+      "text": "😬 Nouvelle vidéo TikTok très malaisante du député LFI Sébastien Delogu."
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-23 14:58",
+      "text": "Trois morts dans le crash d’un hélicoptère dans les Pyrénées espagnoles\n➡️ https://l.leparisien.fr/yI6j",
       "also_by": [
-        "Le Parisien"
+        "Le Parisien | politique"
       ]
     },
     {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-22 14:54",
-      "text": "🇫🇷 En déplacement à Beyrouth, Emmanuel Macron apporte son soutien au président libanais  https://www.sudradio.fr/?p=951333"
-    },
-    {
-      "author_name": "Jean-Yves Le Gallou",
-      "published_at": "2026-12-22 14:54",
-      "text": "[Retweet de @_polemia] Près d'un million de clandestins, six millions d'étrangers en situation régulière, plus de 100 000 naturalisations par an. Le Passeport pour la remigration propose une méthode en 10 points pour inverser la tendance.\n\nCommandez le Passeport pour la remigration, dès 9 € :"
-    },
-    {
-      "author_name": "Jean-Yves Le Gallou",
-      "published_at": "2026-12-22 14:54",
-      "text": "[Retweet de @ObservateursCH] 🔍 Mais que se passe-t-il donc en Suisse avec les frontaliers ? Notre marché du travail, réputé difficile d'accès, est-il en train de se fissurer ? \"L'exception suisse\", que l'Europe entière nous envie, a-t-elle vécu ? Première partie de notre dossier ⤵️\nhttps://lesobservateurs.ch/frontaliers-le-dumping-salarial-a-geneve-et-dans-le-canton-de-vaud-premiere-partie/"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-22 14:59",
-      "text": "🔴 Un jeune Algérien de 19 ans chute mortellement de 10 étages en tentant d’échapper aux policiers à Limoges\n➡️ https://l.leparisien.fr/iLiS"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-22 14:59",
-      "text": "La suite de «Superman» est attendue le 7 juillet 2027 en France. ➡️ https://mrf.lu/GG97l"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-22 15:00",
-      "text": "😳 \"David Lisnard est le cache-sexe de l'extrême droite\"\n\n😡 @MPigasse dézingue @davidlisnard \n\n👉🏻 https://youtu.be/bBFz0HhoocA"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-22 15:00",
-      "text": "⛪️ « La France est la fille aînée de l'Église, mais pas toujours la plus obéissante. Elle a renié ses racines » -Père Michel Viot dans le nouvel épisode du podcast \"Les Off de @andrebercoff\"\n\nhttps://www.sudradio.fr/emission/les-off-de-bercoff-6"
-    },
-    {
-      "author_name": "Agence France-Presse",
-      "published_at": "2026-12-22 15:00",
-      "text": "🚓 Les saisies de stupéfiants en France en 2025 \"ont surpassé les records de 2024\" avec notamment 84,3 tonnes de cocaïne, drogue importée par \"moins de dix réseaux\" de narcotrafiquants au \"potentiel de développement exponentiel\", selon une note de l'Office antistupéfiants."
-    },
-    {
-      "author_name": "Tocsin",
-      "published_at": "2026-12-22 15:02",
-      "text": "🌐 Le JTTTT\n\n🎙️ « Il ne peut pas s’empêcher de toucher les fesses » - Le geste très déplacé du président au G20\n\n🔗 https://youtu.be/h6g3aNBruHs\n\n🗣️ @tomseraphine & Tibétain"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-22 15:02",
-      "text": "🔴Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann à \nla présidentielle\n\nSuivez notre direct ➡️ https://l.leparisien.fr/tQY9"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-22 15:02",
-      "text": "Noël : Mgr Erik Varden, l’évêque norvégien qui croit au réveil chrétien de l’Europe https://ow.ly/MVwJ106LOMH"
-    },
-    {
       "author_name": "Le Point",
-      "published_at": "2026-12-22 15:04",
-      "text": "🔴 INFO LE POINT Après la remise en liberté d’un premier animateur mis en cause dans l’affaire Saint-Dominique, fin novembre, un deuxième pourrait suivre. Les familles s’indignent, le parquet a fait appel.\n➡️ https://l.lepoint.fr/SoO"
+      "published_at": "2026-12-23 14:58",
+      "text": "Trois cas de syndrome respiratoire du Moyen-Orient (MERS), dont un mortel, ont été confirmés en Chine en décembre chez des patients hospitalisés en novembre. Que sait-on de ce virus ? Faut-il craindre une nouvelle pandémie ?\n➡️ https://l.lepoint.fr/Jl0"
     },
     {
       "author_name": "Ligne Droite • La matinale de RC",
-      "published_at": "2026-12-22 15:04",
-      "text": "💥 \"Emmanuel Grégoire va nous faire regretter Anne Hidalgo. C'est terrible de le dire, mais c'est le ressenti de nombreux Parisiens.\"\n\n🗣️ @aurelien_veron dénonce la situation préoccupante des commerces à Paris, face au mépris de la mairie socialiste.\n\n👉 Pour nous soutenir :"
+      "published_at": "2026-12-23 15:00",
+      "text": "🤜 #GiorgiaMeloni : les secrets d’une ascension politique\n🗣️ @md_armagnac, auteur de \"Giorgia Meloni, la singulière\" aux éditions @EdduRocher1 \nEntretien complet :\n👉 https://youtu.be/ZjGdL25ix0U\n🎙️ Avec @MailysClauzel_ sur @radiocourtoisie"
+    },
+    {
+      "author_name": "JDNews",
+      "published_at": "2026-12-23 15:01",
+      "text": "Vincent Hervouët : «L’Europe à cheval et l’Europe ingrate» https://ow.ly/z5hN106LQTg"
+    },
+    {
+      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
+      "published_at": "2026-12-23 15:01",
+      "text": "[Retweet de @dannyconversano] @ericcoquerel Allez, maintenant on ferme sa gueule de communiste !"
+    },
+    {
+      "author_name": "Tocsin",
+      "published_at": "2026-12-23 15:02",
+      "text": "🌐 Le JTTTT\n\n🎙️ Édouard Philippe tente de se relancer grâce aux vidéos, c’est terriblement gênant\n\n🔗 https://youtu.be/gqr90dfpCsI\n\n🗣️ @tomseraphine & Tibétain"
+    },
+    {
+      "author_name": "L’Infiltré",
+      "published_at": "2026-12-23 15:02",
+      "text": "🔴 Un demi-million d'euros pour le Forum de Paris sur la paix. L'Infiltré révèle qu'un décret du 9 décembre prévoit 500 000 euros pour le forum lancé à l'initiative d'Emmanuel Macron.\n\nCe petit geste de fin de mandat survient alors que l'événement annuel s'est achevé il y a à"
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-23 15:02",
+      "text": "Le monde du cinéma rend hommage au géant d’Hollywood. → https://l.lefigaro.fr/uqt0"
     },
     {
       "author_name": "Europe 1",
-      "published_at": "2026-12-22 15:04",
-      "text": "EuroMillions : une famille des Deux-Sèvres remporte 157 millions d'euros et cache son ticket dans la crèche de Noël https://ow.ly/jvvC106LONm"
-    },
-    {
-      "author_name": "EuroLibertés",
-      "published_at": "2026-12-22 15:06",
-      "text": "David Lisnard, voiture-balai du macronisme https://eurolibertes.com/politique/david-lisnard-voiture-balai-du-macronisme/"
-    },
-    {
-      "author_name": "Causeur.fr",
-      "published_at": "2026-12-22 15:06",
-      "text": "🩰 \"La saison hivernale des Ballets de Monte-Carlo s’est ouverte à Monaco avec Altro Canto et Bronia et se poursuivra avec Ma Bayadère...\"\n\nhttps://www.causeur.fr/ballets-de-monte-carlo-des-vepres-de-la-vierge-au-bolero-339672"
-    },
-    {
-      "author_name": "CourrierDesStratèges",
-      "published_at": "2026-12-22 15:07",
-      "text": "🇫🇷❗\nhttps://x.com/LesEchos/status/2135337559387513331?s=20\n[Cite @LesEchos] 📊 La statistique qui dérange : les salariés français sont plus pauvres que les Italiens ➡️ https://ebx.sh/cG3nVl\n\n💶 Le salaire médian corrigé du coût de la vie en Italie est supérieur de 6 % à celui en France."
+      "published_at": "2026-12-23 15:03",
+      "text": "Assurance : la garantie émeutes entrera en vigueur le 1er janvier 2027 https://ow.ly/JueL106LQTF"
     },
     {
       "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-22 15:07",
-      "text": "Châteauneuf-de-Gadagne (84) – Pour la crèche vivante en provençal, Estelle portera la robe cousue par sa grand-mère\n https://www.fdesouche.com/2026/12/22/chateauneuf-de-gadagne-creche-vivante-provencal-robe-grand-mere-estelle/"
+      "published_at": "2026-12-23 15:03",
+      "text": "Cher (18) – Un Ivoirien raconte sur France Culture avoir travaillé un an sans salaire chez un homme politique, avec deux heures de repos par semaine\nhttps://www.fdesouche.com/2026/12/23/cher-esclavage-domestique-jean-paul-ivoirien-temoignage-france-culture/"
     },
     {
-      "author_name": "Gouvernement",
-      "published_at": "2026-12-22 15:08",
-      "text": "[Retweet de @EmmanuelMacron] Avec la Croix rouge libanaise et les associations humanitaires qui œuvrent avec courage auprès des populations éprouvées par la guerre. Je salue leur engagement et leur dis le soutien de la France."
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-22 15:08",
-      "text": "Jésus est-il Dieu ? La grande enquête d’Olivier Bonnassies entre histoire et science https://ow.ly/FgcH106LONJ"
-    },
-    {
-      "author_name": "Gouvernement",
-      "published_at": "2026-12-22 15:08",
-      "text": "[Retweet de @EmmanuelMacron] Aux côtés d’élus locaux du Sud-Liban qui, malgré les épreuves de la guerre, font vivre leurs communes et préparent leur reconstruction. La France sera à leurs côtés pour que les populations déplacées puissent retrouver leurs villages et y vivre en paix."
-    },
-    {
-      "author_name": "Gouvernement",
-      "published_at": "2026-12-22 15:08",
-      "text": "[Retweet de @SebLecornu] L’État ne peut pas demander des efforts aux Français sans commencer par en faire lui-même : il porte le premier effort d’économies du budget 2027."
-    },
-    {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-22 15:09",
-      "text": "Clément Beaune… dans le genre \"les pitres sont parmi nous\", il pose…\n\nOn est allé plus loin qu’il dit… un peu comme Barrot à Gaza, quoi… 🙄😳\n[Cite @le_Parisien] « On est allé un peu loin » dans la « mode » des agences d’État, reconnaît Clément Beaune https://l.leparisien.fr/IH9V"
-    },
-    {
-      "author_name": "Frontières",
-      "published_at": "2026-12-22 15:09",
-      "text": "🚨 SONDAGE - Parmi les électeurs LFI qui passeront les fêtes avec au moins un proche d’un autre bord politique, 46% comptent tenter de convaincre un membre de leur entourage de changer de candidat. C’est près de 6 fois plus que chez les électeurs RN (8%). (IFOP pour Libération)"
-    },
-    {
-      "author_name": "Le Jarl",
-      "published_at": "2026-12-22 15:10",
-      "text": "Un véritable scandale….\n[Cite @BonneDroite] Voici ce que vous avez gentiment offert à la presse de gauche en seulement deux ans :\n\n🔴 Le Monde - 13 131 000 €\n🔴 Libération - 12 325 000 €\n🔴 L'Humanité - 11 228 000 €\n🔴 Télérama - 9 652 000 €\n\n46 millions d'euros d'aides directes pour ces quatre petits camarades.\n\nEt on"
+      "author_name": "Une Bonne Droite 👊🏻",
+      "published_at": "2026-12-23 15:03",
+      "text": "On peut continuer d'envoyer des trilliards à l'Afrique, ça ne changera rien."
     },
     {
       "author_name": "TVL",
-      "published_at": "2026-12-22 15:10",
-      "text": "🇫🇷 « Aux immigrés, Paris reconnaissante. » La municipalité socialiste d’Emmanuel Grégoire souhaite faire du 1er janvier une journée de reconnaissance des travailleurs immigrés arrivés en France après la Seconde Guerre mondiale pour « participer à la reconstruction du pays ».\n\nUn"
+      "published_at": "2026-12-23 15:03",
+      "text": "🎙️ « On veut aller faire la guerre à la Russie alors qu'on est incapables de maintenir l'ordre chez nous. C'est tout le problème de l'attitude d'Emmanuel Macron » - Régis Le Sommier\n\nChocs du Monde sur TVL🔻\nhttps://youtu.be/reNkQI3EwIU"
     },
     {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-22 15:10",
-      "text": "Présidentielle 2027 : « Votre projet n’aime pas la démocratie », l’échange houleux entre François Bayrou et David Lisnard https://l.leparisien.fr/BN7R"
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-23 15:04",
+      "text": "Accident grave au marché de Noël des Champs-Élysées : une employée se fait sectionner huit doigts en nettoyant une machine\n➡️ https://l.leparisien.fr/fqGk"
+    },
+    {
+      "author_name": "Nicolas Dupont-Aignan",
+      "published_at": "2026-12-23 15:05",
+      "text": "Le problème de la dette est toujours abordé sous l’angle des dépenses… mais jamais des recettes !\n\nPour générer des rentrées fiscales, il faut PRODUIRE EN FRANCE.\n\n🇫🇷 Retrouvez mon projet présidentiel 2027 en faveur du Made in France 👇\nhttps://www.debout-la-france.fr/projet/produire-en-france/"
+    },
+    {
+      "author_name": "Frontières",
+      "published_at": "2026-12-23 15:05",
+      "text": "Haute-Savoie : le tribunal annule l'expulsion des gens du voyage, le maire fulmine contre une justice qui « fait n'importe quoi. »\n\nhttps://www.frontieresmedia.fr/societe/haute-savoie-le-tribunal-annule-lexpulsion-des-gens-du-voyage-le-maire-fulmine-contre-une-justic---21620"
     },
     {
       "author_name": "Pierre Sautarel",
-      "published_at": "2026-12-22 15:10",
-      "text": "Et avec cette musique ?"
+      "published_at": "2026-12-23 15:06",
+      "text": "[Retweet de @F_Desouche] Autriche – Regroupement familial des bénéficiaires d’une protection : 61 entrées en onze mois en 2026, contre près de 7 200 sur la même période en 2024\nhttps://www.fdesouche.com/2026/12/21/autriche-asile-onze-mois-2026-demandes-nouveaux-arrivants/"
     },
     {
       "author_name": "Pierre Sautarel",
-      "published_at": "2026-12-22 15:11",
-      "text": "Et avec cette musique ?"
+      "published_at": "2026-12-23 15:06",
+      "text": "[Retweet de @F_Desouche] Douaumont (55) : la traditionnelle messe de minuit à l’Ossuaire, instaurée en 1934 selon la presse, n’aura pas lieu cette année\nhttps://www.fdesouche.com/2026/12/23/douaumont-messe-de-minuit-ossuaire-annulee-noel-2026/"
     },
     {
-      "author_name": "Valeurs actuelles",
-      "published_at": "2026-12-22 15:12",
-      "text": "🔴 Présidentielle 2027 : Amine Kessaci claque la porte des Écologistes\n🔗 https://l.valeursactuelles.com/Lmv"
+      "author_name": "Occidentis",
+      "published_at": "2026-12-23 15:07",
+      "text": "🎅🏻🚜 À Saint-Chély-d’Apcher, les tracteurs illuminés ont défilé comme chaque année pour célébrer Noël. L’un d’eux était même équipé d’une balançoire. (Coordination rurale Lozère)"
     },
     {
-      "author_name": "Eric Ciotti",
-      "published_at": "2026-12-22 15:12",
-      "text": "Nous voulons faire fleurir l’art partout dans Nice !\n\nDes œuvres monumentales prendront place le long de l’allée reliant le MAMAC au palais des Expositions pour en faire un véritable musée à ciel ouvert, accessible à tous."
-    },
-    {
-      "author_name": "Tocsin",
-      "published_at": "2026-12-22 15:13",
-      "text": "📻 Ne manquez pas la dernière représentation de La Belle Hélène et les garçons à Paris le 27/12 !\n\n🔗 https://youtu.be/vcbHjJy3WMI\n\n🗣️ Cecilia Arbel  & Nicolas Rigas"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-22 15:14",
-      "text": "Christine Kelly : quand l’argent du contribuable sert les combats politiques de la gauche https://ow.ly/Bb7C106LOOr"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-22 15:14",
-      "text": "Noël orthodoxe : Xenia Fedorova nous plonge dans les traditions du christianisme oriental https://ow.ly/bngS106LOOs"
-    },
-    {
-      "author_name": "Le JDD",
-      "published_at": "2026-12-22 15:14",
-      "text": "Le patron de King Jouet : malgré la crise, «Noël reste sacré pour les Français» https://ow.ly/KLp7106LOOt"
-    },
-    {
-      "author_name": "Tocsin",
-      "published_at": "2026-12-22 15:15",
-      "text": "🚨 À tous les oubliés, les cabossés de la vie et les derniers de cordée, le bouleversant message de Noël de Gabriel de Mortemart !\n\n🎄 « Noël nous ouvre cette porte à chacun et surtout, évidemment, aux plus fragiles. Alors, joyeux Noël à tous les fracassés, aux abîmés, aux peines"
+      "author_name": "Sarah Knafo",
+      "published_at": "2026-12-23 15:07",
+      "text": "Combien gagneriez-vous, vous, personnellement, chaque mois si l'État dépensait moins ? Je vous fais le calcul. ⤵️"
     },
     {
       "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-22 15:17",
-      "text": "11/2020 « Ho, ho, ho ! » C’est sous un masque que le traditionnel rire bienveillant du Père Noël retentira dans les espaces publics où il apparaît pour écouter les souhaits des enfants et leur distribuer des surprises. \n\nhttps://www.lematin.ch/story/cette-annee-le-pere-noel-sera-masque-694039445218"
+      "published_at": "2026-12-23 15:09",
+      "text": "12/2021 Le gouvernement grec a interdit les célébrations publiques de Noël et du Nouvel an et imposé le port du masque en plein air pour tenter de ralentir la diffusion du variant Omicron du coronavirus, a annoncé le ministre de la Santé. À partir du 24 au matin, les Grecs"
     },
     {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-22 15:18",
-      "text": "[CINÉMA] Dune, dernier volet d’une saga insipide aux relents woke | Par Pierre Marcellesi\nLe film s’en prend aux dérives d’un certain messianisme dans une volonté toujours plus forte de flageller l’Occident… \n \nhttps://www.bvoltaire.fr/cinema-dune-dernier-volet-dune-saga-insipide-aux-relents-woke/"
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-23 15:09",
+      "text": "« Antoine est une force de la nature » : où est passé l’enseignant de 34 ans, disparu pendant une randonnée en Savoie ?\n➡️ https://l.leparisien.fr/Qtkr"
     },
     {
-      "author_name": "Valeurs actuelles",
-      "published_at": "2026-12-22 15:18",
-      "text": "🔴 Candidat Révolution Permanente à l'élection présidentielle, Anasse Kazib reproche au maire de Saint-Denis d'avoir renoncé à l'intégralité de ses promesses."
+      "author_name": "Frontières",
+      "published_at": "2026-12-23 15:11",
+      "text": "🚨 FLASH - Racisme anti-Blanc à Crépol : le procureur général forme à son tour un pourvoi en Cassation.\n\nCe dernier conteste la décision de justice qui a retenu le motif de « racisme anti-Blancs » dans l'affaire du meurtre de Thomas à Crépol. (Le Dauphiné Libéré)"
     },
+    {
+      "author_name": "Jon De Lorraine",
+      "published_at": "2026-12-23 15:12",
+      "text": "Vous savez, les avis c’est comme les trous du cul. Tout le monde en a un.\n[Cite @jon_delorraine] ⚫️🕊 Clint Eastwood est mort à l’âge de 96 ans.\n\nL’acteur et réalisateur américain s’est éteint paisiblement de cause naturelle mardi 22 décembre dans son ranch de Carmel, en Californie, a annoncé sa famille.\n\nDe l’homme sans nom des westerns de Sergio Leone à « L’Inspecteur"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-23 15:13",
+      "text": "« Parce que j’étais arabe » : la journaliste de « Quotidien » Salhia Brakhlia confie avoir peiné à trouver un logement en raison de ses origines\n➡️ https://l.leparisien.fr/VzOM"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-23 15:14",
+      "text": "Champagne : cette cuvée bio à 40 euros qui surclasse des bouteilles vendues près du double https://l.lepoint.fr/w2n"
+    },
+    {
+      "author_name": "Une Bonne Droite 👊🏻",
+      "published_at": "2026-12-23 15:14",
+      "text": "C'est trop marrant de dire ça car quand le pays va élire un parti du camp national en 2027, ils vont faire quoi les rats de LFI ?\n[Cite @Gllmrmd] Ils aiment trop crier à l’autoritarisme de la FI mais quand il s’agit de de respecter un vote démocratique du parti le plus démocratique de France ils quittent le navire…. Comme les rats finalement"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-23 15:14",
+      "text": "Guy Millière : «Clint Eastwood incarnait une Amérique conservatiste qui défendait ses libertés» dans #PoliceJustice24h\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Tocsin",
+      "published_at": "2026-12-23 15:15",
+      "text": "🚨 Retrait de la FINUL : Israël bientôt les mains libres au Sud-Liban ?\n\n🇱🇧 « Il est vrai que la FINUL n’a pas beaucoup de mains, mais, en tout cas, elle a des yeux. Et c’est le principal mérite de la FINUL depuis toutes ces années, c’est d’être là, de voir ce qui se passe et,"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-23 15:15",
+      "text": "L’ex-députée LREM Alexandra Ardisson, chargée de l’international chez David Lisnard, présidait le groupe d’études sur l’accueil des migrants\nhttps://www.fdesouche.com/2026/12/23/david-lisnard-alexandra-ardisson-nouvelle-energie-accueil-migrants/"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-23 15:15",
+      "text": "Chalon-sur-Saône (71) : l'une des militantes Libawat, une association de l'Alliance Citoyenne, connue pour son séparatisme islamiste et ses liens avec les Frères Musulmans, s'exprime dans le media Nouvelle Aube, qui est la déclinaison francophone du quotidien turc Yeni Şafak du\n[Cite @F_Desouche] Chalon-sur-Saône (71) : deux femmes voilées islamiquement expulsées du conseil municipal ; il s'agit de militantes Libawat, une association de l'Alliance Citoyenne, connue pour son séparatisme islamiste et ses liens avec les Frères Musulmans https://www.fdesouche.com/2026/12/18/chalon-sur-saone-71-deux-femmes-voilees-islamiquement-qui-ne-respectaient-pas-le-reglement-expulsees-du-conseil-municipal-il-sagit-de-militantes-libawat-une-association-de-lalliance-citoye/"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-23 15:17",
+      "text": "Stanislas Gaudon, secrétaire national Alliance Police Nationale, assure dans #PoliceJustice24H que «la cocaïne n'est plus réservée au show-business»\n\nToute l'info est à retrouver sur https://cnews.fr"
+    }
+  ],
+  "context": [
     {
       "author_name": "Le Figaro Bourse",
       "published_at": "2026-12-22 15:18",
@@ -6446,6 +6399,11 @@
       "author_name": "Daniel Conversano",
       "published_at": "2026-12-22 20:19",
       "text": "[Retweet de @lautimba] BRO acaban de rehacer a \"Mi pobre angelito\" ENTERA (1h 20m) en formato anime con ChatGPT + Kling 4.5\n\nde verdad que no lo puedo creer."
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-22 20:21",
+      "text": "🔴 Un jeune Algérien de 19 ans chute mortellement de 10 étages en tentant d’échapper aux policiers à Limoges\n➡️ https://l.leparisien.fr/38nA"
     },
     {
       "author_name": "Observatoire du journalisme (Ojim)",
