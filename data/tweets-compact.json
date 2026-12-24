@@ -1,13 +1,13 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-24 01:53",
-  "period": "du 2026-12-23 01:53 au 2026-12-24 01:53",
-  "new_period": "du 2026-12-23 20:00 au 2026-12-24 01:53",
-  "context_period": "du 2026-12-23 01:53 au 2026-12-23 20:00",
+  "generated_at": "2026-12-24 02:23",
+  "period": "du 2026-12-23 02:23 au 2026-12-24 02:23",
+  "new_period": "du 2026-12-23 20:00 au 2026-12-24 02:23",
+  "context_period": "du 2026-12-23 02:23 au 2026-12-23 20:00",
   "coverage_complete": true,
-  "new_count": 214,
-  "context_count": 1349,
+  "new_count": 216,
+  "context_count": 1345,
   "duplicates_merged": 108,
   "empty_removed": 7,
   "new": [
@@ -1106,33 +1106,23 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-24 01:45",
-      "text": "Accès à l’eau, à la nourriture, aux soins : 340 000 personnes ont besoin « d’une aide urgente » en marge des combats à Haïti\n➡️ https://l.leparisien.fr/fqGd"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
-      "published_at": "2026-12-23 01:55",
-      "text": "[Retweet de @dannyconversano] Parlons d'Art pour finir l'année 2026 en beauté : https://www.youtube.com/live/1uUlLaIlAMw"
-    },
-    {
-      "author_name": "Jon De Lorraine",
-      "published_at": "2026-12-23 02:02",
-      "text": "Vous étiez encore vice-président des LR en mars dernier. Le parti qui, dès 2022, a permis à Macron de gouverner sans majorité absolue avant de s’allier ouvertement à lui en 2024.\n\nEt aujourd’hui, vous récupérez ses anciens ministres. (Kasbarian / Le Maire). Difficile d’incarner\n[Cite @davidlisnard] Que ceux dont je combats la politique et qui, désormais, regardent vers moi ne perdent pas leur temps à émettre des réserves sur mon projet. Leur bilan est précisément l’une des raisons d’être de celui-ci."
-    },
-    {
-      "author_name": "Daniel Conversano",
-      "published_at": "2026-12-23 02:13",
-      "text": "[Retweet de @amelia_tweetz] In 2002, all you needed to connect a printer to your computer was a cable. In 2026, you need Wi-Fi, a mobile app, an account, a verification code and a firmware update. I’d love to know at what point we decided this was progress."
+      "text": "Accès à l’eau, à la nourriture, aux soins : 340 000 personnes ont besoin « d’une aide urgente » en marge des combats à Haïti\n➡️ https://l.leparisien.fr/fqGd",
+      "also_by": [
+        "Le Parisien"
+      ]
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-23 02:16",
-      "text": "« Chutes de neige importantes, vents destructeurs et possibles tornades » : aux États-Unis, les aéroports se préparent à un Noël très tempétueux\n➡️ https://l.leparisien.fr/OsIm",
-      "also_by": [
-        "Le Parisien | politique"
-      ]
+      "published_at": "2026-12-24 02:11",
+      "text": "« L’homosexualité est un complot des nazis de l’OTAN » : les dérives de Sylvain Durif, le « Christ cosmique »\n➡️ https://l.leparisien.fr/43To"
     },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-24 02:15",
+      "text": "Tweet de Nadine Morano contre la Marche des fiertés : la cour d’appel écarte l’immunité parlementaire de l’eurodéputée, l’instruction relancée\n➡️ https://l.leparisien.fr/h1Hm"
+    }
+  ],
+  "context": [
     {
       "author_name": "Daniel Conversano ⏩ e/acc 🚀",
       "published_at": "2026-12-23 02:32",
