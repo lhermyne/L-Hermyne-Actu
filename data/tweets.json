@@ -1,14 +1,27 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-24T03:24:22.531Z",
+  "updated_at": "2026-12-24T03:54:28.971Z",
   "window_hours": 24,
-  "window_start": "2026-12-23T03:24:22.531Z",
+  "window_start": "2026-12-23T03:54:28.971Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1667,
+  "count": 1666,
   "tweets": [
+    {
+      "id": "2135941640649162994",
+      "created_at": "2026-12-24T03:32:25.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« Ils représentent une menace croissante » : au Royaume-Uni, les drones pourront être abattus au-dessus de 150 nouveaux sites militaires\n➡️ https://l.leparisien.fr/FnKP",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2135941640649162994"
+    },
     {
       "id": "2135935250836422831",
       "created_at": "2026-12-24T03:07:02.000Z",
@@ -21653,32 +21666,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2135585067468751054"
-    },
-    {
-      "id": "2135584193677590672",
-      "created_at": "2026-12-23T03:52:03.000Z",
-      "author": "Thinker_View",
-      "author_name": "ThinkerView",
-      "type": "retweet",
-      "text": "🇺🇸Just in time for the holiday season\n\nSection 702 extended again\nNo warrant requirement\nNo end to backdoor searches\nJust a promise to fix it later\n\nhttps://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-      "retweeted_author": "nym",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "en",
-      "url": "https://x.com/Thinker_View/status/2135584193677590672"
-    },
-    {
-      "id": "2135579031227584542",
-      "created_at": "2026-12-23T03:31:32.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Repas de fin d’année : attention, ne faites surtout pas goûter tous les aliments à vos enfants !\n➡️ https://l.leparisien.fr/yI64",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2135579031227584542"
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-24 04:24",
-  "period": "du 2026-12-23 04:24 au 2026-12-24 04:24",
-  "new_period": "du 2026-12-23 20:00 au 2026-12-24 04:24",
-  "context_period": "du 2026-12-23 04:24 au 2026-12-23 20:00",
+  "generated_at": "2026-12-24 04:54",
+  "period": "du 2026-12-23 04:54 au 2026-12-24 04:54",
+  "new_period": "du 2026-12-23 20:00 au 2026-12-24 04:54",
+  "context_period": "du 2026-12-23 04:54 au 2026-12-23 20:00",
   "coverage_complete": true,
   "new_count": 225,
-  "context_count": 1325,
-  "duplicates_merged": 110,
+  "context_count": 1323,
+  "duplicates_merged": 111,
   "empty_removed": 7,
   "new": [
     {
@@ -1170,20 +1170,13 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-24 04:07",
-      "text": "« Ils représentent une menace croissante » : au Royaume-Uni, les drones pourront être abattus au-dessus de 150 nouveaux sites militaires\n➡️ https://l.leparisien.fr/m7e5"
+      "text": "« Ils représentent une menace croissante » : au Royaume-Uni, les drones pourront être abattus au-dessus de 150 nouveaux sites militaires\n➡️ https://l.leparisien.fr/m7e5",
+      "also_by": [
+        "Le Parisien"
+      ]
     }
   ],
   "context": [
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-23 04:31",
-      "text": "Repas de fin d’année : attention, ne faites surtout pas goûter tous les aliments à vos enfants !\n➡️ https://l.leparisien.fr/yI64"
-    },
-    {
-      "author_name": "ThinkerView",
-      "published_at": "2026-12-23 04:52",
-      "text": "[Retweet de @nym] 🇺🇸Just in time for the holiday season\n\nSection 702 extended again\nNo warrant requirement\nNo end to backdoor searches\nJust a promise to fix it later\n\nhttps://www.theverge.com/tech/1060653/fisa-section-702-extension-passed"
-    },
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-23 04:55",
