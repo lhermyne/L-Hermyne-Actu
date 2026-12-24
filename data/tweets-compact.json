@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-24 21:01",
-  "period": "du 2026-12-23 21:01 au 2026-12-24 21:01",
-  "new_period": "du 2026-12-24 08:00 au 2026-12-24 21:01",
-  "context_period": "du 2026-12-23 21:01 au 2026-12-24 08:00",
+  "generated_at": "2026-12-24 21:31",
+  "period": "du 2026-12-23 21:31 au 2026-12-24 21:31",
+  "new_period": "du 2026-12-24 08:00 au 2026-12-24 21:31",
+  "context_period": "du 2026-12-23 21:31 au 2026-12-24 08:00",
   "coverage_complete": true,
-  "new_count": 979,
-  "context_count": 258,
-  "duplicates_merged": 72,
+  "new_count": 991,
+  "context_count": 237,
+  "duplicates_merged": 75,
   "empty_removed": 4,
   "new": [
     {
@@ -4448,7 +4448,10 @@
     {
       "author_name": "Fdesouche.com est une revue de presse",
       "published_at": "2026-12-24 18:37",
-      "text": "Saint-Péray (07) – Les parents de Nicolas Dumas, tué à 22 ans devant le Seven, cherchent 7 000 € pour leurs frais de justice\nhttps://www.fdesouche.com/2024/11/06/saint-peray-trois-jeunes-blesses-dont-un-en-urgence-absolue-dans-une-fusillade-devant-la-discotheque-le-seven/"
+      "text": "Saint-Péray (07) – Les parents de Nicolas Dumas, tué à 22 ans devant le Seven, cherchent 7 000 € pour leurs frais de justice\nhttps://www.fdesouche.com/2024/11/06/saint-peray-trois-jeunes-blesses-dont-un-en-urgence-absolue-dans-une-fusillade-devant-la-discotheque-le-seven/",
+      "also_by": [
+        "Damien Rieu"
+      ]
     },
     {
       "author_name": "CNEWS",
@@ -4623,7 +4626,10 @@
     {
       "author_name": "Identité Libertés",
       "published_at": "2026-12-24 19:01",
-      "text": "En cette nuit de Noël, célébrons la joie des familles réunies, la transmission de nos traditions et cette espérance chrétienne qui traverse les siècles et façonne notre civilisation.\n\nAyons une pensée particulière pour ceux qui souffrent, ceux qui sont seuls et ceux qui veillent"
+      "text": "En cette nuit de Noël, célébrons la joie des familles réunies, la transmission de nos traditions et cette espérance chrétienne qui traverse les siècles et façonne notre civilisation.\n\nAyons une pensée particulière pour ceux qui souffrent, ceux qui sont seuls et ceux qui veillent",
+      "also_by": [
+        "Marion Maréchal"
+      ]
     },
     {
       "author_name": "Gouvernement",
@@ -4926,7 +4932,10 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-24 20:31",
-      "text": "Camembert, brie, coulommiers, parmesan… Une loi américaine promulguée par Trump vise les appellations européennes protégées\n➡️ https://l.leparisien.fr/2lHL"
+      "text": "Camembert, brie, coulommiers, parmesan… Une loi américaine promulguée par Trump vise les appellations européennes protégées\n➡️ https://l.leparisien.fr/2lHL",
+      "also_by": [
+        "Le Parisien"
+      ]
     },
     {
       "author_name": "Le Parisien",
@@ -5007,128 +5016,69 @@
       "author_name": "Le Figaro",
       "published_at": "2026-12-24 21:00",
       "text": "Déjà interpellé à onze reprises depuis juin 2025, l’adolescent de 14 ans a encore été arrêté.→https://l.lefigaro.fr/pZzA"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-23 21:01",
-      "text": "Paris-Roubaix : les organisateurs s’activent pour « trouver la meilleure solution possible » après le changement des dates de la présidentielle 2027\n➡️ https://l.leparisien.fr/dYlO",
-      "also_by": [
-        "Le Parisien | politique"
-      ]
     },
     {
-      "author_name": "TVL",
-      "published_at": "2026-12-23 21:04",
-      "text": "🎥 Eric Morillot reçoit l’ancien mercenaire Richard Rouget, proche de Bob Denard, pour débattre du discours guerrier des dirigeants Européens.\n\nBistro Libertés sur TVL 🔻\nhttps://youtu.be/BTFcYcoaRew"
+      "author_name": "CNEWS",
+      "published_at": "2026-12-24 21:02",
+      "text": "Alexandre Devecchio, journaliste : «Il y a quinze ans, ça aurait paru inimaginable que, chaque soir de Noël, on ait des militaires à l'entrée des lieux de cultes. Ça dit ce qu'est devenu notre pays», dans #HDPros2\n\nToute l'info est à retrouver sur https://cnews.fr"
     },
     {
       "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-23 21:06",
-      "text": "Allemagne – Les étrangers représentent 14,9 % de la population et 35,5 % des mis en cause en 2025, hors infractions au droit des étrangers\nhttps://www.fdesouche.com/2026/12/23/allemagne-en-2025-les-etrangers-sont-tres-largement-surrepresentes-parmi-les-personnes-mises-en-cause-pour-la-majorite-des-delits-et-crimes-par-rapport-a-leur-part-dans-la-population/"
+      "published_at": "2026-12-24 21:07",
+      "text": "Paris (75) – Quand les danseuses du Moulin Rouge ont lancé les illuminations de Noël au son de la Garde républicaine\nhttps://www.fdesouche.com/2026/12/24/paris-cancan-moulin-rouge-garde-republicaine-illuminations-noel/"
     },
     {
-      "author_name": "Gouvernement",
-      "published_at": "2026-12-23 21:06",
-      "text": "[Retweet de @EmmanuelMacron] Je condamne avec la plus grande fermeté les frappes russes qui ont fait, la nuit dernière et aujourd'hui, de nombreuses victimes civiles et également touché le siège du Comité international de la Croix-Rouge dans le centre de Kyiv, le tout à la veille de la trêve de Noël.\n\nLe"
+      "author_name": "Eric Ciotti",
+      "published_at": "2026-12-24 21:07",
+      "text": "Aux urgences du CHU Pasteur, parmi les plus grandes urgences adultes de France avec plus de 100 000 admissions par an. \n\nMerci aux médecins, infirmiers, aides-soignants et à tous les personnels hospitaliers qui soigneront les Niçois cette nuit de Noël."
     },
     {
-      "author_name": "Gouvernement",
-      "published_at": "2026-12-23 21:06",
-      "text": "[Retweet de @Interieur_Gouv] 🗳️#Présidentielle2027 | 🗓️ Les dates de l'élection présidentielle sont confirmées : \n✔️ 1er tour le 11 avril 2027\n✔️ 2nd tour le 25 avril 2027\n\nEn Guadeloupe, en Martinique, en Guyane, à Saint-Pierre-et-Miquelon, à Saint-Barthélemy, à Saint-Martin et en Polynésie française, les"
+      "author_name": "Alain Weber",
+      "published_at": "2026-12-24 21:09",
+      "text": "[Retweet de @andrebercoff] Avoir un bon copain…"
     },
     {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-23 21:07",
-      "text": "« Je vais y arriver ! » : à 28 ans, Laura a quitté l’Éducation nationale et emprunté 30 000 euros pour ouvrir sa librairie ambulante\n➡️ https://l.leparisien.fr/Zkqx"
-    },
-    {
-      "author_name": "OMERTA",
-      "published_at": "2026-12-23 21:07",
-      "text": "🎥 CHEZ OMERTA, DES IMAGES QUE VOUS NE VERREZ NULLE PART AILLEURS !\n https://www.helloasso.com/associations/association-de-la-presse-francaise-libre/formulaires/9 \n#Reportage #JournalismeDeTerrain #Documentaire"
+      "author_name": "Daniel Conversano",
+      "published_at": "2026-12-24 21:12",
+      "text": "[Retweet de @BBR_VIBES] Le taré qui a jeté deux bébés par la fenêtre s'appelle Aboubakar. Encore une énorme surprise."
     },
     {
       "author_name": "Le Point",
-      "published_at": "2026-12-23 21:09",
-      "text": "Derrière les saveurs du gibier se cachent des parasites et des bactéries parfois méconnus. Trichinellose, toxoplasmose, salmonellose : quelles précautions prendre ? ➡️ https://l.lepoint.fr/X4q"
+      "published_at": "2026-12-24 21:15",
+      "text": "Perché sur la colline du Pincio, en droite ligne de Saint-Pierre de Rome, cet ensemble conventuel, joyau des Pieux Établissements, garde les traces d’une effervescence scientifique et artistique exceptionnelles.\n\n➡️ https://l.lepoint.fr/tLF"
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-23 21:10",
-      "text": "Disparition de Clint Eastwood : « J’ai bu des bières avec lui », se souvient Thierry Neuvic qui a tourné avec le cinéaste\n➡️ https://l.leparisien.fr/WdA5"
+      "published_at": "2026-12-24 21:16",
+      "text": "Grenoble : un homme recherché pour trafic de drogue blessé par des tirs de la police après un refus d’obtempérer\n➡️ https://l.leparisien.fr/C5FN"
     },
     {
-      "author_name": "Jean-Yves Le Gallou",
-      "published_at": "2026-12-23 21:12",
-      "text": "[Retweet de @JJquiraque] Le 9 décembre 2026, un juge de Paris a ordonné à @orange, @SFR, @free et @bouyguestelecom de bloquer un site internet, https://mafrance.app. \nL'auteur du site @ou_va_ma_France n'était pas au procès. \nJ'ai lu les 18 pages du jugement, et nulle part il n'est écrit qu'on ait"
+      "author_name": "Alain Weber",
+      "published_at": "2026-12-24 21:20",
+      "text": "Et donc, à Moscou, ils écrivent \"Merry Christmas\", dans leur ciel ?\nDes gens qui écrivent en cyrillique ?\n\nJe m’interroge 🤔🤔🤔 ne s’agirait-il pas d’un fake 😂😂😂\n[Cite @Russianstans_] You’ve Never Seen Anything Like This !\n\nRussia Lights Up the Sky with Thousands of Drones Forming Santa Claus"
     },
     {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-23 21:14",
-      "text": "Bombardements russes en Ukraine : Zelensky promet de « répondre » à toute violation de la trêve de Noël par la Russie, Macron dénonce le « cynisme » de Moscou\n➡️ https://l.leparisien.fr/YiWm",
-      "also_by": [
-        "Le Parisien | politique"
-      ]
-    },
-    {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-23 21:15",
-      "text": "Cyberattaques : des données sur les abonnés d'une quarantaine de médias dérobées chez un prestataire https://ow.ly/ZGCU106LREo"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-23 21:18",
-      "text": "« J’ai des lésions cérébrales irréversibles » : la star du MMA Dustin Poirier raconte les dégâts causés par les combats\n➡️ https://l.leparisien.fr/LeVZ"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-23 21:21",
-      "text": "Régis Le Sommier, journaliste : «Il faudrait qu'Alain Finkielkraut regarde d'autres chaînes. On n'est pas indemne de critiques mais nous désigner comme des suppôts de Vladimir Poutine, c'est totalement injuste», dans #LHeureInter",
-      "also_by": [
-        "Régis Le Sommier"
-      ]
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-23 21:22",
-      "text": "«Des messages de haine au hasard» : un acteur de GTA VI raconte avoir été visé par des menaces de mort à cause de son personnage\n➡️ https://l.leparisien.fr/ewfj"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-23 21:25",
-      "text": "Présidentielle 2027 : le marathon de Nantes contraint de reporter sa 45e édition en raison du changement des dates du scrutin\n➡️ https://l.leparisien.fr/yI6l"
-    },
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-23 21:25",
-      "text": "De Gaulle sous le sapin https://l.lepoint.fr/73L"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-23 21:25",
-      "text": "Le petit Denzel reste placé auprès des services de l’Aide sociale à l’enfance (ASE) mais sera hébergé dès jeudi chez sa tante https://mrf.lu/GTr6y"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-23 21:27",
-      "text": "🔴 Ce mercredi après-midi, un homme a jeté deux bébés de trois mois par une fenêtre du 3e étage, à Pantin (Seine-Saint-Denis)\n\nLes jumelles sont entre la vie et la mort. Le suspect, lynché par des témoins, a été hospitalisé\n\nDans l'immeuble où s'est déroulé ce drame épouvantable,"
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-23 21:30",
-      "text": "Guerre en Ukraine : le siège du CICR à Kiev en flammes après une frappe russe → https://l.lefigaro.fr/H3hs"
+      "author_name": "Thaïs d’Escufon",
+      "published_at": "2026-12-24 21:24",
+      "text": "Christmas dinner with my eight siblings and grandparents, whom I love so deeply. We’re also celebrating the birthday of my “Bon-Papa,” who happens to share his birthday with Jesus 😁! 93 years on this earth, still in excellent shape and as sharp-minded as ever!\n\nI’m so happy to"
     },
     {
       "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-23 21:30",
-      "text": "🎅 La magie de Noël 🎄💫🎁"
+      "published_at": "2026-12-24 21:25",
+      "text": "🔴 RAPPEL"
     },
     {
-      "author_name": "TVL",
-      "published_at": "2026-12-23 21:31",
-      "text": "🎙️ « Pour être mercenaire, il ne faut pas avoir le goût du sang, mais le goût du risque. » - Richard Rouget\n\nBistro Libertés sur TVL 🔻\nhttps://youtu.be/BTFcYcoaRew"
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-24 21:30",
+      "text": "Au moins 30 civils, dont des femmes et des enfants, ont été tués lundi.→https://l.lefigaro.fr/XfxQ"
     },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-24 21:30",
+      "text": "Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire contre Cuba\n➡️ https://l.leparisien.fr/ZkeW"
+    }
+  ],
+  "context": [
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-23 21:33",
@@ -5755,6 +5705,11 @@
       "author_name": "Le Parisien",
       "published_at": "2026-12-24 01:16",
       "text": "L’avocate « amoureuse » du narco, dénoncée par son client, maintenue en détention\n➡️ https://l.leparisien.fr/gypf"
+    },
+    {
+      "author_name": "Régis Le Sommier",
+      "published_at": "2026-12-24 01:18",
+      "text": "[Retweet de @CNEWS] Régis Le Sommier, journaliste : «Il faudrait qu'Alain Finkielkraut regarde d'autres chaînes. On n'est pas indemne de critiques mais nous désigner comme des suppôts de Vladimir Poutine, c'est totalement injuste», dans #LHeureInter"
     },
     {
       "author_name": "Régis Le Sommier",
