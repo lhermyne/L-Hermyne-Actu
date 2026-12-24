@@ -1,13 +1,13 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-24 22:28",
-  "period": "du 2026-12-23 22:28 au 2026-12-24 22:28",
-  "new_period": "du 2026-12-24 20:00 au 2026-12-24 22:28",
-  "context_period": "du 2026-12-23 22:28 au 2026-12-24 20:00",
+  "generated_at": "2026-12-24 22:32",
+  "period": "du 2026-12-23 22:32 au 2026-12-24 22:32",
+  "new_period": "du 2026-12-24 20:00 au 2026-12-24 22:32",
+  "context_period": "du 2026-12-23 22:32 au 2026-12-24 20:00",
   "coverage_complete": true,
   "new_count": 67,
-  "context_count": 1124,
+  "context_count": 1123,
   "duplicates_merged": 73,
   "empty_removed": 4,
   "new": [
@@ -357,11 +357,6 @@
     }
   ],
   "context": [
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-23 22:30",
-      "text": "Le candidat des Républicain a salué le changement de dates du scrutin pour l'élection présidentielle → https://l.lefigaro.fr/Sgr3"
-    },
     {
       "author_name": "Le Point",
       "published_at": "2026-12-23 22:32",

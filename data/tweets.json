@@ -1,13 +1,13 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-24T21:28:13.940Z",
+  "updated_at": "2026-12-24T21:32:14.089Z",
   "window_hours": 24,
-  "window_start": "2026-12-23T21:28:13.940Z",
+  "window_start": "2026-12-23T21:32:14.089Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1268,
+  "count": 1267,
   "tweets": [
     {
       "id": "2136212919805198754",
@@ -16479,19 +16479,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/LePoint/status/2135851071654564282"
-    },
-    {
-      "id": "2135850561648156882",
-      "created_at": "2026-12-23T21:30:30.000Z",
-      "author": "Le_Figaro",
-      "author_name": "Le Figaro",
-      "type": "tweet",
-      "text": "Le candidat des Républicain a salué le changement de dates du scrutin pour l'élection présidentielle → https://l.lefigaro.fr/Sgr3",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Le_Figaro/status/2135850561648156882"
     }
   ]
 }
