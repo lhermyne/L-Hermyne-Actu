@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-24 05:24",
-  "period": "du 2026-12-23 05:24 au 2026-12-24 05:24",
-  "new_period": "du 2026-12-23 20:00 au 2026-12-24 05:24",
-  "context_period": "du 2026-12-23 05:24 au 2026-12-23 20:00",
+  "generated_at": "2026-12-24 05:54",
+  "period": "du 2026-12-23 05:54 au 2026-12-24 05:54",
+  "new_period": "du 2026-12-23 20:00 au 2026-12-24 05:54",
+  "context_period": "du 2026-12-23 05:54 au 2026-12-23 20:00",
   "coverage_complete": true,
-  "new_count": 231,
-  "context_count": 1318,
-  "duplicates_merged": 110,
+  "new_count": 233,
+  "context_count": 1316,
+  "duplicates_merged": 111,
   "empty_removed": 6,
   "new": [
     {
@@ -1193,7 +1193,10 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-24 05:10",
-      "text": "Guerre en Ukraine : plus de 60 élus démocrates et républicains pressent Trump de vendre 100 F-16 supplémentaires à Kiev\n➡️ https://l.leparisien.fr/TELo"
+      "text": "Guerre en Ukraine : plus de 60 élus démocrates et républicains pressent Trump de vendre 100 F-16 supplémentaires à Kiev\n➡️ https://l.leparisien.fr/TELo",
+      "also_by": [
+        "Le Parisien"
+      ]
     },
     {
       "author_name": "Ni Oubli Ni Pardon",
@@ -1203,23 +1206,23 @@
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-24 05:14",
-      "text": "« L’alignement avec les États-Unis va permettre à l’Argentine de récupérer les Malouines » : Donald Trump, le pari de Milei\n➡️ https://l.leparisien.fr/38nS"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-23 05:35",
-      "text": "« Ces erreurs ne définissent pas la personne que je suis aujourd’hui » : le rappeur 50 Cent gracié pour d’anciennes condamnations de trafic de drogue\n➡️ https://l.leparisien.fr/m7el",
+      "text": "« L’alignement avec les États-Unis va permettre à l’Argentine de récupérer les Malouines » : Donald Trump, le pari de Milei\n➡️ https://l.leparisien.fr/38nS",
       "also_by": [
         "Le Parisien | politique"
       ]
     },
     {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-23 05:50",
-      "text": "12/2021 « On va essayer de mettre un peu de gaieté malgré tout » : un jeune testé positif au Covid-19 pour la deuxième fois se prépare à un réveillon solitaire. Comme lui, des centaines de milliers de Français contaminés devront rester isolés pendant Noël, cherchant d’autres"
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-24 05:25",
+      "text": "« On va être dans le paroxysme de cette dépression » : un atoll de Polynésie française menacé de submersion, des habitants refusent d’évacuer https://l.leparisien.fr/Kxdv"
     },
+    {
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-12-24 05:49",
+      "text": "🔴 CoronaCircus\n\n12/2020 L’Organisation mondiale de la santé (OMS) a annoncé que le Père Noël était « immunisé » contre le Covid-19, afin de rassurer les enfants inquiets de sa tournée du 24 au 25 décembre. Elle a confirmé qu’il voyagerait librement et livrerait ses cadeaux"
+    }
+  ],
+  "context": [
     {
       "author_name": "Fdesouche.com est une revue de presse",
       "published_at": "2026-12-23 05:58",
