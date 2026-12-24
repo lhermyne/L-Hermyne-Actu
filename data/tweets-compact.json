@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-24 03:54",
-  "period": "du 2026-12-23 03:54 au 2026-12-24 03:54",
-  "new_period": "du 2026-12-23 20:00 au 2026-12-24 03:54",
-  "context_period": "du 2026-12-23 03:54 au 2026-12-23 20:00",
+  "generated_at": "2026-12-24 04:24",
+  "period": "du 2026-12-23 04:24 au 2026-12-24 04:24",
+  "new_period": "du 2026-12-23 20:00 au 2026-12-24 04:24",
+  "context_period": "du 2026-12-23 04:24 au 2026-12-23 20:00",
   "coverage_complete": true,
-  "new_count": 224,
-  "context_count": 1328,
-  "duplicates_merged": 112,
+  "new_count": 225,
+  "context_count": 1325,
+  "duplicates_merged": 110,
   "empty_removed": 7,
   "new": [
     {
@@ -1166,35 +1166,14 @@
       "author_name": "Alain Weber",
       "published_at": "2026-12-24 03:49",
       "text": "C’est totalement fascinant, et effectivement, les yeux écarquillés, les seuls mots qui viennent à l’esprit sont : « putain de merde… »\n[Cite @SilenceCaPrompt] Putain de merde, Opus 5.6.\n\nJe lui ai dit « Fais-moi ressentir la singularité » et 3 heures plus tard, il m’a sorti ça.\n\nTout est codé, même le son.\n\nRegardez jusqu’à la fin."
+    },
+    {
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-24 04:07",
+      "text": "« Ils représentent une menace croissante » : au Royaume-Uni, les drones pourront être abattus au-dessus de 150 nouveaux sites militaires\n➡️ https://l.leparisien.fr/m7e5"
     }
   ],
   "context": [
-    {
-      "author_name": "ThinkerView",
-      "published_at": "2026-12-23 03:57",
-      "text": "[Retweet de @ANSSI_FR] 🔵 Face à l'augmentation des compromissions accélérées par les frameworks agentiques offensifs, le C4 (ANSSI, @ComcyberFR, @DGA, DGSE, DGSI) appelle à l’application immédiate de mesures élémentaires.\n\n🔗 https://cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-23 03:59",
-      "text": "Clint Eastwood, monument du cinéma américain, est mort à l’âge de 96 ans\n➡️ https://l.leparisien.fr/xXvL",
-      "also_by": [
-        "Le Parisien | politique"
-      ]
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-23 04:02",
-      "text": "Clint Eastwood est mort à 96 ans. Hommage à un géant du cinéma, patriote et pourfendeur du politiquement correct\nhttps://www.fdesouche.com/2026/12/23/clint-eastwood-mort-96-ans-patriote-droite-politiquement-correct/",
-      "also_by": [
-        "Pierre Sautarel"
-      ]
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-23 04:11",
-      "text": "L’acteur et cinéaste américain, connu pour ses rôles de cow-boys, de flic brutal ou de vieillard faussement misanthrope, est mort mardi à l’âge de 96 ans.\n➡️https://www.lefigaro.fr/cinema/clint-eastwood-geant-de-hollywood-est-mort-a-l-age-de-96-ans-20261223"
-    },
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-23 04:31",
@@ -4667,6 +4646,14 @@
       "author_name": "L’Infiltré",
       "published_at": "2026-12-23 12:55",
       "text": "🔴 En 2027, l'État prévoit de débourser plus de 108 000 euros par jour pour la prison de la Santé à Paris révèle L'Infiltré.\n\nAvec 39,54 millions d'euros sur l'année, c'est la facture la plus élevée des 14 prisons recensées.\n\nNos révélations  : https://www.frontieresmedia.fr/linfiltre/linfiltre-13"
+    },
+    {
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-23 12:55",
+      "text": "[Retweet de @F_Desouche] Clint Eastwood est mort à 96 ans. Hommage à un géant du cinéma, patriote et pourfendeur du politiquement correct\nhttps://www.fdesouche.com/2026/12/23/clint-eastwood-mort-96-ans-patriote-droite-politiquement-correct/",
+      "also_by": [
+        "Pierre Sautarel"
+      ]
     },
     {
       "author_name": "J'SUIS PAS CONTENT TV",
