@@ -175,7 +175,6 @@
         id: asText(raw.id) || "s" + sectionIndex + "t" + topicIndex,
         title: asText(raw.title),
         summary: asText(raw.summary),
-        opinion: asText(raw.opinion),
         detail: asList(raw.detail).map(asText).filter(Boolean),
         sources: normalizeSourceList(raw.sources),
         isNew: isNew,
@@ -438,7 +437,7 @@
 
       view.sections.forEach(function (section) {
         section.topics.forEach(function (topic) {
-          addCore(countWords(topic.title) + countWords(topic.summary) + countWords(topic.opinion), topic.isNew);
+          addCore(countWords(topic.title) + countWords(topic.summary), topic.isNew);
           topic.detail.forEach(function (paragraph) {
             totals.detail += countWords(paragraph);
             if (topic.isNew) {
@@ -647,12 +646,12 @@
       }
 
       var top = appendAll(createElement("div", "masthead-top"), [
-        createElement("span", "", "L’Hermyne"),
+        createElement("span", "", "Revue de presse"),
         createElement("span", "", "Liste X · presse française")
       ]);
       var nameplate = appendAll(createElement("div", "nameplate"), [
         createElement("span", "nameplate-title", "Le Brief"),
-        createElement("span", "nameplate-tag", "revue de presse et éditorial")
+        createElement("span", "nameplate-tag", "l’actualité en deux éditions")
       ]);
 
       return appendAll(header, [top, nameplate, strip, edition, buildCoverage(buildCoverageSegments(view)), foot]);
@@ -891,13 +890,6 @@
         node.appendChild(createElement("p", "topic-summary", topic.summary));
       }
 
-      if (topic.opinion) {
-        var opinion = createElement("aside", "opinion");
-        opinion.appendChild(createElement("strong", "", "Le point de vue de L’Hermyne"));
-        opinion.appendChild(document.createTextNode(topic.opinion));
-        node.appendChild(opinion);
-      }
-
       topic.additions.forEach(function (addition) {
         node.appendChild(buildAddition(addition, updateEdition));
       });
@@ -1124,12 +1116,7 @@
     }
 
     function buildFootnote(view) {
-      var note = createElement("p", "footnote", "Revue de presse rédigée avec l’aide de l’IA à partir de la ");
-      var link = createElement("a", "", "liste X de L’Hermyne");
-      link.href = "https://x.com/i/lists/1896274078501126399";
-      note.appendChild(link);
-      note.appendChild(document.createTextNode(". Éditions à 8 h et 20 h, heure de Paris."));
-      return note;
+      return createElement("p", "footnote", "Revue de presse générée automatiquement avec l’aide de l’IA. Éditions à 8 h et 20 h, heure de Paris.");
     }
 
 

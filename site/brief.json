@@ -8,45 +8,187 @@
   "alert": "Collecte partielle · 3 interruptions possibles",
   "essential": [
     {
-      "ref": "lait",
-      "text": "Les éleveurs français demandent à Bruxelles de riposter à la loi agricole américaine qui menace leurs appellations."
+      "ref": "scrutin",
+      "text": "La présidentielle aura lieu les 11 et 25 avril. La France insoumise évalue entre 1,4 et 2 millions d’euros le surcoût du changement pour la campagne de Jean-Luc Mélenchon."
     },
     {
       "ref": "villejuif",
-      "text": "À Villejuif, une fusillade en pleine rue a fait un mort et un blessé grave le jour de Noël."
+      "text": "À Villejuif, deux hommes ont été touchés par des tirs en pleine rue à l’heure du déjeuner. L’un est mort, le second a été hospitalisé dans un état grave."
     },
     {
-      "ref": "scrutin",
-      "text": "Après le changement de dates de la présidentielle, LFI estime ses frais supplémentaires à 1,4 à 2 millions d’euros."
+      "ref": "carte",
+      "text": "Le tribunal de Paris a ordonné aux fournisseurs d’accès de bloquer « Où va ma France ? ». La publication du jugement relance le débat sur les cartes de l’immigration et de la délinquance."
+    },
+    {
+      "ref": "beauvau",
+      "text": "Le ministère de l’Intérieur a suspendu le service de messagerie de ses téléphones professionnels après une alerte de l’Anssi. Le parquet a confié l’enquête à la DGSI."
     },
     {
       "ref": "finlande",
-      "text": "Helsinki privilégie la piste d’un missile de croisière russe après l’interception de mercredi."
+      "text": "Helsinki estime que l’engin abattu mercredi était très probablement un missile de croisière russe chargé d’explosifs. La Finlande a convoqué l’ambassadeur de Russie ce vendredi."
+    },
+    {
+      "ref": "dette",
+      "text": "La France prévoit d’emprunter 340 milliards d’euros à moyen et long terme en 2027, rachats déduits. Le Trésor devra notamment refinancer les anciennes obligations arrivant à échéance."
+    },
+    {
+      "ref": "rome",
+      "text": "À Rome, Léon XIV a consacré son message de Noël aux enfants des pays en guerre. Il a également évoqué la solitude, les violences urbaines et la place de la famille."
     }
   ],
   "sections": [
     {
-      "id": "terroir",
-      "title": "Économie et terroirs",
+      "id": "politique",
+      "title": "Présidentielle 2027",
       "topics": [
         {
-          "id": "lait",
-          "title": "Qui a le droit de vendre le nom d’un fromage ?",
-          "summary": "Une loi agricole signée par Donald Trump pourrait permettre à des producteurs américains de reprendre des noms que l’Europe protège au titre de l’origine. Le président de la Fédération nationale des producteurs de lait, Yohann Barbe, réclame une riposte commerciale.",
+          "id": "scrutin",
+          "title": "Présidentielle avancée, les premières factures arrivent",
+          "summary": "Les Français voteront les 11 et 25 avril 2027, une semaine plus tôt que prévu. Deux jours après l’annonce de l’Élysée, La France insoumise chiffre le coût du changement pour la campagne de Jean-Luc Mélenchon. Le mouvement évoque entre 1,4 et 2 millions d’euros à engager pour remplacer des imprimés et déplacer des réunions publiques. Les équipes de campagne ont déjà réservé des salles entre les deux tours. Dans le camp de Marine Le Pen aussi, le calendrier soulève la question du remboursement des dépenses engagées. Un porte-parole de sa campagne s’est prononcé jeudi en faveur d’une prise en charge par l’État, rapporte Le Parisien.",
           "detail": [
-            "Vendredi sur RMC, le responsable agricole a demandé à la Commission européenne de surtaxer des produits américains. L’enjeu pour les éleveurs français se joue aussi à l’export. Quand deux produits portent le même nom, comment faire reconnaître au client celui qui respecte le cahier des charges du terroir ?"
+            "Un responsable insoumis a détaillé le calcul du mouvement auprès de franceinfo. Les anciennes dates figurent sur 1,5 million d’affiches et 18 millions de tracts. La réimpression représenterait de 600 000 à un million d’euros. Le déplacement des meetings coûterait entre 800 000 et un million supplémentaires. Ces montants sont des estimations de campagne. La somme effectivement dépensée dépendra notamment des conditions de réservation des salles.",
+            "L’Élysée indique avoir consulté à nouveau les forces politiques. En Guadeloupe, en Martinique, en Guyane, en Polynésie française, à Saint-Pierre-et-Miquelon, à Saint-Barthélemy et à Saint-Martin, le décalage horaire conduit à maintenir le vote le samedi."
           ],
-          "opinion": "Washington défend ses fermiers, jusque sur l’étiquette. Paris devrait montrer la même ardeur. La première concession à refuser dans une négociation commerciale, c’est celle qui permettrait à un industriel de vendre la réputation d’un village où il n’a jamais mis les pieds.",
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Élysée",
+              "url": "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+            },
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lfi-chiffre-le-surcout-du-changement-de-date-entre-14-et-2-millions-deuros-25-12-2026-RB7OR4THXZF27DSRCZ24PARYKM.php"
+            },
+            {
+              "kind": "post",
+              "label": "@Europe1",
+              "url": "https://x.com/Europe1/status/2136410149262614652"
+            },
+            {
+              "kind": "post",
+              "label": "@le_Parisien",
+              "url": "https://x.com/le_Parisien/status/2136407049055735930"
+            }
+          ]
+        },
+        {
+          "id": "courses",
+          "title": "Paris-Roubaix et le marathon de Nantes rattrapés par le scrutin",
+          "summary": "Les organisateurs du marathon de Nantes cherchent une nouvelle date avec la métropole. Leur course tombait le 25 avril, désormais jour du second tour. Deux semaines auparavant, le premier tour doit coïncider avec Paris-Roubaix. Pour les communes traversées, accueillir des milliers de sportifs le dimanche du vote oblige à revoir le parcours, les horaires ou la date de l’épreuve. Une course sur route peut couper pendant des heures le chemin d’un bureau de vote. Le calendrier des championnats de France du 10 kilomètres à Saint-Étienne et celui de plusieurs marathons de province sont également concernés, selon le recensement du Parisien.",
+          "detail": [
+            "Dans le Nord, la question se pose sur deux jours. Dès le samedi 10 avril, les amateurs du Paris-Roubaix Challenge doivent emprunter les secteurs pavés avant le passage des professionnels. Déplacer l’épreuve du dimanche aurait donc des conséquences sur tout le week-end.",
+            "Le marathon de Poitiers-Futuroscope, celui de la Vézère et plusieurs trails figurent parmi les rendez-vous du 11 avril. Certains organisateurs ont déjà pu réagir. À Saint-Jans-Cappel, les sept courses annoncées se tiendront le 18 avril, dimanche libéré par le changement du calendrier électoral. Ailleurs, une coïncidence de dates ne vaut pas encore annulation."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-paris-roubaix-marathon-de-nantes-trails-ces-evenements-sportifs-en-suspens-apres-lavancement-des-dates-25-12-2026-A2Q6N3M3JBETFKENS2A6TUSSUU.php"
+            },
+            {
+              "kind": "post",
+              "label": "@le_Parisien",
+              "url": "https://x.com/le_Parisien/status/2136534722088194363"
+            }
+          ]
+        },
+        {
+          "id": "etudiants",
+          "title": "Bruno Retailleau veut réduire de moitié les arrivées d’étudiants étrangers",
+          "summary": "La proposition de Bruno Retailleau revient dans le débat de Noël à la faveur d’une publication de Polémia. Le candidat des Républicains veut diviser par deux le flux d’étudiants étrangers entrant en France. La distinction compte. Sur son site de campagne, il prend pour référence les 443 500 étrangers inscrits dans l’enseignement supérieur en 2024-2025, un effectif qui comprend plusieurs promotions. L’objectif annoncé porte sur les nouvelles arrivées. Le candidat veut aussi relever les droits d’inscription et les exigences de ressources, en invoquant le coût des formations et les besoins de recrutement de la France. Ces mesures figurent déjà dans son programme.",
+          "detail": [
+            "La sélection proposée commencerait avant le départ. Le candidat demande une caution bancaire, une assurance maladie privée et davantage de justificatifs financiers. Il souhaite réserver les logements du réseau des Crous à d’autres publics et mettre fin au titre de séjour étudiant dès le premier redoublement.",
+            "Le volet européen est déterminant. L’équipe de Bruno Retailleau inscrit elle-même une renégociation de la directive européenne à son programme. Dans une analyse consacrée à cette proposition, le cabinet Kohen Avocats distingue le renforcement des conditions individuelles d’admission du refus d’un dossier remplissant ces conditions au seul motif qu’un quota annuel aurait été atteint."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Programme de Bruno Retailleau",
+              "url": "https://www.avecretailleau.fr/projet/mesure/n-accueillir-que-les-etudiants-dont-la-france-a-besoin"
+            },
+            {
+              "kind": "article",
+              "label": "Kohen Avocats",
+              "url": "https://kohenavocats.com/etudiants-etrangers-diviser-nombre-par-deux-retailleau-presidentielle-2027/"
+            },
+            {
+              "kind": "post",
+              "label": "@_polemia",
+              "url": "https://x.com/_polemia/status/2136367547570098418"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "justice",
+      "title": "Justice et libertés",
+      "topics": [
+        {
+          "id": "carte",
+          "title": "Le tribunal de Paris ordonne le blocage d’« Où va ma France ? »",
+          "summary": "La décision du tribunal de Paris vise les principaux fournisseurs d’accès à Internet. Elle leur donne quinze jours pour bloquer la consultation du site « Où va ma France ? ». L’application rassemble sur une carte des indicateurs relatifs à l’immigration et à la délinquance, des lieux de culte musulmans et des aires d’accueil des gens du voyage. Le jugement date du 9 décembre. L’administrateur l’a rendu public le 22. Jeudi, Le Figaro a encore pu accéder à la carte depuis la France. Vendredi, la portée du blocage et les conditions de représentation de l’éditeur alimentaient les réactions autour de la décision.",
+          "detail": [
+            "Créé en 2025, le site avait été mis en cause en janvier par plusieurs associations et élus, dont la députée écologiste Sabrina Sebaihi. SOS Racisme lui reprochait d’encourager les internautes à éviter des quartiers ou des commerces en fonction des populations présentes et des lieux de culte voisins.",
+            "Dans les extraits de la décision rapportés par Le Parisien, le tribunal retient le risque de discrimination lié à la manière dont le site présente les personnes désignées comme étrangères. L’injonction concerne l’accès à cette application en France. Les données que ses concepteurs avaient choisi de rapprocher proviennent de plusieurs catégories distinctes."
+          ],
           "sources": [
             {
               "kind": "article",
               "label": "Le Figaro",
-              "url": "https://www.lefigaro.fr/conso/face-aux-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-un-appel-a-surtaxer-les-produits-americains-20261225"
+              "url": "https://www.lefigaro.fr/actualite-france/ou-va-ma-france-la-justice-bloque-l-acces-a-un-site-qui-cartographie-l-islam-et-l-immigration-20261224"
+            },
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/faits-divers/des-narratifs-racistes-et-discriminatoires-le-site-ou-va-ma-france-accuse-de-ficher-des-musulmans-menace-de-blocage-par-la-justice-24-12-2026-RRAVBQXYRNGIBGXIJEGTMIWBUQ.php"
             },
             {
               "kind": "post",
               "label": "@Le_Figaro",
-              "url": "https://x.com/Le_Figaro/status/2136499892742975810"
+              "url": "https://x.com/Le_Figaro/status/2136228006779613628"
+            },
+            {
+              "kind": "post",
+              "label": "@F_Desouche",
+              "url": "https://x.com/F_Desouche/status/2136433894811369930"
+            }
+          ]
+        },
+        {
+          "id": "periscolaire",
+          "title": "Périscolaire parisien, la cour confirme la sortie de détention d’un animateur",
+          "summary": "La chambre de l’instruction de la cour d’appel de Paris a confirmé jeudi l’assignation à résidence sous surveillance électronique d’un ancien animateur du périscolaire. Cet homme de 52 ans, mis en examen pour viol, agression sexuelle et exhibition sur mineur de moins de quinze ans, travaillait dans deux écoles de la capitale. Le parquet de Paris avait fait appel de la décision de la juge d’instruction. Vendredi, des représentants de collectifs mobilisés pour la protection des enfants ont exprimé sur CNews leur inquiétude après cette décision. L’instruction se poursuit et le mis en examen demeure présumé innocent.",
+          "detail": [
+            "L’ancien animateur intervenait à Saint-Dominique, dans le VIIᵉ arrondissement, et à Volontaires, dans le XVᵉ. Selon Le Parisien, les enquêteurs l’avaient interpellé fin mai au cours d’une opération qui avait visé seize membres du personnel périscolaire de Saint-Dominique. La décision de jeudi concerne sa situation individuelle.",
+            "Le 16 décembre, la juge avait ordonné la fin de sa détention provisoire avec placement sous bracelet. La section des mineurs du parquet avait aussitôt contesté cette ordonnance. La chambre de l’instruction devait déterminer sous quelles contraintes l’intéressé attendrait la suite de la procédure. Elle ne se prononçait pas sur sa culpabilité."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Le Figaro",
+              "url": "https://www.lefigaro.fr/actualite-france/periscolaire-parisien-un-animateur-poursuivi-pour-viol-sur-mineur-remis-en-liberte-sous-bracelet-20261224"
+            },
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/faits-divers/soupcons-de-viols-et-dagressions-sexuelles-a-lecole-saint-dominique-a-paris-un-animateur-libere-sous-bracelet-electronique-24-12-2026-2TL75P2ASVCOVL6H2RXQOML6VM.php"
+            },
+            {
+              "kind": "post",
+              "label": "@CNEWS",
+              "url": "https://x.com/CNEWS/status/2136221751210029548"
+            },
+            {
+              "kind": "post",
+              "label": "@Le_Figaro",
+              "url": "https://x.com/Le_Figaro/status/2136333703806603745"
+            },
+            {
+              "kind": "post",
+              "label": "@CNEWS",
+              "url": "https://x.com/CNEWS/status/2136480526668018169"
             }
           ]
         }
@@ -54,17 +196,22 @@
     },
     {
       "id": "securite",
-      "title": "Sécurité",
+      "title": "Sécurité et international",
       "topics": [
         {
           "id": "villejuif",
-          "title": "À Villejuif, des tirs en pleine rue à l’heure du déjeuner",
-          "summary": "Deux hommes ont été touchés par des tirs vendredi dans le secteur de la rue Youri-Gagarine, à Villejuif. L’un est mort sur place. Les secours ont transporté le second à l’hôpital dans un état grave.",
+          "title": "À Villejuif, un homme tué et un autre grièvement blessé en pleine rue",
+          "summary": "Des tirs ont retenti vendredi vers midi rue Youri-Gagarine, à Villejuif, dans le Val-de-Marne. Les policiers appelés sur place ont trouvé un homme inconscient. Malgré l’intervention des pompiers et du Samu, les secours ont constaté son décès à 12 h 25. Un second homme, lui aussi touché par balle, a été transporté à la Pitié-Salpêtrière à Paris. Son pronostic vital était engagé au moment du transfert, selon Europe 1. Le maire de Villejuif, Pierre Garzon, a demandé aux témoins de la fusillade de se manifester auprès des enquêteurs. Plusieurs personnes étaient recherchées dans l’après-midi.",
           "detail": [
-            "Selon Europe 1, les secours ont constaté le décès à 12 h 25. Le pronostic vital du blessé était engagé au moment du transfert. Les informations disponibles au bouclage ne permettent pas d’établir le mobile."
+            "RTL rapporte que les policiers ont retrouvé plusieurs étuis de munitions de calibre 6,35 mm sur la chaussée. La préfecture de police a confirmé que les tirs mortels avaient eu lieu sur la voie publique. Le maire a fait état de la mobilisation conjointe de la police nationale et des autorités judiciaires.",
+            "La rue où les deux hommes ont été atteints se situe à quelques centaines de mètres d’un lieu de vente de stupéfiants de la cité Jean-Mermoz. Le lien éventuel entre ce trafic et les coups de feu restait à établir vendredi soir. À l’heure du bouclage, les informations disponibles ne permettaient pas de préciser le rôle des personnes recherchées."
           ],
-          "opinion": "Le débat sur l’insécurité commence ici, à midi, dans une rue où des familles devraient pouvoir circuler tranquillement. Aux autorités locales de dire aux riverains quelles mesures elles comptent prendre et de rendre compte de leurs résultats.",
           "sources": [
+            {
+              "kind": "article",
+              "label": "RTL",
+              "url": "https://www.rtl.fr/actu/justice-faits-divers/val-de-marne-une-fusillade-eclate-en-pleine-rue-a-villejuif-un-mort-et-un-blesse-7900710795"
+            },
             {
               "kind": "article",
               "label": "Europe 1",
@@ -89,22 +236,22 @@
         },
         {
           "id": "beauvau",
-          "title": "La messagerie mobile de Beauvau suspendue",
-          "summary": "Le ministère de l’Intérieur a suspendu le système Hesperis qui permet à ses agents de consulter leurs courriels professionnels sur téléphone. Une enquête a été ouverte.",
+          "title": "À Beauvau, la messagerie des téléphones professionnels suspendue",
+          "summary": "Une alerte de l’Agence nationale de la sécurité des systèmes d’information a conduit le ministère de l’Intérieur à suspendre Hesperis. Ce service donne accès aux courriels professionnels depuis les téléphones du ministère. La plupart des appareils concernés sont confiés à des agents administratifs. Jeudi, le ministère a annoncé avoir détecté des connexions malveillantes. À ce stade, moins d’une vingtaine de comptes sur les 15 000 du système ont été touchés, selon les éléments transmis à l’AFP. Le parquet de Paris a saisi la Direction générale de la sécurité intérieure. Les enquêteurs cherchent notamment à savoir si des tiers ont pu prendre connaissance de correspondances.",
           "detail": [
-            "L’AFP rapporte un premier bilan inférieur à vingt comptes touchés sur les 15 000 du système. Ce chiffre renseigne sur le nombre de comptes repérés. Il reste à déterminer quelles informations ont pu être consultées."
+            "Le centre de cyberdéfense du ministère rassemble avec l’Anssi les données nécessaires pour retracer les connexions. Beauvau a informé la Commission nationale de l’informatique et des libertés ainsi que les services concernés des autres ministères. Un signalement a été adressé à la procureure de Paris.",
+            "L’enquête ouverte par le parquet comporte deux volets. Le premier concerne une atteinte informatique en bande organisée susceptible de servir les intérêts d’une puissance étrangère. Le second porte sur le secret des correspondances électroniques. Aucun État n’est désigné dans le communiqué. Le décompte des comptes concernés reste provisoire et le volume de données éventuellement consultées demeure inconnu."
           ],
-          "opinion": "Quand l’État exige des entreprises qu’elles sécurisent les données des Français, on attend de lui la même discipline. Beauvau devra publier un bilan précis de ce qui a été exposé.",
           "sources": [
+            {
+              "kind": "article",
+              "label": "Ministère de l’Intérieur",
+              "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion"
+            },
             {
               "kind": "article",
               "label": "AFP · TV5MONDE",
               "url": "https://information.tv5monde.com/economie/un-systeme-de-messagerie-du-ministere-de-linterieur-vise-par-une-cyberattaque-2850300"
-            },
-            {
-              "kind": "article",
-              "label": "Clubic",
-              "url": "https://www.clubic.com/actualite-645754-ministere-interieur-hesperis-cyberattaque-emails-telephones-agents-dgsi.html"
             },
             {
               "kind": "post",
@@ -117,68 +264,30 @@
               "url": "https://x.com/CNEWS/status/2136428118789214468"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "politique",
-      "title": "Présidentielle 2027",
-      "topics": [
+        },
         {
-          "id": "scrutin",
-          "title": "Une semaine de moins, des millions de tracts à refaire",
-          "summary": "Les deux tours sont désormais prévus les 11 et 25 avril. La France insoumise estime que ce changement coûtera entre 1,4 et 2 millions d’euros à la campagne de Jean-Luc Mélenchon.",
+          "id": "finlande",
+          "title": "Helsinki convoque l’ambassadeur russe après l’interception d’un engin en vol",
+          "summary": "Le président finlandais Alexander Stubb a donné vendredi une première identification de l’appareil abattu mercredi au-dessus du centre de son pays. Selon lui, il s’agit très probablement d’un missile de croisière russe Kh-101 qui transportait des explosifs. La ministre des Affaires étrangères, Elina Valtonen, a annoncé avoir convoqué l’ambassadeur de Russie le jour de Noël. Helsinki demande à Moscou d’expliquer la violation de son espace aérien. La présidente de la Commission européenne, Ursula von der Leyen, l’a condamnée. Les conclusions présentées vendredi sur la nature de l’engin laissent ouverte la question de sa destination initiale.",
           "detail": [
-            "Le calcul communiqué par LFI additionne les imprimés portant les anciennes dates et les réunions publiques à déplacer. Le Parisien rapporte que le camp de Marine Le Pen s’est également dit favorable à une prise en charge des frais par l’État."
+            "Mercredi, des chasseurs finlandais F/A-18 Hornet ont suivi la cible pendant environ trente-cinq minutes après son entrée depuis la Russie. Ils l’ont abattue à 11 h 55, heure locale, à une vingtaine de kilomètres au nord-est de Pihtipudas. Le premier communiqué du ministère de la Défense avait détaillé l’intervention sans donner alors l’identification avancée vendredi par le chef de l’État.",
+            "La Finlande partage avec la Russie quelque 1 340 kilomètres de frontière. Le 16 décembre, ses gardes-frontières avaient déjà annoncé l’acquisition d’un dispositif de lutte contre les drones. Son déploiement est prévu le long de la frontière orientale et sur le littoral à l’horizon 2028."
           ],
-          "opinion": "Sur ce point, la droite ferait bien de résister à la tentation du guichet public. Qu’on présente d’abord les factures et les conditions d’annulation des salles. Le contribuable n’a signé aucun bon de commande pour ces tracts.",
           "sources": [
+            {
+              "kind": "article",
+              "label": "Associated Press",
+              "url": "https://apnews.com/article/bb36b7a2ce3ce3b6762454b486165257"
+            },
             {
               "kind": "article",
               "label": "Le Parisien",
-              "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lfi-chiffre-le-surcout-du-changement-de-date-entre-14-et-2-millions-deuros-25-12-2026-RB7OR4THXZF27DSRCZ24PARYKM.php"
+              "url": "https://www.leparisien.fr/international/finlande-lengin-volant-abattu-mercredi-etait-probablement-un-missile-russe-kh-101-transportant-des-explosifs-selon-le-president-25-12-2026-AQYCND2D5NDH3JNLQQEYGIFQWY.php"
             },
-            {
-              "kind": "article",
-              "label": "Europe 1",
-              "url": "https://www.europe1.fr/politique/presidentielle-2027-lfi-denonce-un-amateurisme-apres-lavancement-des-dates-du-scrutin-1263682"
-            },
-            {
-              "kind": "post",
-              "label": "@Europe1",
-              "url": "https://x.com/Europe1/status/2136410149262614652"
-            },
-            {
-              "kind": "post",
-              "label": "@le_Parisien",
-              "url": "https://x.com/le_Parisien/status/2136407049055735930"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "europe",
-      "title": "Europe et défense",
-      "topics": [
-        {
-          "id": "finlande",
-          "title": "La Finlande précise la nature de l’engin abattu mercredi",
-          "summary": "Helsinki estime désormais probable que l’engin intercepté dans son espace aérien ait été un missile de croisière russe chargé d’explosifs. L’attribution reste provisoire.",
-          "detail": [
-            "Le ministère finlandais de la Défense avait annoncé mercredi qu’une patrouille de chasse avait suivi la cible avant sa destruction. Vendredi, les autorités ont livré une première appréciation de son origine. Elle ne suffit pas à établir l’intention du tir."
-          ],
-          "opinion": "La souveraineté aérienne coûte cher en avions, en pilotes et en heures de vol. L’exemple finlandais rappelle ce que paient concrètement ces crédits de défense, y compris en temps de paix.",
-          "sources": [
             {
               "kind": "article",
               "label": "Défense finlandaise",
               "url": "https://valtioneuvosto.fi/-/236553176/epailty-alueloukkaus-jonka-puolustusvoimat-on-torjunut-suomen-ilmatilassa"
-            },
-            {
-              "kind": "article",
-              "label": "Europe 1",
-              "url": "https://www.europe1.fr/international/finlande-lengin-volant-abattu-probablement-un-missile-russe-charge-dexplosifs-selon-helsinki-1263802"
             },
             {
               "kind": "post",
@@ -196,21 +305,162 @@
               "url": "https://x.com/afpfr/status/2136477095865798958"
             }
           ]
+        },
+        {
+          "id": "treve",
+          "title": "En Ukraine, la première trêve de Noël doit expirer ce soir",
+          "summary": "À 20 heures à Paris, il reste environ deux heures avant la fin prévue du cessez-le-feu de Noël entre la Russie et l’Ukraine. Entrée en vigueur mercredi soir pour quarante-huit heures, cette première pause a été globalement respectée jeudi d’après les déclarations des deux camps rapportées par Le Parisien. Depuis, les accusations de violation se sont multipliées. Kiev souhaite maintenir la suspension des combats pendant toute la période des fêtes. Moscou s’en tient pour l’heure aux trois interruptions convenues à la demande de Washington. Au moment du bouclage, les deux capitales n’avaient annoncé aucun accord pour prolonger la trêve au-delà de vendredi soir.",
+          "detail": [
+            "Les deux autres pauses prévues doivent encadrer le Nouvel An, du 31 décembre au 2 janvier, puis le Noël orthodoxe, du 6 au 8 janvier. L’Ukraine a fixé en 2023 sa célébration officielle de Noël au 25 décembre. L’Église orthodoxe russe la célèbre le 7 janvier.",
+            "Les bilans diffusés par les états-majors restent difficiles à rapprocher. Les périodes observées et les incidents comptabilisés peuvent varier. Les chiffres avancés par les belligérants ne bénéficient pas d’une vérification indépendante dans les sources consultées."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-le-cessez-le-feu-de-noel-globalement-respecte-entre-kiev-et-moscou-malgre-quelques-violations-mineures-25-12-2026-3T56OXGHKVEGZFTN5QQU32BXWI.php"
+            },
+            {
+              "kind": "article",
+              "label": "Associated Press",
+              "url": "https://apnews.com/article/b2d225c16d8643a3b0d788f915843cb0"
+            },
+            {
+              "kind": "post",
+              "label": "@le_Parisien",
+              "url": "https://x.com/le_Parisien/status/2136385063746986393"
+            },
+            {
+              "kind": "post",
+              "label": "@Thinker_View",
+              "url": "https://x.com/Thinker_View/status/2136393738549354567"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economie",
+      "title": "Économie et territoires",
+      "topics": [
+        {
+          "id": "dette",
+          "title": "Le Trésor prévoit 340 milliards d’euros d’emprunts en 2027",
+          "summary": "Le programme de financement de l’État pour 2027, relayé vendredi, prévoit de lever 340 milliards d’euros à moyen et long terme sur les marchés, après déduction des rachats de titres. Une partie des emprunts servira à rembourser des obligations plus anciennes qui arrivent à échéance. Le reste contribuera à couvrir les besoins de financement de l’année. Le chiffre de 340 milliards ne mesure donc pas à lui seul la hausse de la dette française. Pour les finances publiques, l’un des enjeux sera le taux auquel le Trésor pourra remplacer les emprunts souscrits à l’époque où l’argent coûtait moins cher. Ce taux dépendra des conditions de marché à chaque opération.",
+          "detail": [
+            "L’Agence France Trésor prévoit notamment d’ouvrir des lignes à trois ans et à cinq ou six ans. Elle étudie également une opération à trente ans en fonction de la demande des investisseurs. Les titres indexés sur l’inflation française ou européenne représenteraient environ un dixième des émissions nettes à moyen et long terme.",
+            "Le Trésor pourra aussi racheter certaines obligations avant leur échéance pour répartir les remboursements dans le temps. Il ajustera ses adjudications en fonction de la demande."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Agence France Trésor",
+              "url": "https://www.aft.gouv.fr/fr/programme-indicatif-financement-letat"
+            },
+            {
+              "kind": "post",
+              "label": "@leJDD",
+              "url": "https://x.com/leJDD/status/2136401329467642224"
+            },
+            {
+              "kind": "post",
+              "label": "@LeMediaEn442",
+              "url": "https://x.com/LeMediaEn442/status/2136401955115139374"
+            }
+          ]
+        },
+        {
+          "id": "garantie",
+          "title": "Assurances, la garantie contre les émeutes entre en vigueur le 1ᵉʳ janvier",
+          "summary": "Le décret du 21 décembre fixe au 1ᵉʳ janvier 2027 l’entrée en vigueur du régime d’assurance contre les dégâts causés par les émeutes. Le dispositif concerne les particuliers, les commerçants et les collectivités qui ont souscrit une assurance couvrant les dommages à leurs biens en France. Les véhicules sont également concernés lorsque le contrat couvre les dommages au véhicule lui-même. Pour les entreprises, une fermeture forcée peut coûter davantage que la remise en état d’une vitrine. La loi prévoit donc aussi une extension aux pertes d’exploitation, à condition que le professionnel ait déjà souscrit cette couverture et dans les limites de son contrat.",
+          "detail": [
+            "Le Parlement avait adopté le principe de la garantie dans la loi de finances du 19 février. Les pillages du 17 octobre ont depuis relancé le débat sur l’indemnisation des commerces. Le nouveau régime s’applique à compter de janvier. Les dossiers d’octobre relèvent des dispositions en vigueur à la date des faits.",
+            "Le code des assurances donne à l’émeute un sens précis. Il faut notamment une action collective contre l’autorité publique, une protestation ou une revendication politique ou sociale, des violences et un préjudice économique important. Cette définition écarte l’assimilation automatique de tout acte isolé de vandalisme à une émeute."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Légifrance",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053548356"
+            },
+            {
+              "kind": "article",
+              "label": "LCP",
+              "url": "https://lcp.fr/index.php/actualites/pillages-et-degradations-du-17-octobre-la-garantie-emeutes-entrera-en-vigueur-le-1er"
+            },
+            {
+              "kind": "post",
+              "label": "@LePoint",
+              "url": "https://x.com/LePoint/status/2136492390013718978"
+            }
+          ]
+        },
+        {
+          "id": "lait",
+          "title": "Fromages, les producteurs français demandent une riposte à Bruxelles",
+          "summary": "Yohann Barbe, président de la Fédération nationale des producteurs de lait, a demandé vendredi sur RMC à la Commission européenne de surtaxer des produits américains. À l’origine de sa colère, la loi agricole promulguée mercredi par Donald Trump. Washington y défend le droit de ses producteurs à utiliser au moins 53 dénominations alimentaires, parmi lesquelles le brie, le camembert, le parmesan et la feta. Certaines sont protégées en Europe. Pour les éleveurs français, le litige porte sur la valeur que donne au produit la réputation de son terroir. La proposition de surtaxe émane de leur représentant. Bruxelles n’avait annoncé aucune mesure de ce type dans les éléments disponibles vendredi.",
+          "detail": [
+            "Le différend se joue notamment sur les marchés d’exportation. Dans ses négociations commerciales, Washington veut défendre l’usage de noms que les producteurs américains considèrent comme des termes courants. Les Européens cherchent de leur côté à obtenir de leurs partenaires la reconnaissance des indications géographiques protégées sur leur propre marché.",
+            "La portée de la protection dépend du nom exact enregistré. Une dénomination composée peut inclure le nom d’une région ou d’une commune. L’emploi du seul nom courant du fromage pose alors une question différente de la reprise intégrale de l’appellation. Le ministère français de l’Agriculture a rappelé avoir porté le dossier au Conseil des ministres européens du 23 novembre."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conso/face-aux-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-un-appel-a-surtaxer-les-produits-americains-20261225"
+            },
+            {
+              "kind": "article",
+              "label": "Fromagerie Caron",
+              "url": "https://fromageriecaron.fr/journal/noms-de-fromages-etats-unis"
+            },
+            {
+              "kind": "post",
+              "label": "@Le_Figaro",
+              "url": "https://x.com/Le_Figaro/status/2136499892742975810"
+            }
+          ]
+        },
+        {
+          "id": "alpes",
+          "title": "Trois stations françaises éprouvent leurs premières dameuses électriques",
+          "summary": "À La Plagne, à Val-d’Isère et à Serre Chevalier, les équipes de damage ont commencé la saison avec une machine électrique par station. L’AFP a suivi ces premiers passages sur la neige, relayés vendredi. Les trois engins du constructeur Prinoth affichent une autonomie de trois à cinq heures. Pour la Compagnie des Alpes, qui exploite les domaines, les premiers mois d’hiver permettront de mesurer la durée réelle des rotations sur des pentes et des neiges très différentes. À La Plagne, un conducteur qui prépare les pistes depuis seize ans décrit à l’agence la puissance disponible et le silence dans la cabine.",
+          "detail": [
+            "Le constructeur et l’exploitant avaient présenté le prototype au printemps à Grenoble, lors du salon Mountain Planet. Le 10 décembre, huit mois plus tard, ils ont annoncé à Montmélian la livraison des trois premiers exemplaires de série de la Leitwolf E-Motion. Le conducteur dirige la machine à l’aide d’une manette.",
+            "Les deux partenaires escomptent une forte baisse du coût de l’énergie et une diminution de 20 à 40 % des dépenses de maintenance. Ces projections reposent sur leurs hypothèses d’exploitation. Pour les comparer à celles des machines thermiques, il faudra aussi tenir compte du temps de recharge entre deux sorties et du nombre d’heures réellement effectuées sur la saison."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Compagnie des Alpes",
+              "url": "https://news.compagniedesalpes.com/livraison-premieres-dameuses-electriques/?lang=fr"
+            },
+            {
+              "kind": "article",
+              "label": "AFP · TV5MONDE",
+              "url": "https://information.tv5monde.com/economie/des-dameuses-100-electriques-en-piste-dans-les-alpes-2850063"
+            },
+            {
+              "kind": "post",
+              "label": "@afpfr",
+              "url": "https://x.com/afpfr/status/2136371780650422513"
+            }
+          ]
         }
       ]
     },
     {
       "id": "noel",
-      "title": "Foi et traditions",
+      "title": "Noël, foi et traditions",
       "topics": [
         {
           "id": "rome",
-          "title": "À Rome, Léon XIV place les enfants des pays en guerre au cœur de Noël",
-          "summary": "Dans son message de Noël, le pape a évoqué les souffrances des civils à Gaza, au Soudan et en Ukraine.",
+          "title": "Léon XIV évoque les enfants d’Ukraine, de Gaza et du Soudan",
+          "summary": "Depuis la loggia centrale de la basilique Saint-Pierre, Léon XIV a adressé ce vendredi son message de Noël à Rome et au monde. Le pape a choisi de parler de la guerre à hauteur d’enfant. En Ukraine, il a rappelé le froid et la multiplication des victimes civiles. À Gaza, il a évoqué les pluies des derniers mois et le manque d’aide humanitaire. Au Soudan, il a décrit la faim et l’absence de médicaments. Sa bénédiction Urbi et Orbi s’est aussi adressée aux familles, aux personnes seules et à celles qui passent l’hiver sans toit.",
           "detail": [
-            "Depuis la basilique Saint-Pierre, Léon XIV a relié la scène de la Nativité à des réalités très concrètes, du froid qui frappe les enfants de Gaza au manque de nourriture et de médicaments au Soudan."
+            "Le texte commence dans le silence de la crèche de Bethléem. Léon XIV y convoque deux figures de la tradition chrétienne, les bergers qui reconnaissent le signe annoncé par les anges et saint Augustin, dont il reprend l’appel à se réveiller. Cette image du réveil revient tout au long du message.",
+            "Le pape élargit ensuite sa prière aux orphelins, aux enfants victimes de violences, à ceux qu’on contraint à travailler et aux enfants privés, selon ses mots, du droit de naître. Il s’inquiète également de la violence chez les jeunes dans les villes et invite les familles à consacrer du temps aux personnes isolées."
           ],
-          "opinion": "Il y a, dans la crèche de nos églises et de nos maisons, une leçon que la politique oublie vite. La place qu’une civilisation accorde au plus faible se mesure d’abord au soin qu’elle prend d’un enfant.",
           "sources": [
             {
               "kind": "article",
@@ -228,6 +478,79 @@
               "url": "https://x.com/le_Parisien/status/2136455722036576439"
             }
           ]
+        },
+        {
+          "id": "chretiens",
+          "title": "Que recouvre le chiffre de 388 millions de chrétiens exposés aux persécutions ?",
+          "summary": "Le chiffre est revenu vendredi dans les émissions de Noël. L’association Portes Ouvertes estime que plus de 388 millions de chrétiens vivent dans des conditions de forte discrimination ou de persécution en raison de leur foi. Cela représente environ un chrétien sur sept dans le monde, selon son index 2026. L’organisation cherche à mesurer combien de fidèles sont exposés dans leur vie quotidienne. Elle inclut, par exemple, les obstacles rencontrés pour pratiquer un culte, transmettre une croyance aux enfants ou accéder à certains emplois. Ce mode de calcul explique pourquoi le total dépasse de très loin le nombre d’agressions physiques recensées.",
+          "detail": [
+            "Les chercheurs procèdent pays par pays. Ils repèrent les régions où la pression atteint le niveau que leur grille qualifie de fort, puis examinent quelles communautés chrétiennes y sont effectivement exposées. Dans un même territoire, les convertis et les membres d’une Église établie peuvent avoir des expériences très différentes.",
+            "Six indicateurs de même poids entrent dans la note. Cinq portent sur les libertés exercées en privé, en famille, dans la société, dans les rapports avec les pouvoirs publics et au sein de l’Église. Le dernier regroupe les violences contre les personnes et les biens. Le rapport était déjà publié avant les fêtes."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Portes Ouvertes",
+              "url": "https://www.portesouvertes.fr/uploads/pdf/file/435/PO_Index2026_EXTRAIT-RAPPORT.pdf#page=15"
+            },
+            {
+              "kind": "article",
+              "label": "Index mondial",
+              "url": "https://www.portesouvertes.fr/persecution-des-chretiens/"
+            },
+            {
+              "kind": "post",
+              "label": "@CNEWS",
+              "url": "https://x.com/CNEWS/status/2136484224228073712"
+            }
+          ]
+        },
+        {
+          "id": "toulon",
+          "title": "À Toulon, les santons descendent jusqu’au port",
+          "summary": "Dans la galerie marchande du centre-ville de Toulon, le visiteur retrouve le marché du cours Lafayette, les halles, la porte de l’arsenal et jusqu’au téléphérique du mont Faron. La crèche décrite ce vendredi par Boulevard Voltaire fait tenir le cœur de la ville autour de la Nativité. Les pointus des pêcheurs y côtoient les personnages de la tradition provençale. Un peu plus loin, au marché de Noël, l’association Sous les lumières de Toulon présente une autre crèche, animée celle-ci. Pour cette édition, ses bénévoles ont installé un olivier et ajouté cinq santons qui montrent des gestes de la vie rurale.",
+          "detail": [
+            "La première installation joue sur les souvenirs des Toulonnais. Les fontaines, la cathédrale et la statue de Cuverville permettent de suivre en miniature un itinéraire familier. Les joutes et la fête des pêcheurs rappellent les rendez-vous du port. Le décor sonore de l’opéra évoque aussi la Provence de Frédéric Mistral à travers la musique de Gounod.",
+            "Sur le marché de Noël, la mise en scène mêle les personnages bibliques et les anciens métiers. Le boulanger, la lavandière, le pêcheur et le rémouleur s’animent devant une vingtaine de bâtiments. La ville annonce une ouverture quotidienne jusqu’au dimanche 3 janvier."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Boulevard Voltaire",
+              "url": "https://www.bvoltaire.fr/toulon-la-creche-provencale-est-une-tradition-qui-sexpose-meme-au-supermarche/"
+            },
+            {
+              "kind": "article",
+              "label": "Ville de Toulon",
+              "url": "https://toulon.fr/agenda/la-creche-animee"
+            },
+            {
+              "kind": "post",
+              "label": "@BVoltaire",
+              "url": "https://x.com/BVoltaire/status/2136458712768209179"
+            }
+          ]
+        },
+        {
+          "id": "solidarite",
+          "title": "Le Père Noël vert fête ses cinquante ans et poursuit ses tournées",
+          "summary": "Les bénévoles du Secours populaire continueront leurs distributions jusqu’au 31 décembre. Invitée vendredi sur Sud Radio, Farida Benchaa, secrétaire générale de la fédération des Bouches-du-Rhône, a décrit les demandes reçues au cours de cette cinquantième campagne du Père Noël vert. Dans les familles qui viennent chercher un colis alimentaire, la possibilité de glisser un cadeau sous le sapin compte presque autant que le repas de fête, explique-t-elle. Depuis le début des collectes, les bénévoles recueillent donc aussi des jouets auprès des entreprises, des particuliers et des institutions qui proposent d’organiser une opération dans leurs locaux.",
+          "detail": [
+            "La préparation de Noël commence entre six et huit semaines avant la fin de l’année dans la fédération, selon sa responsable. Les collectes et les distributions se chevauchent. Une partie des dons arrive encore dans les jours qui séparent Noël du réveillon de la Saint-Sylvestre.",
+            "Pour donner la mesure des besoins au-delà des fêtes, Sud Radio rappelle que le Secours populaire a aidé plus de 3,8 millions de personnes en 2025. Parmi les demandes adressées à l’association, l’aide alimentaire a concerné 1,25 million de personnes cette année-là. Ces chiffres nationaux portent sur douze mois et couvrent l’ensemble des actions de l’association."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Sud Radio",
+              "url": "https://www.sudradio.fr/sud-radio/noel-le-secours-populaire-fete-les-50-ans-de-son-pere-noel-vert-dans-une-precarite-grandissante"
+            },
+            {
+              "kind": "post",
+              "label": "@SudRadio",
+              "url": "https://x.com/SudRadio/status/2136409322728898604"
+            }
+          ]
         }
       ]
     }
@@ -235,34 +558,25 @@
   "updates": [],
   "watch": [
     {
-      "ref": "lait",
-      "text": "La Commission européenne donnera-t-elle suite à la demande des producteurs de lait ?"
+      "ref": "courses",
+      "text": "Le choix d’une nouvelle date pour le marathon de Nantes et le maintien éventuel de Paris-Roubaix le jour du premier tour."
     },
     {
       "ref": "beauvau",
-      "text": "Le bilan de l’enquête sur les données éventuellement consultées à Beauvau."
+      "text": "Les conclusions des investigations de Beauvau sur les données auxquelles les connexions malveillantes ont pu donner accès."
+    },
+    {
+      "ref": "garantie",
+      "text": "Au 1ᵉʳ janvier, l’entrée en vigueur de la garantie émeutes pour les contrats couvrant les dommages aux biens."
     }
   ],
+  "brief": [],
+  "changed": [],
   "sourcesArticles": [
     {
-      "media": "Le Figaro",
-      "title": "Les producteurs de lait réclament une riposte commerciale",
-      "url": "https://www.lefigaro.fr/conso/face-aux-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-un-appel-a-surtaxer-les-produits-americains-20261225"
-    },
-    {
-      "media": "Europe 1",
-      "title": "Fusillade à Villejuif dans le Val-de-Marne",
-      "url": "https://www.europe1.fr/faits-divers/val-de-marne-une-fusillade-en-pleine-rue-fait-un-mort-et-un-blesse-grave-a-villejuif-1263799"
-    },
-    {
-      "media": "AFP · TV5MONDE",
-      "title": "Une messagerie du ministère de l’Intérieur visée",
-      "url": "https://information.tv5monde.com/economie/un-systeme-de-messagerie-du-ministere-de-linterieur-vise-par-une-cyberattaque-2850300"
-    },
-    {
-      "media": "Clubic",
-      "title": "Suspension d’Hesperis et enquête",
-      "url": "https://www.clubic.com/actualite-645754-ministere-interieur-hesperis-cyberattaque-emails-telephones-agents-dgsi.html"
+      "media": "Élysée",
+      "title": "Communiqué du 23 décembre sur le calendrier présidentiel",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
     },
     {
       "media": "Le Parisien",
@@ -270,9 +584,69 @@
       "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lfi-chiffre-le-surcout-du-changement-de-date-entre-14-et-2-millions-deuros-25-12-2026-RB7OR4THXZF27DSRCZ24PARYKM.php"
     },
     {
+      "media": "Le Parisien",
+      "title": "Les épreuves sportives touchées par les nouvelles dates",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-paris-roubaix-marathon-de-nantes-trails-ces-evenements-sportifs-en-suspens-apres-lavancement-des-dates-25-12-2026-A2Q6N3M3JBETFKENS2A6TUSSUU.php"
+    },
+    {
+      "media": "Programme de Bruno Retailleau",
+      "title": "Le projet sur les entrées pour études",
+      "url": "https://www.avecretailleau.fr/projet/mesure/n-accueillir-que-les-etudiants-dont-la-france-a-besoin"
+    },
+    {
+      "media": "Kohen Avocats",
+      "title": "Analyse des conditions d’admission et du cadre européen",
+      "url": "https://kohenavocats.com/etudiants-etrangers-diviser-nombre-par-deux-retailleau-presidentielle-2027/"
+    },
+    {
+      "media": "Le Figaro",
+      "title": "La portée du jugement et son application",
+      "url": "https://www.lefigaro.fr/actualite-france/ou-va-ma-france-la-justice-bloque-l-acces-a-un-site-qui-cartographie-l-islam-et-l-immigration-20261224"
+    },
+    {
+      "media": "Le Parisien",
+      "title": "Les motifs retenus par le tribunal",
+      "url": "https://www.leparisien.fr/faits-divers/des-narratifs-racistes-et-discriminatoires-le-site-ou-va-ma-france-accuse-de-ficher-des-musulmans-menace-de-blocage-par-la-justice-24-12-2026-RRAVBQXYRNGIBGXIJEGTMIWBUQ.php"
+    },
+    {
+      "media": "Le Figaro",
+      "title": "L’appel du parquet de Paris",
+      "url": "https://www.lefigaro.fr/actualite-france/periscolaire-parisien-un-animateur-poursuivi-pour-viol-sur-mineur-remis-en-liberte-sous-bracelet-20261224"
+    },
+    {
+      "media": "Le Parisien",
+      "title": "La décision de la chambre de l’instruction",
+      "url": "https://www.leparisien.fr/faits-divers/soupcons-de-viols-et-dagressions-sexuelles-a-lecole-saint-dominique-a-paris-un-animateur-libere-sous-bracelet-electronique-24-12-2026-2TL75P2ASVCOVL6H2RXQOML6VM.php"
+    },
+    {
+      "media": "RTL",
+      "title": "Éléments recueillis auprès de la préfecture et de la mairie",
+      "url": "https://www.rtl.fr/actu/justice-faits-divers/val-de-marne-une-fusillade-eclate-en-pleine-rue-a-villejuif-un-mort-et-un-blesse-7900710795"
+    },
+    {
       "media": "Europe 1",
-      "title": "Les réactions au changement de calendrier",
-      "url": "https://www.europe1.fr/politique/presidentielle-2027-lfi-denonce-un-amateurisme-apres-lavancement-des-dates-du-scrutin-1263682"
+      "title": "Fusillade à Villejuif dans le Val-de-Marne",
+      "url": "https://www.europe1.fr/faits-divers/val-de-marne-une-fusillade-en-pleine-rue-fait-un-mort-et-un-blesse-grave-a-villejuif-1263799"
+    },
+    {
+      "media": "Ministère de l’Intérieur",
+      "title": "Communiqué sur les connexions à Hesperis",
+      "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion"
+    },
+    {
+      "media": "AFP · TV5MONDE",
+      "title": "Les premières précisions du parquet de Paris",
+      "url": "https://information.tv5monde.com/economie/un-systeme-de-messagerie-du-ministere-de-linterieur-vise-par-une-cyberattaque-2850300"
+    },
+    {
+      "media": "Associated Press",
+      "title": "Les déclarations du président finlandais",
+      "url": "https://apnews.com/article/bb36b7a2ce3ce3b6762454b486165257"
+    },
+    {
+      "media": "Le Parisien",
+      "title": "Le déroulement de l’interception",
+      "url": "https://www.leparisien.fr/international/finlande-lengin-volant-abattu-mercredi-etait-probablement-un-missile-russe-kh-101-transportant-des-explosifs-selon-le-president-25-12-2026-AQYCND2D5NDH3JNLQQEYGIFQWY.php"
     },
     {
       "media": "Défense finlandaise",
@@ -280,22 +654,82 @@
       "url": "https://valtioneuvosto.fi/-/236553176/epailty-alueloukkaus-jonka-puolustusvoimat-on-torjunut-suomen-ilmatilassa"
     },
     {
-      "media": "Europe 1",
-      "title": "Les premières conclusions d’Helsinki",
-      "url": "https://www.europe1.fr/international/finlande-lengin-volant-abattu-probablement-un-missile-russe-charge-dexplosifs-selon-helsinki-1263802"
+      "media": "Le Parisien",
+      "title": "Calendrier et premier bilan du cessez-le-feu",
+      "url": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-le-cessez-le-feu-de-noel-globalement-respecte-entre-kiev-et-moscou-malgre-quelques-violations-mineures-25-12-2026-3T56OXGHKVEGZFTN5QQU32BXWI.php"
+    },
+    {
+      "media": "Associated Press",
+      "title": "Les accusations des deux camps",
+      "url": "https://apnews.com/article/b2d225c16d8643a3b0d788f915843cb0"
+    },
+    {
+      "media": "Agence France Trésor",
+      "title": "Programme indicatif de financement 2027",
+      "url": "https://www.aft.gouv.fr/fr/programme-indicatif-financement-letat"
+    },
+    {
+      "media": "Légifrance",
+      "title": "Code des assurances, article L12-11-1",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053548356"
+    },
+    {
+      "media": "LCP",
+      "title": "Entrée en vigueur du dispositif et financement",
+      "url": "https://lcp.fr/index.php/actualites/pillages-et-degradations-du-17-octobre-la-garantie-emeutes-entrera-en-vigueur-le-1er"
+    },
+    {
+      "media": "Le Figaro",
+      "title": "Les demandes de la filière laitière française",
+      "url": "https://www.lefigaro.fr/conso/face-aux-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-un-appel-a-surtaxer-les-produits-americains-20261225"
+    },
+    {
+      "media": "Fromagerie Caron",
+      "title": "Le débat sur les noms courants et les appellations",
+      "url": "https://fromageriecaron.fr/journal/noms-de-fromages-etats-unis"
+    },
+    {
+      "media": "Compagnie des Alpes",
+      "title": "Présentation et livraison des trois engins",
+      "url": "https://news.compagniedesalpes.com/livraison-premieres-dameuses-electriques/?lang=fr"
+    },
+    {
+      "media": "AFP · TV5MONDE",
+      "title": "Les premières sorties sur les pistes",
+      "url": "https://information.tv5monde.com/economie/des-dameuses-100-electriques-en-piste-dans-les-alpes-2850063"
     },
     {
       "media": "Saint-Siège",
-      "title": "Texte intégral de la bénédiction Urbi et Orbi du 25 décembre",
+      "title": "Texte intégral du message de Noël",
       "url": "https://www.vatican.va/content/leo-xiv/fr/messages/urbi/documents/20261225-urbi-et-orbi-natale.html"
+    },
+    {
+      "media": "Portes Ouvertes",
+      "title": "Rapport 2026 et méthode de calcul",
+      "url": "https://www.portesouvertes.fr/uploads/pdf/file/435/PO_Index2026_EXTRAIT-RAPPORT.pdf#page=15"
+    },
+    {
+      "media": "Index mondial",
+      "title": "Classement et indicateurs par pays",
+      "url": "https://www.portesouvertes.fr/persecution-des-chretiens/"
+    },
+    {
+      "media": "Boulevard Voltaire",
+      "title": "Reportage dans la galerie du centre-ville",
+      "url": "https://www.bvoltaire.fr/toulon-la-creche-provencale-est-une-tradition-qui-sexpose-meme-au-supermarche/"
+    },
+    {
+      "media": "Ville de Toulon",
+      "title": "La crèche animée du marché de Noël",
+      "url": "https://toulon.fr/agenda/la-creche-animee"
+    },
+    {
+      "media": "Sud Radio",
+      "title": "Entretien avec Farida Benchaa dans les Bouches-du-Rhône",
+      "url": "https://www.sudradio.fr/sud-radio/noel-le-secours-populaire-fete-les-50-ans-de-son-pere-noel-vert-dans-une-precarite-grandissante"
     }
   ],
   "sourcesAccounts": [
-    {
-      "name": "Le Figaro",
-      "handle": "@Le_Figaro",
-      "url": "https://x.com/Le_Figaro"
-    },
     {
       "name": "Europe 1",
       "handle": "@Europe1",
@@ -307,6 +741,21 @@
       "url": "https://x.com/le_Parisien"
     },
     {
+      "name": "Polémia",
+      "handle": "@_polemia",
+      "url": "https://x.com/_polemia"
+    },
+    {
+      "name": "Le Figaro",
+      "handle": "@Le_Figaro",
+      "url": "https://x.com/Le_Figaro"
+    },
+    {
+      "name": "Fdesouche.com est une revue de presse",
+      "handle": "@F_Desouche",
+      "url": "https://x.com/F_Desouche"
+    },
+    {
       "name": "CNEWS",
       "handle": "@CNEWS",
       "url": "https://x.com/CNEWS"
@@ -315,6 +764,36 @@
       "name": "Agence France-Presse",
       "handle": "@afpfr",
       "url": "https://x.com/afpfr"
+    },
+    {
+      "name": "ThinkerView",
+      "handle": "@Thinker_View",
+      "url": "https://x.com/Thinker_View"
+    },
+    {
+      "name": "Le JDD",
+      "handle": "@leJDD",
+      "url": "https://x.com/leJDD"
+    },
+    {
+      "name": "Le Média en 4⃣-4⃣-2⃣",
+      "handle": "@LeMediaEn442",
+      "url": "https://x.com/LeMediaEn442"
+    },
+    {
+      "name": "Le Point",
+      "handle": "@LePoint",
+      "url": "https://x.com/LePoint"
+    },
+    {
+      "name": "Boulevard Voltaire",
+      "handle": "@BVoltaire",
+      "url": "https://x.com/BVoltaire"
+    },
+    {
+      "name": "Sud Radio",
+      "handle": "@SudRadio",
+      "url": "https://x.com/SudRadio"
     }
   ]
 }
