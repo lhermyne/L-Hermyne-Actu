@@ -1,14 +1,27 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-25T04:04:11.318Z",
+  "updated_at": "2026-12-25T04:34:18.174Z",
   "window_hours": 24,
-  "window_start": "2026-12-24T04:04:11.318Z",
+  "window_start": "2026-12-24T04:34:18.174Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1222,
+  "count": 1217,
   "tweets": [
+    {
+      "id": "2136318210982961599",
+      "created_at": "2026-12-25T04:28:47.000Z",
+      "author": "euro_libertes",
+      "author_name": "EuroLibertés",
+      "type": "tweet",
+      "text": "Le Black bancaire pour bientôt ? https://eurolibertes.com/economie/le-black-bancaire-pour-bientot/",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/euro_libertes/status/2136318210982961599"
+    },
     {
       "id": "2136289129067327699",
       "created_at": "2026-12-25T02:33:13.000Z",
@@ -15816,84 +15829,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/NiONiPardon/status/2135960985290617087"
-    },
-    {
-      "id": "2135955120827621698",
-      "created_at": "2026-12-24T04:25:59.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "« L’alignement avec les États-Unis va permettre à l’Argentine de récupérer les Malouines » : Donald Trump, le pari de Milei\n➡️ https://l.leparisien.fr/v2BZ",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2135955120827621698"
-    },
-    {
-      "id": "2135955110622789988",
-      "created_at": "2026-12-24T04:25:57.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "« On va être dans le paroxysme de cette dépression » : un atoll de Polynésie française menacé de submersion, des habitants refusent d’évacuer https://l.leparisien.fr/Kxdv",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2135955110622789988"
-    },
-    {
-      "id": "2135952240426787052",
-      "created_at": "2026-12-24T04:14:32.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "« L’alignement avec les États-Unis va permettre à l’Argentine de récupérer les Malouines » : Donald Trump, le pari de Milei\n➡️ https://l.leparisien.fr/38nS",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2135952240426787052"
-    },
-    {
-      "id": "2135951851971326436",
-      "created_at": "2026-12-24T04:13:00.000Z",
-      "author": "NiONiPardon",
-      "author_name": "Ni Oubli Ni Pardon",
-      "type": "tweet",
-      "text": "12/2020 C’est donc un réveillon un peu particulier que nous nous apprêtons à vivre dans les heures qui viennent avec la limitation du nombre de convives et le port du masque. Les autorités n’ont en effet cessé de rappeler les consignes ces derniers jours…",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/NiONiPardon/status/2135951851971326436"
-    },
-    {
-      "id": "2135951198423568624",
-      "created_at": "2026-12-24T04:10:24.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "Guerre en Ukraine : plus de 60 élus démocrates et républicains pressent Trump de vendre 100 F-16 supplémentaires à Kiev\n➡️ https://l.leparisien.fr/TELo",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2135951198423568624"
-    },
-    {
-      "id": "2135950081639453176",
-      "created_at": "2026-12-24T04:05:58.000Z",
-      "author": "LePoint",
-      "author_name": "Le Point",
-      "type": "tweet",
-      "text": "« Boulot ce soir type : seque[stration] 2 têtes – Payé : 50 K tête Secteur : IDF »\n\nPar @S__Buisson\n➡️ https://l.lepoint.fr/Mhj",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/LePoint/status/2135950081639453176"
     }
   ]
 }

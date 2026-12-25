@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-25 05:04",
-  "period": "du 2026-12-24 05:04 au 2026-12-25 05:04",
-  "new_period": "du 2026-12-24 20:00 au 2026-12-25 05:04",
-  "context_period": "du 2026-12-24 05:04 au 2026-12-24 20:00",
+  "generated_at": "2026-12-25 05:34",
+  "period": "du 2026-12-24 05:34 au 2026-12-25 05:34",
+  "new_period": "du 2026-12-24 20:00 au 2026-12-25 05:34",
+  "context_period": "du 2026-12-24 05:34 au 2026-12-24 20:00",
   "coverage_complete": true,
-  "new_count": 118,
-  "context_count": 1037,
-  "duplicates_merged": 65,
+  "new_count": 119,
+  "context_count": 1033,
+  "duplicates_merged": 63,
   "empty_removed": 2,
   "new": [
     {
@@ -609,44 +609,23 @@
       "author_name": "Le Parisien",
       "published_at": "2026-12-25 03:33",
       "text": "Pom-pom girl de 15 ans retrouvée morte: un suspect de 75 ans arrêté aux États-Unis pour un cold case remontant à 1970\n➡️ https://l.leparisien.fr/ZkeG"
+    },
+    {
+      "author_name": "EuroLibertés",
+      "published_at": "2026-12-25 05:28",
+      "text": "Le Black bancaire pour bientôt ? https://eurolibertes.com/economie/le-black-bancaire-pour-bientot/"
     }
   ],
   "context": [
     {
-      "author_name": "Le Point",
-      "published_at": "2026-12-24 05:05",
-      "text": "« Boulot ce soir type : seque[stration] 2 têtes – Payé : 50 K tête Secteur : IDF »\n\nPar @S__Buisson\n➡️ https://l.lepoint.fr/Mhj"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-24 05:10",
-      "text": "Guerre en Ukraine : plus de 60 élus démocrates et républicains pressent Trump de vendre 100 F-16 supplémentaires à Kiev\n➡️ https://l.leparisien.fr/TELo",
-      "also_by": [
-        "Le Parisien"
-      ]
-    },
-    {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-24 05:13",
-      "text": "12/2020 C’est donc un réveillon un peu particulier que nous nous apprêtons à vivre dans les heures qui viennent avec la limitation du nombre de convives et le port du masque. Les autorités n’ont en effet cessé de rappeler les consignes ces derniers jours…"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-24 05:14",
-      "text": "« L’alignement avec les États-Unis va permettre à l’Argentine de récupérer les Malouines » : Donald Trump, le pari de Milei\n➡️ https://l.leparisien.fr/38nS",
-      "also_by": [
-        "Le Parisien | politique"
-      ]
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-24 05:25",
-      "text": "« On va être dans le paroxysme de cette dépression » : un atoll de Polynésie française menacé de submersion, des habitants refusent d’évacuer https://l.leparisien.fr/Kxdv"
-    },
-    {
       "author_name": "Ni Oubli Ni Pardon",
       "published_at": "2026-12-24 05:49",
       "text": "🔴 CoronaCircus\n\n12/2020 L’Organisation mondiale de la santé (OMS) a annoncé que le Père Noël était « immunisé » contre le Covid-19, afin de rassurer les enfants inquiets de sa tournée du 24 au 25 décembre. Elle a confirmé qu’il voyagerait librement et livrerait ses cadeaux"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-24 05:54",
+      "text": "Guerre en Ukraine : plus de 60 élus démocrates et républicains pressent Trump de vendre 100 F-16 supplémentaires à Kiev\n➡️ https://l.leparisien.fr/cG4q"
     },
     {
       "author_name": "Le Figaro",
