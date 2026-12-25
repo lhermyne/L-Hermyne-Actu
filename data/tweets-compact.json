@@ -1,15 +1,15 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-25 01:02",
-  "period": "du 2026-12-24 01:02 au 2026-12-25 01:02",
-  "new_period": "du 2026-12-24 20:00 au 2026-12-25 01:02",
-  "context_period": "du 2026-12-24 01:02 au 2026-12-24 20:00",
+  "generated_at": "2026-12-25 01:32",
+  "period": "du 2026-12-24 01:32 au 2026-12-25 01:32",
+  "new_period": "du 2026-12-24 20:00 au 2026-12-25 01:32",
+  "context_period": "du 2026-12-24 01:32 au 2026-12-24 20:00",
   "coverage_complete": true,
-  "new_count": 107,
-  "context_count": 1064,
-  "duplicates_merged": 71,
-  "empty_removed": 3,
+  "new_count": 108,
+  "context_count": 1058,
+  "duplicates_merged": 69,
+  "empty_removed": 2,
   "new": [
     {
       "author_name": "Le Figaro",
@@ -554,50 +554,14 @@
       "author_name": "Le Crapaud",
       "published_at": "2026-12-25 00:51",
       "text": "[Retweet de @TRobinsonNewEra] Christmas time in \"Modern France\"."
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-24 01:04",
-      "text": "Mexique : un accident de car fait au moins onze morts dans une zone escarpée des montagnes du Chiapas\n➡️ https://l.leparisien.fr/rB2w",
-      "also_by": [
-        "Le Parisien"
-      ]
     },
     {
       "author_name": "Le Parisien",
-      "published_at": "2026-12-24 01:16",
-      "text": "L’avocate « amoureuse » du narco, dénoncée par son client, maintenue en détention\n➡️ https://l.leparisien.fr/gypf"
-    },
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-24 01:18",
-      "text": "[Retweet de @CNEWS] Régis Le Sommier, journaliste : «Il faudrait qu'Alain Finkielkraut regarde d'autres chaînes. On n'est pas indemne de critiques mais nous désigner comme des suppôts de Vladimir Poutine, c'est totalement injuste», dans #LHeureInter"
-    },
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-24 01:18",
-      "text": "[Retweet de @CNEWS] Régis Le Sommier, journaliste, sur la corruption en Ukraine : «On aimerait en France avoir un regard plus éclairé là-dessus. Malheureusement, c'est souvent considéré comme tabou parce que gênant pour l'Ukraine», dans #LHeureInter"
-    },
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-24 01:19",
-      "text": "[Retweet de @AMK_Mapping_] Regarding yesterday's repeated Russian mechanised assault in the Orikhiv direction.\n\nA Russian armoured column consisting of at least 10 vehicles, accompanied by numerous motorcycles and other light vehicles, advanced from the Robotyne area towards Novodanylivka and Mala"
-    },
-    {
-      "author_name": "Mila ✨",
-      "published_at": "2026-12-24 01:22",
-      "text": "[Retweet de @MarkWarper] Voici la France qu'il faut mettre en avant, bravo à ceux qui ont invité (@RTLFrance ) Mohamed-Iyad Smaïne, 15 ans, qui a remporté un concours d'éloquence dans la catégorie \"Collège\".\n\nLe mérite, le travail, bravo Mohamed."
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-24 01:22",
-      "text": "« Des perturbations majeures pour de nombreux Américains » : la tempête qui s’annonce bouleverse Noël aux États-Unis\n➡️ https://l.leparisien.fr/9FDk",
-      "also_by": [
-        "Le Parisien"
-      ]
-    },
+      "published_at": "2026-12-25 01:14",
+      "text": "Laponie, Tanzanie, Paris… Où les joueurs du PSG passent-ils Noël ?\n➡️ https://l.leparisien.fr/C5F8"
+    }
+  ],
+  "context": [
     {
       "author_name": "Mila ✨",
       "published_at": "2026-12-24 01:33",
@@ -607,6 +571,11 @@
       "author_name": "Médias-Presse-Info",
       "published_at": "2026-12-24 01:35",
       "text": "🎄 Entrez dans la sainte allégresse de la Vigile de Noël ! Découvrez le sanctoral de ce 24 décembre, les saintes Tharsille et Émilienne, et le bienheureux Bentivolio de Bonio. \n\n#noel #liturgie #catholique https://www.medias-presse.info/jeudi-24-decembre-la-vigile-de-la-nativite-de-notre-seigneur-jesus-christ-saintes-tharsille-et-emilienne-vierges-bienheureux-bentivolio-de-bonio-pretre-premier-ordre-franciscain/254617/"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-24 01:37",
+      "text": "« Des perturbations majeures pour de nombreux Américains » : la tempête qui s’annonce bouleverse Noël aux États-Unis\n➡️ https://l.leparisien.fr/Pc0E"
     },
     {
       "author_name": "Le Parisien",
