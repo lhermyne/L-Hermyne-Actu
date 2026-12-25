@@ -62,7 +62,7 @@ function publish() {
     paths.push('site/update.json');
   }
   git('add','--',...paths);
-  git('-c','user.name=Le Brief','-c','user.email=lhermyne@users.noreply.github.com',
+  git('-c','user.name=Le Brief','-c','user.email=brief@users.noreply.github.com',
     'commit','-m','Le Brief du '+window.date+' à '+window.edition+' h','--',...paths);
   for (let n=0;n<3;n++) {
     try {
@@ -75,7 +75,7 @@ function publish() {
       if (git('merge-base','HEAD','origin/main')===git('rev-parse','HEAD')) return;
       const changes = git('diff','--name-only','HEAD^...origin/main');
       assert(changes && changes.split('\n').every(p=>p.startsWith('data/')), 'Conflit hors collecte, vérifier avant de republier');
-      git('rebase','origin/main');
+      git('-c','user.name=Le Brief','-c','user.email=brief@users.noreply.github.com','rebase','origin/main');
     }
   }
 }

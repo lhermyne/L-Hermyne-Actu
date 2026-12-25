@@ -64,6 +64,8 @@ function valid(s) {
 
 export function assemble(input, draft, base) {
   const {meta, tweets} = input;
+  const forbidden = /(?:l[\s’'._-]*)?herm[yi]ne\b|point de vue de la rédaction|notre (?:avis|opinion|analyse)|\bje (?:pense|crois)|\bnous (?:estimons|pensons)|"opinion"\s*:|【||turn\d+(?:search|view)\d+/iu;
+  assert(!forbidden.test(JSON.stringify(draft)), 'Attribution, signature ou citation technique interdite');
   assert.equal(draft.date, meta.date);
   assert.equal(draft.edition, meta.edition);
   const morning = meta.edition === 8;
@@ -85,6 +87,7 @@ export function assemble(input, draft, base) {
     for (const id of new Set(item.posts)) {
       const t = posts.get(id);
       assert(t && /^\w+$/.test(t.author) && /^\d+$/.test(id), 'Post absent de la fenêtre : ' + id);
+      assert(!forbidden.test(t.author+' '+t.author_name), 'Source personnelle interdite');
       const handle = '@'+t.author;
       const url = 'https://x.com/'+t.author+'/status/'+id;
       accounts.set(handle,{name:t.author_name,handle,url:'https://x.com/'+t.author});
@@ -99,9 +102,9 @@ export function assemble(input, draft, base) {
       const id = valid(t.id);
       assert(/^[a-z][a-z0-9-]*$/.test(id) && !previous.has(id) && !refs.has(id), 'Identifiant invalide ou en double');
       refs.add(id);
-      assert(t.detail?.length, 'Développement manquant');
+      assert(Array.isArray(t.detail) && t.detail.length, 'Développement manquant');
       return {id, title:valid(t.title), summary:valid(t.summary), detail:t.detail.map(valid),
-        opinion:valid(t.opinion), sources:sources(t)};
+        sources:sources(t)};
     })
   }));
   const updates = (draft.updates ?? []).map(u=>{
@@ -116,6 +119,60 @@ export function assemble(input, draft, base) {
       return {ref:i.ref,text:valid(i.text)};
     });
   }
-  return {...meta, essential:items(draft.essential), sections, updates, watch:items(draft.watch),
+  const edition = {...meta, essential:items(draft.essential), sections, updates, watch:items(draft.watch),
+    brief:items(draft.brief), changed:items(draft.changed),
     sourcesArticles:[...articles.values()],sourcesAccounts:[...accounts.values()]};
+  assert(!forbidden.test(JSON.stringify(edition)), 'Attribution interdite');
+  if (!morning) validateLength(edition);
+  return edition;
+}
+
+export function reading(edition) {
+  const words = text=>text.trim().split(/\s+/).length;
+  let core = [...edition.essential,...edition.watch,...edition.changed,...edition.brief].reduce((n,i)=>n+words(i.text),0);
+  let extra = 0;
+  for (const t of edition.sections.flatMap(s=>s.topics)) {
+    core += words(t.title)+words(t.summary);
+    for(const p of t.detail) extra+=words(p);
+  }
+  return {core,total:core+extra};
+}
+
+function validateLength(edition) {
+  assert(edition.essential.length === 7 && new Set(edition.essential.map(i=>i.ref)).size===7,
+    'Sept essentiels distincts requis le soir');
+  const {core,total} = reading(edition);
+  assert(core>=2090 && total>=3630 && total-core>=1250,
+    'Longueur insuffisante. Mots visibles '+core+' / 2200, total '+total+' / 3740, détails '+(total-core)+' / 1540');
+}
+// Les liens de navigation sont dérivés du numéro de la note, jamais rédigés par le modèle.
+export function linkStories(meta, notes, stories, base) {
+  const {edition,date}=meta;
+  const sections=new Map(), updates=[], essential=[], watch=[], seen=new Set();
+  const previous=new Set(edition===8 ? base.sections.flatMap(s=>s.topics.map(t=>t.id)) : []);
+  assert(Array.isArray(stories),'Liste articles manquante');
+  for (const story of stories) {
+    const number=Number(story.numero);
+    const note=notes[number-1];
+    assert(Number.isInteger(number) && note && !seen.has(number),'Numéro de note invalide ou répété');
+    seen.add(number);
+    const {posts,articles}=note;
+    const addition=edition===8 && Boolean(note.ref);
+    assert(!addition || previous.has(note.ref),'Complément sans référence valide à la veille');
+    const ref=addition ? note.ref : 's-'+date+'-'+edition+'-'+number;
+    if (addition) {
+      updates.push({ref,kind:story.correction===true?'correction':'ajout',text:story.resume,posts,articles});
+    } else {
+      const title=valid(story.rubrique);
+      if(!sections.has(title)) {
+        const id=title.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-');
+        assert(id && ![...sections.values()].some(s=>s.id===id),'Rubrique ambiguë');
+        sections.set(title,{title,id,topics:[]});
+      }
+      sections.get(title).topics.push({id:ref,title:story.titre,summary:story.resume,detail:story.details,posts,articles});
+    }
+    if(essential.length<7 && !essential.some(i=>i.ref===ref)) essential.push({ref,text:valid(story.essentiel)});
+    if(story.suivi?.trim())watch.push({ref,text:story.suivi});
+  }
+  return {date,edition,sections:[...sections.values()],updates,essential,watch};
 }
