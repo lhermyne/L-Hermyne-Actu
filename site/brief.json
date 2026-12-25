@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-25",
+  "edition": 20,
+  "generatedAt": "2026-12-25T19:00:00.000Z",
+  "windowHours": 24,
+  "postsAnalysed": 725,
+  "period": "Les dernières 24 heures",
+  "alert": "Collecte partielle · 3 interruptions possibles",
+  "essential": [
+    {
+      "ref": "lait",
+      "text": "Les éleveurs français demandent à Bruxelles de riposter à la loi agricole américaine qui menace leurs appellations."
+    },
+    {
+      "ref": "villejuif",
+      "text": "À Villejuif, une fusillade en pleine rue a fait un mort et un blessé grave le jour de Noël."
+    },
+    {
+      "ref": "scrutin",
+      "text": "Après le changement de dates de la présidentielle, LFI estime ses frais supplémentaires à 1,4 à 2 millions d’euros."
+    },
+    {
+      "ref": "finlande",
+      "text": "Helsinki privilégie la piste d’un missile de croisière russe après l’interception de mercredi."
+    }
+  ],
+  "sections": [
+    {
+      "id": "terroir",
+      "title": "Économie et terroirs",
+      "topics": [
+        {
+          "id": "lait",
+          "title": "Qui a le droit de vendre le nom d’un fromage ?",
+          "summary": "Une loi agricole signée par Donald Trump pourrait permettre à des producteurs américains de reprendre des noms que l’Europe protège au titre de l’origine. Le président de la Fédération nationale des producteurs de lait, Yohann Barbe, réclame une riposte commerciale.",
+          "detail": [
+            "Vendredi sur RMC, le responsable agricole a demandé à la Commission européenne de surtaxer des produits américains. L’enjeu pour les éleveurs français se joue aussi à l’export. Quand deux produits portent le même nom, comment faire reconnaître au client celui qui respecte le cahier des charges du terroir ?"
+          ],
+          "opinion": "Washington défend ses fermiers, jusque sur l’étiquette. Paris devrait montrer la même ardeur. La première concession à refuser dans une négociation commerciale, c’est celle qui permettrait à un industriel de vendre la réputation d’un village où il n’a jamais mis les pieds.",
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conso/face-aux-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-un-appel-a-surtaxer-les-produits-americains-20261225"
+            },
+            {
+              "kind": "post",
+              "label": "@Le_Figaro",
+              "url": "https://x.com/Le_Figaro/status/2136499892742975810"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "securite",
+      "title": "Sécurité",
+      "topics": [
+        {
+          "id": "villejuif",
+          "title": "À Villejuif, des tirs en pleine rue à l’heure du déjeuner",
+          "summary": "Deux hommes ont été touchés par des tirs vendredi dans le secteur de la rue Youri-Gagarine, à Villejuif. L’un est mort sur place. Les secours ont transporté le second à l’hôpital dans un état grave.",
+          "detail": [
+            "Selon Europe 1, les secours ont constaté le décès à 12 h 25. Le pronostic vital du blessé était engagé au moment du transfert. Les informations disponibles au bouclage ne permettent pas d’établir le mobile."
+          ],
+          "opinion": "Le débat sur l’insécurité commence ici, à midi, dans une rue où des familles devraient pouvoir circuler tranquillement. Aux autorités locales de dire aux riverains quelles mesures elles comptent prendre et de rendre compte de leurs résultats.",
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Europe 1",
+              "url": "https://www.europe1.fr/faits-divers/val-de-marne-une-fusillade-en-pleine-rue-fait-un-mort-et-un-blesse-grave-a-villejuif-1263799"
+            },
+            {
+              "kind": "post",
+              "label": "@Europe1",
+              "url": "https://x.com/Europe1/status/2136457033394045160"
+            },
+            {
+              "kind": "post",
+              "label": "@le_Parisien",
+              "url": "https://x.com/le_Parisien/status/2136456659836829732"
+            },
+            {
+              "kind": "post",
+              "label": "@CNEWS",
+              "url": "https://x.com/CNEWS/status/2136493648208331244"
+            }
+          ]
+        },
+        {
+          "id": "beauvau",
+          "title": "La messagerie mobile de Beauvau suspendue",
+          "summary": "Le ministère de l’Intérieur a suspendu le système Hesperis qui permet à ses agents de consulter leurs courriels professionnels sur téléphone. Une enquête a été ouverte.",
+          "detail": [
+            "L’AFP rapporte un premier bilan inférieur à vingt comptes touchés sur les 15 000 du système. Ce chiffre renseigne sur le nombre de comptes repérés. Il reste à déterminer quelles informations ont pu être consultées."
+          ],
+          "opinion": "Quand l’État exige des entreprises qu’elles sécurisent les données des Français, on attend de lui la même discipline. Beauvau devra publier un bilan précis de ce qui a été exposé.",
+          "sources": [
+            {
+              "kind": "article",
+              "label": "AFP · TV5MONDE",
+              "url": "https://information.tv5monde.com/economie/un-systeme-de-messagerie-du-ministere-de-linterieur-vise-par-une-cyberattaque-2850300"
+            },
+            {
+              "kind": "article",
+              "label": "Clubic",
+              "url": "https://www.clubic.com/actualite-645754-ministere-interieur-hesperis-cyberattaque-emails-telephones-agents-dgsi.html"
+            },
+            {
+              "kind": "post",
+              "label": "@afpfr",
+              "url": "https://x.com/afpfr/status/2136392590689783809"
+            },
+            {
+              "kind": "post",
+              "label": "@CNEWS",
+              "url": "https://x.com/CNEWS/status/2136428118789214468"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politique",
+      "title": "Présidentielle 2027",
+      "topics": [
+        {
+          "id": "scrutin",
+          "title": "Une semaine de moins, des millions de tracts à refaire",
+          "summary": "Les deux tours sont désormais prévus les 11 et 25 avril. La France insoumise estime que ce changement coûtera entre 1,4 et 2 millions d’euros à la campagne de Jean-Luc Mélenchon.",
+          "detail": [
+            "Le calcul communiqué par LFI additionne les imprimés portant les anciennes dates et les réunions publiques à déplacer. Le Parisien rapporte que le camp de Marine Le Pen s’est également dit favorable à une prise en charge des frais par l’État."
+          ],
+          "opinion": "Sur ce point, la droite ferait bien de résister à la tentation du guichet public. Qu’on présente d’abord les factures et les conditions d’annulation des salles. Le contribuable n’a signé aucun bon de commande pour ces tracts.",
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lfi-chiffre-le-surcout-du-changement-de-date-entre-14-et-2-millions-deuros-25-12-2026-RB7OR4THXZF27DSRCZ24PARYKM.php"
+            },
+            {
+              "kind": "article",
+              "label": "Europe 1",
+              "url": "https://www.europe1.fr/politique/presidentielle-2027-lfi-denonce-un-amateurisme-apres-lavancement-des-dates-du-scrutin-1263682"
+            },
+            {
+              "kind": "post",
+              "label": "@Europe1",
+              "url": "https://x.com/Europe1/status/2136410149262614652"
+            },
+            {
+              "kind": "post",
+              "label": "@le_Parisien",
+              "url": "https://x.com/le_Parisien/status/2136407049055735930"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "title": "Europe et défense",
+      "topics": [
+        {
+          "id": "finlande",
+          "title": "La Finlande précise la nature de l’engin abattu mercredi",
+          "summary": "Helsinki estime désormais probable que l’engin intercepté dans son espace aérien ait été un missile de croisière russe chargé d’explosifs. L’attribution reste provisoire.",
+          "detail": [
+            "Le ministère finlandais de la Défense avait annoncé mercredi qu’une patrouille de chasse avait suivi la cible avant sa destruction. Vendredi, les autorités ont livré une première appréciation de son origine. Elle ne suffit pas à établir l’intention du tir."
+          ],
+          "opinion": "La souveraineté aérienne coûte cher en avions, en pilotes et en heures de vol. L’exemple finlandais rappelle ce que paient concrètement ces crédits de défense, y compris en temps de paix.",
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Défense finlandaise",
+              "url": "https://valtioneuvosto.fi/-/236553176/epailty-alueloukkaus-jonka-puolustusvoimat-on-torjunut-suomen-ilmatilassa"
+            },
+            {
+              "kind": "article",
+              "label": "Europe 1",
+              "url": "https://www.europe1.fr/international/finlande-lengin-volant-abattu-probablement-un-missile-russe-charge-dexplosifs-selon-helsinki-1263802"
+            },
+            {
+              "kind": "post",
+              "label": "@Europe1",
+              "url": "https://x.com/Europe1/status/2136461974338699341"
+            },
+            {
+              "kind": "post",
+              "label": "@Le_Figaro",
+              "url": "https://x.com/Le_Figaro/status/2136470081353724169"
+            },
+            {
+              "kind": "post",
+              "label": "@afpfr",
+              "url": "https://x.com/afpfr/status/2136477095865798958"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noel",
+      "title": "Foi et traditions",
+      "topics": [
+        {
+          "id": "rome",
+          "title": "À Rome, Léon XIV place les enfants des pays en guerre au cœur de Noël",
+          "summary": "Dans son message de Noël, le pape a évoqué les souffrances des civils à Gaza, au Soudan et en Ukraine.",
+          "detail": [
+            "Depuis la basilique Saint-Pierre, Léon XIV a relié la scène de la Nativité à des réalités très concrètes, du froid qui frappe les enfants de Gaza au manque de nourriture et de médicaments au Soudan."
+          ],
+          "opinion": "Il y a, dans la crèche de nos églises et de nos maisons, une leçon que la politique oublie vite. La place qu’une civilisation accorde au plus faible se mesure d’abord au soin qu’elle prend d’un enfant.",
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Saint-Siège",
+              "url": "https://www.vatican.va/content/leo-xiv/fr/messages/urbi/documents/20261225-urbi-et-orbi-natale.html"
+            },
+            {
+              "kind": "post",
+              "label": "@afpfr",
+              "url": "https://x.com/afpfr/status/2136424230099005623"
+            },
+            {
+              "kind": "post",
+              "label": "@le_Parisien",
+              "url": "https://x.com/le_Parisien/status/2136455722036576439"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "updates": [],
+  "watch": [
+    {
+      "ref": "lait",
+      "text": "La Commission européenne donnera-t-elle suite à la demande des producteurs de lait ?"
+    },
+    {
+      "ref": "beauvau",
+      "text": "Le bilan de l’enquête sur les données éventuellement consultées à Beauvau."
+    }
+  ],
+  "sourcesArticles": [
+    {
+      "media": "Le Figaro",
+      "title": "Les producteurs de lait réclament une riposte commerciale",
+      "url": "https://www.lefigaro.fr/conso/face-aux-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-un-appel-a-surtaxer-les-produits-americains-20261225"
+    },
+    {
+      "media": "Europe 1",
+      "title": "Fusillade à Villejuif dans le Val-de-Marne",
+      "url": "https://www.europe1.fr/faits-divers/val-de-marne-une-fusillade-en-pleine-rue-fait-un-mort-et-un-blesse-grave-a-villejuif-1263799"
+    },
+    {
+      "media": "AFP · TV5MONDE",
+      "title": "Une messagerie du ministère de l’Intérieur visée",
+      "url": "https://information.tv5monde.com/economie/un-systeme-de-messagerie-du-ministere-de-linterieur-vise-par-une-cyberattaque-2850300"
+    },
+    {
+      "media": "Clubic",
+      "title": "Suspension d’Hesperis et enquête",
+      "url": "https://www.clubic.com/actualite-645754-ministere-interieur-hesperis-cyberattaque-emails-telephones-agents-dgsi.html"
+    },
+    {
+      "media": "Le Parisien",
+      "title": "Le surcoût estimé par La France insoumise",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lfi-chiffre-le-surcout-du-changement-de-date-entre-14-et-2-millions-deuros-25-12-2026-RB7OR4THXZF27DSRCZ24PARYKM.php"
+    },
+    {
+      "media": "Europe 1",
+      "title": "Les réactions au changement de calendrier",
+      "url": "https://www.europe1.fr/politique/presidentielle-2027-lfi-denonce-un-amateurisme-apres-lavancement-des-dates-du-scrutin-1263682"
+    },
+    {
+      "media": "Défense finlandaise",
+      "title": "Communiqué du 23 décembre sur l’interception",
+      "url": "https://valtioneuvosto.fi/-/236553176/epailty-alueloukkaus-jonka-puolustusvoimat-on-torjunut-suomen-ilmatilassa"
+    },
+    {
+      "media": "Europe 1",
+      "title": "Les premières conclusions d’Helsinki",
+      "url": "https://www.europe1.fr/international/finlande-lengin-volant-abattu-probablement-un-missile-russe-charge-dexplosifs-selon-helsinki-1263802"
+    },
+    {
+      "media": "Saint-Siège",
+      "title": "Texte intégral de la bénédiction Urbi et Orbi du 25 décembre",
+      "url": "https://www.vatican.va/content/leo-xiv/fr/messages/urbi/documents/20261225-urbi-et-orbi-natale.html"
+    }
+  ],
+  "sourcesAccounts": [
+    {
+      "name": "Le Figaro",
+      "handle": "@Le_Figaro",
+      "url": "https://x.com/Le_Figaro"
+    },
+    {
+      "name": "Europe 1",
+      "handle": "@Europe1",
+      "url": "https://x.com/Europe1"
+    },
+    {
+      "name": "Le Parisien",
+      "handle": "@le_Parisien",
+      "url": "https://x.com/le_Parisien"
+    },
+    {
+      "name": "CNEWS",
+      "handle": "@CNEWS",
+      "url": "https://x.com/CNEWS"
+    },
+    {
+      "name": "Agence France-Presse",
+      "handle": "@afpfr",
+      "url": "https://x.com/afpfr"
+    }
+  ]
+}
