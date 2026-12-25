@@ -1,14 +1,66 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-24T23:32:46.146Z",
+  "updated_at": "2026-12-25T00:02:52.569Z",
   "window_hours": 24,
-  "window_start": "2026-12-23T23:32:46.146Z",
+  "window_start": "2026-12-24T00:02:52.569Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1244,
+  "count": 1245,
   "tweets": [
+    {
+      "id": "2136248364484239779",
+      "created_at": "2026-12-24T23:51:14.000Z",
+      "author": "Le_Crapaud47",
+      "author_name": "Le Crapaud",
+      "type": "retweet",
+      "text": "Christmas time in \"Modern France\".",
+      "retweeted_author": "TRobinsonNewEra",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "en",
+      "url": "https://x.com/Le_Crapaud47/status/2136248364484239779"
+    },
+    {
+      "id": "2136247734134796458",
+      "created_at": "2026-12-24T23:48:44.000Z",
+      "author": "alainpaulweber",
+      "author_name": "Alain Weber",
+      "type": "tweet",
+      "text": "Un point commun qu’ont les salauds, ils harcèlent anonymement, ils pourrissent la vie, ils antisémitisent à tour de bras et ils haïssent à longueur d’année…\n\nEt un jour, leur identité est révélée…\nEt la, ils chouinent, ils pleurnichent, ils avocatisent, ils se victimisent…",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/alainpaulweber/status/2136247734134796458"
+    },
+    {
+      "id": "2136246688159355215",
+      "created_at": "2026-12-24T23:44:34.000Z",
+      "author": "DamienRieu",
+      "author_name": "Damien Rieu",
+      "type": "tweet",
+      "text": "Alors, quelles sont vos ambiances politiques dans vos familles ? Ça évolue dans quel sens ?",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/DamienRieu/status/2136246688159355215"
+    },
+    {
+      "id": "2136246394222715014",
+      "created_at": "2026-12-24T23:43:24.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Dans son homélie, le pape dit espérer que « la paix de Noël » se répande sur toute la terre\n➡️ https://l.leparisien.fr/7WGO",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2136246394222715014"
+    },
     {
       "id": "2136243508696731938",
       "created_at": "2026-12-24T23:31:56.000Z",
@@ -16141,45 +16193,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/leparisien_pol/status/2135889235576229950"
-    },
-    {
-      "id": "2135887956519121380",
-      "created_at": "2026-12-23T23:59:06.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "« La terreur va s’abattre sur Brest d’ici peu » : des administrations bretonnes visées par un e-mail annonçant un attentat pour Noël\n➡️ https://l.leparisien.fr/ewfX",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2135887956519121380"
-    },
-    {
-      "id": "2135884122086097261",
-      "created_at": "2026-12-23T23:43:52.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "« Star des années 80, malaise des années 2000 » : le concert de Jean-Luc Lahaye à Paris perturbé par des Femens\n➡️ https://l.leparisien.fr/FnK0",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2135884122086097261"
-    },
-    {
-      "id": "2135883735488778700",
-      "created_at": "2026-12-23T23:42:19.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "Présidentielle 2027 : David Lisnard critique « ceux dont il combat la politique et qui désormais regardent vers moi » https://l.leparisien.fr/OsIN",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2135883735488778700"
     }
   ]
 }
