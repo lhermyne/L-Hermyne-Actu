@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-26T02:41:13.806Z",
+  "updated_at": "2026-12-26T03:11:21.053Z",
   "window_hours": 24,
-  "window_start": "2026-12-25T02:41:13.806Z",
+  "window_start": "2026-12-25T03:11:21.053Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -23,8 +23,47 @@
       "minutes": 124
     }
   ],
-  "count": 725,
+  "count": 728,
   "tweets": [
+    {
+      "id": "2136656919238504835",
+      "created_at": "2026-12-26T02:54:41.000Z",
+      "author": "alainpaulweber",
+      "author_name": "Alain Weber",
+      "type": "tweet",
+      "text": "Ces images sont terribles !\n\nJ’essaie d’être objectif, aussi lorsqu’il s’agit de déserteurs, de personnes qui ne rejoignent pas leur unité, cela mérite ce traitement.\nFut un temps pas si ancien, où ils étaient fusillés.\n\nMais dans de très nombreux cas, il s’agit de cas d’exemptés",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/alainpaulweber/status/2136656919238504835"
+    },
+    {
+      "id": "2136654934837784765",
+      "created_at": "2026-12-26T02:46:48.000Z",
+      "author": "alainpaulweber",
+      "author_name": "Alain Weber",
+      "type": "retweet",
+      "text": "Parce que @jk_rowling dit simplement la vérité : personne ne peut changer de sexe et aucun homme ne peut devenir femme et vice-versa, elle est poursuivie par des fanatiques #trans et par des #journalistes terrorisés à l’idée de ne pas être assez #woke et d’être eux-aussi",
+      "retweeted_author": "celine_pina",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/alainpaulweber/status/2136654934837784765"
+    },
+    {
+      "id": "2136653765671280906",
+      "created_at": "2026-12-26T02:42:09.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "Présidentielle 2027 : « Il reste encore un frère », Amine Kessaci visé par de nouvelles menaces de mort après son soutien à Raphaël Glucksmann https://l.leparisien.fr/UpZp",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2136653765671280906"
+    },
     {
       "id": "2136637747439993301",
       "created_at": "2026-12-26T01:38:30.000Z",
