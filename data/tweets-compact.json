@@ -1,13 +1,13 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-26 15:15",
-  "period": "du 2026-12-25 15:15 au 2026-12-26 15:15",
-  "new_period": "du 2026-12-26 08:00 au 2026-12-26 15:15",
-  "context_period": "du 2026-12-25 15:15 au 2026-12-26 08:00",
+  "generated_at": "2026-12-26 15:45",
+  "period": "du 2026-12-25 15:45 au 2026-12-26 15:45",
+  "new_period": "du 2026-12-26 08:00 au 2026-12-26 15:45",
+  "context_period": "du 2026-12-25 15:45 au 2026-12-26 08:00",
   "coverage_complete": false,
-  "new_count": 419,
-  "context_count": 305,
+  "new_count": 442,
+  "context_count": 280,
   "duplicates_merged": 32,
   "empty_removed": 4,
   "new": [
@@ -2101,7 +2101,10 @@
     {
       "author_name": "Le Parisien | politique",
       "published_at": "2026-12-26 15:08",
-      "text": "Liban : l’aéroport de Beyrouth bloqué par le Hezbollah après une trêve à Noël\n➡️ https://l.leparisien.fr/kKlJ"
+      "text": "Liban : l’aéroport de Beyrouth bloqué par le Hezbollah après une trêve à Noël\n➡️ https://l.leparisien.fr/kKlJ",
+      "also_by": [
+        "Le Parisien"
+      ]
     },
     {
       "author_name": "Sud Radio",
@@ -2132,140 +2135,127 @@
       "author_name": "Fdesouche.com est une revue de presse",
       "published_at": "2026-12-26 15:13",
       "text": "« Wallah, nique sa mère le ski » : à Orcières (Hautes-Alpes), un vidéaste marseillais filme un ami jetant ses skis en pleine piste"
-    }
-  ],
-  "context": [
+    },
     {
-      "author_name": "Gouvernement",
-      "published_at": "2026-12-25 15:18",
-      "text": "[Retweet de @EmmanuelMacron] Je me suis entretenu avec le Patriarche latin de Jérusalem, le cardinal Pizzaballa.\n\nEn cette veille de Noël, j’ai salué son engagement inlassable à venir en aide aux plus vulnérables et à bâtir des liens de paix et de fraternité entre tous, dans une région trop souvent meurtrie."
+      "author_name": "Pierre Sautarel",
+      "published_at": "2026-12-26 15:16",
+      "text": "[Retweet de @la_logomachie] Absolument d'accord. Le maintien de la flamme plutôt que le simple culte des cendres. J'essaie d'en faire autant avec l'IA. N'hésitez pas à vous abonner, je m'attaque à Melenchon en format long sur l'économie dans quelques heures, après avoir montré ses âneries en Histoire. 🫡"
+    },
+    {
+      "author_name": "Thaïs d’Escufon",
+      "published_at": "2026-12-26 15:16",
+      "text": "[Retweet de @HiverSpengler1] La journaliste de Droite conservatrice adore la twerkeuse Aya Nakamura et le rappeur qui frappait sa femme Rohff.\n\nMerci à la presse de Droite™️ de nous donner des talents pareils."
     },
     {
       "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-25 15:19",
-      "text": "Il y a 263 ans jour pour jour, naissait Claude Chappe, le Sarthois qui fit communiquer Paris et Lille de clocher en clocher\nhttps://www.fdesouche.com/2026/12/25/le-francais-du-jour-claude-chappe/"
-    },
-    {
-      "author_name": "Régis Le Sommier",
-      "published_at": "2026-12-25 15:21",
-      "text": "[Retweet de @IuliiaMendel] Ukraine is secretly arming and training rebels in Mali to hunt Russian forces — and European allies are quietly panicking.\n\nAccording to the Washington Post:\n\n• ~10 Mali fighters flew via Moldova to Ukraine for drone training  \n• Ukrainian instructors later deployed to Africa"
+      "published_at": "2026-12-26 15:19",
+      "text": "Chantilly (60) – Cocaïne dans le milieu hippique, casino clandestin et soupçons de blanchiment dans une confiserie, six personnes mises en examen\nhttps://www.fdesouche.com/2026/12/26/chantilly-oise-cocaine-milieu-hippique-casino-clandestin-confiserie/"
     },
     {
       "author_name": "Tribune Populaire🌐",
-      "published_at": "2026-12-25 15:23",
-      "text": "🎄🇫🇷 INSOLITE – Teddy Riner, candidat à l'élection présidentielle, se retrouve à faire du maintien de l'ordre le jour de Noël et sépare une bagarre !"
+      "published_at": "2026-12-26 15:20",
+      "text": "📺🇫🇷FLASH INFO - « La croissance ne reviendra pas en Europe [..] Depuis 20 ans, l'approvisionnement européen est en train de baisser. » déclare l’économiste Jean-Marc Jancovici\n\nLa préparation des esprits se passe bien sur le service public."
     },
     {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-25 15:26",
-      "text": "La Boîte se referme à jamais ➡️ https://mrf.lu/Gt5Yk"
+      "author_name": "Jean-Yves Le Gallou",
+      "published_at": "2026-12-26 15:22",
+      "text": "Quand @franceinfo justifie une #censure d’un site Internet de statistiques officielles : \n-par un juge unique exécutant les requêtes du procureur \n- par un juge civil interprétant des manière extensive une loi… pénale\n- et en l’absence (on n’est jamais trop prudent) de l’auteur\n[Cite @franceinfo] La justice demande le blocage du site \"Où va ma France ?\" en raison de son contenu provoquant \"à la haine et à la discrimination raciale\" https://l.franceinfo.fr/Gdh"
     },
     {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-25 15:27",
-      "text": "Détroit d’Ormuz : l’Iran dit avoir autorisé le passage de navires chinois malgré le blocus américain\n➡️ https://l.leparisien.fr/lhda",
-      "also_by": [
-        "Le Parisien | politique"
-      ]
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-26 15:24",
+      "text": "💡 « Il y a de la place pour tout le monde »\n\n🎙️ Laurence Kerjean plaide pour valoriser les compétences et la personnalité plutôt que les seuls diplômes dans #LaForceDeLEngagement\n\n📻 https://SudRadio.fr"
     },
     {
-      "author_name": "Le Point",
-      "published_at": "2026-12-25 15:27",
-      "text": "« Nous payons comptant dix ans de cybersécurité de façade » : pourquoi les pirates informatiques ont pris une longueur d’avance\n\nPar @guillaumgrallet @guerricp https://l.lepoint.fr/cZ2"
-    },
-    {
-      "author_name": "Fdesouche.com est une revue de presse",
-      "published_at": "2026-12-25 15:27",
-      "text": "Roques (31) – Ils louent leurs deux camping-cars et disent avoir découvert que les cartes grises avaient changé de nom en trois jours\nhttps://www.fdesouche.com/2026/12/24/roques-camping-cars-location-cartes-grises/"
-    },
-    {
-      "author_name": "Florian Philippot",
-      "published_at": "2026-12-25 15:28",
-      "text": "Bah voyons !…🤦🏻‍♂️\n\nLes EuroOtaniens sont vraiment prêts à tout pour qu’une guerre éclate !…\n[Cite @BFMTV] Finlande: l'engin volant abattu \"probablement\" un missile russe chargé d'explosifs, l'ambassadeur russe convoqué par Helsinki\nhttps://l.bfmtv.com/LMWq"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-25 15:30",
-      "text": "[Retweet de @f_philippot] Bah voyons !…🤦🏻‍♂️\n\nLes EuroOtaniens sont vraiment prêts à tout pour qu’une guerre éclate !…"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-25 15:30",
-      "text": "[Retweet de @LIreLand1984] Florian Philippot, candidat à l'élection présidentielle vous présente dans cette courte vidéo son projet pour la réindustrialisation de la France. Merci de la partager et aussi de booster la vidéo du YouTube ✊🏻🇨🇵\n#Presidentielle2027\nhttps://youtu.be/fjbplAr7DQ0?si=gk-qH4RN1K10A0Tp"
-    },
-    {
-      "author_name": "Les Patriotes",
-      "published_at": "2026-12-25 15:30",
-      "text": "[Retweet de @LesPatriotes94] Joyeux Noël à vous🎄✨\nNous vous souhaitons autant de bonheur que nos militants ont mis d'énergie à couvrir les murs de nos idées. 🇫🇷"
-    },
-    {
-      "author_name": "Boulevard Voltaire",
-      "published_at": "2026-12-25 15:32",
-      "text": "[CHANTER NOËL] \"Entre le boeuf et l'âne gris\", le plus vieux chant de la Nativité | Par  @VicRiquetti\nUne berceuse pour le petit Jésus qui rappelle l'humilité de l'Incarnation et la simplicité de la crèche \n \nhttps://www.bvoltaire.fr/chanter-noel-entre-le-boeuf-et-lane-gris-le-plus-vieux-chant-de-la-nativite/"
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-25 15:32",
-      "text": "La Finlande convoque l’ambassadeur russe après qu’un engin volant, «probablement» un missile tiré par Moscou, a été abattu\nhttps://www.lefigaro.fr/international/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs-20261225"
-    },
-    {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-25 15:33",
-      "text": "La section de recherche (SR) de la gendarmerie de Pointe-à-Pitre a été saisie de l’enquête sur l’usage par les gendarmes de leur arme.\nhttps://l.lefigaro.fr/q0mQ"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-25 15:33",
-      "text": "Premier Noël sous un toit pour Anne-Christine, l’ancienne sans-abri relogée à Chartres : « Ça fait drôle de faire ses courses comme tout le monde »\n➡️ https://l.leparisien.fr/fq75"
-    },
-    {
-      "author_name": "Bruno Attal",
-      "published_at": "2026-12-25 15:37",
-      "text": "En France Melenchon pousse à ça dans les familles.\n\nJoyeux Noël\n[Cite @RadioGenoa] Family Christmas."
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-25 15:38",
-      "text": "Pr Jean-Yves Blaye : «Ce médicament double la survie des patients en rechute après un traitement classique» dans #100Actu\n\nToute l'info est à retrouver sur https://cnews.fr"
+      "author_name": "CourrierDesStratèges",
+      "published_at": "2026-12-26 15:25",
+      "text": "📍Assumons le Clint Eastwood qui est en chacun d'entre nous...\nhttps://www.lecourrierdesstrateges.fr/assumons-le-clint-eastwood-qui-est-en-chacun-dentre-nous/"
     },
     {
       "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-25 15:39",
-      "text": "Présidentielle 2027 : qui est Amine Kessaci, l’écologiste qui soutient Raphaël Glucksmann ? https://l.leparisien.fr/orfP",
+      "published_at": "2026-12-26 15:25",
+      "text": "« La Corée du Sud doit assurer elle-même sa défense » : Séoul entend construire des sous-marins à propulsion nucléaire\n➡️ https://l.leparisien.fr/pMBs",
       "also_by": [
         "Le Parisien"
       ]
     },
     {
+      "author_name": "CourrierDesStratèges",
+      "published_at": "2026-12-26 15:26",
+      "text": "📍💰Aider les pauvres... De la crèche à la prime de Noël versée par décret depuis 1998 : aider les pauvres a surtout servi à les tenir. Plaidoyer libertarien pour le plancher de Hayek ↘️↘️\nhttps://www.lecourrierdesstrateges.fr/aider-les-pauvres-cette-vieille-arme-bourgeoise-de-controle-social/"
+    },
+    {
+      "author_name": "Une Bonne Droite 🥊",
+      "published_at": "2026-12-26 15:27",
+      "text": "Ah, ce satané impérialisme américain qui oblige les communistes cubains à :\n\n- Emprisonner leurs opposants politiques.\n- Censurer la presse indépendante.\n- Interdire le multipartisme.\n- Réprimer les manifestations.\n- Harceler les dissidents jusque chez eux.\n- Pousser une partie\n[Cite @Fabien_Roussel] Je suis français et je soutiens Cuba contre l’impérialisme US."
+    },
+    {
+      "author_name": "CourrierDesStratèges",
+      "published_at": "2026-12-26 15:27",
+      "text": "🚨❓L'article 101 de la loi de finances pour 2027 rend permanente la collecte de vos publications par le fisc, sans droit d'opposition. Il reste le droit d'accès : une lettre au bureau SJCF-1D de la DGFiP, deux mois pour répondre, puis la CNIL...\nhttps://www.lecourrierdesstrateges.fr/reseaux-sociaux-comment-savoir-ce-que-le-fisc-a-collecte-sur-vous/"
+    },
+    {
       "author_name": "Europe 1",
-      "published_at": "2026-12-25 15:40",
-      "text": "Neige, vent et pluies torrentielles... Le ciel se déchaîne sur les Américains à Noël https://ow.ly/HSlR106LUaB"
+      "published_at": "2026-12-26 15:28",
+      "text": "Corée du Sud : le président Lee annonce le lancement d’un programme de sous-marins nucléaires https://ow.ly/gQHs106LVhR"
     },
     {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-25 15:42",
-      "text": "Politique, IA et génépi : l’humeur de David Abiker\n➡️ https://l.leparisien.fr/bOrb"
+      "author_name": "Rassemblement National",
+      "published_at": "2026-12-26 15:30",
+      "text": "🇫🇷 Obtenez votre carte Jeune collector 2027 !\n\nLa jeunesse de France veut reprendre son avenir en main. Adhérez aujourd’hui, rejoignez des milliers de jeunes patriotes mobilisés et faites gagner la France en 2027 avec Marine Le Pen et Jordan Bardella !\n\nJ’adhère :"
     },
     {
-      "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-25 15:42",
-      "text": "12/2022 Message du Père Noël aux complotistes : « Bonjour à tous mes petits complotistes adorés. Vous avez eu beaucoup de travail cette année. Entre éviter les injections, réveiller les endormis et ne pas croire tous les mensonges à la télé. Je suis fier de vous et vous annonce"
+      "author_name": "Agence France-Presse",
+      "published_at": "2026-12-26 15:30",
+      "text": "⚖️ L'homme de 48 ans suspecté d'avoir défenestré mercredi à Pantin les deux bébés jumelles de son ex-compagne a été mis en examen pour meurtre et tentatives de meurtre, des crimes passibles de la perpétuité, a indiqué le parquet de Bobigny."
+    },
+    {
+      "author_name": "Le Figaro",
+      "published_at": "2026-12-26 15:30",
+      "text": "Le suspect mis en examen. → https://l.lefigaro.fr/VQ1s"
+    },
+    {
+      "author_name": "Boulevard Voltaire",
+      "published_at": "2026-12-26 15:32",
+      "text": "La Chambre des lords bientôt abolie ? Une première depuis le dictateur Cromwell | Par Eric de Mascureau\nLe Premier ministre Andy Burnham entend mener cette réforme afin de donner davantage de pouvoir au peuple britannique. \n \nhttps://www.bvoltaire.fr/la-chambre-des-lords-bientot-abolie-une-premiere-depuis-le-dictateur-cromwell/"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-26 15:33",
+      "text": "😂 C’est un festival\n[Cite @jon_delorraine] 🔴🇫🇷 FLASH - Le vice président du parti Nouvelle Énergie de David Lisnard appelait à se mobiliser pour Macron en 2017.\n(Trouvaille de @french_report78)"
     },
     {
       "author_name": "Le Point",
-      "published_at": "2026-12-25 15:43",
-      "text": "Sept paires de chaussettes, nappe brodée, parka du PSG… et sept paquets de chips Bret’s\n\n➡️ https://l.lepoint.fr/0gh"
+      "published_at": "2026-12-26 15:37",
+      "text": "D’après les données de l’administration britannique, les médecins, les membres de l’aristocratie et ceux du clergé sont surreprésentés parmi les automobilistes ayant accumulé le plus de points de pénalité ces quatre dernières années.\n\n➡️ https://l.lepoint.fr/YFg"
     },
     {
-      "author_name": "Pierre Sautarel",
-      "published_at": "2026-12-25 15:44",
-      "text": "[Retweet de @F_Desouche] Grenoble (38) – Après un refus d’obtempérer, la police tire et blesse le conducteur. Trois policiers et un autre automobiliste sont aussi blessés"
+      "author_name": "CNEWS",
+      "published_at": "2026-12-26 15:38",
+      "text": "L'homme soupçonné d'avoir défenestré les deux bébés de son ex-campagne a été mis en examen pour meurtre et tentative de meurtre. https://mrf.lu/GtdRC"
     },
     {
-      "author_name": "Alain Weber",
-      "published_at": "2026-12-25 15:45",
-      "text": "Assa Traoré a l’effroyable culot de se comparer à Dreyfus ?\n\nQuelle indignité, quelle vulgarité, quelle arrogance.\n\nDreyfus était un honnête homme, fervent patriote, qui aimait et défendait la France.\n\nLa Famine Traoré est un mélange d’effroyables crapules, de délinquants, de"
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-26 15:39",
+      "text": "On va le répéter : c’est mi-Sarkozy, mi-Macron.\n\nMacron pour la promotion XXL du système, Sarkozy pour l’enfumage droitard.\n\nIl a déjà cédé sur les retraites, maintenant sur France TV.\n\nLa question n’est pas de savoir si c’est bien ou mal. \nC’est qu’il n’a pas d’idées, et qu’il\n[Cite @jon_delorraine] 🔴🇫🇷📺 FLASH - David Lisnard se ravise et ne veut plus privatiser l’audiovisuel public.\n\nDans une vidéo publiée sur sa chaîne YouTube, le président de Nouvelle Énergie explique renoncer à la privatisation de France 2. Il affirme toutefois vouloir réduire drastiquement les"
     },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-26 15:40",
+      "text": "⛓️ À Pantin, l'homme suspecté d'avoir défenestré deux nourrissons a été mis en examen \nhttps://www.sudradio.fr/societe/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre"
+    },
+    {
+      "author_name": "Cercle Aristote",
+      "published_at": "2026-12-26 15:41",
+      "text": "[Retweet de @LaurentOzon] Ce message dit tout ce qu'il y a à dire sur France Info."
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-26 15:45",
+      "text": "🎄 Trêve des confiseurs : peut-on vraiment déconnecter pendant les vacances ?\n\n🗣️ Fabienne Broucaret, rédactrice en chef de Courrier Cadres et Rebondir dans #LaTêteDansLeTaf : « Avec le digital, on a beau ne pas être au bureau, c’est pas pour autant qu’on coupe totalement »\n\n➡️"
+    }
+  ],
+  "context": [
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-25 15:47",
