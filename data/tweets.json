@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-26T01:40:54.628Z",
+  "updated_at": "2026-12-26T01:43:43.218Z",
   "window_hours": 24,
-  "window_start": "2026-12-25T01:40:54.628Z",
+  "window_start": "2026-12-25T01:43:43.218Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -23,7 +23,7 @@
       "minutes": 124
     }
   ],
-  "count": 727,
+  "count": 726,
   "tweets": [
     {
       "id": "2136637747439993301",
@@ -9462,19 +9462,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2136289129067327699"
-    },
-    {
-      "id": "2136276403956199450",
-      "created_at": "2026-12-25T01:42:39.000Z",
-      "author": "eciotti",
-      "author_name": "Eric Ciotti",
-      "type": "tweet",
-      "text": "Merci à nos policiers municipaux et nationaux, mobilisés cette nuit aux abords des églises de Nice pour que chacun puisse célébrer Noël en toute sérénité.\n\nVotre engagement, en pleine période de fêtes, protège les Niçois et nos traditions.",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/eciotti/status/2136276403956199450"
     }
   ]
 }

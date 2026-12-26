@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-26 02:40",
+  "updated_at": "2026-12-26 02:43",
   "last_run": {
-    "run_at": "2026-12-26 02:40",
-    "run_at_utc": "2026-12-26T01:40:54.628Z",
+    "run_at": "2026-12-26 02:43",
+    "run_at_utc": "2026-12-26T01:43:43.218Z",
     "fetched": 95,
-    "new_tweets": 1,
-    "saturation": 0.01,
+    "new_tweets": 0,
+    "saturation": 0,
     "gap_detected": false,
     "gap_minutes": 0,
-    "message": "Aucun trou détecté : 1 nouveaux tweets sur 95 récupérés."
+    "message": "Aucun trou détecté : 0 nouveaux tweets sur 95 récupérés."
   },
   "last_24h": {
-    "runs": 25,
+    "runs": 26,
     "runs_with_gap": 3,
     "total_gap": "2 h 57 min",
     "new_tweets": 729,
@@ -20,6 +20,16 @@
   },
   "advice": "Trous détectés sur les dernières 24 h : augmenter la fréquence des lancements.",
   "runs": [
+    {
+      "run_at": "2026-12-26 02:43",
+      "run_at_utc": "2026-12-26T01:43:43.218Z",
+      "fetched": 95,
+      "new_tweets": 0,
+      "saturation": 0,
+      "gap_detected": false,
+      "gap_minutes": 0,
+      "message": "Aucun trou détecté : 0 nouveaux tweets sur 95 récupérés."
+    },
     {
       "run_at": "2026-12-26 02:40",
       "run_at_utc": "2026-12-26T01:40:54.628Z",
