@@ -2,7 +2,8 @@ import {execFileSync} from 'node:child_process';
 import {existsSync, mkdirSync, readFileSync, writeFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import assert from 'node:assert/strict';
-import {slot, collect, assemble} from './edition.mjs';
+import {slot,fromHistory} from './flux.mjs';
+import {assemble} from './edition.mjs';
 
 process.chdir(fileURLToPath(new URL('../', import.meta.url)));
 process.env.GIT_TERMINAL_PROMPT = '0';
@@ -18,22 +19,12 @@ const draftPath = process.argv[3] || '.redaction/brouillon.json';
 const base = () => existsSync('site/brief.json') ? read('site/brief.json') : null;
 
 function select() {
-  const stores = [read('data/tweets.json')];
-  // Retrouver le début de la fenêtre en cas de publication tardive.
-  if (Date.parse(stores[0].window_start) > window.start) {
-    const commits = git('log','-40','--format=%H','--','data/tweets.json').split('\n');
-    for (const sha of commits.slice(1)) {
-      const store = JSON.parse(git('show',sha+':data/tweets.json'));
-      stores.push(store);
-      if (Date.parse(store.window_start) <= window.start) break;
-    }
-  }
-  const input = collect(stores,window);
+  const input = fromHistory(window);
+  assert(input.tweets.length,'Aucune publication dans la sélection');
   if (window.edition === 8) assert.equal(base()?.date,window.baseDate,'Brief de la veille indisponible');
   mkdirSync('.redaction',{recursive:true});
   write(inputPath,input);
-  const lines = input.tweets.map(t=>JSON.stringify([t.id,t.created_at,t.author,t.text,t.quoted_text]));
-  writeFileSync('.redaction/flux.jsonl',lines.join('\n')+'\n');
+
   console.log(input.meta);
 }
 

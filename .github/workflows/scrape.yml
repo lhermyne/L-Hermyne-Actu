@@ -25,7 +25,7 @@ jobs:
           node-version: 22
 
       - name: Récupérer les tweets
-        run: node fetch-list-tweets.mjs
+        run: node collecte/fetch-list-tweets.mjs
 
       - name: Publier les fichiers mis à jour
         run: |
@@ -37,4 +37,5 @@ jobs:
             exit 0
           fi
           git commit -m "data: tweets du $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git pull --rebase origin main
           git push

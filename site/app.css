@@ -1120,3 +1120,5 @@
 
   body { margin: 0; }
   [hidden] { display: none !important; }
+
+  .alert { white-space: pre-line; overflow-wrap: anywhere; }

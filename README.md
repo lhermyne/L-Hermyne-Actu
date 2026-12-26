@@ -1,25 +1,15 @@
 # Le Brief
 
-[Lire Le Brief](https://lhermyne.github.io/L-Hermyne-Actu/) · [Liste X](https://x.com/i/lists/1896274078501126399) · [Déploiements](https://github.com/lhermyne/L-Hermyne-Actu/actions/workflows/site.yml)
+[Lire le site](https://lhermyne.github.io/L-Hermyne-Actu/) · [Dernière collecte](data/tweets-compact.json) · [Vérifier les interruptions](data/gaps.json) · [Suivre les publications](../../actions)
 
-| Heure de Paris | Publication |
+| Dossier | À quoi il sert |
 | --- | --- |
-| 20 h | Bilan des 24 dernières heures. Le nouveau brief remplace le précédent et efface le complément. |
-| 8 h | Nouveaux sujets, ajouts et corrections depuis 20 h la veille. Le brief du soir reste lisible. |
+| [site](site/) | Page publique. Le soir, le site lit brief.json. Le matin, update.json complète cette édition. |
+| [data](data/) | Publications brutes, version compacte pour la rédaction et relevés du crawler. |
+| [collecte](collecte/) | Programme qui récupère les posts de la liste X et les envoie sur GitHub. |
+| [redaction](redaction/) | Consignes, sources et contrôles de publication. |
+| [.github/workflows](.github/workflows/) | Opérations automatiques de GitHub, dont la mise en ligne sur Pages. |
 
-Le soir, sept sujets essentiels ouvrent une édition visant 10 minutes de lecture et 17 avec les détails. Les horaires correspondent au début de la rédaction. La vérification et la mise en ligne prennent ensuite quelques minutes.
+Le bilan du soir couvre les 24 heures précédant 20 h à Paris. Le complément du matin reprend les nouveautés depuis 20 h la veille. Le nombre de sujets et de points essentiels dépend des faits vérifiés. Les horaires de collecte incomplets apparaissent au-dessus du journal.
 
-## Où intervenir
-
-- `site/` contient toute la page publique. La maquette lit `brief.json` et `update.json`. Un ajout est affiché uniquement sur le brief auquel il se rapporte.
-- [Rédaction](redaction/README.md) décrit les commandes et le format des éditions. [Répertoire des sources](redaction/SOURCES.md).
-- [Collecte](COLLECTE.md) décrit les scripts Node.js en racine, leurs fonctions dans `lib/` et les fichiers glissants de `data/`. Le collecteur local et le workflow de secours restent indépendants de la rédaction.
-- `.github/workflows/site.yml` publie uniquement `site/` sur GitHub Pages après un changement de la page sur main. Un changement de données brutes seul ne déclenche aucune publication.
-
-## Fonctionnement
-
-Le Planificateur de tâches Windows lance la rédaction sans ouvrir l’application Codex. Le programme lit le dépôt, recherche et recoupe les faits, rédige en français puis exécute les contrôles de publication. Le poste doit être allumé et connecté, avec la session Windows ouverte et les accès au lanceur Codex et à GitHub valides. Les éditions utilisent le forfait ChatGPT du lanceur. Le dépôt seul ne rédige pas les articles. Le site reste accessible lorsque le PC est éteint.
-
-Le volume annoncé correspond aux posts distincts collectés dans la période, y compris les reprises. Une alerte indique les lacunes connues. La purge à 24 h concerne les fichiers courants. Les anciens commits du dépôt public restent consultables dans l’historique Git.
-
-Pour tester les règles de publication avec Node.js 22 ou ultérieur, lancer `node --test redaction/edition.test.mjs`.
+Le fichier courant conserve 24 heures de messages. Les anciennes versions restent accessibles dans l’historique public Git.

@@ -3,9 +3,10 @@
   "edition": 20,
   "generatedAt": "2026-12-25T19:00:00.000Z",
   "windowHours": 24,
-  "postsAnalysed": 725,
+  "postsAnalysed": 686,
   "period": "Les dernières 24 heures",
-  "alert": "Collecte partielle · 3 interruptions possibles",
+  "alert": "Couverture déclarée incomplète.\nPublications potentiellement manquantes du 25/12 de 12 h 05 à 12 h 25, du 25/12 de 13 h 36 à 14 h 09, du 25/12 de 17 h 36 à 19 h 41.",
+  "lastCollection": "2026-12-25 22:33",
   "essential": [
     {
       "ref": "scrutin",
@@ -62,13 +63,7 @@
             },
             {
               "kind": "post",
-              "label": "@Europe1",
-              "url": "https://x.com/Europe1/status/2136410149262614652"
-            },
-            {
-              "kind": "post",
-              "label": "@le_Parisien",
-              "url": "https://x.com/le_Parisien/status/2136407049055735930"
+              "label": "Europe 1 · 11:34"
             }
           ]
         },
@@ -88,8 +83,7 @@
             },
             {
               "kind": "post",
-              "label": "@le_Parisien",
-              "url": "https://x.com/le_Parisien/status/2136534722088194363"
+              "label": "Le Parisien · 19:49"
             }
           ]
         },
@@ -114,8 +108,7 @@
             },
             {
               "kind": "post",
-              "label": "@_polemia",
-              "url": "https://x.com/_polemia/status/2136367547570098418"
+              "label": "Polémia · 08:44"
             }
           ]
         }
@@ -146,13 +139,11 @@
             },
             {
               "kind": "post",
-              "label": "@Le_Figaro",
-              "url": "https://x.com/Le_Figaro/status/2136228006779613628"
+              "label": "Le Figaro · 23:30"
             },
             {
               "kind": "post",
-              "label": "@F_Desouche",
-              "url": "https://x.com/F_Desouche/status/2136433894811369930"
+              "label": "Fdesouche.com est une revue de presse · 13:08"
             }
           ]
         },
@@ -177,18 +168,15 @@
             },
             {
               "kind": "post",
-              "label": "@CNEWS",
-              "url": "https://x.com/CNEWS/status/2136221751210029548"
+              "label": "CNEWS · 23:05"
             },
             {
               "kind": "post",
-              "label": "@Le_Figaro",
-              "url": "https://x.com/Le_Figaro/status/2136333703806603745"
+              "label": "Le Figaro · 06:30"
             },
             {
               "kind": "post",
-              "label": "@CNEWS",
-              "url": "https://x.com/CNEWS/status/2136480526668018169"
+              "label": "CNEWS · 07:48"
             }
           ]
         }
@@ -219,18 +207,15 @@
             },
             {
               "kind": "post",
-              "label": "@Europe1",
-              "url": "https://x.com/Europe1/status/2136457033394045160"
+              "label": "Europe 1 · 14:40"
             },
             {
               "kind": "post",
-              "label": "@le_Parisien",
-              "url": "https://x.com/le_Parisien/status/2136456659836829732"
+              "label": "Le Parisien · 14:38"
             },
             {
               "kind": "post",
-              "label": "@CNEWS",
-              "url": "https://x.com/CNEWS/status/2136493648208331244"
+              "label": "CNEWS · 17:05"
             }
           ]
         },
@@ -255,13 +240,11 @@
             },
             {
               "kind": "post",
-              "label": "@afpfr",
-              "url": "https://x.com/afpfr/status/2136392590689783809"
+              "label": "Agence France-Presse · 10:24"
             },
             {
               "kind": "post",
-              "label": "@CNEWS",
-              "url": "https://x.com/CNEWS/status/2136428118789214468"
+              "label": "CNEWS · 12:45"
             }
           ]
         },
@@ -291,18 +274,15 @@
             },
             {
               "kind": "post",
-              "label": "@Europe1",
-              "url": "https://x.com/Europe1/status/2136461974338699341"
+              "label": "Europe 1 · 15:00"
             },
             {
               "kind": "post",
-              "label": "@Le_Figaro",
-              "url": "https://x.com/Le_Figaro/status/2136470081353724169"
+              "label": "Le Figaro · 15:32"
             },
             {
               "kind": "post",
-              "label": "@afpfr",
-              "url": "https://x.com/afpfr/status/2136477095865798958"
+              "label": "Agence France-Presse · 16:00"
             }
           ]
         },
@@ -327,13 +307,11 @@
             },
             {
               "kind": "post",
-              "label": "@le_Parisien",
-              "url": "https://x.com/le_Parisien/status/2136385063746986393"
+              "label": "Le Parisien · 09:54"
             },
             {
               "kind": "post",
-              "label": "@Thinker_View",
-              "url": "https://x.com/Thinker_View/status/2136393738549354567"
+              "label": "ThinkerView · 10:28"
             }
           ]
         }
@@ -359,13 +337,11 @@
             },
             {
               "kind": "post",
-              "label": "@leJDD",
-              "url": "https://x.com/leJDD/status/2136401329467642224"
+              "label": "Le JDD · 10:59"
             },
             {
               "kind": "post",
-              "label": "@LeMediaEn442",
-              "url": "https://x.com/LeMediaEn442/status/2136401955115139374"
+              "label": "Le Média en 4⃣-4⃣-2⃣ · 11:01"
             }
           ]
         },
@@ -390,8 +366,7 @@
             },
             {
               "kind": "post",
-              "label": "@LePoint",
-              "url": "https://x.com/LePoint/status/2136492390013718978"
+              "label": "Le Point · 17:00"
             }
           ]
         },
@@ -416,8 +391,7 @@
             },
             {
               "kind": "post",
-              "label": "@Le_Figaro",
-              "url": "https://x.com/Le_Figaro/status/2136499892742975810"
+              "label": "Le Figaro · 17:30"
             }
           ]
         },
@@ -442,8 +416,7 @@
             },
             {
               "kind": "post",
-              "label": "@afpfr",
-              "url": "https://x.com/afpfr/status/2136371780650422513"
+              "label": "Agence France-Presse · 09:01"
             }
           ]
         }
@@ -469,13 +442,11 @@
             },
             {
               "kind": "post",
-              "label": "@afpfr",
-              "url": "https://x.com/afpfr/status/2136424230099005623"
+              "label": "Agence France-Presse · 12:30"
             },
             {
               "kind": "post",
-              "label": "@le_Parisien",
-              "url": "https://x.com/le_Parisien/status/2136455722036576439"
+              "label": "Le Parisien · 14:35"
             }
           ]
         },
@@ -500,8 +471,7 @@
             },
             {
               "kind": "post",
-              "label": "@CNEWS",
-              "url": "https://x.com/CNEWS/status/2136484224228073712"
+              "label": "CNEWS · 16:28"
             }
           ]
         },
@@ -526,8 +496,7 @@
             },
             {
               "kind": "post",
-              "label": "@BVoltaire",
-              "url": "https://x.com/BVoltaire/status/2136458712768209179"
+              "label": "Boulevard Voltaire · 14:47"
             }
           ]
         },
@@ -547,8 +516,7 @@
             },
             {
               "kind": "post",
-              "label": "@SudRadio",
-              "url": "https://x.com/SudRadio/status/2136409322728898604"
+              "label": "Sud Radio · 11:30"
             }
           ]
         }
@@ -729,71 +697,5 @@
       "url": "https://www.sudradio.fr/sud-radio/noel-le-secours-populaire-fete-les-50-ans-de-son-pere-noel-vert-dans-une-precarite-grandissante"
     }
   ],
-  "sourcesAccounts": [
-    {
-      "name": "Europe 1",
-      "handle": "@Europe1",
-      "url": "https://x.com/Europe1"
-    },
-    {
-      "name": "Le Parisien",
-      "handle": "@le_Parisien",
-      "url": "https://x.com/le_Parisien"
-    },
-    {
-      "name": "Polémia",
-      "handle": "@_polemia",
-      "url": "https://x.com/_polemia"
-    },
-    {
-      "name": "Le Figaro",
-      "handle": "@Le_Figaro",
-      "url": "https://x.com/Le_Figaro"
-    },
-    {
-      "name": "Fdesouche.com est une revue de presse",
-      "handle": "@F_Desouche",
-      "url": "https://x.com/F_Desouche"
-    },
-    {
-      "name": "CNEWS",
-      "handle": "@CNEWS",
-      "url": "https://x.com/CNEWS"
-    },
-    {
-      "name": "Agence France-Presse",
-      "handle": "@afpfr",
-      "url": "https://x.com/afpfr"
-    },
-    {
-      "name": "ThinkerView",
-      "handle": "@Thinker_View",
-      "url": "https://x.com/Thinker_View"
-    },
-    {
-      "name": "Le JDD",
-      "handle": "@leJDD",
-      "url": "https://x.com/leJDD"
-    },
-    {
-      "name": "Le Média en 4⃣-4⃣-2⃣",
-      "handle": "@LeMediaEn442",
-      "url": "https://x.com/LeMediaEn442"
-    },
-    {
-      "name": "Le Point",
-      "handle": "@LePoint",
-      "url": "https://x.com/LePoint"
-    },
-    {
-      "name": "Boulevard Voltaire",
-      "handle": "@BVoltaire",
-      "url": "https://x.com/BVoltaire"
-    },
-    {
-      "name": "Sud Radio",
-      "handle": "@SudRadio",
-      "url": "https://x.com/SudRadio"
-    }
-  ]
+  "sourcesAccounts": []
 }

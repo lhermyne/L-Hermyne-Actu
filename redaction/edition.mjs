@@ -1,62 +1,5 @@
 import assert from 'node:assert/strict';
 
-const H = 3600000;
-const local = new Intl.DateTimeFormat('sv-SE', {
-  timeZone: 'Europe/Paris', dateStyle: 'short', timeStyle: 'short'
-});
-const paris = date => local.format(date);
-
-// Les deux heures de bouclage existent même les jours de changement d'heure.
-function instant(day, hour) {
-  const stamp = day + ' ' + String(hour).padStart(2, '0') + ':00';
-  const utc = Date.parse(stamp.replace(' ', 'T') + ':00Z');
-  const match = [utc - H, utc - 2*H].find(t => paris(t) === stamp);
-  assert(match, 'Date parisienne invalide');
-  return match;
-}
-
-export function slot(now = Date.now()) {
-  const [today, time] = paris(now).split(' ');
-  const yesterday = new Date(Date.parse(today) - 24*H).toISOString().slice(0,10);
-  const date = time < '08:00' ? yesterday : today;
-  const edition = time >= '08:00' && time < '20:00' ? 8 : 20;
-  const end = instant(date, edition);
-  const start = edition === 8 ? instant(yesterday, 20) : end - 24*H;
-  return { date, edition, start, end, ...(edition === 8 ? {baseDate:yesterday} : {}) };
-}
-
-export function collect(stores, window) {
-  const { start, end } = window;
-  const unique = new Map();
-  const gaps = new Set();
-  let earliest = Infinity, latest = 0;
-  for (const store of stores) {
-    assert.equal(store.list_id, '1896274078501126399');
-    earliest = Math.min(earliest, Math.max(Date.parse(store.window_start), Date.parse(store.covered_since)));
-    latest = Math.max(latest, Date.parse(store.updated_at));
-    for (const gap of store.possible_gaps) {
-      if (Date.parse(gap.to) > start && Date.parse(gap.from) < end) gaps.add(gap.from);
-    }
-    for (const t of store.tweets) {
-      const ts = Date.parse(t.created_at);
-      if (ts >= start && ts < end && !unique.has(t.id)) unique.set(t.id, t);
-    }
-  }
-  assert(unique.size && latest >= end - 2*H, 'Flux vide ou trop ancien, conserver la page en ligne');
-  const notices = [];
-  if (gaps.size || earliest > start) notices.push('Collecte partielle' + (gaps.size ? ' · ' + gaps.size + (gaps.size === 1 ? ' interruption possible' : ' interruptions possibles') : ''));
-  if (latest < end - 60000) notices.push('Dernier relevé à ' + paris(latest).slice(-5));
-  const tweets = [...unique.values()].sort((a,b) => a.created_at.localeCompare(b.created_at));
-  const {date, edition, baseDate} = window;
-  return {
-    meta: {date, edition, baseDate, generatedAt:new Date(end).toISOString(),
-      windowHours:(end-start)/H, postsAnalysed:tweets.length,
-      period:edition === 8 ? 'La nuit de 20 h à 8 h' : 'Les dernières 24 heures',
-      alert:notices.join(' · ')},
-    tweets
-  };
-}
-
 function valid(s) {
   assert(typeof s === 'string' && s.trim(), 'Texte manquant');
   return s.trim();
@@ -72,26 +15,24 @@ export function assemble(input, draft, base) {
   if (morning) assert.equal(base?.date, meta.baseDate, 'Édition de la veille absente');
   const previous = new Set(morning ? base.sections.flatMap(s=>s.topics.map(t=>t.id)) : []);
   const refs = new Set();
-  const posts = new Map(tweets.map(t=>[t.id,t]));
-  const articles = new Map(), accounts = new Map();
+
+  const articles = new Map();
 
   function sources(item) {
     assert(item.posts?.length && item.articles?.length, 'Un post et un article requis par sujet');
     const result = item.articles.map(a=>{
       const url = new URL(valid(a.url));
-      assert(url.protocol === 'https:' && url.pathname !== '/' && !url.username && !url.password, 'Lien direct HTTPS requis');
+      assert(!['x.com','twitter.com','t.co'].includes(url.hostname.replace(/^www\./,'')) && url.protocol === 'https:' && url.pathname !== '/' && !url.username && !url.password, 'Lien direct HTTPS requis');
       const media = valid(a.media), title = valid(a.title);
       articles.set(url.href,{media,title,url:url.href});
       return {kind:'article',label:media,url:url.href};
     });
-    for (const id of new Set(item.posts)) {
-      const t = posts.get(id);
-      assert(t && /^\w+$/.test(t.author) && /^\d+$/.test(id), 'Post absent de la fenêtre : ' + id);
-      assert(!forbidden.test(t.author+' '+t.author_name), 'Source personnelle interdite');
-      const handle = '@'+t.author;
-      const url = 'https://x.com/'+t.author+'/status/'+id;
-      accounts.set(handle,{name:t.author_name,handle,url:'https://x.com/'+t.author});
-      result.push({kind:'post', label:handle, url});
+    for (const post of item.posts) {
+      const snippet=valid(post.extrait);
+      const row=tweets.find(t=>t.published_at===post.heure && t.author_name===post.compte && t.text.includes(snippet));
+      assert(row && snippet.length>=Math.min(row.text.length,16),'Extrait absent de la sélection compacte');
+      const label=row.author_name+' · '+row.published_at.slice(11);
+      result.push({kind:'post',label});
     }
     return result;
   }
@@ -112,7 +53,9 @@ export function assemble(input, draft, base) {
     refs.add(u.ref);
     return {ref:u.ref, kind:u.kind === 'correction' ? 'correction' : 'ajout', text:valid(u.text), sources:sources(u)};
   });
-  assert(refs.size && draft.essential?.length, 'Édition vide');
+  assert(refs.size || (morning && draft.rienDeNouveau===true), 'Édition vide');
+  assert(Array.isArray(draft.essential),'Liste des essentiels requise');
+  assert(new Set(draft.essential.map(i=>i.ref)).size===draft.essential.length,'Essentiels en double');
   function items(list = []) {
     return list.map(i=>{
       assert(refs.has(i.ref), 'Renvoi sans sujet dans cette édition');
@@ -121,31 +64,13 @@ export function assemble(input, draft, base) {
   }
   const edition = {...meta, essential:items(draft.essential), sections, updates, watch:items(draft.watch),
     brief:items(draft.brief), changed:items(draft.changed),
-    sourcesArticles:[...articles.values()],sourcesAccounts:[...accounts.values()]};
+    sourcesArticles:[...articles.values()],sourcesAccounts:[]};
   assert(!forbidden.test(JSON.stringify(edition)), 'Attribution interdite');
-  if (!morning) validateLength(edition);
+
+  if(!refs.size) edition.notice='Aucune nouveauté vérifiée depuis le bouclage du soir.';
   return edition;
 }
 
-export function reading(edition) {
-  const words = text=>text.trim().split(/\s+/).length;
-  let core = [...edition.essential,...edition.watch,...edition.changed,...edition.brief].reduce((n,i)=>n+words(i.text),0);
-  let extra = 0;
-  for (const t of edition.sections.flatMap(s=>s.topics)) {
-    core += words(t.title)+words(t.summary);
-    for(const p of t.detail) extra+=words(p);
-  }
-  return {core,total:core+extra};
-}
-
-function validateLength(edition) {
-  assert(edition.essential.length === 7 && new Set(edition.essential.map(i=>i.ref)).size===7,
-    'Sept essentiels distincts requis le soir');
-  const {core,total} = reading(edition);
-  assert(core>=2090 && total>=3630 && total-core>=1250,
-    'Longueur insuffisante. Mots visibles '+core+' / 2200, total '+total+' / 3740, détails '+(total-core)+' / 1540');
-}
-// Les liens de navigation sont dérivés du numéro de la note, jamais rédigés par le modèle.
 export function linkStories(meta, notes, stories, base) {
   const {edition,date}=meta;
   const sections=new Map(), updates=[], essential=[], watch=[], seen=new Set();
@@ -171,7 +96,7 @@ export function linkStories(meta, notes, stories, base) {
       }
       sections.get(title).topics.push({id:ref,title:story.titre,summary:story.resume,detail:story.details,posts,articles});
     }
-    if(essential.length<7 && !essential.some(i=>i.ref===ref)) essential.push({ref,text:valid(story.essentiel)});
+    if(story.essentiel?.trim() && !essential.some(i=>i.ref===ref)) essential.push({ref,text:valid(story.essentiel)});
     if(story.suivi?.trim())watch.push({ref,text:story.suivi});
   }
   return {date,edition,sections:[...sections.values()],updates,essential,watch};

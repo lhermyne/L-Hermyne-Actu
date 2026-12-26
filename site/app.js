@@ -388,7 +388,8 @@
           : asText(base.period),
         postsAnalysed: Number(base.postsAnalysed || 0) + Number(update ? update.postsAnalysed || 0 : 0),
         isSample: Boolean(base.sample) || Boolean(update && update.sample),
-        alert: update ? [base.alert && "Soir · " + base.alert, update.alert && "Matin · " + update.alert].filter(Boolean).join(" / ") : asText(base.alert),
+        notice: asText(update && update.notice),
+        alert: update ? [base.alert && "Soir · " + base.alert, update.alert && "Matin · " + update.alert].filter(Boolean).join("\n") : asText(base.alert),
         sections: sections,
         essentialBase: normalizeItems(base.essential, false),
         essentialUpdate: update ? normalizeItems(update.essential, true) : [],
@@ -545,7 +546,7 @@
 
       if (!view.hasUpdate || !view.generated) {
         return [{
-          label: windowHours + " h de veille",
+          label: windowHours + " h prévues",
           start: baseStart,
           end: view.baseGenerated,
           kind: "new"
@@ -554,7 +555,7 @@
 
       return [
         { label: "brief de la veille", start: baseStart, end: view.baseGenerated, kind: "context" },
-        { label: "ajouts", start: view.baseGenerated, end: view.generated, kind: "new" }
+        { label: "veille de nuit", start: view.baseGenerated, end: view.generated, kind: "new" }
       ];
     }
 
@@ -572,7 +573,7 @@
         return segment.label + " de " + formatClock(segment.start) + " à " + formatClock(segment.end);
       });
       wrapper.setAttribute("role", "img");
-      wrapper.setAttribute("aria-label", "Fenêtre couverte : " + description.join(", "));
+      wrapper.setAttribute("aria-label", "Période prévue, voir les alertes de collecte. " + description.join(", "));
 
       var track = createElement("div", "coverage-track");
       var labels = createElement("div", "coverage-labels");
@@ -627,6 +628,8 @@
         statParts.push(topicCount + (topicCount > 1 ? " sujets traités" : " sujet traité"));
       }
 
+      var collection = (view.update || view.base).lastCollection;
+      if (collection) statParts.push("relevé du " + collection.slice(8, 10) + "/" + collection.slice(5, 7) + " à " + collection.slice(-5).replace(":", " h "));
       var footText = createElement("div", "masthead-foot-text");
       appendAll(footText, [
         statParts.length > 0 ? createElement("span", "", statParts.join(" · ")) : null,
@@ -1244,7 +1247,7 @@
             title: view.hasUpdate ? "L'essentiel d'hier soir" : "L'essentiel",
             emoji: "🔥",
             hue: "amber",
-            countText: "classé par importance"
+            countText: countLabel(view.essentialBase.length)
           })
         });
       }
@@ -1347,6 +1350,7 @@
       }
 
       fragment.appendChild(buildMasthead(view, reading));
+      if (view.notice) fragment.appendChild(createElement("p", "footnote", view.notice));
 
       var navParts = buildNav(parts);
       if (parts.length > 0) {

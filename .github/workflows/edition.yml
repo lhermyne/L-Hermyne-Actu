@@ -1,0 +1,57 @@
+name: Rédaction et publication du Brief
+on:
+  push:
+    branches: [main]
+    paths: ['redaction/envoi.json']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: redaction
+  cancel-in-progress: false
+
+jobs:
+  edition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 120
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Contrôler et composer les cartes
+        run: node redaction/publier.mjs
+      - name: Enregistrer uniquement les éditions
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/brief.json site/update.json
+          git commit -m "Publier le journal du $(TZ=Europe/Paris date +%F) après vérification du flux"
+          for i in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            git fetch origin main
+            git diff --quiet HEAD^...origin/main -- site redaction || exit 1
+            git rebase origin/main
+          done
+          exit 1
+      # Un envoi avec GITHUB_TOKEN ne déclenche pas un second workflow push.
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+  publier:
+    needs: edition
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

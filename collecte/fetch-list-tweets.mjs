@@ -41,7 +41,7 @@ function readOptions() {
         options: {
             list: { type: "string", default: DEFAULT_LIST_ID },
             hours: { type: "string", default: "24" },
-            "data-dir": { type: "string", default: join(SCRIPT_DIR, "data") },
+            "data-dir": { type: "string", default: join(SCRIPT_DIR, "..", "data") },
         },
     });
 

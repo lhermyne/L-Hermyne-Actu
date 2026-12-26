@@ -1,4 +1,4 @@
-# fetch-list-tweets
+# Collecter la liste X
 
 Accumule les tweets d'une liste X sur les dernières 24 h (fenêtre glissante) et produit
 un fichier compact lisible par une IA pour en faire un résumé.
@@ -6,7 +6,7 @@ un fichier compact lisible par une IA pour en faire un résumé.
 - **Prérequis** : Node.js ≥ 18, et rien d'autre (pas de `npm install`, de compte, de cookie, de clé d'API ni de navigateur).
 - **Portable** : copiez le dossier (script + `lib/`) sur n'importe quel PC ou serveur.
 
-## Utilisation
+## Utilisation depuis le dossier collecte
 
 ```bash
 node fetch-list-tweets.mjs --list https://x.com/i/lists/1896274078501126399 --hours 24
@@ -16,7 +16,7 @@ node fetch-list-tweets.mjs --list https://x.com/i/lists/1896274078501126399 --ho
 |--------------|--------------------------|------------------------------------|
 | `--list`     | `1896274078501126399`    | Identifiant ou URL de la liste     |
 | `--hours`    | `24`                     | Fenêtre glissante conservée        |
-| `--data-dir` | `data/` à côté du script | Dossier des fichiers produits      |
+| `--data-dir` | `data/` à la racine du dépôt | Dossier des fichiers produits      |
 
 ## Fichiers produits
 
