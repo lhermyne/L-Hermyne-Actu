@@ -1,6 +1,6 @@
 # Écrire et publier le journal
 
-La tâche cloud lit [les consignes](ligne.md) et le [répertoire de vérification](SOURCES.md). Elle a besoin des droits de lecture et d’écriture sur ce dépôt. Le compte connecté au poste qui collecte les tweets possède ses propres droits. La publication cloud nécessite l’autorisation du connecteur pour ce dépôt. Les trois scripts Windows (installer.ps1, automatique.mjs et brief.mjs) permettent un secours local pendant la transition. Une seule rédaction doit être active.
+La tâche cloud lit [les consignes](ligne.md) et le [répertoire de vérification](SOURCES.md). Elle a besoin des droits de lecture et d’écriture sur ce dépôt. Le compte connecté au poste qui collecte les tweets possède ses propres droits. La publication cloud nécessite l’autorisation du connecteur pour ce dépôt. La tâche de 8 h et 20 h utilise la connexion GitHub lhermyne et vérifie son identité et son droit d’écriture avant chaque envoi.
 
 ## Du fil à la page
 

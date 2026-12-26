@@ -70,34 +70,3 @@ export function assemble(input, draft, base) {
   if(!refs.size) edition.notice='Aucune nouveauté vérifiée depuis le bouclage du soir.';
   return edition;
 }
-
-export function linkStories(meta, notes, stories, base) {
-  const {edition,date}=meta;
-  const sections=new Map(), updates=[], essential=[], watch=[], seen=new Set();
-  const previous=new Set(edition===8 ? base.sections.flatMap(s=>s.topics.map(t=>t.id)) : []);
-  assert(Array.isArray(stories),'Liste articles manquante');
-  for (const story of stories) {
-    const number=Number(story.numero);
-    const note=notes[number-1];
-    assert(Number.isInteger(number) && note && !seen.has(number),'Numéro de note invalide ou répété');
-    seen.add(number);
-    const {posts,articles}=note;
-    const addition=edition===8 && Boolean(note.ref);
-    assert(!addition || previous.has(note.ref),'Complément sans référence valide à la veille');
-    const ref=addition ? note.ref : 's-'+date+'-'+edition+'-'+number;
-    if (addition) {
-      updates.push({ref,kind:story.correction===true?'correction':'ajout',text:story.resume,posts,articles});
-    } else {
-      const title=valid(story.rubrique);
-      if(!sections.has(title)) {
-        const id=title.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-');
-        assert(id && ![...sections.values()].some(s=>s.id===id),'Rubrique ambiguë');
-        sections.set(title,{title,id,topics:[]});
-      }
-      sections.get(title).topics.push({id:ref,title:story.titre,summary:story.resume,detail:story.details,posts,articles});
-    }
-    if(story.essentiel?.trim() && !essential.some(i=>i.ref===ref)) essential.push({ref,text:valid(story.essentiel)});
-    if(story.suivi?.trim())watch.push({ref,text:story.suivi});
-  }
-  return {date,edition,sections:[...sections.values()],updates,essential,watch};
-}
