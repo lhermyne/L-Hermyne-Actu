@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-26T00:10:30.659Z",
+  "updated_at": "2026-12-26T00:40:38.938Z",
   "window_hours": 24,
-  "window_start": "2026-12-25T00:10:30.659Z",
+  "window_start": "2026-12-25T00:40:38.938Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -25,6 +25,45 @@
   ],
   "count": 732,
   "tweets": [
+    {
+      "id": "2136621783612563688",
+      "created_at": "2026-12-26T00:35:04.000Z",
+      "author": "InfoMdia",
+      "author_name": "Médias-Presse-Info",
+      "type": "tweet",
+      "text": "🕊️ En ce lendemain de Noël, l'Église célèbre Saint Étienne, le tout premier martyr chrétien. Plongez dans l'histoire de ce saint lévite et la tradition chrétienne. \n\n#saintetienne #tradition #catholique https://www.medias-presse.info/samedi-26-decembre-saint-etienne-premier-martyr-2/254622/",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/InfoMdia/status/2136621783612563688"
+    },
+    {
+      "id": "2136619799761338632",
+      "created_at": "2026-12-26T00:27:11.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Loto de Noël : un joueur remporte le gros lot de 20 millions d’euros\n➡️ https://l.leparisien.fr/h1zh",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2136619799761338632"
+    },
+    {
+      "id": "2136618373639463414",
+      "created_at": "2026-12-26T00:21:31.000Z",
+      "author": "actionfrancaise",
+      "author_name": "Action Française",
+      "type": "quote",
+      "text": "« Un antifa » pour parler de ton assistant parlementaire qui a assassiné Quentin parce que catholique et français et fier de l’être.\nBozo retourne au coin, prendre la parole ne te réussi pas visiblement…",
+      "retweeted_author": null,
+      "quoted_author": "ArnaultRaphael",
+      "quoted_text": "« Un automobiliste » pour parler d’un néo nazi qui a tenté d’écraser des enfants parce que noirs\n\nLe rôle des médias, des plateaux de Bolloré jusqu’au service public bousillé par le macronisme, ce sera dans les livres d’histoire",
+      "lang": "fr",
+      "url": "https://x.com/actionfrancaise/status/2136618373639463414"
+    },
     {
       "id": "2136615417468858537",
       "created_at": "2026-12-26T00:09:46.000Z",
@@ -9501,45 +9540,6 @@
       "quoted_text": null,
       "lang": "en",
       "url": "https://x.com/ThaisEscufon/status/2136261057979293812"
-    },
-    {
-      "id": "2136259395398898172",
-      "created_at": "2026-12-25T00:35:04.000Z",
-      "author": "InfoMdia",
-      "author_name": "Médias-Presse-Info",
-      "type": "tweet",
-      "text": "⭐ En ce jour de la Nativité, plongez dans le récit historique et spirituel de la naissance du Christ à Bethléem. Redécouvrez le sens profond de Noël à travers la liturgie et la tradition catholique. \n\n#noel #jesus #liturgie #catholique https://www.medias-presse.info/vendredi-25-decembre-nativite-de-notre-seigneur-jesus-christ-2/254619/",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/InfoMdia/status/2136259395398898172"
-    },
-    {
-      "id": "2136259035997352268",
-      "created_at": "2026-12-25T00:33:38.000Z",
-      "author": "gabriellecluzel",
-      "author_name": "Gabrielle Cluzel",
-      "type": "tweet",
-      "text": "Joyeux Noël !",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/gabriellecluzel/status/2136259035997352268"
-    },
-    {
-      "id": "2136254212732494218",
-      "created_at": "2026-12-25T00:14:28.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Laponie, Tanzanie, Paris… Où les joueurs du PSG passent-ils Noël ?\n➡️ https://l.leparisien.fr/C5F8",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2136254212732494218"
     }
   ]
 }
