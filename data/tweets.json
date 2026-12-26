@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-26T04:11:37.093Z",
+  "updated_at": "2026-12-26T04:41:51.365Z",
   "window_hours": 24,
-  "window_start": "2026-12-25T04:11:37.093Z",
+  "window_start": "2026-12-25T04:41:51.365Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -23,8 +23,21 @@
       "minutes": 124
     }
   ],
-  "count": 729,
+  "count": 728,
   "tweets": [
+    {
+      "id": "2136677221649502519",
+      "created_at": "2026-12-26T04:15:21.000Z",
+      "author": "NiONiPardon",
+      "author_name": "Ni Oubli Ni Pardon",
+      "type": "tweet",
+      "text": "12/2025 Plusieurs études suggèrent que les confinements stricts ont pu entraîner une surmortalité supérieure à celle directement liée au Covid-19. Les analyses mettent en avant l’impact économique, psychologique et sanitaire des restrictions, ainsi qu’une diminution de l’accès",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/NiONiPardon/status/2136677221649502519"
+    },
     {
       "id": "2136675181586489434",
       "created_at": "2026-12-26T04:07:15.000Z",
@@ -9475,32 +9488,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/Le_Figaro/status/2136326182174069011"
-    },
-    {
-      "id": "2136321193594814769",
-      "created_at": "2026-12-25T04:40:38.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "«L’esprit de Noël, très peu pour moi» : pourquoi Willy Rovelli est en direct à la radio pour les deux réveillons\n➡️ https://l.leparisien.fr/381D",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2136321193594814769"
-    },
-    {
-      "id": "2136318210982961599",
-      "created_at": "2026-12-25T04:28:47.000Z",
-      "author": "euro_libertes",
-      "author_name": "EuroLibertés",
-      "type": "tweet",
-      "text": "Le Black bancaire pour bientôt ? https://eurolibertes.com/economie/le-black-bancaire-pour-bientot/",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/euro_libertes/status/2136318210982961599"
     }
   ]
 }
