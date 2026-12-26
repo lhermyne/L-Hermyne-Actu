@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-26 05:41",
-  "period": "du 2026-12-25 05:41 au 2026-12-26 05:41",
-  "new_period": "du 2026-12-25 20:00 au 2026-12-26 05:41",
-  "context_period": "du 2026-12-25 05:41 au 2026-12-25 20:00",
+  "generated_at": "2026-12-26 06:11",
+  "period": "du 2026-12-25 06:11 au 2026-12-26 06:11",
+  "new_period": "du 2026-12-25 20:00 au 2026-12-26 06:11",
+  "context_period": "du 2026-12-25 06:11 au 2026-12-25 20:00",
   "coverage_complete": false,
-  "new_count": 120,
-  "context_count": 567,
-  "duplicates_merged": 37,
+  "new_count": 123,
+  "context_count": 561,
+  "duplicates_merged": 38,
   "empty_removed": 4,
   "new": [
     {
@@ -625,45 +625,33 @@
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-26 05:07",
-      "text": "La chance en partage : l’édito de Laurence Allezy\n➡️ https://l.leparisien.fr/Lesd"
+      "text": "La chance en partage : l’édito de Laurence Allezy\n➡️ https://l.leparisien.fr/Lesd",
+      "also_by": [
+        "Le Parisien | politique"
+      ]
     },
     {
       "author_name": "Ni Oubli Ni Pardon",
       "published_at": "2026-12-26 05:15",
       "text": "12/2025 Plusieurs études suggèrent que les confinements stricts ont pu entraîner une surmortalité supérieure à celle directement liée au Covid-19. Les analyses mettent en avant l’impact économique, psychologique et sanitaire des restrictions, ainsi qu’une diminution de l’accès"
-    }
-  ],
-  "context": [
+    },
     {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-25 06:00",
-      "text": "La préfecture des Deux-Sèvres a ouvert la voie au remplissage de la retenue d'irrigation.→https://l.lefigaro.fr/dyyE"
+      "author_name": "Ni Oubli Ni Pardon",
+      "published_at": "2026-12-26 05:50",
+      "text": "09/2025 Didier Raoult, microbiologiste, sur le statut du médecin par rapport à la vaccination : « Personne ne peut dispenser le médecin de sa responsabilité quand il fait un acte médical. Les malades ont parfaitement le droit d'attaquer le médecin qui les a vaccinés, même si"
     },
     {
       "author_name": "Causeur.fr",
-      "published_at": "2026-12-25 06:00",
-      "text": "La surestimation de soi : une plaie nationale.\nNotre époque se caractérise, peut-être plus que toute autre, par une forme de narcissisme : des individus - qu'ils soient politiques, journalistes ou internautes lambdas - se croient autorisés à réécrire l'histoire, à dénigrer les"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-25 06:06",
-      "text": "🥊Cédric Doumbé met Jake Paul KO au sixième round à Dubai \nhttps://www.sudradio.fr/sport-rugby/sport/boxe-cedric-doumbe-inflige-a-jake-paul-une-defaite-par-ko"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-25 06:07",
-      "text": "🎙️ Votez ici. ➡️ https://mrf.lu/GtNG_"
-    },
-    {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-25 06:10",
-      "text": "❌Faute d’offre de reprise répondant aux conditions requises, les magasins BHV Marais et Parly 2 fermeront leurs portes dimanche à 19 heures.\nhttps://www.sudradio.fr/societe/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-annonce-la-direction"
+      "published_at": "2026-12-26 06:00",
+      "text": "En Espagne, le perchoir change de ton.\nAvec Cayetana Álvarez de Toledo à la présidence du Congrès et Vox dans les bureaux des deux Chambres, la droite espagnole traduit en pouvoir parlementaire sa nette victoire du 29 novembre. Avant même l’investiture du leader conservateur"
     },
     {
       "author_name": "Europe 1",
-      "published_at": "2026-12-25 06:11",
-      "text": "Présidentielle 2027 : pourquoi les favoris des sondages de décembre ne sont pas toujours les grands gagnants d'avril https://ow.ly/RmRC106LTWB"
-    },
+      "published_at": "2026-12-26 06:05",
+      "text": "Sommeil, repas, déconnexion... 4 réflexes simples pour se reposer et recharger ses batteries entre Noël et le Nouvel An https://ow.ly/t4FW106LV1T"
+    }
+  ],
+  "context": [
     {
       "author_name": "Le Parisien",
       "published_at": "2026-12-25 06:16",
