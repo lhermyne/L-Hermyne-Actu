@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-26T02:11:02.374Z",
+  "updated_at": "2026-12-26T02:41:13.806Z",
   "window_hours": 24,
-  "window_start": "2026-12-25T02:11:02.374Z",
+  "window_start": "2026-12-25T02:41:13.806Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -23,7 +23,7 @@
       "minutes": 124
     }
   ],
-  "count": 726,
+  "count": 725,
   "tweets": [
     {
       "id": "2136637747439993301",
@@ -9449,19 +9449,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/euro_libertes/status/2136318210982961599"
-    },
-    {
-      "id": "2136289129067327699",
-      "created_at": "2026-12-25T02:33:13.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Pom-pom girl de 15 ans retrouvée morte: un suspect de 75 ans arrêté aux États-Unis pour un cold case remontant à 1970\n➡️ https://l.leparisien.fr/ZkeG",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2136289129067327699"
     }
   ]
 }
