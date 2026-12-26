@@ -13,11 +13,16 @@ const input=fromHistory(window,draft.revision);
 const morning=window.edition===8;
 const file=morning?'site/update.json':'site/brief.json';
 const old=read(file);
-const migrate = old.date==='2026-12-25' && !old.compactRevision && !morning;
-assert(!old.date || old.date<window.date || migrate,'Édition déjà publiée');
 assert(input.tweets.length,'Aucun message disponible pour cette période');
 const result=assemble(input,draft,read('site/brief.json'));
 result.compactRevision=draft.revision;
-write(file,result);
-if(!morning) write('site/update.json',{});
+if (old.date === window.date) {
+  assert.equal(process.env.GITHUB_EVENT_NAME, 'workflow_dispatch', 'Édition déjà publiée');
+  assert.deepEqual(JSON.parse(JSON.stringify(result)), old, 'La relance doit conserver exactement le contenu en ligne');
+  console.log('Édition identique vérifiée, redéploiement seul');
+} else {
+  assert(!old.date || old.date < window.date, 'Une édition plus récente est en ligne');
+  write(file,result);
+  if(!morning) write('site/update.json',{});
+}
 console.log(result.date, result.edition, result.postsAnalysed, result.alert);
