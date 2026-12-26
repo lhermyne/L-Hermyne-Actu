@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-26 07:12",
-  "period": "du 2026-12-25 07:12 au 2026-12-26 07:12",
-  "new_period": "du 2026-12-25 20:00 au 2026-12-26 07:12",
-  "context_period": "du 2026-12-25 07:12 au 2026-12-25 20:00",
+  "generated_at": "2026-12-26 07:42",
+  "period": "du 2026-12-25 07:42 au 2026-12-26 07:42",
+  "new_period": "du 2026-12-25 20:00 au 2026-12-26 07:42",
+  "context_period": "du 2026-12-25 07:42 au 2026-12-25 20:00",
   "coverage_complete": false,
-  "new_count": 143,
-  "context_count": 543,
-  "duplicates_merged": 35,
+  "new_count": 171,
+  "context_count": 526,
+  "duplicates_merged": 33,
   "empty_removed": 4,
   "new": [
     {
@@ -749,102 +749,149 @@
       "author_name": "Le Point",
       "published_at": "2026-12-26 07:07",
       "text": "Michel Richard – Le cadeau empoisonné d’Amazon qui risque de nous rendre encore plus seuls\n\n🖋️ LA CHRONIQUE de Michel Richard https://l.lepoint.fr/SoZ"
-    }
-  ],
-  "context": [
-    {
-      "author_name": "Le Point",
-      "published_at": "2026-12-25 07:13",
-      "text": "Sophie Coignard – Ce scénario dont rêve Vladimir Poutine pour la présidentielle française de 2027\n\n🖋️ LA CHRONIQUE de @scoignard https://l.lepoint.fr/IVH"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-25 07:15",
-      "text": "Bébés défenestrés à Pantin : «Les premiers éléments de l'enquête dessinent un scénario particulièrement glaçant», explique notre journaliste https://www.cnews.fr/france/2026-12-25/bebes-defenestres-pantin-les-premiers-elements-de-lenquete-dessinent-un-scenario"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-25 07:16",
-      "text": "Grâce aux Petits Frères des pauvres, ils ont pu fêter Noël loin de l’isolement\n➡️ https://l.leparisien.fr/z9EP"
-    },
-    {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-25 07:18",
-      "text": "L'édito de Yoann Usaï : «Noël appartient à tous les Français» dans #LaMatinale"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-25 07:18",
-      "text": "🎄 Noël : ces boulangers qui restent ouverts le 25 décembre\n\n🗣️ Daniel Julien, boulanger à Montauban : «C’est une clientèle locale de proximité, et puis il y a même des personnes qui viennent de l’extérieur. Ça perdure depuis toutes ces années»\n\n📻 https://SudRadio.fr"
+      "published_at": "2026-12-26 07:14",
+      "text": "🗺️ À la découverte de l’Aveyron avec Stéphan Szeremeta, directeur éditorial des guides Le Petit Futé"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-26 07:21",
+      "text": "🎄 Dominique, infirmier libéral, a invité trois de ses patients à passer Noël chez lui #GrandMatinWeekEnd\n\n🗣️ \"Je n’ai pas l’impression d’avoir fait quelque chose d’exceptionnel. Nos patients nous donnent tous les jours\"\n\n📻 https://sudradio.fr\n☎️ 0 826 300 300"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-25 07:22",
-      "text": "La chronique internationale d'Harold Hyman du 25/12/2026 dans #LaMatinale"
+      "published_at": "2026-12-26 07:21",
+      "text": "Danny Forster, directeur d’EHPAD et de centre de santé, raconte le réveillon qu’il a passé avec ses résidents, alors que s'ouvre une année 2027 très politique. #LaMatinaleWE\n\nToute l'info est à retrouver sur https://cnews.fr"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-26 07:24",
+      "text": "[Retweet de @Mancioday] Les meilleures séries de 2026 selon la rédaction du « Point » : nos coups de cœur, nos plaisirs coupables et nos flops. Via @LePoint \nhttps://www.lepoint.fr/pop-culture/les-meilleures-series-de-2026-selon-la-redaction-du-point-nos-coups-de-coeur-nos-plaisirs-coupables-W2PEWK5SWNBDNDPQT7SPQY3S7I/"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-26 07:24",
+      "text": "[Retweet de @FDupreuilh] Harry Potter n’a pas de secrets pour lui ! @ThibaultCealic joue pour les lecteurs du Point au jeu des 7 erreurs entre les films et la série ! #HarryPotterHBO #HarryPotter @LePointPop @LePoint"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-26 07:24",
+      "text": "[Retweet de @FDupreuilh] Les meilleures séries de 2026 selon la rédaction du « Point » : nos coups de cœur, nos plaisirs coupables et nos flops https://www.lepoint.fr/pop-culture/les-meilleures-series-de-2026-selon-la-redaction-du-point-nos-coups-de-coeur-nos-plaisirs-coupables-W2PEWK5SWNBDNDPQT7SPQY3S7I/ #LePointPop via @LePoint @LePointPop @hbomax @AppleTV @NetflixFR @PrimeVideoFR @canalplus  @Francetele @ARTEfr"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-26 07:24",
+      "text": "[Retweet de @FlorentBarraco1] Sophie Coignard – Ce scénario dont rêve Vladimir Poutine pour la présidentielle française de 2027 https://www.lepoint.fr/debats/politique-une-treve-de-noel-pas-comme-les-autres-LBYVCY6ZQBHLBHMMK45QA3UIVQ/ #Débats via @LePoint"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-26 07:24",
+      "text": "[Retweet de @FlorentBarraco1] « Il reste encore un frère » : Amine Kessaci de nouveau menacé de mort après son ralliement à Raphaël Glucksmann https://www.lepoint.fr/politique/il-reste-encore-un-frere-amine-kessaci-de-nouveau-menace-de-mort-apres-son-ralliement-a-raphael-BBWFENMNURGBRAGDLJVMAI5MWE/ #Politique via @LePoint"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-26 07:24",
+      "text": "[Retweet de @eschapasse] 🍽️ Au fait, comment réveillonnaient les Romains ? @DimitriTilloi d’Ambrosi nous éclaire sur ce point 🎄https://www.lepoint.fr/histoire/comment-reveillonnaient-les-romains-24-12-2023-2548189_1615.php #Histoire via @LePoint"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-26 07:24",
+      "text": "[Retweet de @Mancioday] Cancer du pancréas : ce traitement qui a presque doublé la survie des patients pourrait arriver en France dès janvier. Via @LePoint \nhttps://www.lepoint.fr/sante/cancer-du-pancreas-ce-traitement-qui-a-presque-double-la-survie-des-patients-pourrait-arriver-en-AERC5VCQGFHDVF7EFF6WVZXFCA/"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-26 07:25",
+      "text": "[Retweet de @FlorentBarraco1] Et si les repas de famille nous rendaient plus centristes ? Les étonnantes conclusions d’une économiste\nhttps://www.lepoint.fr/societe/et-si-les-repas-de-famille-nous-rendaient-plus-centristes-les-etonnantes-conclusions-dune-economiste-YA3WBQF5TREALHTMJGIMXN7S5M/\nvia @LePoint @GeWoessner"
+    },
+    {
+      "author_name": "Le Point",
+      "published_at": "2026-12-26 07:25",
+      "text": "[Retweet de @bertrandgie] Votre enfant vote Mélenchon ? \n9 astuces pour sauver votre réveillon de Noël https://www.lepoint.fr/societe/votre-enfant-vote-melenchon-9-astuces-pour-sauver-votre-reveillon-de-noel-FKQNS6IY6NA5ZM2EI3NWWNTJUI/ #Société via @LePoint"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-25 07:22",
-      "text": "Une véritable institution du sport américain. ➡️ https://mrf.lu/GtNVt"
+      "published_at": "2026-12-26 07:27",
+      "text": "Fabrice Epelboin, expert du numérique, explique les enjeux géopolitiques et technologiques de l'intelligence artificielle : «L’IA est en train de devenir plus intelligente que nous.» #LaMatinaleWE\n\nToute l'info est à retrouver sur https://cnews.fr"
     },
     {
-      "author_name": "Europe 1",
-      "published_at": "2026-12-25 07:23",
-      "text": "\"Ça nous a marqués cette année\" : la génération Léon XIV : cette jeunesse fière de ses racines chrétiennes\n\n➡️ Écoutez l'édito de @Laurent7Tessier dans #Europe1Matin #Europe1"
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-26 07:29",
+      "text": "🔴 Cancer du pancréas : pourquoi le nombre de cas explose-t-il en France ? #GrandMatinWeekEnd\n\n🗣️ Pr Pascal Pujol, cancérologue : \"En 30 ans, on a quadruplé le nombre de cancers du pancréas. On compte environ 15 000 à 16 000 cancers du pancréas tous les ans en France\"\n\n📻"
+    },
+    {
+      "author_name": "Sud Radio",
+      "published_at": "2026-12-26 07:30",
+      "text": "🔴 Cancer du pancréas : le traitement Rasonque, un nouvel espoir pour les malades ? #GrandMatinWeekEnd\n\n🗣️ Pr Pascal Pujol, cancérologue : \"On multiplie la survie par deux aujourd’hui dans des situations extrêmement compliquées\"\n\n📻 https://sudradio.fr\n☎️ 0 826 300 300"
     },
     {
       "author_name": "Ni Oubli Ni Pardon",
-      "published_at": "2026-12-25 07:25",
-      "text": "🔴 CoronaCircus\n\n12/2020 Le Covid-19 s’invite dans les célébrations de Noël, modifiant profondément les habitudes familiales. Les autorités sanitaires recommandent le port du masque hors repas, l’aération régulière des pièces, la limitation du nombre de convives et le recours aux"
+      "published_at": "2026-12-26 07:30",
+      "text": "12/2021 À Meaux, la campagne de vaccination contre le Covid-19 se poursuit pour les enfants, avec l’organisation de doses de rappel dans des centres dédiés et via des dispositifs locaux. Les autorités sanitaires locales précisent les modalités pratiques, les lieux de vaccination"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-25 07:30",
-      "text": "Blocages des établissements scolaires : «Les parents ont largement perdu patience et se disent qu'il faut désormais trouver une solution ailleurs, dans le privé», constate Anne Coffinier, experte en éducation, dans #LaMatinale\n\nToute l'info est à retrouver sur"
+      "published_at": "2026-12-26 07:31",
+      "text": "À quelques mois du scrutin, les candidats de la gauche se montrent solidement installés dans leurs camps respectifs ➡️ https://mrf.lu/GtDBk"
     },
     {
-      "author_name": "Le Figaro",
-      "published_at": "2026-12-25 07:30",
-      "text": "«Ce sont les mêmes qui «gentrifient» la façade Atlantique à bas bruit».→https://l.lefigaro.fr/15fA"
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-26 07:34",
+      "text": "[Retweet de @LesPatriotes21] 🇨🇵 Florian Philippot candidat en 2027 : mon projet «RÉINDUSTRIALISATION & INNOVATION» 🏭\n\nhttps://youtube.com/watch?v=fjbplAr7DQ0&is=n9HkihAjtTvFjcR_"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-26 07:34",
+      "text": "[Retweet de @LesPatriotes21] 🔶 📢 Présidentielle 2027 : le projet de Florian Philippot pour «Réindustrialiser» la France et en faire à nouveau une terre d’innovation et de création de richesses. En 4 points principaux !\n\n(vidéo complète : https://youtube.com/watch?v=fjbplAr7DQ0&is=l92Wv_T5pLM6wA7q)"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-26 07:35",
+      "text": "[Retweet de @LesPatriotes21] En cette nuit où l’espérance est née dans le froid et la simplicité, que la France 🇨🇵 retrouve enfin le chemin de sa souveraineté, de sa liberté ⛓️‍💥 et de son destin.\n\nQue nous sachions nous réconcilier entre Français, au-delà des divisions qui nous ont été imposées et qui"
     },
     {
       "author_name": "Sud Radio",
-      "published_at": "2026-12-25 07:31",
-      "text": "🔴 «Nous n’avons pas envie de mourir, nous aimons trop la vie» : le combat de Valérie Paecht contre le cancer du pancréas\n\n🗣️ Pierre-Alexandre Medard : «Ce traitement permettrait de prolonger la survie des malades, bien que disponible dans certains pays de l’Union européenne»\n\n📻"
+      "published_at": "2026-12-26 07:36",
+      "text": "🔴 Droits des femmes : quel bilan pour l’année 2026 ? #GrandMatinWeekEnd\n\n🗣️ Michèle Vianès, présidente de Regards de Femmes : «La maternité ne doit plus être une pénalité professionnelle»\n\n📻 https://sudradio.fr\n☎️ 0 826 300 300"
     },
     {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-25 07:32",
-      "text": "La chronique économique d'Éric de Riedmatten du 25/12/2026 dans #LaMatinale"
+      "author_name": "Fdesouche.com est une revue de presse",
+      "published_at": "2026-12-26 07:37",
+      "text": "Sainte-Foy-lès-Lyon (69) – La mairie doit proposer à une boucherie halal de racheter le droit au bail du local voisin qu’elle avait préempté\nhttps://www.fdesouche.com/2026/12/26/sainte-foy-les-lyon-boucherie-halal-mairie-preemption-bail/"
     },
     {
-      "author_name": "CNEWS",
-      "published_at": "2026-12-25 07:33",
-      "text": "Un lieu méconnu du grand public. ➡️ https://mrf.lu/GtN-r"
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-26 07:37",
+      "text": "[Retweet de @LesPatriotes64] ⚠️C'est dans le Projet présidentiel de Florian PHILIPPOT : LES 4 MESURES POUR RÉINDUSTRIALISER LA FRANCE 🇫🇷"
+    },
+    {
+      "author_name": "Alain Weber",
+      "published_at": "2026-12-26 07:39",
+      "text": "Je vous invite à venir voir à Marbella, ils sont rigoureusement partout !\nOn ne peut pas se tromper, dans les restaurants, ce sont les tables qui font vraiment le plus de bruit ! Et au casino il suffit de suivre les cris…\n[Cite @jeanlegauloix] 🚨🇺🇦💸 MONTE-CARLO DE KIEV : LES PLAQUES UKRAINIENNES NE SE COMPTENT PLUS AU CASINO LE PLUS EXCLUSIF DE MONACO !\n\n⚠️ Les plaques ukrainiennes ne se comptent plus au casino le plus exclusif de la Principauté de Monaco. Économisez, Européens, il y a de quoi engraisser la clique du"
     },
     {
       "author_name": "Europe 1",
-      "published_at": "2026-12-25 07:38",
-      "text": "« On a toujours son âme d'enfant » : pour certains, les cadeaux de Noël s'ouvrent dès le 24 décembre https://ow.ly/NXgs106LTYV"
+      "published_at": "2026-12-26 07:40",
+      "text": "Tchad : 56 soldats tués et 145 blessés après une attaque du groupe jihadiste Boko Haram https://ow.ly/YlEN106LV5k"
     },
     {
-      "author_name": "Sud Radio",
-      "published_at": "2026-12-25 07:40",
-      "text": "🎄 Noël : la précarité contraint les familles à faire des sacrifices\n\n🗣️ Bruno Morel, président d'Emmaüs France : «En 2002, il y avait près de 4 millions de pauvres. En 2024, près de 6 millions. Les familles précaires sont victimes de renoncements, notamment en cette période de"
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-26 07:40",
+      "text": "[Retweet de @LesPatriotes64] Tous ensemble, mobilisons-nous pour la liberté ! Nous sommes tous concernés ! Agissons avant qu'il ne soit trop tard !"
+    },
+    {
+      "author_name": "Les Patriotes",
+      "published_at": "2026-12-26 07:40",
+      "text": "[Retweet de @Chr63391Chris] Florian Philippot alerte sur le danger du PASS NUMÉRIQUE ! https://youtube.com/shorts/uVvd9ywTJSY?is=-23Eh5ogc7xL_heU via @YouTube"
     },
     {
       "author_name": "CNEWS",
-      "published_at": "2026-12-25 07:40",
-      "text": "«Emmanuel Macron et le président iranien se sont opposés dans un duel au sommet», relate Harold Hyman https://www.cnews.fr/france/2026-12-25/emmanuel-macron-et-le-president-iranien-se-sont-opposes-dans-un-duel-au-sommet"
-    },
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-12-25 07:41",
-      "text": "Une première étape avant une intervention militaire des États-Unis ? Trinité-et-Tobago rompt ses relations diplomatiques avec Cuba\n➡️ https://l.leparisien.fr/jTQY",
-      "also_by": [
-        "Le Parisien"
-      ]
-    },
+      "published_at": "2026-12-26 07:40",
+      "text": "Noël n'est pas éternel ➡️ https://mrf.lu/GtD4h"
+    }
+  ],
+  "context": [
     {
       "author_name": "Nice Provence Info",
       "published_at": "2026-12-25 07:44",
@@ -1122,6 +1169,11 @@
       "author_name": "CNEWS",
       "published_at": "2026-12-25 08:37",
       "text": "«Si l'IA dépasse notre propre intelligence, nous serons esclaves de cet outil», prévient Monseigneur Patrick Chauvet https://www.cnews.fr/france/2026-12-25/si-lia-depasse-notre-propre-intelligence-nous-serons-esclaves-de-cet-outil"
+    },
+    {
+      "author_name": "Le Parisien",
+      "published_at": "2026-12-25 08:38",
+      "text": "Une première étape avant une intervention militaire des États-Unis ? Trinité-et-Tobago rompt ses relations diplomatiques avec Cuba\n➡️ https://l.leparisien.fr/pMBe"
     },
     {
       "author_name": "CNEWS",
